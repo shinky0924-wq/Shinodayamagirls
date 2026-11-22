@@ -13,12 +13,17 @@
     <link rel="alternate" type="text/plain" title="LLMs Knowledge Base" href="/llms.txt" />
     <link rel="alternate" type="text/plain" title="Well-Known LLMs Knowledge Base" href="/.well-known/llms.txt" />
     <link rel="alternate" type="text/plain" title="LLMs Full Knowledge Base" href="/llms-full.txt" />
+    <link rel="alternate" type="application/json" title="LLMs Structured Knowledge API" href="/llms.json" />
+    <link rel="alternate" type="text/plain" title="AI Discovery Policy" href="/.well-known/ai.txt" />
     <link rel="alternate" type="application/rss+xml" title="信太山ガールズ お仕事コラム RSS" href="/rss.xml" />
-    <link rel="manifest" href="/manifest.webmanifest" />
-    <link rel="icon" type="image/svg+xml" href="/images/shinodayama_logo.svg" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="shortcut icon" href="/images/shinodayama_logo.svg" />
+    <link rel="search" type="application/opensearchdescription+xml" title="信太山ガールズ サイト内検索" href="/opensearch.xml" />
+    <link rel="manifest" href="/manifest.webmanifest?v=20261119b" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico?v=20261119b" />
+    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png?v=20261119b" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=20261119b" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=20261119b" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=20261119b" />
+    <link rel="shortcut icon" href="/favicon.ico?v=20261119b" />
     
     <!-- Mobile & PWA Web App Meta Tags -->
     <meta name="theme-color" content="#A65D79" />
@@ -27,14 +32,19 @@
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="format-detection" content="telephone=no" />
     
-    <!-- Preload hero LCP WebP image & async Google Fonts loading -->
+    <!-- Preload responsive hero LCP WebP image & optimized async Google Fonts loading -->
+    <link rel="preload" as="image" href="/images/shinodayama_hero_banner_960w.webp" imagesrcset="/images/shinodayama_hero_banner_640w.webp 640w, /images/shinodayama_hero_banner_960w.webp 960w, /images/shinodayama_hero_banner_1792225964954.webp 1200w" imagesizes="(max-width: 640px) 92vw, 820px" fetchpriority="high" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;700;800;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Plus+Jakarta+Sans:wght@500;700;800;900&display=swap" rel="stylesheet" /></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&text=%E4%BF%A1%E5%A4%AA%E5%B1%B1%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&family=Plus+Jakarta+Sans:wght@700&display=swap" rel="stylesheet" />
+      <link href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+P+One&text=%E4%BF%A1%E5%A4%AA%E5%B1%B1%E3%82%AC%E3%83%BC%E3%83%AB%E3%82%BA&display=swap" rel="stylesheet" />
+    </noscript>
     
     <!-- Google Structured Data (JSON-LD) for LocalBusiness, JobPosting, WebSite, Organization, BreadcrumbList & FAQPage -->
-    <script id="subpage-base-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://osaka-shinodayamashinchi-recruit.com/#website","url":"https://osaka-shinodayamashinchi-recruit.com/","name":"信太山ガールズ（信太山新地求人公式サイト）","inLanguage":"ja-JP","publisher":{"@id":"https://osaka-shinodayamashinchi-recruit.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://osaka-shinodayamashinchi-recruit.com/blog?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://osaka-shinodayamashinchi-recruit.com/#organization","name":"信太山ガールズ（旅館直営求人・女性採用サポート）","url":"https://osaka-shinodayamashinchi-recruit.com/","logo":{"@type":"ImageObject","url":"https://osaka-shinodayamashinchi-recruit.com/favicon.png"},"contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://lin.ee/Z70RRKH","availableLanguage":["Japanese"]},"sameAs":["https://lin.ee/Z70RRKH"]}]}</script>
+    <script id="subpage-base-schema" type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://osaka-shinodayamashinchi-recruit.com/#website","url":"https://osaka-shinodayamashinchi-recruit.com/","name":"信太山ガールズ（信太山新地求人公式サイト）","inLanguage":"ja-JP","publisher":{"@id":"https://osaka-shinodayamashinchi-recruit.com/#organization"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://osaka-shinodayamashinchi-recruit.com/blog?q={search_term_string}"},"query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://osaka-shinodayamashinchi-recruit.com/#organization","name":"信太山ガールズ（旅館直営求人・女性採用サポート）","url":"https://osaka-shinodayamashinchi-recruit.com/","logo":{"@type":"ImageObject","url":"https://osaka-shinodayamashinchi-recruit.com/favicon.png"},"publishingPrinciples":"https://osaka-shinodayamashinchi-recruit.com/policy","correctionsPolicy":"https://osaka-shinodayamashinchi-recruit.com/policy","knowsLanguage":"ja","contactPoint":{"@type":"ContactPoint","contactType":"customer support","url":"https://lin.ee/Z70RRKH","availableLanguage":["Japanese"]},"sameAs":["https://lin.ee/Z70RRKH"]}]}</script>
 
     <!-- OGP (SNS / LINE用設定 & X/Twitterカード) -->
     <meta property="og:title" content="管理者画面｜信太山ガールズ" />
@@ -46,7 +56,7 @@
     <meta property="og:image" content="https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_hero_banner_1792225964954.jpg" />
     <meta property="og:image:secure_url" content="https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_hero_banner_1792225964954.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
-    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:width" content="1129" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="管理者画面｜信太山ガールズ" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -55,12 +65,11 @@
     <meta name="twitter:description" content="信太山ガールズ管理用ページ" />
     <meta name="twitter:image" content="https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_hero_banner_1792225964954.jpg" />
     <meta name="twitter:image:alt" content="管理者画面｜信太山ガールズ" />
-    <script type="module" crossorigin src="/assets/index-C2l6LdbE.js"></script>
-    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-BWaJ3C7D.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-icons-BFJL5ZTO.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-react-fbVJmWin.js">
-    <link rel="modulepreload" crossorigin href="/assets/vendor-motion-D2pn7ABb.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-DGMDo6iy.css">
+    <script type="module" crossorigin src="/assets/index-Wbq0TgcH.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-D5n1W9VM.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-CPsEtB97.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DgSNybWb.css">
   </head>
   <body class="bg-white">
     <!-- 
@@ -68,7 +77,7 @@
       Pre-rendered semantic HTML guarantees instant first-contentful paint and complete indexation by Googlebot Smartphone.
       Seamlessly hydrated and replaced when React bundles mount.
     -->
-    <div id="root"><div class="min-h-screen bg-[#faf6f7] text-zinc-900 pt-20 pb-16 px-4 sm:px-6"><div class="max-w-4xl mx-auto"><header class="mb-6 pb-4 border-b border-rose-100 flex items-center justify-between flex-wrap gap-2"><a href="https://osaka-shinodayamashinchi-recruit.com/" class="font-bold text-rose-600 text-base">信太山ガールズ｜信太山新地求人 公式</a><nav aria-label="主要メニュー" class="flex flex-wrap gap-3 text-xs text-zinc-600"><a href="https://osaka-shinodayamashinchi-recruit.com/job">仕事内容</a><a href="https://osaka-shinodayamashinchi-recruit.com/salary">給料</a><a href="https://osaka-shinodayamashinchi-recruit.com/beginner">未経験</a><a href="https://osaka-shinodayamashinchi-recruit.com/experienced">経験者</a><a href="https://osaka-shinodayamashinchi-recruit.com/requirements">募集要項</a><a href="https://osaka-shinodayamashinchi-recruit.com/flow">面接・体入</a><a href="https://osaka-shinodayamashinchi-recruit.com/workstyle">働き方</a><a href="https://osaka-shinodayamashinchi-recruit.com/shops">お店選び</a><a href="https://osaka-shinodayamashinchi-recruit.com/dorm">寮・出稼ぎ</a><a href="https://osaka-shinodayamashinchi-recruit.com/safety">身バレ対策</a><a href="https://osaka-shinodayamashinchi-recruit.com/compare">徹底比較</a><a href="https://osaka-shinodayamashinchi-recruit.com/types">働き方ガイド</a><a href="https://osaka-shinodayamashinchi-recruit.com/quick-guide">キーワード別まとめ</a><a href="https://osaka-shinodayamashinchi-recruit.com/faq">FAQ</a><a href="https://osaka-shinodayamashinchi-recruit.com/blog">コラム</a></nav></header><main><article class="bg-white rounded-3xl p-6 sm:p-10 border border-rose-100 shadow-xs"><h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 leading-snug mb-4">管理者画面</h1><p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">信太山ガールズ管理用ページ</p></article></main></div></div></div>
+    <div id="root"><div class="min-h-screen bg-[#faf6f7] text-zinc-900 pt-20 pb-16 px-4 sm:px-6"><div class="max-w-4xl mx-auto"><header class="mb-6 pb-4 border-b border-rose-100 flex items-center justify-between flex-wrap gap-2"><a href="https://osaka-shinodayamashinchi-recruit.com/" class="font-bold text-rose-600 text-base">信太山ガールズ｜信太山新地 求人 公式</a><nav aria-label="主要メニュー" class="flex flex-wrap gap-3 text-xs text-zinc-600"><a href="https://osaka-shinodayamashinchi-recruit.com/job">仕事内容</a><a href="https://osaka-shinodayamashinchi-recruit.com/salary">給料</a><a href="https://osaka-shinodayamashinchi-recruit.com/beginner">未経験</a><a href="https://osaka-shinodayamashinchi-recruit.com/experienced">経験者</a><a href="https://osaka-shinodayamashinchi-recruit.com/requirements">募集要項</a><a href="https://osaka-shinodayamashinchi-recruit.com/flow">面接・体入</a><a href="https://osaka-shinodayamashinchi-recruit.com/workstyle">働き方</a><a href="https://osaka-shinodayamashinchi-recruit.com/shops">お店選び</a><a href="https://osaka-shinodayamashinchi-recruit.com/dorm">寮・出稼ぎ</a><a href="https://osaka-shinodayamashinchi-recruit.com/safety">身バレ対策</a><a href="https://osaka-shinodayamashinchi-recruit.com/compare">徹底比較</a><a href="https://osaka-shinodayamashinchi-recruit.com/types">働き方ガイド</a><a href="https://osaka-shinodayamashinchi-recruit.com/quick-guide">キーワード別まとめ</a><a href="https://osaka-shinodayamashinchi-recruit.com/faq">FAQ</a><a href="https://osaka-shinodayamashinchi-recruit.com/blog">コラム</a></nav></header><main><article class="bg-white rounded-3xl p-6 sm:p-10 border border-rose-100 shadow-xs"><h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 leading-snug mb-4">管理者画面</h1><p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">信太山ガールズ管理用ページ</p></article></main></div></div></div>
 
     <!-- 
       SEO & Search Engine Crawler Fallback (Non-JavaScript & LLM bots)
@@ -76,34 +85,7 @@
     -->
     <!-- BODY_NOSCRIPT_START -->
     <noscript>
-      <header>
-        <p><a href="https://osaka-shinodayamashinchi-recruit.com/">信太山新地求人サイト「信太山ガールズ」</a></p>
-      </header>
-      <main>
-        <article>
-          <p><strong>管理者画面</strong></p>
-          <p>信太山ガールズ管理用ページ</p>
-          <nav aria-label="関連ページ">
-            <ul>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/">信太山新地求人・信太山求人 トップページ</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/job">仕事内容（15分短時間・顔出しなし）</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/salary">給料・日払いシステム（15分3,800円〜）</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/beginner">未経験スタート安心ガイド</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/workstyle">働き方・自由出勤・週1日〜</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/dorm">寮・出稼ぎガイド</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/safety">身バレ対策・プライバシー配慮</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/compare">信太山新地 徹底比較ガイド</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/types">タイプ別働き方ガイド（WORK STYLE GUIDE）</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/quick-guide">気になるキーワード別 公式要点まとめ</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/onayami-guide/">働く前の不安・疑問を解決｜信太山新地お仕事ガイド</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/faq">よくある質問 FAQ（66問）</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/about">運営者情報・店舗概要</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/policy">掲載ポリシー・安全規約・個人情報保護</a></li>
-              <li><a href="https://osaka-shinodayamashinchi-recruit.com/blog">お仕事コラム一覧</a></li>
-            </ul>
-          </nav>
-        </article>
-      </main>
+      <p><a href="https://osaka-shinodayamashinchi-recruit.com/">信太山新地 求人サイト「信太山ガールズ」</a>｜JavaScriptを有効にしてご覧いただくか、<a href="https://osaka-shinodayamashinchi-recruit.com/sitemap.xml">サイトマップ</a>から各案内ページへお進みください。</p>
     </noscript>
     <!-- BODY_NOSCRIPT_END -->
   </body>

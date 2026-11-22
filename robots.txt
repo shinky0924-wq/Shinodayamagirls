@@ -57,6 +57,8 @@ Disallow: /admin/*
 # LLM Knowledge Index (Specification: https://llmstxt.org/)
 # LLMs-Text: https://osaka-shinodayamashinchi-recruit.com/llms.txt
 # LLMs-Full-Text: https://osaka-shinodayamashinchi-recruit.com/llms-full.txt
+# LLMs-JSON: https://osaka-shinodayamashinchi-recruit.com/llms.json
+# AI-Discovery: https://osaka-shinodayamashinchi-recruit.com/.well-known/ai.txt
 # RSS-Feed: https://osaka-shinodayamashinchi-recruit.com/rss.xml
 
 # Canonical Sitemap and Host

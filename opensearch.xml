@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>信太山ガールズ</ShortName>
+  <Description>信太山新地求人（仕事内容・給料・日払い・未経験ガイド・お仕事コラム）を検索</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Image width="192" height="192" type="image/png">https://osaka-shinodayamashinchi-recruit.com/favicon.png</Image>
+  <Url type="text/html" method="get" template="https://osaka-shinodayamashinchi-recruit.com/blog?q={searchTerms}" />
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://osaka-shinodayamashinchi-recruit.com/opensearch.xml" />
+</OpenSearchDescription>
