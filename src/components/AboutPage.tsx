@@ -24,6 +24,8 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
             canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/policy',
             ogImage: '/images/col_official_documents_1792465890547.webp',
             ogType: 'website',
+            modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+            markdownUrl: '/policy.md',
             jsonLd: {
               '@context': 'https://schema.org',
               '@graph': [
@@ -46,7 +48,7 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                     {
                       '@type': 'ListItem',
                       'position': 1,
-                      'name': '信太山新地求人トップ',
+                      'name': '信太山新地 求人',
                       'item': 'https://osaka-shinodayamashinchi-recruit.com/'
                     },
                     {
@@ -66,6 +68,8 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
             canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/about',
             ogImage: '/images/col_secure_ryotei_1792475628730.webp',
             ogType: 'website',
+            modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+            markdownUrl: '/about.md',
             jsonLd: {
               '@context': 'https://schema.org',
               '@graph': [
@@ -127,7 +131,7 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                     {
                       '@type': 'ListItem',
                       'position': 1,
-                      'name': '信太山新地求人トップ',
+                      'name': '信太山新地 求人',
                       'item': 'https://osaka-shinodayamashinchi-recruit.com/'
                     },
                     {
@@ -160,7 +164,7 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                 className="hover:text-rose-600 transition-colors flex items-center gap-1 cursor-pointer"
               >
                 <LucideIcon name="Home" size={13} />
-                <span>ホーム</span>
+                <span>信太山新地 求人</span>
               </a>
             </li>
             <li>/</li>

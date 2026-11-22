@@ -10,8 +10,9 @@ export interface QuerySummaryCard {
   directAnswer: string;
   targetPath: string;
   targetLabel: string;
-  actionType: 'topic' | 'compare' | 'about';
+  actionType: 'topic' | 'compare' | 'about' | 'workstyle';
   topicId?: string;
+  workstyleSlug?: string;
 }
 
 export const QUERY_SUMMARY_CARDS: QuerySummaryCard[] = [
@@ -52,7 +53,7 @@ export const QUERY_SUMMARY_CARDS: QuerySummaryCard[] = [
     queryLabel: '信太山新地 仕事内容',
     questionHeading: '信太山新地の仕事内容・15分コースの流れとお酒や掃除の有無は？',
     directAnswer:
-      '結論：仲居さんの案内で個室へ向かい、15分〜60分の短時間で軽い会話・スキンシップ・フェラ・避妊具（コンドーム）着用厳守での本番行為などを行います。お茶出しや飲酒、営業LINE、客室清掃はありません。',
+      '結論：仲居さんの案内で個室へ向かい、15分〜60分の短時間で軽い会話・スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客を行います（安全規約違反は全面禁止）。お茶出しや飲酒、営業LINE、客室清掃はありません。',
     targetPath: '/job',
     targetLabel: '仕事内容・1日の流れを見る',
     actionType: 'topic',
@@ -100,5 +101,16 @@ export const QUERY_SUMMARY_CARDS: QuerySummaryCard[] = [
     targetPath: '/compare',
     targetLabel: '6業種・11項目徹底比較を見る',
     actionType: 'compare',
+  },
+  {
+    id: 'q-parttime',
+    queryLabel: '信太山新地 バイト・短期・学生Wワーク',
+    questionHeading: '信太山新地は短期バイトや週1日・学生・昼職の掛け持ち（Wワーク）でも働けますか？',
+    directAnswer:
+      '結論：アルバイト感覚での短期勤務や単発、週1日・1日3〜4時間のスキマ勤務も相談可能です。完全自由出勤制で出勤ノルマ・罰金・連絡先交換・営業LINEがなく、ネット顔出しもしないため昼職や学業とのWワークでも身バレを抑えて即日日払いで働けます。',
+    targetPath: '/types/short-term',
+    targetLabel: '短期・単発・3時間バイトガイドを見る',
+    actionType: 'workstyle',
+    workstyleSlug: 'short-term',
   },
 ];

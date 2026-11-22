@@ -60,7 +60,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       {
         title: '仕事内容',
         description:
-          '当店の旅館客室内で行う15分単位のショートコースを中心とした1対1のサービス接客（軽い会話・スキンシップ・フェラ・ゴム着用厳守での本番行為など）です。お茶出しや飲酒、お客様案内・後片付け・清掃は仲居さんが担当するため接客に集中しやすい環境です。'
+          '当店の旅館客室内で行う15分単位のショートコースを中心とした1対1のサービス接客（軽い会話・スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客）です。安全規約違反は全面禁止で、お茶出しや飲酒、お客様案内・後片付け・清掃は仲居さんが担当するため接客に集中しやすい環境です。'
       },
       {
         title: '接客の流れ',
@@ -595,3 +595,30 @@ export const WORKSTYLE_OVERVIEW_FAQS: WorkstyleFaqItem[] = [
     a: 'はい、仲介マージンや紹介料が発生しないため、当店の高水準バック・天引き0円（手取り100%）の全額日払い条件をそのまま受け取れるほか、短時間シフトや待遇のご相談も直接スムーズに行えるメリットがあります。'
   }
 ];
+
+export function getWorkstyleSeoTitle(item: WorkstyleTypeItem): string {
+  const customTitles: Record<string, string> = {
+    inexperienced: '信太山新地 未経験バイト・求人ガイド｜女性スタッフ対応【公式】',
+    'high-income': '信太山新地 高収入求人・日払いガイド｜15分3,800円〜天引き0円',
+    'weekly-1': '信太山新地 週1日・副業バイトガイド｜完全自由出勤・ノルマなし',
+    privacy: '信太山新地 顔出しなし・Wワーク身バレ対策｜待機所待機ガイド',
+    'short-term': '信太山新地 短期・単発・短時間バイトガイド｜1日3時間〜即日日払い',
+    'female-staff': '信太山新地 女性スタッフ相談窓口｜応募前の不安解消ガイド',
+    dormitory: '信太山新地 出稼ぎ・個室寮付き求人ガイド｜交通費規定支給',
+    consultation: '信太山新地 相談だけOK・条件比較ガイド｜見学のみ・辞退自由',
+  };
+  return customTitles[item.slug] || `${item.title}｜信太山新地 働き方ガイド`;
+}
+
+export function getWorkstyleSeoDescription(item: WorkstyleTypeItem): string {
+  const customDescs: Record<string, string> = {
+    'weekly-1':
+      '信太山新地で週1日・週末のみ・アルバイト感覚で働きたい方向けの公式ガイド。学生やOLの本業・Wワークとも両立しやすい完全自由シフト（ノルマ・罰金なし）、店先顔出しなしの待機環境、即日全額現金日払いの条件をご案内します。LINE相談歓迎。',
+    'short-term':
+      '信太山新地で短期・単発・1日3〜4時間の短時間バイトを希望する方向けの公式ガイド。長期休みだけの短期勤務や即日全額日払いの体験入店からスタートでき、店先顔出しなし・雑費天引き0円の安心環境をご案内します。まずはLINEでご相談ください。',
+  };
+  return (
+    customDescs[item.slug] ||
+    `${item.cardDescription} 信太山新地の老舗旅館直営店が、対象となる女性の働き方や待機環境・日払い・応募前の確認ポイントを分かりやすくご案内します。`
+  );
+}

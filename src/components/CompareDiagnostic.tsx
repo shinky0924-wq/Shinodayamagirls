@@ -4,7 +4,6 @@
  */
 
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
 import LucideIcon from './LucideIcon';
 
 interface CompareDiagnosticProps {
@@ -149,16 +148,11 @@ export default function CompareDiagnostic({
         </div>
 
         {/* Diagnostic Body */}
-        <AnimatePresence mode="wait">
-          {!finalSlug ? (
-            <motion.div
-              key={`question-${currentQ.id}`}
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -10 }}
-              transition={{ duration: 0.3 }}
-              className="max-w-2xl mx-auto"
-            >
+        {!finalSlug ? (
+          <div
+            key={`question-${currentQ.id}`}
+            className="max-w-2xl mx-auto transition-opacity duration-200"
+          >
               {/* Progress bar */}
               <div className="flex items-center justify-between text-xs font-bold text-zinc-500 mb-2">
                 <span>QUESTION {currentStep + 1} / {QUESTIONS.length}</span>
@@ -204,16 +198,12 @@ export default function CompareDiagnostic({
                   </button>
                 ))}
               </div>
-            </motion.div>
-          ) : (
-            <motion.div
-              key="result"
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
-              transition={{ duration: 0.3 }}
-              className="max-w-2xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border border-secondary/40 shadow-sm text-center"
-            >
+          </div>
+        ) : (
+          <div
+            key="result"
+            className="max-w-2xl mx-auto bg-white rounded-3xl p-6 sm:p-8 border border-secondary/40 shadow-sm text-center transition-all duration-200"
+          >
               <div className="w-16 h-16 rounded-2xl bg-rose-100 text-secondary mx-auto flex items-center justify-center mb-4">
                 <LucideIcon name="Sparkles" size={32} />
               </div>
@@ -255,9 +245,8 @@ export default function CompareDiagnostic({
               >
                 もう一度最初から診断する
               </button>
-            </motion.div>
-          )}
-        </AnimatePresence>
+          </div>
+        )}
       </div>
     </section>
   );

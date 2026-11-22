@@ -164,7 +164,7 @@ export default function RecruitHub({
             RECRUIT GUIDE
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            応募前に知っておきたい情報
+            信太山新地 求人 総合ガイド（応募前の詳細案内）
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
             気になるテーマから当店の募集情報を詳しく確認できます。分からないことはLINEでも当店スタッフが直接お答えします。

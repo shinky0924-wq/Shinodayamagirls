@@ -89,7 +89,7 @@ export default function DormPageContent({
     {
       title: '信太山新地で寮を利用して働くには？',
       summary: '信太山駅近辺の寮を利用しながら働くメリットや、入寮の条件、実際の通勤方法について分かりやすく解説します。',
-      slug: 'shinodayamashinchi-housing-support',
+      slug: 'local-travel-work-hotel-support',
       tag: '寮・住まい'
     },
     {
@@ -124,7 +124,7 @@ export default function DormPageContent({
               DORMITORY & RELOCATION GUIDE
             </span>
             <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-[#1F2432] leading-snug mb-3 tracking-tight text-balance">
-              信太山新地 求人の<span className="text-[#D8175D]">個室寮・出稼ぎ</span>ガイド｜信太山駅近く・遠方応募歓迎
+              信太山新地の<span className="text-[#D8175D]">個室寮・出稼ぎ</span>ガイド｜信太山駅近く・遠方応募歓迎
             </h1>
 
             <p className="font-bold text-sm sm:text-base text-[#1F2432] mb-3">

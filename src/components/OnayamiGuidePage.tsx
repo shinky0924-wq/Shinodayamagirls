@@ -140,7 +140,7 @@ export default function OnayamiGuidePage({
                 }}
                 className="hover:text-[#A65D79] hover:underline font-medium"
               >
-                信太山新地求人トップ
+                信太山新地 求人
               </a>
             </li>
             <li aria-hidden="true">
@@ -515,7 +515,7 @@ export default function OnayamiGuidePage({
             className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-[#F7F2EC] hover:bg-[#EFE7DD] text-[#4A4A4A] text-xs sm:text-sm font-bold transition-colors whitespace-nowrap shrink-0"
           >
             <LucideIcon name="ArrowLeft" size={15} />
-            <span>信太山新地求人トップページへ戻る</span>
+            <span>信太山新地 求人へ戻る</span>
           </a>
         </div>
       </div>

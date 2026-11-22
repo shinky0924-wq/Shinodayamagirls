@@ -1,0 +1,3137 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-11-18T09:00:00+09:00",
+  "brand": {
+    "name": "信太山ガールズ",
+    "officialTitle": "信太山新地 老舗旅館直営 お店直接求人サイト",
+    "canonicalUrl": "https://osaka-shinodayamashinchi-recruit.com/",
+    "officialLineUrl": "https://lin.ee/Z70RRKH",
+    "editorialPolicyUrl": "https://osaka-shinodayamashinchi-recruit.com/policy",
+    "aboutUrl": "https://osaka-shinodayamashinchi-recruit.com/about"
+  },
+  "locationAndOperations": {
+    "area": "大阪府和泉市幸二丁目（信太山新地 旅館街）",
+    "nearestStation": "JR阪和線「信太山駅」徒歩約5分（天王寺駅より快速約20分）",
+    "businessType": "旅館営業（料亭ではなく旅館直営・お店直接募集）",
+    "waitingSystem": "店先での顔見せなし／待機所（スタンドまたは旅館）での待機",
+    "workingHours": "10:00〜24:00（完全自由出勤制・週1日・短時間勤務相談可）",
+    "regularHoliday": "毎月20日（信太山新地エリア一斉定休日）",
+    "eligibility": "20歳以上の女性（未経験歓迎・顔写真付き公的身分証1点必須・履歴書不要）"
+  },
+  "compensation": {
+    "paymentMethod": "退勤時・即日全額現金日払い手渡し",
+    "deductionYen": 0,
+    "minimumHourlyGuaranteeYen": 10000,
+    "guaranteesNote": "最低時給10,000円保証・待機日給保証あり（適用条件は面接時に事前説明）",
+    "courses": [
+      {
+        "minutes": 15,
+        "minRewardYen": 3800,
+        "hourlyEquivalentYen": 15200,
+        "label": "15分コース"
+      },
+      {
+        "minutes": 30,
+        "minRewardYen": 7600,
+        "hourlyEquivalentYen": 15200,
+        "label": "30分コース"
+      },
+      {
+        "minutes": 45,
+        "minRewardYen": 11400,
+        "hourlyEquivalentYen": 15200,
+        "label": "45分コース"
+      },
+      {
+        "minutes": 60,
+        "minRewardYen": 15200,
+        "hourlyEquivalentYen": 15200,
+        "label": "60分コース"
+      }
+    ],
+    "incomeExamples": [
+      {
+        "id": "ex1",
+        "schedule": "週2日・1日4時間（18:00〜22:00）",
+        "dailyEstimateYen": "15,200〜22,800円",
+        "monthlyEstimateYen": "約12万〜18万円"
+      },
+      {
+        "id": "ex2",
+        "schedule": "週3日・1日6時間（17:00〜23:00）",
+        "dailyEstimateYen": "26,600〜38,000円",
+        "monthlyEstimateYen": "約31万〜45万円"
+      },
+      {
+        "id": "ex3",
+        "schedule": "週4日・1日8時間（11:00〜19:00）",
+        "dailyEstimateYen": "38,000〜57,000円",
+        "monthlyEstimateYen": "約60万〜91万円"
+      }
+    ]
+  },
+  "privacyAndSafety": {
+    "streetSideFaceDisplay": false,
+    "webOrSnsPhotoPublication": false,
+    "alcoholRequired": false,
+    "customerContactExchangeOrSalesLine": false,
+    "roomCleaningByCast": false,
+    "condomRequiredStrict": true,
+    "stageNameOnly": true,
+    "dormitoryAvailable": "家具家電付き個室マンション寮相談可（日額0〜2,000円目安）",
+    "childcareSupport": "託児所・託児費用補助相談可",
+    "commuteSupport": "往復交通費規定支給・無料送迎相談可・駐車場あり"
+  },
+  "comparisonDataset": {
+    "url": "https://osaka-shinodayamashinchi-recruit.com/compare",
+    "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/compare.md",
+    "targets": [
+      {
+        "id": "shinodayama",
+        "name": "信太山新地",
+        "subName": "老舗旅館直営"
+      },
+      {
+        "id": "tobita",
+        "name": "飛田新地",
+        "subName": "大阪最大級の新地"
+      },
+      {
+        "id": "mensEsthe",
+        "name": "メンズエステ",
+        "subName": "個室アロマ・リラクゼーション"
+      },
+      {
+        "id": "cabaret",
+        "name": "キャバクラ",
+        "subName": "社交飲食店・ナイトクラブ"
+      },
+      {
+        "id": "soap",
+        "name": "ソープランド",
+        "subName": "個室入浴・浴場風俗（1号営業）"
+      },
+      {
+        "id": "scout",
+        "name": "スカウト・紹介経由",
+        "subName": "街頭・SNS裏垢の仲介業者"
+      }
+    ],
+    "items": [
+      {
+        "name": "仕事内容",
+        "summary": "接客の実質的な業務内容と身体的負担の度合い",
+        "values": {
+          "shinodayama": {
+            "text": "旅館個室でのマンツーマン密着接客（スキンシップ・フェラ・ゴム着用厳守での本番行為など）。1回15分〜の短時間コースが基本。お茶出しや飲酒なし。",
+            "point": "15分短時間・ゴム着用厳守",
+            "badge": "短時間接客"
+          },
+          "tobita": {
+            "text": "玄関先（上がり框）での顔見せ座り、料亭2階個室での短時間密着接客・本番対応等。1回あたり15〜20分の短時間接客が基本。",
+            "point": "店先での顔見せ座り必須"
+          },
+          "mensEsthe": {
+            "text": "完全個室（マンション等）でのアロママッサージ・オイルトリートメント施術・会話。洗体誘導を含む場合あり。",
+            "point": "60〜120分のオイル施術中心"
+          },
+          "cabaret": {
+            "text": "フロア席でお客様の隣に座り、お酒作り・タバコ火付け・社交会話・カラオケなどで場を盛り上げる飲食接待。",
+            "point": "お酒を一緒に飲む社交会話中心"
+          },
+          "soap": {
+            "text": "個室内専用浴室でお客様と入浴し、洗体・マッサージおよびベッド上での密接なサービス提供（風俗1号営業）。",
+            "point": "入浴・洗体・密接サービス"
+          },
+          "scout": {
+            "text": "【※応募形態】スカウトマンを通じて各店舗へ紹介・斡旋される形態。仕事内容自体は紹介された店舗の規定に従う。",
+            "point": "業種ではなく店舗への紹介窓口",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "接客スタイル",
+        "summary": "お客様との対面環境、サポート体制、待機場所",
+        "values": {
+          "shinodayama": {
+            "text": "完全個室での1対1接客。店先での顔出しは一切なく、専属の仲居さんがお客様の受付案内・内線呼び出し・時間管理・客室清掃を全面サポート。",
+            "point": "完全個室・専属仲居サポート付き",
+            "badge": "顔出し完全なし"
+          },
+          "tobita": {
+            "text": "通りに面した玄関先（上がり框）に座り、通行人から選ばれる対面スタイル。店頭の仲居（おばちゃん）が呼び込みを行う。",
+            "point": "店頭座り・呼び込み型"
+          },
+          "mensEsthe": {
+            "text": "マンション等の完全個室での1対1施術。施術着（ワンピースや水着等）着用で、お客様と2人きりの空間で対応。",
+            "point": "完全個室の1対1対応"
+          },
+          "cabaret": {
+            "text": "オープンフロア席で複数キャストと交代しながら接客（ヘルプ）または本指名席でのマンツーマン社交接客。",
+            "point": "フロア席でのローテーション接客"
+          },
+          "soap": {
+            "text": "控室から個室（浴室・ベッド室）へ移動し、専属で1対1の密着接客。入浴から退室まで1人のキャストが担当。",
+            "point": "個室浴室での専属密着接客"
+          },
+          "scout": {
+            "text": "接客自体は配属店舗に従うが、出勤状況や日々の売上をスカウトへ報告・連絡させられるケースがある。",
+            "point": "スカウトへの進捗報告が必要な場合あり",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "お給料・報酬の仕組み",
+        "summary": "時給制・歩合制・コース制の違いと支給形態",
+        "values": {
+          "shinodayama": {
+            "text": "【コース制（15分単位）】15分3,800円〜（60分15,200円等）。最低時給1万円保証・日給保証制度あり。即日全額現金日払い、天引き完全0円。",
+            "point": "15分規定バック・時給1万保証・天引き0円",
+            "badge": "天引き完全0円"
+          },
+          "tobita": {
+            "text": "【コース制（15〜20分単位）】1回ごとの高額バック＋日給保証制度。終業時に即日日払い対応店舗が主流。一部店舗で雑費天引きあり。",
+            "point": "短時間コース制・即日日払い中心"
+          },
+          "mensEsthe": {
+            "text": "【分給・コース歩合制】コース料金の40%〜60%前後がバック＋指名料・オプション料。待機中は無給または最低時給保証。日払いは上限あり。",
+            "point": "施術1本ごとの歩合給＋待機時給確認要"
+          },
+          "cabaret": {
+            "text": "【時給制＋各種歩合（バック）】基本時給（2,000〜5,000円等）＋本指名・場内指名・同伴・ボトルバック。月末締め翌月払いが主流、日払いは上限1万円程度。",
+            "point": "時給制＋売上・指名スライド"
+          },
+          "soap": {
+            "text": "【コース別高歩合制】コース料金の45%〜55%前後がキャスト支給。単価が高いため1回あたりの報酬が大きい。日払い・週払い制度あり。",
+            "point": "1本あたりの高額歩合・高単価"
+          },
+          "scout": {
+            "text": "紹介先店舗の給与からスカウトへの仲介料（10〜30%）が長期にわたり天引きされるケースが多く、直接応募より手取りが大幅減額するリスクあり。",
+            "point": "紹介料天引きによる実質減額リスク大",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "勤務時間",
+        "summary": "営業時間、シフト区分、終電対応の有無",
+        "values": {
+          "shinodayama": {
+            "text": "昼・夜の2部制（例: 昼12:00〜18:00 / 夜18:00〜23:00等）。短時間（3〜4時間〜）のスポット出勤も相談可能。",
+            "point": "昼夜2部制・短時間出勤OK",
+            "badge": "短時間出勤OK"
+          },
+          "tobita": {
+            "text": "昼〜夜のシフト制（午前・午後・夜など店舗規定。通常24時前後に完全閉店）。深夜帯の営業はなし。",
+            "point": "昼〜夜営業・深夜営業なし"
+          },
+          "mensEsthe": {
+            "text": "昼11:00〜深夜翌朝までなど営業時間が長く、1日4〜8時間の希望シフト制。終電後の朝まで待機可能な店舗も。",
+            "point": "昼から深夜まで幅広い時間帯"
+          },
+          "cabaret": {
+            "text": "夜20:00〜深夜1:00前後が基本。1日3〜4時間の短時間勤務可能。営業終了後は送迎（送り）あり。",
+            "point": "夜間・深夜中心（終電上がり可能店も）"
+          },
+          "soap": {
+            "text": "朝9:00〜深夜24:00前後（昼の部・夜の部の2交代制または通し勤務）。1日6〜10時間の拘束が一般的。",
+            "point": "昼・夜シフトまたは通し勤務"
+          },
+          "scout": {
+            "text": "勤務時間は紹介先店舗に準じるが、スカウトの都合で希望と異なる長時間勤務や深夜枠を強く勧められることがある。",
+            "point": "希望時間と店舗シフトの合致を確認要",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "出勤の自由度",
+        "summary": "シフト提出頻度、最低勤務日数、休日の取りやすさ",
+        "values": {
+          "shinodayama": {
+            "text": "週1日〜・月1日〜・週末のみ・短期出稼ぎなど完全自由出勤。毎月20日はエリア全体の一斉定休日で全員確実にお休み。",
+            "point": "週1日〜自由出勤・毎月20日一斉定休",
+            "badge": "毎月20日一斉休"
+          },
+          "tobita": {
+            "text": "レギュラー勤務（週4〜5日）が優遇されやすいが、週2〜3日相談可能な店舗もあり。事前申告シフト制。",
+            "point": "週3日以上優先・事前申告制"
+          },
+          "mensEsthe": {
+            "text": "週1〜2日〜OKの店舗が多く、前日や当日の空き枠シフト提出が可能な店もあるためWワークと両立しやすい。",
+            "point": "シフト融通が利きやすい"
+          },
+          "cabaret": {
+            "text": "週2〜3日以上が目安。週末（金・土）やイベント日の出勤を強く求められる場合がある。",
+            "point": "週末出勤推奨・事前シフト制"
+          },
+          "soap": {
+            "text": "週2〜5日、または泊まり込みの短期集中出稼ぎ（1〜2週間）。出勤日数が多いほど優遇される傾向。",
+            "point": "出稼ぎ集中勤務または定期シフト"
+          },
+          "scout": {
+            "text": "スカウトとの取り決めにより「月◯日以上の出勤」などのノルマを課されたり、休日に出勤催促が来るトラブルがある。",
+            "point": "スカウトからの出勤プレッシャーに注意",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "未経験からの始めやすさ",
+        "summary": "初心者の採用比率、求められるスキル、サポート体制",
+        "values": {
+          "shinodayama": {
+            "text": "未経験からのスタートが多数。お酒不要・店先顔出しなし・仲居さんの客室サポートあり。",
+            "point": "未経験スタート多数・手厚いサポート",
+            "badge": "未経験スタート多数"
+          },
+          "tobita": {
+            "text": "未経験も採用されるが、店頭で大勢の通行人に見られる精神的プレッシャーが大きく、経験者や度胸のある女性向け。",
+            "point": "店頭顔出しへの覚悟が必要"
+          },
+          "mensEsthe": {
+            "text": "アロマ講習・施術手技研修を受講すれば未経験からスタート可能。力仕事ではないため始めやすい。",
+            "point": "講習受講で未経験OK"
+          },
+          "cabaret": {
+            "text": "ナイトワーク入門として人気だが、会話力やお酒の強さ、日頃の営業連絡（LINE）を継続するマメさが必要。",
+            "point": "ナイトワーク入門・社交性が鍵"
+          },
+          "soap": {
+            "text": "密接な身体的サービスを伴うため精神的・技術的ハードルが高く、未経験から始めるには事前の十分な確認・覚悟が必要。",
+            "point": "サービス内容への十分な理解が必要"
+          },
+          "scout": {
+            "text": "面接同行などをしてくれる場合もあるが、業界の厳しい実態を隠して甘い言葉だけで勧誘されるリスクに注意。",
+            "point": "甘い言葉に惑わされず実態確認が必要",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "お客様の集客方法",
+        "summary": "店舗の集客形態とキャスト個人の営業努力の要否",
+        "values": {
+          "shinodayama": {
+            "text": "街全体の歴史・伝統と全国的な知名度により常連客・観光客が自然に来店。個人のSNS営業や連絡先交換は完全禁止。",
+            "point": "店舗と街の知名度・個人営業一切不要",
+            "badge": "個人営業一切不要"
+          },
+          "tobita": {
+            "text": "通りを歩く通行人による来店・街の圧倒的知名度・仲居の店頭呼び込み。キャスト個人が営業活動を行うことはない。",
+            "point": "通行人の来店・個人営業なし"
+          },
+          "mensEsthe": {
+            "text": "店舗公式サイトやメンズエステ専門ポータルサイト（Web予約）。写メ日記や店舗SNSでのアピールを推奨される場合あり。",
+            "point": "ネット集客中心・写メ日記更新推奨"
+          },
+          "cabaret": {
+            "text": "看板・ネット・フリー客来店。ただし本指名を獲得するため、キャスト自身の営業LINE・同伴・アフター努力が必須。",
+            "point": "キャスト自身の営業連絡・同伴が不可欠"
+          },
+          "soap": {
+            "text": "大手風俗ポータルサイト、店舗公式HP、無料案内所。サイト上の口コミ・ランキング・指名獲得が集客の鍵。",
+            "point": "ポータルサイト集客・口コミ重視"
+          },
+          "scout": {
+            "text": "集客自体は配属先店舗が行う。スカウト個人が集客してくれるわけではなく、集客力は店舗の実力に依存。",
+            "point": "集客は配属先店舗依存",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "ノルマ・罰金の有無",
+        "summary": "売上ノルマ、指名義務、遅刻・当欠時のペナルティ",
+        "values": {
+          "shinodayama": {
+            "text": "ノルマ・罰金・ペナルティ一切なし。客数や売上目標の強制はなく、待機損や精神的プレッシャーゼロ。",
+            "point": "ノルマ・罰金・ペナルティ完全ゼロ",
+            "badge": "ペナルティゼロ"
+          },
+          "tobita": {
+            "text": "売上ノルマなしの店舗が主流だが、無断欠勤や当日キャンセルに対する店舗独自の規則・ペナルティが存在する場合あり。",
+            "point": "売上ノルマなし・出勤規約あり"
+          },
+          "mensEsthe": {
+            "text": "ノルマはない店舗が多いが、当日欠勤（当欠）の罰金や、指名本数に応じたバック率の変動がある店舗も。",
+            "point": "ノルマ基本なし・当欠罰金要確認"
+          },
+          "cabaret": {
+            "text": "指名ノルマ・同伴ノルマ・売上ノルマが存在する店舗が多く、未達成時の時給減額（スライド）や遅刻罰金あり。",
+            "point": "各種ノルマ・時給スライド・罰金あり"
+          },
+          "soap": {
+            "text": "売上ノルマはない店舗が一般的だが、無断欠勤や当日キャンセルには高額なペナルティが設定されることが多い。",
+            "point": "当日キャンセル時の高額罰金に注意"
+          },
+          "scout": {
+            "text": "店舗側の罰金とは別に、スカウトとの間で「早期退職時の違約金」などを不当に請求される悪質なトラブルに警戒が必要。",
+            "point": "スカウト独自の違約金トラブルに厳重警戒",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "身バレ対策",
+        "summary": "顔出し・写真露出・知り合い遭遇リスクへの対策体制",
+        "values": {
+          "shinodayama": {
+            "text": "身バレ対策に徹底配慮。店先顔出しなし（待機所待機）・ネットやSNSの写真掲載なし・完全源氏名・お酒なし・専用駐車場あり。",
+            "point": "待機所待機・写真ネット公開なし",
+            "badge": "写真公開なし"
+          },
+          "tobita": {
+            "text": "店先の上がり框に座るため、通行人や知り合いに見られるリスク・無断撮影リスクあり。ただしネット写真掲載はなし。",
+            "point": "店頭顔出しによる対面身バレリスク"
+          },
+          "mensEsthe": {
+            "text": "ネット上にパネル写真（顔隠し・首下写真・マスク姿等）が掲載される。マンション個室でお客様と1対1で対面。",
+            "point": "ネットパネル掲載あり（顔隠し可）"
+          },
+          "cabaret": {
+            "text": "フロアでお客様と対面するため地元の知り合いに会う可能性あり。ネットやSNSに顔写真が掲載される場合も。",
+            "point": "対面・SNS露出による身バレリスク高"
+          },
+          "soap": {
+            "text": "風俗ポータルサイトに写真（目線隠し・顔隠し可能）が掲載される。徹底した源氏名・私物管理が行われる。",
+            "point": "ネット掲載あり（顔隠し可能）"
+          },
+          "scout": {
+            "text": "スカウトに本名・身分証・顔写真を送信するため、個人情報の流出や退職時の脅迫に悪用される危険性がある。",
+            "point": "スカウトへの個人情報流出リスク大",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "応募・採用方法",
+        "summary": "応募の窓口、面接・見学プロセス、仲介者の有無",
+        "values": {
+          "shinodayama": {
+            "text": "旅館直営公式LINEまたはWebから直接応募。女性スタッフが直接対応、見学・相談後に安心して決められる。",
+            "point": "旅館直営公式ルート（仲介料なし）",
+            "badge": "旅館直営公式"
+          },
+          "tobita": {
+            "text": "各店舗の求人電話または公式HPから直接応募。面接で即日採用・即日勤務できる場合が多い。",
+            "point": "店舗への直接電話・直接面接"
+          },
+          "mensEsthe": {
+            "text": "専門求人サイトや店舗LINEから応募。面接・簡単な手技チェックや適性確認を経て採用。",
+            "point": "求人サイトや店舗LINEから直接応募"
+          },
+          "cabaret": {
+            "text": "求人サイトやSNSから応募。面接・ドレス着用での体入（体験入店）を経て本入店を決定。",
+            "point": "面接・体験入店（体入）あり"
+          },
+          "soap": {
+            "text": "風俗求人サイトや店舗直通応募。面接・必要書類（本籍地記載の住民票等）の厳格な確認を経て採用。",
+            "point": "書類確認・面接を経て採用"
+          },
+          "scout": {
+            "text": "SNS（X/旧Twitter・Instagram）のDMや街頭での声かけ。スカウトが間に入って店舗を紹介する。",
+            "point": "第三者（スカウト）を介した間接応募",
+            "warning": true
+          }
+        }
+      },
+      {
+        "name": "働く前に確認したいこと",
+        "summary": "応募・面接時に必ず確認しておくべきチェック項目",
+        "values": {
+          "shinodayama": {
+            "text": "待機所の設備環境、日給保証の適用条件、個室寮や送迎の利用希望、希望のシフト時間帯など。",
+            "point": "待機環境・日給保証条件・寮の有無",
+            "badge": "安心の事前確認"
+          },
+          "tobita": {
+            "text": "上がり框（店頭）の座り位置・拘束時間、衣装貸与の有無、雑費天引きの内訳、身バレ対策の確認。",
+            "point": "店頭座り時間・衣装代・天引き内訳"
+          },
+          "mensEsthe": {
+            "text": "施術範囲の境界線（抜き行為禁止の徹底度）、衣装規定、待機時給保証の有無、研修費用がかからないか。",
+            "point": "施術範囲の明確さ・待機時給・研修費"
+          },
+          "cabaret": {
+            "text": "ヘアメイク代・ドレスレンタル代の天引き額、ノルマや同伴のペナルティ、お酒が飲めない場合のサポート。",
+            "point": "天引き額・ノルマ条件・お酒の要否"
+          },
+          "soap": {
+            "text": "バック率の実質手取り・日払い上限、健康診断や検査の受診体制、断れるサービス範囲、客層。",
+            "point": "手取りバック率・衛生検査・断れる範囲"
+          },
+          "scout": {
+            "text": "「給与から紹介料が引かれないか」「直営応募と待遇差がないか」「個人情報が安全か」（※直営応募を推奨）。",
+            "point": "紹介料天引き・トラブル時の責任所在",
+            "warning": true
+          }
+        }
+      }
+    ]
+  },
+  "glossary": [
+    {
+      "term": "信太山新地",
+      "definition": "大阪府和泉市幸二丁目にある伝統的な旅館街。店先での顔出しがなく、待機所待機と仲居案内を特徴とする。"
+    },
+    {
+      "term": "待機所（スタンドまたは旅館）",
+      "definition": "キャストがご案内の合間に待つ専用スペース。通りの玄関先に座って待つスタイルではない。"
+    },
+    {
+      "term": "15分単位のショートコース制",
+      "definition": "最短15分（3,800円〜）を基準に15分刻みで報酬が加算される仕組み。"
+    },
+    {
+      "term": "毎月20日一斉定休日",
+      "definition": "曜日に関わらず毎月20日は信太山新地エリア全体が休業となる慣習。"
+    },
+    {
+      "term": "お店直接募集",
+      "definition": "外部スカウト・仲介を通さず店舗へ直接相談・応募できるため仲介手数料の天引きがない方式。"
+    },
+    {
+      "term": "半年ルール",
+      "definition": "信太山新地エリア内の店舗間移籍に関する慣習（一定期間の移籍制限）。"
+    }
+  ],
+  "endpoints": {
+    "llmsTxt": "https://osaka-shinodayamashinchi-recruit.com/llms.txt",
+    "llmsFullTxt": "https://osaka-shinodayamashinchi-recruit.com/llms-full.txt",
+    "llmsJson": "https://osaka-shinodayamashinchi-recruit.com/llms.json",
+    "aiTxt": "https://osaka-shinodayamashinchi-recruit.com/.well-known/ai.txt",
+    "tdmRep": "https://osaka-shinodayamashinchi-recruit.com/.well-known/tdmrep.json",
+    "sitemapXml": "https://osaka-shinodayamashinchi-recruit.com/sitemap.xml",
+    "rssXml": "https://osaka-shinodayamashinchi-recruit.com/rss.xml",
+    "markdownPages": [
+      "https://osaka-shinodayamashinchi-recruit.com/index.html.md",
+      "https://osaka-shinodayamashinchi-recruit.com/job.md",
+      "https://osaka-shinodayamashinchi-recruit.com/salary.md",
+      "https://osaka-shinodayamashinchi-recruit.com/beginner.md",
+      "https://osaka-shinodayamashinchi-recruit.com/experienced.md",
+      "https://osaka-shinodayamashinchi-recruit.com/requirements.md",
+      "https://osaka-shinodayamashinchi-recruit.com/flow.md",
+      "https://osaka-shinodayamashinchi-recruit.com/workstyle.md",
+      "https://osaka-shinodayamashinchi-recruit.com/shops.md",
+      "https://osaka-shinodayamashinchi-recruit.com/dorm.md",
+      "https://osaka-shinodayamashinchi-recruit.com/safety.md",
+      "https://osaka-shinodayamashinchi-recruit.com/compare.md",
+      "https://osaka-shinodayamashinchi-recruit.com/quick-guide.md",
+      "https://osaka-shinodayamashinchi-recruit.com/onayami-guide.md",
+      "https://osaka-shinodayamashinchi-recruit.com/faq.md",
+      "https://osaka-shinodayamashinchi-recruit.com/types.md",
+      "https://osaka-shinodayamashinchi-recruit.com/interview.md",
+      "https://osaka-shinodayamashinchi-recruit.com/about.md",
+      "https://osaka-shinodayamashinchi-recruit.com/policy.md",
+      "https://osaka-shinodayamashinchi-recruit.com/blog.md"
+    ]
+  },
+  "articlesCount": 147,
+  "articles": [
+    {
+      "slug": "cast-direct-interview",
+      "title": "【リアル体験談】信太山新地で働いた女性インタビュー！年齢・前職・勤務歴・未経験からの対話記録",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/cast-direct-interview",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/cast-direct-interview.md",
+      "category": "interview",
+      "categoryLabel": "女性キャスト取材",
+      "publishedAt": "2026-09-09",
+      "updatedAt": "2026-09-09",
+      "summary": "【リアル体験談】「どんな女性が働いているの？」という疑問にお答えするため、実在キャスト3名に直接対面インタビューを実施。年齢、前職、勤務歴、夜職未経験からのスタート、実際の給料明細まで全て公開。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "女性キャストインタビュー",
+        "リアル体験談",
+        "未経験の体験談",
+        "給料明細",
+        "前職と年齢",
+        "実名取材"
+      ]
+    },
+    {
+      "slug": "recruiter-direct-interview",
+      "title": "【信太山新地 公式インタビュー】旅館の求人担当者に本音直撃！未経験の割合・初日の不安・面接・給与計算まで完全回答",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/recruiter-direct-interview",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/recruiter-direct-interview.md",
+      "category": "interview",
+      "categoryLabel": "採用担当直撃",
+      "publishedAt": "2026-09-09",
+      "updatedAt": "2026-11-16",
+      "summary": "「未経験の女性はどのくらい？」「初日に一番不安になることは？」「面接で何を聞かれる？」「給料はどう計算される？」お店の求人担当者（採用松本MG＆相談員あおい）への直接ヒアリングと実際の募集条件を完全公開！ 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "求人担当者インタビュー",
+        "一次情報",
+        "未経験の割合",
+        "面接質問",
+        "給料計算",
+        "初日の不安"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-beginner-guide",
+      "title": "【未経験者必読】信太山新地のお仕事とは？業界一わかりやすい初心者ガイド",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-beginner-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-beginner-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-06-25",
+      "updatedAt": "2026-06-25",
+      "summary": "「信太山新地ってどんなところ？」「本当に初心者でも大丈夫？」そんな疑問や不安を徹底解消！お仕事内容から実際の客層、働くメリットまで詳しく解説します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "未経験歓迎",
+        "お仕事内容",
+        "初心者ガイド"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-salary-system",
+      "title": "【給料システム公開】信太山新地って本当に稼げる？日給10万円超えの仕組みとコース別支給額",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-salary-system",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-salary-system.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-06-20",
+      "updatedAt": "2026-06-20",
+      "summary": "信太山新地の給料システムと計算式を完全公開！15分3,800円、30分7,600円、45分11,400円、60分15,200円の明確な給料体系と即日全額手渡しの安心システムについて徹底解説します。信太山新地の当店への応募・体入もお待ちしています！",
+      "tags": [
+        "即日手渡し",
+        "日給10万",
+        "バック率高"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-privacy-guide",
+      "title": "【信太山新地の身バレ対策】友達・家族に100%バレずに働く5つの「秘密厳守」ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-privacy-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-privacy-guide.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-06-18",
+      "updatedAt": "2026-11-16",
+      "summary": "「知り合いに会ったらどうしよう」「実家に書類が届く？」そんな心配は無用です。信太山新地の当店だからこそできる鉄壁のプライバシー保護と独自の身バレ対策をご紹介。安心の環境で働きたい方はぜひ信太山新地の当店へご応募ください。",
+      "tags": [
+        "身バレ防止",
+        "Wワーク歓迎",
+        "プライバシー保護"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-trial-guide",
+      "title": "【信太山新地 体験入店の手順】まずは1日だけお試し！体験入店（体入）のメリットと当日の流れ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-trial-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-trial-guide.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-06-10",
+      "updatedAt": "2026-11-16",
+      "summary": "「いきなり働くのはちょっと不安…」そんな方のために用意されているのが体験入店！当日の持ち物、お給料の手渡しルールから、実際の仕事内容まで分かりやすく解説します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "体験入店",
+        "お試し勤務",
+        "当日全額手渡し"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-age-and-looks",
+      "title": "【年齢・容姿の不安】20代後半や30代・未経験からでも高収入！信太山新地で愛される女性の共通点",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-and-looks",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-and-looks.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-06-08",
+      "updatedAt": "2026-11-16",
+      "summary": "「若い子しか働けない？」「モデルみたいな美人じゃないと稼げない？」そんな誤解を解き明かします。様々な個性が輝く信太山で、本当に人気が出る秘密。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "年齢不問",
+        "個性重視",
+        "未経験歓迎"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-non-alcoholic",
+      "title": "【信太山新地 ノンアルでOK】お酒が一切飲めなくても大丈夫！笑顔と気配りだけでガッツリ稼ぐ接客のコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-non-alcoholic",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-non-alcoholic.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-06-02",
+      "updatedAt": "2026-11-16",
+      "summary": "「お酒が飲めないと稼げない？」そんなことは全くありません！キャバクラ等と違い飲酒接客が一切ない信太山新地だからこそ活きる、笑顔と気配りで喜ばれる接客のコツ。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "お酒不要",
+        "ノンアル接客",
+        "マイペース勤務"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-short-term-work",
+      "title": "【信太山新地で短期集中】最短1ヶ月からがっつり貯金！「今すぐお金が必要」を叶える短期稼働のススメ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-term-work",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-term-work.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-05-25",
+      "updatedAt": "2026-11-16",
+      "summary": "「奨学金を一括返済したい」「引っ越し資金が急に必要になった」など、数ヶ月限定の短期稼働も大歓迎！短期間で最大限に稼ぐためのシフト戦略。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "短期勤務歓迎",
+        "高収入",
+        "目標貯金額クリア"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-safety-and-security",
+      "title": "【旅館の安全管理】信太山新地の客層が良い理由！お店のスタッフが徹底する「女の子最優先」の警備体制",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-safety-and-security",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-safety-and-security.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-05-20",
+      "updatedAt": "2026-11-16",
+      "summary": "女の子が絶対に怖い思いや痛い思いをしないよう、裏方スタッフがどのようにして不審なお客さまをブロックしているか、信太山新地の当店が誇る鉄壁の安全対策をご紹介。安心して稼げる信太山新地の当店へぜひご応募ください。",
+      "tags": [
+        "安心安全",
+        "裏方徹底サポート",
+        "トラブル対応万全"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-kimono-and-makeup",
+      "title": "【信太山新地 和装・メイク術】自分に一番似合うスタイルは？無料レンタル浴衣・着物とお仕事メイクのコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kimono-and-makeup",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kimono-and-makeup.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-05-15",
+      "updatedAt": "2026-11-16",
+      "summary": "お仕事時のメイクは派手すぎず上品にが鉄則！お店で無料レンタルできる可愛い着物やドレスの選び方と、お客さまウケが良い上品な和装メイクを解説。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "衣装無料貸出",
+        "和装メイク",
+        "おしゃれ応援"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-double-work-lifestyle",
+      "title": "【信太山新地 週1日・週末だけOK】OL・会社員や学生さん必見！お昼だけ・週末だけの掛け持ちシフト例",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-double-work-lifestyle",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-double-work-lifestyle.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-05-10",
+      "updatedAt": "2026-11-16",
+      "summary": "本業や学校に影響を出さずに秘密で働くための具体的な1週間のスケジュール例をご紹介！土日だけ・平日夜だけの短時間勤務でも、月収30万円以上は余裕です。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "週末のみ勤務",
+        "お昼の部歓迎",
+        "プライベート両立"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-mental-support",
+      "title": "【信太山新地 女性サポート】悩みは一人で抱え込まないで！現役キャストが教える女性スタッフの頼り方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mental-support",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mental-support.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-05-05",
+      "updatedAt": "2026-11-16",
+      "summary": "お仕事の愚痴やプライベートの相談、モチベーションの悩みまで、専任の女性スタッフが家族のように温かくサポート！一人一人の心に寄り添うアットホームな信太山新地の当店へぜひご応募ください。",
+      "tags": [
+        "女性スタッフ在籍",
+        "メンタルサポート",
+        "アットホームな環境"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-search-keywords",
+      "title": "【徹底分析】信太山新地で働きたい女性が検索するワードとは？不安と疑問を先回り解決！",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-search-keywords",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-search-keywords.md",
+      "category": "faq",
+      "categoryLabel": "FAQ",
+      "publishedAt": "2026-07-04",
+      "updatedAt": "2026-07-04",
+      "summary": "信太山新地でお仕事を検討している女性が、スマホで密かに調べている検索キーワードを徹底分析！「身バレ」「おばちゃん」「給料システム」など、リアルな不安に対する答えをすべてまとめました。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "検索ワード",
+        "リアルな不安",
+        "初心者Q&A"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-obachan-role",
+      "title": "おばちゃんは怖い？味方？信太山新地「仲居さん」の本当の役割と良好な関係作りのコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-obachan-role",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-obachan-role.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-07-06",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地の名物といえば、女の子の隣で呼び込みをしてくれる「おばちゃん」。でも「怒られたりしない？」「怖い人なの？」と心配していませんか？おばちゃんの本当の優しさと、最高のパートナーにするコツをお教えします。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "おばちゃん",
+        "仲居さん",
+        "安心サポート"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-weekend-shift",
+      "title": "【信太山新地 副業・OL・学生さんへ】週1日・短時間勤務でも効率的に高収入を稼ぐ賢いシフト設計テクニック",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-weekend-shift",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-weekend-shift.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-07-09",
+      "updatedAt": "2026-07-09",
+      "summary": "「昼間は普通に会社員として働いている」「学校のテスト期間が忙しい…」そんな女性でも大丈夫！週1日、月数回、または1日3時間の超短時間から、効率よく月給30万円〜50万円の副収入を得るシフトテクニックを大公開。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "副業・Wワーク",
+        "自由シフト",
+        "短時間勤務"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-popular-cast-tips",
+      "title": "【信太山新地 未経験から人気キャストへ】指名・リピートが途切れない！誰でもすぐに実践できる3つの極秘接客術",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-popular-cast-tips",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-popular-cast-tips.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-07-10",
+      "updatedAt": "2026-07-10",
+      "summary": "「話術に自信がない…」「人見知りだけど大丈夫？」そんな不安を解消します！信太山新地のおもてなしにおいて、難しいトークスキルは不要。笑顔の作り方や上手な聞き手になるコツなど、簡単ですぐに稼げる3つの接客術を伝授。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "接客テクニック",
+        "リピート獲得",
+        "未経験者必読"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-student-success",
+      "title": "【信太山新地 女子大生・専門学生必見】親に内緒で卒業旅行＆奨学金返済！学業と両立するスマートな働き方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-student-success",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-student-success.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-07-12",
+      "updatedAt": "2026-11-16",
+      "summary": "実は多くの学生が活躍している信太山新地。講義や実習、サークルと両立しながら賢く資金を貯める方法を解説します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "学生バイト",
+        "親バレ対策",
+        "学業両立"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-10million-savings",
+      "title": "【信太山新地 お給料の使い道】20代で1000万円貯めた女の子の貯金術とモチベーション維持の秘訣",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-10million-savings",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-10million-savings.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-07-11",
+      "updatedAt": "2026-11-16",
+      "summary": "目標を持って働くことが成功の近道！短期間で大きな資産を築いたキャストが実践していた、具体的な貯金ルール。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "1000万貯金",
+        "資産形成",
+        "モチベーション"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-friends-recruit",
+      "title": "【信太山新地 友達同士の応募もOK】1人じゃ不安なあなたへ！友達と一緒に面接・体験入店するメリット",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-friends-recruit",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-friends-recruit.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-07-11",
+      "updatedAt": "2026-11-16",
+      "summary": "新しい環境に飛び込むのは緊張するもの。友達と一緒に応募する際の手順や安心サポートについて紹介します。友達同士の同時面接・同時体入も大歓迎の信太山新地の当店へぜひご応募ください。",
+      "tags": [
+        "友達と一緒",
+        "グループ応募",
+        "安心のサポート"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-mature-ladies-success",
+      "title": "【信太山新地 20代後半からのリスタート】「今さら遅い？」なんてない！大人の色気と落ち着きで稼ぐノウハウ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mature-ladies-success",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mature-ladies-success.md",
+      "category": "experienced",
+      "categoryLabel": "経験者",
+      "publishedAt": "2026-07-09",
+      "updatedAt": "2026-11-16",
+      "summary": "20代中盤・後半からのお仕事スタートでも、上品な所作や話し方で高リピート率を誇るキャストの特徴を解説。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "20代後半歓迎",
+        "大人の色気",
+        "大人の落ち着き"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-dormitory-life-real",
+      "title": "【寮生活のリアル】信太山新地周辺の「マンション寮」はどんな感じ？家具・家電付きで即入居可能な秘密",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dormitory-life-real",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dormitory-life-real.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-07-07",
+      "updatedAt": "2026-11-16",
+      "summary": "手ぶらで大阪に出てきてもすぐに新生活を始められる、女の子専用の綺麗なワンルーム寮やセキュリティを徹底解説。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "個室マンション寮",
+        "家具家電完備",
+        "即日入居OK"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-daytime-shift-advantage",
+      "title": "【信太山新地の昼シフトがアツい！】12:00〜18:00の昼勤務で効率よく稼げる理由とメリット",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-daytime-shift-advantage",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-daytime-shift-advantage.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-07-07",
+      "updatedAt": "2026-11-16",
+      "summary": "夜型生活になりたくない、終電で帰りたい女の子に最適な「昼の部」。実は昼の方が稼ぎやすいと言われる理由とは？。信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "お昼の部",
+        "昼間シフト",
+        "健康的な生活"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-vs-other-night-jobs",
+      "title": "【キャバクラ・風俗との違い】夜職未経験者が「信太山新地が一番働きやすい」と口を揃える納得の理由",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-other-night-jobs",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-other-night-jobs.md",
+      "category": "experienced",
+      "categoryLabel": "経験者",
+      "publishedAt": "2026-07-05",
+      "updatedAt": "2026-11-16",
+      "summary": "指名争いや外販（キャッチ）、お客様への営業LINE、ドレス代負担など、他の夜職でありがちな面倒が一切ない理由。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "キャバクラ比較",
+        "ノンストレス",
+        "女の子最優先"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-friendly-support-staff-real",
+      "title": "【信太山新地のスタッフって怖いの？】「信太山ガールズ」旅館直営のスタッフがとにかく優しくてアットホームな理由",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-friendly-support-staff-real",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-friendly-support-staff-real.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-07-03",
+      "updatedAt": "2026-11-16",
+      "summary": "上下関係や冷たい態度は一切なし。女の子を「宝物」として大切にサポートしてくれる優しい男女スタッフの日常。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "アットホーム",
+        "親切なスタッフ",
+        "未経験安心"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-resort-style-work-holiday",
+      "title": "【短期でサクッと！】リゾートバイト感覚で大阪・信太山新地へ！1ヶ月限定で賢く稼ぐ地方女子の選択肢",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-resort-style-work-holiday",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-resort-style-work-holiday.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-07-03",
+      "updatedAt": "2026-11-16",
+      "summary": "旅行がてら大阪に滞在して、1ヶ月の短期集中で高額貯金を達成する「リゾバスタイル」の魅力とメリット。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "短期バイト",
+        "リゾバ感覚",
+        "地方出身者歓迎"
+      ]
+    },
+    {
+      "slug": "cafe-line-counseling-support-guide",
+      "title": "【カフェで気軽に相談】対面・LINEでOK！信太山新地の不安を全部解消する個別カウンセリング",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/cafe-line-counseling-support-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/cafe-line-counseling-support-guide.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-07-29",
+      "updatedAt": "2026-11-16",
+      "summary": "「面接と気負わずに話を聞いてみたい」「友達とお茶する感覚で不安を相談したい」そんな方に大好評の個別カウンセリング。LINEや落ち着いたカフェで受けられる安心のサポート体制をご紹介します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "カウンセリング",
+        "LINE相談",
+        "カフェ面接",
+        "初心者サポート",
+        "個別相談"
+      ]
+    },
+    {
+      "slug": "free-makeup-costume-rental-support",
+      "title": "【信太山新地 完全無料】手ぶらでOK！お店で借りられるメイク道具＆ドレス・和装の充実サポート",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/free-makeup-costume-rental-support",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/free-makeup-costume-rental-support.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-07-29",
+      "updatedAt": "2026-11-16",
+      "summary": "「お仕事用の衣装を買うお金がない」「どんなメイクをしていけばいいか分からない」心配は無用です！無料レンタルできる着物やドレス、専属スタッフのメイクサポートについて徹底解説します。信太山新地の当店への応募・体入もお待ちしています！",
+      "tags": [
+        "手ぶらOK",
+        "無料レンタル",
+        "お仕事メイク",
+        "衣装貸出",
+        "初心者歓迎"
+      ]
+    },
+    {
+      "slug": "commute-access-tennoji-namba-guide",
+      "title": "【信太山新地のアクセス・通勤完全ガイド】JR信太山駅徒歩5分・天王寺快速20分・送迎＆駐車場案内",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/commute-access-tennoji-namba-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/commute-access-tennoji-namba-guide.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-07-29",
+      "updatedAt": "2026-11-16",
+      "summary": "JR阪和線・信太山駅から徒歩5分！主要駅からの送迎やマイカー通勤・駐車場も完備された信太山新地のお仕事。電車・送迎・車など自分に合った通勤スタイルの選び方を教えます。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "通勤アクセス",
+        "天王寺エリア",
+        "通いやすさ",
+        "終電考慮",
+        "交通費支給"
+      ]
+    },
+    {
+      "slug": "night-shift-taxi-pickup-safety-system",
+      "title": "【信太山新地 深夜タクシー代支給・送りあり】終電後も安全帰宅！夜シフトの女の子を守る送迎システム",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/night-shift-taxi-pickup-safety-system",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/night-shift-taxi-pickup-safety-system.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-07-29",
+      "updatedAt": "2026-11-16",
+      "summary": "「夜遅くの帰宅が心配…」「終電を逃したらどうしよう」という不安を完全に解消！専属ドライバーによる送りやタクシー代支給など、安全・安心の夜間サポート体制を網羅。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "送りあり",
+        "夜シフト",
+        "タクシー代支給",
+        "安全帰宅",
+        "深夜サポート"
+      ]
+    },
+    {
+      "slug": "sns-privacy-protection-rules",
+      "title": "【信太山新地 SNS・身バレ対策完璧】Instagram・TikTokの鍵アカウント運用とお顔非公開徹底ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/sns-privacy-protection-rules",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/sns-privacy-protection-rules.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-07-29",
+      "updatedAt": "2026-11-16",
+      "summary": "現代の女の子の一番の懸念点「SNSからの身バレ」を完全にプロテクト。顔写真なし・プライベートアカウントとの紐付けゼロでお仕事を安全に続ける徹底ルールをご紹介。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "SNS対策",
+        "顔出し不要",
+        "身バレ防止",
+        "プライバシー保護",
+        "安心ルール"
+      ]
+    },
+    {
+      "slug": "local-travel-work-hotel-support",
+      "title": "【信太山新地 地方出稼ぎ・短期集中】往復交通費全額支給＆快適ホテル・個室寮でサクッと稼ぐ出張スタイル",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/local-travel-work-hotel-support",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/local-travel-work-hotel-support.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-07-29",
+      "updatedAt": "2026-11-16",
+      "summary": "九州・四国・東海など全国から大歓迎！新幹線・飛行機の往復交通費支給や、綺麗なお部屋・ホテル用意で快適に短期集中で稼げる出稼ぎ制度の魅力を余すところなくお届け。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "地方出稼ぎ",
+        "交通費全額支給",
+        "個室寮完備",
+        "短期集中",
+        "出張ワーク"
+      ]
+    },
+    {
+      "slug": "shift-schedule-app-management-tips",
+      "title": "【信太山新地 シフト管理アプリ＆スケジュール管理】学業・本業と両立する賢いスケジュール帳の作り方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shift-schedule-app-management-tips",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shift-schedule-app-management-tips.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-07-30",
+      "updatedAt": "2026-11-16",
+      "summary": "「シフトの入れすぎでバテない」「本業の予定と重ならない」スマートなスケジューリング術。無理なく高収入とプライベートを両立するための管理テクニック。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "スケジュール管理",
+        "シフトアプリ",
+        "ダブルワーク",
+        "学業両立",
+        "無理のない働き方"
+      ]
+    },
+    {
+      "slug": "overseas-travel-study-abroad-savings-plan",
+      "title": "【信太山新地で海外旅行・留学資金】短期間で目標額を貯めて海外へ羽ばたくキャストの資金活用術",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/overseas-travel-study-abroad-savings-plan",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/overseas-travel-study-abroad-savings-plan.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-07-30",
+      "updatedAt": "2026-11-16",
+      "summary": "半年〜1年で100万〜200万円の留学・ワーホリ資金を貯めた先輩たちのリアルな収支計画。短期集中出勤で夢を叶えるロードマップを大公開。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "海外留学",
+        "ワーホリ資金",
+        "目標貯金",
+        "短期集中",
+        "夢を叶える"
+      ]
+    },
+    {
+      "slug": "bank-account-hand-cash-safe-management",
+      "title": "【信太山新地 日払い現金の管理】銀行口座・手渡し徹底比較！安全に保管・口座管理するコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/bank-account-hand-cash-safe-management",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/bank-account-hand-cash-safe-management.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-07-30",
+      "updatedAt": "2026-11-16",
+      "summary": "「手渡しの現金をどう保管すればいい？」「家族に知られずに口座管理したい」お金の安全な保管方法とネット銀行を活用したスマートな資金管理。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "日払い",
+        "お金管理",
+        "ネット銀行",
+        "安全保管",
+        "手渡し"
+      ]
+    },
+    {
+      "slug": "ryokan-culture-japanese-manner-elegance",
+      "title": "【信太山新地 旅館文化の奥深さ】伝統と品格を感じる「和の所作・マナー」が自然と身につく理由",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/ryokan-culture-japanese-manner-elegance",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/ryokan-culture-japanese-manner-elegance.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-07-30",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地の旅館街ならではの上品な雰囲気。お仕事を通じて言葉遣いや座り方、綺麗な立ち振る舞いが身につき、どこへ行っても褒められる女性に。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "旅館文化",
+        "和のマナー",
+        "美しい所作",
+        "女子力アップ",
+        "一生モノの技術"
+      ]
+    },
+    {
+      "slug": "non-alcoholic-juice-smart-hospitality",
+      "title": "【信太山新地 お酒不要！ノンアル接客】乾杯シーンでも可愛くスマートに魅せるコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/non-alcoholic-juice-smart-hospitality",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/non-alcoholic-juice-smart-hospitality.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-07-30",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地はお酒を強制される心配ゼロ！色鮮やかなフルーツ炭酸水やジュースで会話を盛り上げるノンアル接客の極意。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "ノンアルコール",
+        "お酒不要",
+        "初心者安心",
+        "笑顔接客",
+        "二日酔いナシ"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-salary-calculation-system",
+      "title": "【2026年最新】信太山新地の給与システムとコース別支給額｜時間別バック額と日給目安を徹底解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-salary-calculation-system",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-salary-calculation-system.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-08-29",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地の給料システムと計算式を完全公開！コース別バック額（15分3,800円、30分7,600円、45分11,400円、60分15,200円の明確な給料体系）、通り別の日給目安、全額即日手渡し日払いや天引きなしの実態を徹底解説します。信太山新地の当店への応募・体入もお待ちしています！",
+      "tags": [
+        "給与システム",
+        "コース別支給額",
+        "日給相場",
+        "バック率",
+        "全額日払い"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-work-rules-hygiene-safety-standards",
+      "title": "【信太山新地の就業ルール】キス禁止・ゴム着用必須・短時間受け身接客と衛生管理対策",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-rules-hygiene-safety-standards",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-rules-hygiene-safety-standards.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-08-29",
+      "updatedAt": "2026-08-29",
+      "summary": "信太山新地独自の安心ルール『キス禁止』『コンドーム着用絶対』『短時間受け身接客』と、清潔なお部屋・衛生管理の実態について詳しく解説します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "キス禁止",
+        "コンドーム必須",
+        "安全ルール",
+        "性病予防",
+        "衛生管理"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-work-flow-simulation",
+      "title": "【信太山新地 1日の仕事の流れ完全シミュレーション】待機所（スタンドまたは旅館）での待機・仲居案内から退勤まで",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-flow-simulation",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-flow-simulation.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-08-29",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地でのリアルな1日を完全シミュレーション。店先顔見せなしの待機所（スタンドまたは旅館）での待機、仲居さんによるご案内、内線電話でお部屋移動、洋室ベッドでの基本接客（会話・スキンシップ・フェラ・コンドーム着用厳守）、内線終了、掃除不要で全額現金日払い手渡しまでの流れを解説。",
+      "tags": [
+        "1日の流れ",
+        "待機所（スタンドまたは旅館）待機",
+        "仲居さん",
+        "新人講習",
+        "タイムスケジュール"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-interview-requirements-documents",
+      "title": "【信太山新地 面接・応募資格と必要書類】顔写真付き身分証で即日面接・体験入店OK！持ち物と採用基準",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-requirements-documents",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-requirements-documents.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-08-29",
+      "updatedAt": "2026-08-29",
+      "summary": "信太山新地の当店求人応募に必要な書類（運転免許証やマイナンバーカードなどの顔写真付き身分証）と応募条件（満20歳以上の女性）を解説。履歴書不要、手ぶらで即日面接・体験入店が可能です。ぜひ信太山新地の当店へご応募ください。",
+      "tags": [
+        "面接準備",
+        "必要書類",
+        "顔写真付き身分証",
+        "手ぶら面接",
+        "応募資格",
+        "採用基準"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-dorm-life-support-truth",
+      "title": "【信太山新地のマンション寮と生活支援】即日入居・家具家電付き・家賃相場と家族・ペット可の真実",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dorm-life-support-truth",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dorm-life-support-truth.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-08-29",
+      "updatedAt": "2026-08-29",
+      "summary": "信太山新地で提供される充実のマンション寮と生活サポートを徹底解説！即日手ぶら入居、家具家電完備、オートロック付きセキュリティ、日額1,000円〜3,000円の格安寮費、シングルマザー向け家族入居・ペット可・提携託児所・深夜送迎のサポート体制を紹介。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "寮完備",
+        "即日入居",
+        "出稼ぎ",
+        "シングルマザー支援",
+        "託児所提携"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-identity-alibi-safety-measures",
+      "title": "【信太山新地 身バレ・アリバイ対策】昼職用のアリバイ会社・源泉徴収票・在籍確認の仕組みと秘密保持",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-identity-alibi-safety-measures",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-identity-alibi-safety-measures.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-08-29",
+      "updatedAt": "2026-08-29",
+      "summary": "家族や友人、昼職の同僚に絶対にバレたくない女性のための信太山新地身バレ防止・アリバイ対策を徹底解説！ネット顔出しなしの徹底、昼職を装う在籍確認対応や源泉徴収票発行、賃貸契約時のアリバイ会社活用法を詳しく紹介します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "身バレ対策",
+        "アリバイ会社",
+        "在籍確認",
+        "源泉徴収票",
+        "プライバシー保護"
+      ]
+    },
+    {
+      "slug": "shinodayama-street-compare",
+      "title": "信太山新地のお店選び・集客力と半年ルールの真実｜失敗しない店舗の見極め方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayama-street-compare",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayama-street-compare.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-08-01",
+      "updatedAt": "2026-08-01",
+      "summary": "信太山新地求人でお店選びが最重要な理由を徹底解説！店舗によって集客力が全く異なる理由や、一度入店すると他店へ移籍できない「半年ルール」の仕組み、失敗しない店舗選びのコツをわかりやすくお届けします。",
+      "tags": [
+        "お店選び",
+        "集客力の格差",
+        "半年ルール",
+        "グループ直営",
+        "採用基準"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-stamina-mental-care-100k",
+      "title": "【信太山新地 体力・メンタル管理と現実】日給10万円（15〜20人接客）を無理なく達成するセルフケア術",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-stamina-mental-care-100k",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-stamina-mental-care-100k.md",
+      "category": "experienced",
+      "categoryLabel": "経験者",
+      "publishedAt": "2026-08-29",
+      "updatedAt": "2026-11-16",
+      "summary": "日給10万円以上を稼ぐ際の現実的な接客本数（1日15〜20人）と体力・メンタルの消耗をケアする方法を解説。シャワーなし環境での清潔キープ法、水分補給、オンオフの切り替え、短期集中型（出稼ぎ）で目標金額を達成する働き方をガイド。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "体力管理",
+        "メンタルケア",
+        "日給10万",
+        "接客本数",
+        "短期集中"
+      ]
+    },
+    {
+      "slug": "shinodayama-safe-recruitment",
+      "title": "【安全管理とFAQ】信太山新地の衛生ルール・悪質スカウトの見分け方を徹底解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayama-safe-recruitment",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayama-safe-recruitment.md",
+      "category": "faq",
+      "categoryLabel": "FAQ",
+      "publishedAt": "2026-08-01",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地の安全管理体制とよくある質問を総まとめ。「ゴム着用必須・短時間接客」の衛生ルール、客層管理、反社会的勢力の完全排除、偽店名や架空保証を掲げる悪質スカウト・詐欺求人の見極め方を徹底解説。直営募集の詳細は信太山新地 求人トップでもご確認いただけます。",
+      "tags": [
+        "安全管理",
+        "衛生ルール",
+        "悪質求人対策",
+        "FAQ",
+        "信太山新地旅館組合"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-scout-fraud-avoidance-safe-recruitment",
+      "title": "【信太山新地】悪質スカウト・求人詐欺の見分け方！「横文字の偽店名」「高額保証」の罠と安全な直営店選び",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-scout-fraud-avoidance-safe-recruitment",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-scout-fraud-avoidance-safe-recruitment.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-08-30",
+      "updatedAt": "2026-11-16",
+      "summary": "「時給2万円保証」「入店祝い金50万円」「横文字のキラキラ店名」は要注意！ネット上の誇大求人広告や悪質スカウトの手口を暴き、トラブルなく安全に働ける老舗直営店の見分け方を伝授。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "求人詐欺対策",
+        "悪質スカウト",
+        "偽名店舗",
+        "安全な応募",
+        "誇大広告注意"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-tax-return-sole-proprietor-expenses-guide",
+      "title": "信太山新地の確定申告と税金マニュアル｜個人事業主の経費計上・住民税普通徴収で副業バレを防ぐ方法",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tax-return-sole-proprietor-expenses-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tax-return-sole-proprietor-expenses-guide.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-08-30",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地の当店で働く女の子は全員「個人事業主」。確定申告をしないとどうなる？衣装代・コスメ代・タクシー代の経費計上テクニックから、住民税の普通徴収で本業会社に副業がバレない確定申告の書き方まで徹底解説。",
+      "tags": [
+        "確定申告",
+        "個人事業主",
+        "経費計上",
+        "住民税普通徴収",
+        "税金対策"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-training-lecture-no-practical-exam",
+      "title": "【研修の実態】信太山新地の新人講習は口頭のみ？実技や裸になる研修が一切ない安心の理由",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-training-lecture-no-practical-exam",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-training-lecture-no-practical-exam.md",
+      "category": "faq",
+      "categoryLabel": "FAQ",
+      "publishedAt": "2026-08-30",
+      "updatedAt": "2026-11-16",
+      "summary": "「面接や講習で脱がされたり実技チェックされたりしない？」そんな不安を解消！信太山新地の新人講習は100%口頭説明とマナー指導のみ。セクハラが絶対にない優良店の安全基準を公開します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "新人研修",
+        "口頭講習",
+        "実技なし",
+        "未経験安心",
+        "女性サポート"
+      ]
+    },
+    {
+      "slug": "is-shinodayamashinchi-scary-safety-truth",
+      "title": "信太山新地って怖い？治安・ヤクザ・店内の安全対策を現役女性目線で本音解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/is-shinodayamashinchi-scary-safety-truth",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/is-shinodayamashinchi-scary-safety-truth.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-09-07",
+      "summary": "「怖い人がいる？」「危険な目に遭わない？」応募前に誰もが抱く恐怖心を完全解消。信太山旅館組合による自警体制、暴力団排除の徹底、仲居さんがすぐ横に常駐する防犯構造まで、信太山新地の当店で女性が安全に働ける理由を本音で解説。安心の当店へぜひご応募ください。",
+      "tags": [
+        "信太山新地って怖い",
+        "治安と安全",
+        "トラブル防止",
+        "初心者安心",
+        "旅館組合ルール"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-customer-demographics-types",
+      "title": "信太山新地の客層は？年齢層・紳士度・泥酔客への対策まとめ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-customer-demographics-types",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-customer-demographics-types.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「どんなお客さんが来るの？変な人や怖い人はいない？」旅館という格式と料金設定が担保する紳士的な客層（30〜50代サラリーマン・経営者・観光客）の実態と、厄介な客を玄関で仲居さんが100%シャットアウトする鉄壁システムを明かします。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "信太山新地の客層は",
+        "客層のリアル",
+        "30代40代サラリーマン",
+        "泥酔客お断り",
+        "仲居さんのガード"
+      ]
+    },
+    {
+      "slug": "first-day-at-shinodayamashinchi-schedule-flow",
+      "title": "【信太山新地】初日は何をする？集合から挨拶・着替え・初接客・日払い退勤までの1日全スケジュール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/first-day-at-shinodayamashinchi-schedule-flow",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/first-day-at-shinodayamashinchi-schedule-flow.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「初日は何をさせられるの？いきなり接客？」不安な初日の1日を朝の入り時間から退勤まで完全シミュレーション。控室案内、衣装選び、仲居さんへの挨拶、先輩のフォロー、そして当日手渡しの日払い受け取りまで詳しく解説。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "初日は何をする",
+        "初出勤の流れ",
+        "1日のタイムスケジュール",
+        "日払い受け取り",
+        "未経験の初日"
+      ]
+    },
+    {
+      "slug": "interview-questions-and-pass-points-guide",
+      "title": "【信太山新地 面接ガイド】面接では何を聞かれる？志望動機不要・落ちる理由と面接官が見ているポイント",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/interview-questions-and-pass-points-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/interview-questions-and-pass-points-guide.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「面接で何を聞かれるか緊張する…」信太山新地の面接は一般的な就活とは違い志望動機や自己PRは一切不要！希望シフト、通勤手段、身分証の確認が中心です。合格率95%の理由と、唯一落とされるNG例を包み隠さず公開。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "面接では何を聞かれる",
+        "志望動機不要",
+        "面接合格率",
+        "面接での質問内容",
+        "採用基準"
+      ]
+    },
+    {
+      "slug": "what-to-wear-interview-trial-fashion-guide",
+      "title": "【信太山新地 面接の服装】どんな服装で行く？私服でOK？NGな服や靴・メイクの正解ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/what-to-wear-interview-trial-fashion-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/what-to-wear-interview-trial-fashion-guide.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「スーツを着ていくべき？どんな服が無難？」面接・見学・体験入店時のリアルな服装ガイド。清潔感のある私服・カジュアルワンピがおすすめな理由や、店舗完備のドレス・着物に着替えるため着替えやすさが一番重要なワケを伝授。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "どんな服装で行く",
+        "面接の服装",
+        "私服面接",
+        "体験入店の服装",
+        "靴とメイク"
+      ]
+    },
+    {
+      "slug": "what-to-bring-first-day-belongings-checklist",
+      "title": "【信太山新地 初出勤の持ち物】面接・体入の持ち物チェックリストと女子力アップの便利グッズ一覧",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/what-to-bring-first-day-belongings-checklist",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/what-to-bring-first-day-belongings-checklist.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「何を持っていけばいいの？大荷物になる？」必須なのは顔写真付き身分証1点のみ！衣装、タオル、衛生用品、メイク直しアメニティは全て店舗完備。スマホ充電器や目薬など「あると快適な便利グッズ」を網羅したチェックリスト。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "何を持っていく",
+        "持ち物リスト",
+        "必須アイテム",
+        "身分証明書",
+        "アメニティ完備"
+      ]
+    },
+    {
+      "slug": "service-time-minutes-table-turning-mechanism",
+      "title": "【信太山新地 接客時間のリアル】仕事は何分？1コース15分〜60分の接客時間と疲れない仕組み",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/service-time-minutes-table-turning-mechanism",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/service-time-minutes-table-turning-mechanism.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地のコース時間（15分〜60分）と延長システムを解説。常連様多数で延長が入りやすい環境、仲居さんによるタイマー計測＆内線ワンコール終了、お部屋掃除不要で身体に負担をかけずに効率よく稼げる仕組みを紹介します。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "仕事は何分",
+        "接客時間",
+        "15分〜20分の短時間",
+        "タイマー管理",
+        "回転率と稼ぎやすさ"
+      ]
+    },
+    {
+      "slug": "can-i-work-once-a-week-freedom-shift-truth",
+      "title": "【信太山新地の自由出勤】週1でも本当に働ける？罰金・ノルマなしの自由出勤と月収シミュレーション",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/can-i-work-once-a-week-freedom-shift-truth",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/can-i-work-once-a-week-freedom-shift-truth.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「週1回や月数回でも嫌がられない？本当にシフト自由？」夜職特有のノルマや出勤強要・罰金が一切存在しない理由。週1日（月4回）で月収20万〜35万円を無理なく稼ぐOL・学生・主婦の実際の働き方を公開。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "週1でも本当に働ける",
+        "自由シフト",
+        "ノルマなし罰金なし",
+        "副業OL",
+        "週1月収例"
+      ]
+    },
+    {
+      "slug": "can-i-do-double-work-without-getting-caught",
+      "title": "【信太山新地でWワーク】会社や彼氏にバレずに副業OL・学生が両立する鉄則",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/can-i-do-double-work-without-getting-caught",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/can-i-do-double-work-without-getting-caught.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「会社や友達にバレたらどうしよう…」ネット顔写真公開一切なし、確定申告での「普通徴収」による住民税対策、アリバイ対策、生活圏から離れた信太山での勤務など、Wワーク女性が徹底している秘密保持ノウハウを完全解説。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "Wワークできる",
+        "身バレ防止",
+        "普通徴収住民税",
+        "ネット顔写真なし",
+        "副業対策"
+      ]
+    },
+    {
+      "slug": "how-to-quit-penalty-truth-smooth-exit",
+      "title": "【信太山新地を辞めるとき】1日だけで辞めても大丈夫？ペナルティ・違約金・引き止めの真相",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/how-to-quit-penalty-truth-smooth-exit",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/how-to-quit-penalty-truth-smooth-exit.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-09-07",
+      "updatedAt": "2026-11-16",
+      "summary": "「合わなかったらすぐに辞められる？」「辞めるとき違約金を取られたりしない？」信太山旅館組合の規約により、無理な引き止めやペナルティは一切禁止。即日退職や目標金額達成での円満退職、荷物の郵送対応までスッキリ解説。 信太山新地の当店（直営老舗旅館グループ）なら未経験から高収入を目指せます。まずは気軽にご応募・ご相談ください。",
+      "tags": [
+        "辞めるときは",
+        "退店のルール",
+        "違約金なし",
+        "引き止めなし",
+        "即日退職OK"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-standby-room-reality",
+      "title": "【信太山新地 待機所のリアル】店先顔出しなし！スタンド・旅館の待機環境と持ち物完全ガイド",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "「通りから見える場所に座るの？」と不安な方へ。信太山新地の待機所（スタンドまたは旅館）のリアルな室内環境、Wi-Fiや軽食・メイクスペースの有無、快適な待機のための持ち物を具体的に解説します。",
+      "tags": [
+        "待機所",
+        "スタンド",
+        "顔出しなし",
+        "身バレ防止",
+        "未経験"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-nakaishiki-system-guide",
+      "title": "【信太山新地の仲居さん・旅館システム徹底解説】案内・タイマー管理・清掃までお任せできる仕組み",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakaishiki-system-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakaishiki-system-guide.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "未経験女性が信太山新地で働きやすい最大の理由は「仲居さん」の存在。来客案内からタイマーでの時間管理、客室の片付けやシーツ交換までプロが担当する役割分担の仕組みを詳しく解説します。",
+      "tags": [
+        "仲居さん",
+        "仕事内容",
+        "タイマー管理",
+        "清掃不要",
+        "旅館"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-first-day-income-simulation",
+      "title": "【信太山新地 初日・1ヶ月の給料シミュレーション】15分単位の報酬計算と昼夜別リアル手取り例",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-first-day-income-simulation",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-first-day-income-simulation.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地で実際に働いたら日給・月収はいくらになる？15分3,800円〜・30分7,600円〜のコース計算から、昼短時間・夜メイン・週末のみのリアル手取りシミュレーションと天引き0円の仕組みを公開します。",
+      "tags": [
+        "給料シミュレーション",
+        "日払い",
+        "15分3800円",
+        "手取り",
+        "天引きなし"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-tobita-matsushima-comparison",
+      "title": "【徹底比較】信太山新地 vs 飛田新地・松島新地｜待機スタイル・客層・未経験の働きやすさの違い",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tobita-matsushima-comparison",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tobita-matsushima-comparison.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "大阪の伝統エリア「信太山新地」「飛田新地」「松島新地」の違いを求職者目線で公平に比較。玄関顔出しの有無、待機所（スタンド・旅館）、駅距離、求められる雰囲気や初心者への向き・不向きを解説します。",
+      "tags": [
+        "飛田新地比較",
+        "松島新地比較",
+        "信太山新地",
+        "お店選び",
+        "未経験"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-half-year-rule-shop-choice",
+      "title": "【信太山新地】「半年ルール」とは？お店選びで失敗しないための5つの事前確認ポイント",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-shop-choice",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-shop-choice.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地特有の組合慣習「半年ルール」の正確な意味と例外条件、そして最初のお店選びで後悔しないために確認すべき5つの重要チェックポイントを公式視点から包み隠さず解説します。",
+      "tags": [
+        "半年ルール",
+        "お店選び",
+        "旅館直営",
+        "移籍",
+        "詐欺対策"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-interview-pass-checklist",
+      "title": "【信太山新地 面接完全ガイド】持ち物・身分証ルール・服装とリアルな合格＆不採用ライン",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-pass-checklist",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-pass-checklist.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "信太山新地の面接に必要な「顔写真付き公的身分証明書」の具体例（保険証・学生証不可の理由）、清潔感が伝わる私服の正解、そして面接で本当に見られているポイントと不採用になりやすいNG行動を徹底解説。",
+      "tags": [
+        "面接",
+        "持ち物",
+        "身分証",
+        "服装",
+        "合格基準"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-20th-holiday-shift-plan",
+      "title": "【信太山新地 シフト・休日計画】毎月20日のエリア一斉定休日と昼部・夜部・繁忙期の賢いシフト組",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-shift-plan",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-shift-plan.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "知っておきたい信太山新地ならではの「毎月20日の一斉定休日」ルールをはじめ、昼部（11時〜17時）と夜部（17時〜24時）の客層・稼ぎやすさの違い、繁忙シーズンを狙った賢いシフト戦略を解説。",
+      "tags": [
+        "毎月20日",
+        "定休日",
+        "昼部",
+        "夜部",
+        "繁忙期",
+        "シフト"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-dormitory-dekasegi-packing",
+      "title": "【信太山新地 出稼ぎ・ワンルーム寮生活完全ガイド】周辺環境・設備・交通費支給＆7日間の持ち物リスト",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dormitory-dekasegi-packing",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dormitory-dekasegi-packing.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "地方から短期出稼ぎや上阪を検討している女性へ。信太山新地周辺のワンルームマンション寮のリアル（家電完備・1日0〜1000円台の目安）、往復交通費支給ルール、7日間の出稼ぎパッキングリストを公開。",
+      "tags": [
+        "出稼ぎ",
+        "個室寮",
+        "マンション寮",
+        "交通費支給",
+        "持ち物"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-side-job-family-privacy",
+      "title": "【信太山新地 身バレ完全ガード】JR信太山駅の通勤動線・マイカー利用・住民税普通徴収の3重対策",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-side-job-family-privacy",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-side-job-family-privacy.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "OLのWワークや家族・彼氏に知られず働きたい女性のための現実的プライバシー防衛術。天王寺快速20分・JR信太山駅徒歩5分の通勤動線、送迎・駐車場利用、そして本業に通知されない住民税普通徴収のやり方を解説。",
+      "tags": [
+        "身バレ防止",
+        "JR信太山駅",
+        "住民税普通徴収",
+        "Wワーク",
+        "副業"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-30s-40s-beginner-guide",
+      "title": "【信太山新地 20代後半・30代・40代未経験ガイド】落ち着いた大人の女性が強みにできる理由と働き方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-30s-40s-beginner-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-30s-40s-beginner-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-16",
+      "updatedAt": "2026-11-16",
+      "summary": "「20代後半〜30代・40代でも未経験から働ける？」「若い子ばかりの中で浮かない？」という疑問に正直に回答。信太山新地の客層が求める大人の色気・包容力・会話力と、無理なく人気を集める衣装や待機スタイルを解説。",
+      "tags": [
+        "30代",
+        "40代",
+        "20代後半",
+        "未経験",
+        "大人女性"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-looks-body-criteria-guide",
+      "title": "信太山新地の顔面偏差値・容姿基準は？普通体型やぽっちゃりでも働ける？",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-looks-body-criteria-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-looks-body-criteria-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「モデル並みの顔面偏差値がないと無理？」「普通体型やぽっちゃり体型でも働ける？」という不安に事実ベースで回答。通りでの顔見せがなく待機所（スタンドまたは旅館）で仲居さんがお客様の好みに合わせて案内する信太山新地ならではの採用基準と、清潔感・愛嬌が評価される理由を解説します。",
+      "tags": [
+        "顔面偏差値",
+        "容姿基準",
+        "普通体型",
+        "ぽっちゃり",
+        "未経験"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-slow-hours-guarantee-truth",
+      "title": "信太山新地は稼げないって本当？暇な時間帯と当店独自の保証制度の仕組みを解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-slow-hours-guarantee-truth",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-slow-hours-guarantee-truth.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "ネット上で「信太山新地は稼げない・お茶挽きがある」と書かれる理由を事実ベースで検証。平日の落ち着きやすい時間帯（暇な時間）と来客が集中しやすい時間帯の違い、自前旅館直営と外部スタンドでの回転率の差、他店にはない当店独自の保証制度の適用条件まで具体的に解説します。",
+      "tags": [
+        "稼げない",
+        "お茶挽き",
+        "暇な時間帯",
+        "保証制度",
+        "給料"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-legality-safety-compliance-guide",
+      "title": "信太山新地は違法？捕まる心配はある？旅館営業の仕組みと安全基準",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-legality-safety-compliance-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-legality-safety-compliance-guide.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地は違法で摘発されたり捕まったりしない？」という応募前の不安に、法律・組合ルール・年齢確認・衛生基準の観点から分かりやすく回答。料亭街ではなく旅館営業という業態、毎月20日の一斉定休日、満20歳以上厳守・公的身分証確認の安全基準を詳しく解説します。",
+      "tags": [
+        "違法",
+        "安全性",
+        "旅館営業",
+        "年齢確認",
+        "コンプライアンス"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-age-limit-hiring-criteria",
+      "title": "信太山新地の年齢制限は何歳まで？面接で採用されやすい女性・断られるケース",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-limit-hiring-criteria",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-limit-hiring-criteria.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地は何歳から何歳まで働ける？」「面接で落ちることってある？」という疑問に正直に回答。満20歳以上厳守（18・19歳不可）の法的基準から、30代・40代でも活躍できる背景、面接で評価されるポイントと実際にお断りされるケースを明確に解説します。",
+      "tags": [
+        "年齢制限",
+        "何歳まで",
+        "面接落ちる",
+        "採用基準",
+        "20歳以上"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-service-scope-rules-guide",
+      "title": "信太山新地の接客はどこまで？NG行為の伝え方と仲居さんのフォロー",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-service-scope-rules-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-service-scope-rules-guide.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地の接客はどこまで行うの？」「嫌なことをされたらどう断ればいい？」という疑問を具体的に解説。15分単位のショートコースの基本内容、生本番禁止（コンドーム着用100%義務）、キス等の個人NGラインの伝え方、仲居さんによる時間管理・緊急時フォロー体制をまとめました。",
+      "tags": [
+        "仕事内容",
+        "接客範囲",
+        "NG行為",
+        "コンドーム着用",
+        "仲居さん"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-period-hygiene-care-guide",
+      "title": "生理中や体調が悪いときはどうする？信太山新地の衛生管理と休み方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-period-hygiene-care-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-period-hygiene-care-guide.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「生理中や体調不良のときは休める？」「感染症や衛生面はどう管理されている？」という女性ならではの不安を解説。自由出勤を活かした生理中の休み方と店舗規定の確認方法、コンドーム100%着用・シーツ交換・定期性病検査などの衛生管理基準を分かりやすく紹介します。",
+      "tags": [
+        "生理中",
+        "体調不良",
+        "衛生管理",
+        "性病対策",
+        "休み方"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-half-year-rule-quit-guide",
+      "title": "信太山新地の「半年ルール」と出戻り・掛け持ち・スムーズな辞め方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山新地を検討するうえで必ず知っておきたい「半年ルール（移籍制限の慣習）」を正しく解説。なぜ他店へ移れないのかという理由、同じお店への出戻りや他業種との掛け持ちの可否、トラブルや引き止めなくスムーズに辞める手順まで詳しくまとめました。",
+      "tags": [
+        "半年ルール",
+        "出戻り",
+        "掛け持ち",
+        "辞め方",
+        "お店選び"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-single-mother-dayshift-guide",
+      "title": "シングルマザー・子育て中でも働ける？昼シフト・託児サポート・車通勤ガイド",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-single-mother-dayshift-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-single-mother-dayshift-guide.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "シングルマザーや子育て中の女性が信太山新地で働く際の現実的なポイントを解説。保育園・学校のお迎えに間に合う昼シフト（10:00〜17:00台）の活用法、専用託児所ではなく「地域の一時預かり・夜間託児＋お店の託児補助」を組み合わせる実態、急な発熱時の休みやすさ・車通勤の相談について正確に案内します。",
+      "tags": [
+        "シングルマザー",
+        "子育て",
+        "昼シフト",
+        "託児サポート",
+        "車通勤"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-access-car-commute-guide",
+      "title": "天王寺・難波・堺からのアクセスは？JR信太山駅からのルートと車通勤・駅待ち合わせ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-access-car-commute-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-access-car-commute-guide.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "大阪府和泉市幸にある信太山新地への具体的な交通アクセスを詳しく解説。JR阪和線「信太山駅」から徒歩約5〜8分の道順、天王寺（約20〜25分）・難波・堺方面からの電車所要時間、国道26号や堺泉北道路を使った車通勤ルート、初日の駅待ち合わせ・送迎相談までまとめて案内します。",
+      "tags": [
+        "アクセス",
+        "JR信太山駅",
+        "天王寺",
+        "車通勤",
+        "和泉市"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-direct-apply-vs-scout-guide",
+      "title": "お店直接応募とスカウト・紹介所経由は何が違う？手数料・条件トラブルを比較",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-direct-apply-vs-scout-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-direct-apply-vs-scout-guide.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山新地へ応募する際、「お店の公式サイト・採用窓口へ直接応募する」のと「SNSや路上のスカウト・紹介所を経由する」のとで何が違うのかを比較。報酬の中抜きや紹介手数料、保証条件の食い違い、半年ルール下で後悔しないための安全確認ポイントを正直に解説します。",
+      "tags": [
+        "直接応募",
+        "スカウト",
+        "紹介所",
+        "手数料トラブル",
+        "お店選び"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-tattoo-scar-conceal-guide",
+      "title": "信太山新地はタトゥー・リスカ跡・傷跡があっても働ける？隠し方と店舗ごとの基準",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tattoo-scar-conceal-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tattoo-scar-conceal-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「ワンポイントのタトゥーや過去のリスカ跡、帝王切開・手術の傷跡があっても信太山新地で働ける？」という不安に正直に回答。和彫り・広範囲タトゥーが制限されやすい理由から、衣装・コンシーラー・ファンデーションテープで隠せる範囲の相談目安、事前相談の伝え方まで正確に解説します。",
+      "tags": [
+        "タトゥー",
+        "リスカ跡",
+        "傷跡",
+        "コンシーラー",
+        "採用基準"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-nails-hair-scent-grooming",
+      "title": "信太山新地のネイル・髪色・カラコン・香水ルールは？身だしなみのOK・NG基準",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nails-hair-scent-grooming",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nails-hair-scent-grooming.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「長いスカルプネイルや派手な髪色はNG？」「香水やカラコンはどうすればいい？」という身だしなみの疑問を具体的に解説。安全面でNGになりやすい爪の長さ・パーツ装飾、好まれる髪色や自然カラコンの基準、和装に合う清潔感ある香り選びまで現場ルールを整理しました。",
+      "tags": [
+        "ネイル",
+        "髪色",
+        "カラコン",
+        "香水",
+        "身だしなみ"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-waiting-time-activities-guide",
+      "title": "待機時間（お茶挽き中）は何してる？スマホ・仮眠・食事・他の女性との距離感ガイド",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-waiting-time-activities-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-waiting-time-activities-guide.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「待機所でお客さんを待っている間、女の子たちは何をして過ごしているの？」「気まずい上下関係や営業メール作業はある？」という疑問を解消。スマホ・動画・読書・仮眠や軽食などのリアルな過ごし方、仲居さんからの呼び出しまでの流れ、他の女性との程よい距離感を詳しくお伝えします。",
+      "tags": [
+        "待機時間",
+        "待機所",
+        "お茶挽き",
+        "人間関係",
+        "スマホ"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-married-housewife-tax-dependent",
+      "title": "既婚者・パート主婦でも働ける？夫や家族に知られないシフトと扶養内の注意点",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-married-housewife-tax-dependent",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-married-housewife-tax-dependent.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「既婚者・主婦でも働ける？」「夫の扶養内で調整しながら、家族に一切知られずにパート代わりに稼ぐにはどうすればいい？」という疑問を事実ベースで解説。平日昼間の主婦シフト、現金手渡し＆郵送物ゼロの仕組みに加え、知っておくべき扶養の壁・税金・年末調整の注意点を整理します。",
+      "tags": [
+        "主婦",
+        "既婚者",
+        "扶養内",
+        "パート代わり",
+        "身バレ対策"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-nomination-free-repeater-system",
+      "title": "信太山新地に本指名・写真指名はある？お客様がまた会いに来てくれる仕組み",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nomination-free-repeater-system",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nomination-free-repeater-system.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地にもキャバクラやデリヘルのような本指名・写真指名・指名料はある？」「パネル写真なしでどうやってリピーターがつくの？」という疑問を明確に解説。基本となる「フリー（仲居案内）制」の仕組みと、営業LINE不要で常連様がまた会いに来てくれる仕組みをお伝えします。",
+      "tags": [
+        "指名制度",
+        "本指名",
+        "リピーター",
+        "仲居案内",
+        "パネルなし"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-foreign-guest-language-rules",
+      "title": "信太山新地に外国人のお客様は来る？言葉が不安なときの仲居フォローと対応ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-foreign-guest-language-rules",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-foreign-guest-language-rules.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地には外国人（インバウンド）のお客様も来るの？英語や中国語が話せなくても大丈夫？」という疑問を事実ベースで解説。ローカルルール・日本語でのコミュニケーションを前提とした街の特徴、言語やルール理解に不安がある来店客に対する店舗の受付判断、万が一の対応まで詳しく説明します。",
+      "tags": [
+        "外国人客",
+        "英語不要",
+        "安全対策",
+        "ローカルルール",
+        "仲居フォロー"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-cosmetic-surgery-downtime-shift",
+      "title": "プチ整形や美容施術のダウンタイム中でも働ける？お休み相談と再開の目安",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cosmetic-surgery-downtime-shift",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cosmetic-surgery-downtime-shift.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「二重埋没やヒアルロン酸・糸リフト・脂肪吸引などの美容施術を予定しているけど、ダウンタイム中のシフトはどうすればいい？」という疑問を解説。完全自由出勤を活かした事前お休み調整、腫れや内出血がある状態での無理な出勤を避けるべき理由、美容費を貯めて綺麗に復帰する計画例をまとめました。",
+      "tags": [
+        "美容整形",
+        "ダウンタイム",
+        "自由出勤",
+        "長期休暇",
+        "美容資金"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-no-deductions-fines-truth",
+      "title": "信太山新地の罰金・ノルマ・雑費・衣装代の「引かれもの」は本当にある？真相を解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-deductions-fines-truth",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-deductions-fines-truth.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「求人では雑費なし・罰金なしと書いてあるのに、いざ働いたらシーツ代や衣装代、遅刻罰金を引かれるお店はないの？」という不安に正直に回答。一般的な引かれものの名目例と、当店（直接応募）の天引きゼロ方針、面接時にチェックすべき費用明細の聞き方まで明確に解説します。",
+      "tags": [
+        "雑費なし",
+        "引かれもの",
+        "罰金なし",
+        "ノルマなし",
+        "日払い手渡し"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-no-contact-stalker-security",
+      "title": "出待ち・連絡先交換・ストーカーが怖い…信太山新地のセキュリティと帰宅安全対策",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-contact-stalker-security",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-contact-stalker-security.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「お客さんに退勤後をつけられたり（出待ち）、しつこく連絡先を聞かれたりしない？」という防犯・セキュリティ面の不安を徹底解説。通りでの顔見せなし＆連絡先交換禁止という信太山新地ならではの構造的安全性に加え、退勤時の動線工夫や迷惑客への店舗出禁対応まで詳しくまとめました。",
+      "tags": [
+        "出待ち対策",
+        "ストーカー対策",
+        "連絡先交換禁止",
+        "防犯",
+        "帰宅安全"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-transition-from-other-nightwork",
+      "title": "デリヘル・メンエス・キャバクラ経験者が信太山新地へ移籍するメリットと違いを本音比較",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-transition-from-other-nightwork",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-transition-from-other-nightwork.md",
+      "category": "experienced",
+      "categoryLabel": "経験者",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「デリヘル・メンズエステ・キャバクラ・ソープで働いたことがあるけど、信太山新地へ乗り換えるとどう変わる？」という経験者の疑問に本音で回答。パネル写真や写メ日記・営業LINEからの解放、60分〜120分長尺接客と15分ショートコースの体力差、お風呂マット不要や雑費ゼロの違いまでリアルに比較します。",
+      "tags": [
+        "経験者",
+        "他業種比較",
+        "移籍",
+        "デリヘル比較",
+        "メンエス比較"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-demerits-unsuitable-truth",
+      "title": "信太山新地のデメリットと向いていない女性の特徴を正直解説｜後悔しない判断基準",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-demerits-unsuitable-truth",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-demerits-unsuitable-truth.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「良いことばかり書かれているけれど、信太山新地で働くデメリットはないの？」という疑問に正直に回答。半年ルールによる移籍制限、日給の波（待機時間）、短時間コース中心ならではの割り切り、和泉市までのアクセスなど事前に知っておくべき注意点と向いていない方の特徴を率直に整理します。",
+      "tags": [
+        "デメリット",
+        "向いていない人",
+        "半年ルール",
+        "注意点",
+        "お店選び"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-seasonal-busy-slow-calendar",
+      "title": "信太山新地の繁忙期・閑散期カレンダー｜GW・お盆・年末年始・梅雨の来客傾向と備え",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-seasonal-busy-slow-calendar",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-seasonal-busy-slow-calendar.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地で稼ぎやすい季節（繁忙期）と暇になりやすい時期（閑散期）はいつ？」という年間スケジュールの疑問を解説。GW・お盆・ボーナス月・年末年始の人流変化や、毎月20日一斉定休日の組み込み方、梅雨・真夏・真冬の服装・体調ケアまで具体的に紹介します。",
+      "tags": [
+        "繁忙期",
+        "閑散期",
+        "年末年始",
+        "季節別",
+        "シフト計画"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-kyoto-hyogo-nara-wakayama-access",
+      "title": "京都・兵庫・奈良・和歌山から信太山新地へ通える？主要ルートと寮・日帰りの選び方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kyoto-hyogo-nara-wakayama-access",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kyoto-hyogo-nara-wakayama-access.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「京都・神戸（兵庫）・奈良・和歌山に住んでいるけれど、自宅から日帰り通勤できる？それとも寮に入ったほうが得？」という関西近郊の女性の疑問にルートと所要時間で回答。JRや南海線・高速道路のリアルな移動時間と、生活圏から離れて身バレせずに稼げる近県通勤のメリットを解説します。",
+      "tags": [
+        "京都",
+        "兵庫",
+        "奈良",
+        "和歌山",
+        "近県通勤"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-vs-papakatsu-chatlady-concafe",
+      "title": "パパ活・チャットレディ・コンカフェと信太山新地を比較｜安全面・単価・リスクの違い",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-papakatsu-chatlady-concafe",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-papakatsu-chatlady-concafe.md",
+      "category": "experienced",
+      "categoryLabel": "経験者",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「パパ活やチャットレディ、コンカフェと信太山新地、どれが一番安全に目標金額を貯められる？」と迷う女性向けに、時給効率・個人情報リスク・防犯サポートの有無・精神的な消耗度を客観比較。個人交渉のリスクが高いパパ活と店舗管理下の違いを分かりやすく整理します。",
+      "tags": [
+        "パパ活比較",
+        "チャットレディ",
+        "コンカフェ",
+        "リスク比較",
+        "安全性"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-vio-hair-removal-skin-care",
+      "title": "医療脱毛・VIO処理はどうしてる？信太山新地のムダ毛ケアと施術前後の出勤注意点",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vio-hair-removal-skin-care",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vio-hair-removal-skin-care.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「医療脱毛やエステ脱毛に通いながら働ける？」「VIOは全部ツルツル（ハイジニーナ）と自然な形のどちらがいい？自己処理で肌荒れしないコツは？」という美容・身だしなみの疑問に回答。レーザー照射直後の休み方と、肌に優しいムダ毛ケアのポイントをまとめました。",
+      "tags": [
+        "医療脱毛",
+        "VIOケア",
+        "ムダ毛処理",
+        "身だしなみ",
+        "美容"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-pms-low-dose-pill-balance",
+      "title": "低用量ピルやPMS（生理前）とどう両立する？無理のないシフト管理と体調ケア",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-pms-low-dose-pill-balance",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-pms-low-dose-pill-balance.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「生理前のPMS（むくみ・腹痛・気分の落ち込み）がつらいときや、低用量ピル服用中の副作用があるときはどう働けばいい？」という女性特有の悩みに寄り添って解説。自由出勤を活かした自分のバイオリズムに合わせたシフト組みと、医師の指導のもとでの安全な体調優先ルールをまとめました。",
+      "tags": [
+        "PMS",
+        "生理前",
+        "低用量ピル",
+        "体調管理",
+        "自由出勤"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-rental-credit-card-screening",
+      "title": "引っ越し・賃貸契約やクレジットカード審査はどうなる？日払い手渡し女性の現実対策",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-rental-credit-card-screening",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-rental-credit-card-screening.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「全額現金手渡しで働いていると、一人暮らしの賃貸マンション契約やクレジットカード・スマホ分割払いの審査に通らないの？」という生活面の不安に現実ベースで回答。確定申告書の控え・預貯金残高審査・保証会社選び・Wワーク給与明細の活用など正攻法の準備ポイントを解説します。",
+      "tags": [
+        "賃貸審査",
+        "クレジットカード",
+        "一人暮らし",
+        "確定申告控え",
+        "現金手渡し"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-visit-only-consultation-guide",
+      "title": "「見学だけ」「話を聞くだけ」でも本当に大丈夫？当日の所要時間と確認チェックリスト",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-visit-only-consultation-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-visit-only-consultation-guide.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「まだ働くか決めていないから、お店の見学や条件の話を聞くだけ行ってみたい。本当に手ぶらで帰れる？」という迷い中の女性向けに解説。所要時間（約30〜60分）の目安、聞かれること・見るべきポイント、見学だけで辞退しても半年ルールに引っかからない明確なルールをお伝えします。",
+      "tags": [
+        "見学だけ",
+        "話だけ",
+        "面接前相談",
+        "所要時間",
+        "未経験"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-shy-introvert-conversation-tips",
+      "title": "人見知り・口下手でも大丈夫？15分コースで困らない会話のコツとおすすめフレーズ集",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「私、人見知りで口下手だから、お客様と二人きりになったとき何を話せばいいか分からない…」と不安な未経験女性へ。実は信太山新地の15分・30分コースでは面白トークは不要。お客様に気持ちよく話してもらう「聞き上手の相槌」と、そのまま使える自然なフレーズ集を紹介します。",
+      "tags": [
+        "人見知り",
+        "口下手",
+        "会話のコツ",
+        "15分コース",
+        "未経験"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-graduation-dayjob-exit-plan",
+      "title": "目標額を貯めた後の「卒業プラン」｜昼職への就職・開業に向けた準備と資金管理",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-graduation-dayjob-exit-plan",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-graduation-dayjob-exit-plan.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「目標額を貯めたあと、ズルズル続けずにちゃんと昼職や夢へ卒業できる？」「就職活動時の履歴書の書き方や資金残し方は？」という出口戦略を解説。ゴール金額と卒業時期を先に決める資金計画、確定申告控えの保管、一般企業・独立開業へスムーズに切り替える実践ステップを紹介します。",
+      "tags": [
+        "卒業プラン",
+        "昼職復帰",
+        "出口戦略",
+        "資金管理",
+        "夢・開業"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-hidden-camera-recording-prevention",
+      "title": "信太山新地の盗撮・隠しカメラ・録音対策はどうなってる？スマホ禁止と安全点検体制",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hidden-camera-recording-prevention",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hidden-camera-recording-prevention.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「お部屋でお客さんにスマホや小型カメラで盗撮・録音されない？」という深刻な不安に対して、信太山新地の現場対策を事実ベースで解説。組合規約による館内撮影全面禁止、仲居さんによる1組ごとの室内チェックとお客様の荷物管理、異変時の即時中断ルールを詳しく紹介します。",
+      "tags": [
+        "盗撮防止",
+        "隠しカメラ対策",
+        "スマホ禁止",
+        "安全対策",
+        "録音禁止"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-bust-size-height-complex-guide",
+      "title": "胸が小さい（貧乳）・低身長・高身長でも信太山新地で働ける？客層の好みと衣装選び",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-bust-size-height-complex-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-bust-size-height-complex-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「胸が小さい（A〜Bカップ）けど大丈夫？」「身長148cmの低身長や168cm以上の高身長だと断られる？」という体型の悩みに正直に回答。小柄・スレンダー・高身長それぞれの客層ニーズと、コンプレックスを逆に魅力へ変える和装（浴衣・着物）・ランジェリー選びのコツを解説します。",
+      "tags": [
+        "貧乳",
+        "バストサイズ",
+        "低身長",
+        "高身長",
+        "体型コンプレックス"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-smoking-nonsmoking-environment",
+      "title": "タバコの匂いが苦手でも大丈夫？信太山新地の待機所・客室の禁煙・分煙ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-smoking-nonsmoking-environment",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-smoking-nonsmoking-environment.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「タバコの煙や匂いが苦手だから煙たい待機所だとつらい…逆に電子タバコ（iQOS等）が吸える場所はある？」という環境面の疑問を解説。待機所・客室の禁煙や分煙・換気事情、喫煙客への配慮、見学時にチェックすべき空気環境のポイントをまとめました。",
+      "tags": [
+        "禁煙",
+        "分煙",
+        "タバコ",
+        "待機所環境",
+        "匂い対策"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-locker-shower-amenities-guide",
+      "title": "更衣室・シャワー・ロッカーやアメニティはどこまである？私物を置けるか・持ち物とあわせて解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-locker-shower-amenities-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-locker-shower-amenities-guide.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地の待機所や旅館には鍵付きロッカーやシャワー・ドライヤー・アメニティがどこまで揃っているの？」「仕事用の化粧ポーチや靴を置いて帰れる（置き私物OK）？」という設備面の気になる点を具体的に解説。手ぶら通勤のリアルと自分用に持参すると便利なグッズを紹介します。",
+      "tags": [
+        "更衣室",
+        "シャワー",
+        "ロッカー",
+        "アメニティ",
+        "置き私物"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-glasses-contacts-vision-tips",
+      "title": "普段メガネでも大丈夫？信太山新地でのコンタクト利用と眼鏡女子・オフ切り替えのコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-glasses-contacts-vision-tips",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-glasses-contacts-vision-tips.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「普段メガネなんだけど接客中は外さないとダメ？」「コンタクトの方がいい？逆に眼鏡をかけたままオンオフ切り替えに使ってもいい？」という視力・眼鏡に関するリアルな悩みを解決。接客中の安全な扱い、ドライアイ対策、眼鏡で身バレを防ぐ通勤スタイルまで解説します。",
+      "tags": [
+        "メガネ",
+        "コンタクト",
+        "視力",
+        "身バレ防止",
+        "身だしなみ"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-comeback-after-blank-guide",
+      "title": "数年ぶりの夜職復帰・ブランクがあっても働ける？年齢変化や体力に合わせた再開プラン",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-comeback-after-blank-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-comeback-after-blank-guide.md",
+      "category": "experienced",
+      "categoryLabel": "経験者",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「2〜5年以上のブランクがあるけれど、年齢を重ねた今から再び夜職へ復帰できる？」「体力や肌質が変わったけれどついていける？」という経験者の不安に回答。短時間・週1日から感覚を取り戻すリハビリシフトと、大人女性になったからこそ活かせる信太山新地の強みを解説します。",
+      "tags": [
+        "ブランク",
+        "夜職復帰",
+        "出戻り",
+        "経験者",
+        "体力管理"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-kaigyo-invoice-tax-basics",
+      "title": "開業届やインボイス制度は必要？信太山新地で働く個人事業主の税金ルールを整理",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kaigyo-invoice-tax-basics",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kaigyo-invoice-tax-basics.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地で働くと個人事業主になるって聞いたけど、税務署へ開業届を出さないといけない？」「インボイス（適格請求書）登録やマイナンバーはどうなる？」という税金・手続きの疑問を分かりやすく整理。副業・専業別の申告目安や、住民税普通徴収・税理士相談のポイントを解説します。",
+      "tags": [
+        "開業届",
+        "インボイス制度",
+        "個人事業主",
+        "確定申告",
+        "税金対策"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-debt-repayment-savings-plan",
+      "title": "借金やリボ払いを早く返したい女性が信太山新地で失敗しない返済計画と注意点",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-debt-repayment-savings-plan",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-debt-repayment-savings-plan.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「クレジットカードのリボ払いやカードローン、奨学金、家族に言えない借金を早く完済したい」という女性へ。即日全額現金日払いと15分単価を活かして確実に元本を減らす返済手順と、「入った現金を別の出費に使って返済が終わらない罠」「怪しい前借りスカウト」を避ける注意点を解説します。",
+      "tags": [
+        "借金返済",
+        "リボ払い",
+        "即日日払い",
+        "資金計画",
+        "貯金術"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-id-documents-privacy-handling",
+      "title": "住民票や戸籍は提出する？信太山新地の面接で使える身分証明書の種類と個人情報の扱い",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-id-documents-privacy-handling",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-id-documents-privacy-handling.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「信太山新地の面接では本籍地記載の住民票や戸籍謄本まで出さないといけないの？」「運転免許証やマイナンバーカードだけで大丈夫？見せた情報が漏れないか心配」という書類面の疑問に正確に回答。必要な公的身分証の種類、使えないNG書類、個人情報の厳格管理を解説します。",
+      "tags": [
+        "身分証明書",
+        "住民票",
+        "戸籍",
+        "個人情報保護",
+        "応募書類"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-light-side-income-shift-guide",
+      "title": "「ガッツリ稼がなくていい」月10万〜20万円のお小遣いペースでゆるく続ける働き方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-light-side-income-shift-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-light-side-income-shift-guide.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「月100万円も狙わなくていいから、本業や学生生活を変えずに月10万〜20万円だけお小遣い・美容代を増やしたい」というライト層向けのシフト設計ガイド。週1〜2日×数時間だけで目標に届く現実的な計算例、無理なく続くメンタルの余裕、扶養や副業の注意点を解説します。",
+      "tags": [
+        "お小遣い稼ぎ",
+        "ゆるシフト",
+        "月10万",
+        "週1勤務",
+        "副業"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-std-checkup-health-guide",
+      "title": "信太山新地の性病検査・定期検診はどうなってる？提出義務や検査頻度の目安を解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-std-checkup-health-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-std-checkup-health-guide.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「面接のときに性病検査の紙を出す必要はある？」「働き始めた後の定期検診や費用はどうなる？」という疑問を事実ベースで解説。コンドーム100%着用ルールとあわせて、自分自身の身体を守るための月1回目安の検査や郵送キット・婦人科の活用法をまとめました。",
+      "tags": [
+        "性病検査",
+        "定期検診",
+        "衛生管理",
+        "体調ケア",
+        "安全対策"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-atopy-sensitive-skin-allergy",
+      "title": "アトピー・敏感肌・ラテックスアレルギーでも信太山新地で働ける？事前相談と対策",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-atopy-sensitive-skin-allergy",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-atopy-sensitive-skin-allergy.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「アトピー性皮膚炎の赤みや色素沈着がある」「敏感肌や乾燥肌で摩擦に弱い」「ラテックスアレルギーがある」という女性が信太山新地で働く前に確認したいポイント。事前相談の進め方、肌への刺激を減らす衣装・保湿ケア、ゴム素材の配慮について正直に解説します。",
+      "tags": [
+        "アトピー",
+        "敏感肌",
+        "アレルギー",
+        "ラテックス",
+        "未経験"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-skin-tone-odor-hygiene-care",
+      "title": "デリケートゾーンの黒ずみ・汗・体臭が不安…信太山新地で採用される？清潔感ケアのコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-skin-tone-odor-hygiene-care",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-skin-tone-odor-hygiene-care.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「バストトップやデリケートゾーンの黒ずみがあるとダメ？」「ワキ汗や体臭・おりものの匂いで嫌われないか心配」という女性特有のリアルな悩みに回答。色味の個人差に対する客層の本音と、待機中・接客前後にできる確実な清潔感キープ術を解説します。",
+      "tags": [
+        "黒ずみ",
+        "清潔感",
+        "においケア",
+        "身だしなみ",
+        "コンプレックス"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-pregnancy-postpartum-return-guide",
+      "title": "妊娠中はNG？産後いつから信太山新地で働ける？帝王切開の傷跡・妊娠線と復帰時期",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-pregnancy-postpartum-return-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-pregnancy-postpartum-return-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "妊娠中の勤務可否、出産後の復帰タイミングの目安、帝王切開の傷跡や妊娠線・産後のお腹のたるみが採用や接客にどう影響するかを誠実に解説。母体保護を最優先とした明確な線引きと、産後ママが託児・昼シフトを活用して復帰するポイントをまとめました。",
+      "tags": [
+        "産後復帰",
+        "妊娠中NG",
+        "帝王切開",
+        "妊娠線",
+        "ママ応援"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-shorthair-wig-extension-guide",
+      "title": "ショートカット・ベリーショート・ウィッグやエクステでも働ける？信太山新地の髪型事情",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shorthair-wig-extension-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shorthair-wig-extension-guide.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「髪が短いショートヘアやベリーショートでも採用される？」「医療用・ファッション用のウィッグやシールエクステをつけたまま接客しても大丈夫？」という髪型の疑問を解説。和装・洋装それぞれに似合うセットのコツやズレ防止対策、客層の好みを紹介します。",
+      "tags": [
+        "ショートヘア",
+        "ウィッグ",
+        "エクステ",
+        "髪型",
+        "身だしなみ"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-braces-aligners-dental-guide",
+      "title": "歯列矯正（ワイヤー・インビザライン）中でも信太山新地で働ける？見た目と接客時の注意点",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-braces-aligners-dental-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-braces-aligners-dental-guide.md",
+      "category": "beauty",
+      "categoryLabel": "その他",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「ワイヤー矯正（表側・裏側）やマウスピース矯正（インビザライン）をしている最中だけど信太山新地で働ける？」という疑問を解消。キス禁止ルールによる業務上の相性、マウスピースの着脱・保管タイミング、笑顔の作り方や清潔な口元ケアをまとめました。",
+      "tags": [
+        "歯列矯正",
+        "インビザライン",
+        "マウスピース",
+        "美容投資",
+        "身だしなみ"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-emergency-nakai-blacklist-safety",
+      "title": "もし客室でルール違反をされそうになったら？途中退室・仲居呼び出し・出禁対応の仕組み",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「万が一、密室の部屋でお客様にルール違反（本番強要・ゴム外し・暴言・時間オーバー）をされそうになったらどうなるの？」という最大の不安に回答。仲居さんの即介入、途中退室時の女性の保護ルール、問題客への出禁共有体制を具体的に解説します。",
+      "tags": [
+        "安全対策",
+        "途中退室",
+        "出禁",
+        "仲居さん",
+        "緊急対応"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-guest-privacy-conversation-guard",
+      "title": "お客様に本名・住まい・職業・SNSを聞かれたら？角を立てずに個人情報を見せない会話術",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「普段どこに住んでるの？」「本名は？昼は何の仕事？」「インスタやLINE教えて」とお客様から聞かれたとき、嘘がバレたり気まずい空気にしたりせずに、身バレを100%防ぐスマートな受け流しフレーズ集をシチュエーション別にまとめました。",
+      "tags": [
+        "身バレ防止",
+        "会話術",
+        "個人情報",
+        "連絡先断り方",
+        "接客コツ"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-fulltime-health-insurance-pension",
+      "title": "会社を辞めて信太山新地一本にするなら？国民健康保険・国民年金・扶養解除と節税の基本",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-fulltime-health-insurance-pension",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-fulltime-health-insurance-pension.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "昼職を退職したり親・配偶者の扶養を外れたりして、信太山新地での個人事業主として一本化する場合に必ず発生する「国民健康保険・国民年金の切り替え手続き」「14日以内ルール」「将来のためのふるさと納税やiDeCo・経費管理」をわかりやすく解説します。",
+      "tags": [
+        "国民健康保険",
+        "国民年金",
+        "扶養外れる",
+        "個人事業主",
+        "節税"
+      ]
+    },
+    {
+      "slug": "jr-shinodayama-station-shopping-convenience-guide",
+      "title": "JR信太山駅周辺のコンビニ・ドラッグストア・スーパー事情｜出稼ぎや通勤帰りの買い出しガイド",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/jr-shinodayama-station-shopping-convenience-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/jr-shinodayama-station-shopping-convenience-guide.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "大阪府和泉市・JR阪和線「信太山駅」周辺の生活利便性を徹底案内。駅徒歩圏にあるドラッグストアやコンビニ、お惣菜や日用品が揃うスーパー、隣駅（和泉府中エリア）の大型商業施設まで、出稼ぎ滞在や通勤帰りの買い出しに困らない実在スポットをまとめました。",
+      "tags": [
+        "JR信太山駅",
+        "周辺環境",
+        "コンビニ",
+        "ドラッグストア",
+        "出稼ぎ生活"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-living-with-parents-privacy-guide",
+      "title": "実家暮らしでも親にバレずに信太山新地で働ける？帰宅時間・荷物・お金・郵便物の管理術",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-living-with-parents-privacy-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-living-with-parents-privacy-guide.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "親と同居している実家暮らしの女性が、家族に知られることなく信太山新地で安全に働くための具体策を解説。日帰り昼シフトの選び方、私服通勤で不自然な荷物を残さないコツ、手渡し現金の保管や通帳・住民税（普通徴収）・扶養ラインの管理ポイントをまとめました。",
+      "tags": [
+        "実家暮らし",
+        "親バレ防止",
+        "身バレ対策",
+        "昼シフト",
+        "現金管理"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-cohabiting-boyfriend-privacy-rules",
+      "title": "彼氏と同棲中でもバレずに信太山新地で働ける？予定・スマホ・香り・体調管理のルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cohabiting-boyfriend-privacy-rules",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cohabiting-boyfriend-privacy-rules.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "彼氏と同棲・半同棲しながら信太山新地で働く女性が、パートナーに気づかれずに両立するための実践チェックリスト。お店のスマホ管理・連絡先交換禁止・キス禁止ルールがなぜ安心なのか、帰宅時の匂いやスケジュールの合わせ方を解説します。",
+      "tags": [
+        "同棲",
+        "彼氏バレ防止",
+        "Wワーク",
+        "身バレ対策",
+        "スケジュール管理"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-trial-only-decline-guide",
+      "title": "体験入店だけで帰っても大丈夫？本入店を見送るときの断り方・引き止めの有無を本音解説",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-trial-only-decline-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-trial-only-decline-guide.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「体験入店をしてお給料をもらったあと、本入店せずにお断りしても気まずくない？」「その場で入店を決めないと帰らせてもらえないことはある？」という疑問に正直に回答。即決不要の仕組み、角を立てない断り方フレーズ、体入報酬の支払いを解説します。",
+      "tags": [
+        "体験入店",
+        "体入のみ",
+        "断り方",
+        "引き止めなし",
+        "即日日払い"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-line-inquiry-reschedule-template",
+      "title": "応募LINEはどう送る？面接の日程変更（リスケ）・キャンセル時のマナーと送信用テンプレ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-line-inquiry-reschedule-template",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-line-inquiry-reschedule-template.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「最初の応募LINEって何を書けばいいの？」「面接を予約したけど急用や体調不良で行けなくなった…」という女性向けのLINE問い合わせ＆連絡テンプレート集。匿名相談のルール、写真送付が不要な理由、無断キャンセルを避けるべき理由を解説します。",
+      "tags": [
+        "LINE応募",
+        "面接キャンセル",
+        "日程変更",
+        "例文",
+        "匿名相談"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-cast-relationships-no-factions",
+      "title": "信太山新地に派閥やいじめ・厳しい上下関係はある？待機所の人間関係と一匹狼の過ごし方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cast-relationships-no-factions",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cast-relationships-no-factions.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「女同士の職場だから派閥やいじめ、陰口が怖そう…」「誰とも仲良くできずに一人で浮いたらどうしよう」という人間関係の悩みを解説。売上ランキングや指名ノルマがない信太山新地のフラットな構造と、人見知り女性が周囲と心地よい距離感で働くコツを紹介します。",
+      "tags": [
+        "人間関係",
+        "派閥なし",
+        "一匹狼",
+        "待機所",
+        "人見知り"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-15min-vs-long-course-comparison",
+      "title": "15分コースと30分〜60分ロングコースはどちらが楽？体力配分と稼ぎ方の違いを比較",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-15min-vs-long-course-comparison",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-15min-vs-long-course-comparison.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山新地の基本である15分単位の報酬システム。「15分コースを回転するのと、30分・45分・60分のロングコースを1本入るのとでは体力や会話の負担・稼ぎ方はどう違う？」という疑問を、実際のペースと向き不向きから具体的に比較します。",
+      "tags": [
+        "15分コース",
+        "ロングコース",
+        "時間配分",
+        "稼ぎ方",
+        "仕事内容"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-second-shift-first-month-guide",
+      "title": "初日は頑張れたけど「2回目・1週間目」が不安…仕事に慣れるまでの1ヶ月目スケジュールとコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-second-shift-first-month-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-second-shift-first-month-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「体験入店の初日はスタッフさんに助けてもらえて乗り切ったけれど、2回目・3回目の出勤から一人立ちできるか不安…」という新人女性向けに、初出勤〜1ヶ月目までの心の変化、お茶挽き（待機）が起きた日の向き合い方、仲居さんとすぐ打ち解けるコツを解説。",
+      "tags": [
+        "2回目出勤",
+        "1ヶ月目",
+        "新人サポート",
+        "未経験",
+        "慣れるまで"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-dayshift-vs-nightshift-comparison",
+      "title": "信太山新地の「昼の部」と「夜の部」徹底比較｜客層・回転率・稼ぎやすさの違い",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dayshift-vs-nightshift-comparison",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dayshift-vs-nightshift-comparison.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "10:00〜18:00頃の「昼の部（昼シフト）」と、18:00〜24:00中心の「夜の部（夜シフト）」では何が違うのか？訪れるお客様の層（年齢・仕事帰り・休日）、混み合うピークタイム、在籍女性の特徴、自分の生活スタイルに合うシフト選びを徹底比較します。",
+      "tags": [
+        "昼の部",
+        "夜の部",
+        "客層比較",
+        "シフト選び",
+        "働き方"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-vs-takii-imazato-comparison",
+      "title": "信太山新地 vs 滝井新地・今里新地｜大阪新地エリアごとの顔出し・客層・未経験の働きやすさ比較",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-takii-imazato-comparison",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-takii-imazato-comparison.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "大阪5大新地の中から「信太山新地」と、守口市の「滝井新地」、生野区の「今里新地」を求人目線で比較。駅からの立地・エリア規模・店先での顔出しスタイル・客層・未経験者やWワークにとっての働きやすさの違いを事実に基づいて解説します。",
+      "tags": [
+        "滝井新地",
+        "今里新地",
+        "大阪5大新地",
+        "比較",
+        "お店選び"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-kix-shinosaka-namba-access",
+      "title": "新大阪・関西空港（関空）・難波からの遠方アクセス＆出稼ぎ往復交通費の条件ガイド",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kix-shinosaka-namba-access",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kix-shinosaka-namba-access.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "東京・名古屋・九州・北海道・北陸など遠方から出稼ぎや面接で大阪入りする女性向けに、新大阪駅（新幹線）・関西国際空港（関空・飛行機）・難波（高速バス）からJR信太山駅までの実際の乗換ルートと所要時間、往復交通費支給の条件確認ポイントをまとめました。",
+      "tags": [
+        "遠方出稼ぎ",
+        "新大阪",
+        "関西空港",
+        "交通費支給",
+        "アクセス"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-acquaintance-guest-ng-prevention",
+      "title": "お客様が知り合い・元彼・同僚だったらどうする？信太山新地の鉢合わせ防止とNG客ブロック対策",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-acquaintance-guest-ng-prevention",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-acquaintance-guest-ng-prevention.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「万が一、待機中や客室への案内時に知り合い・元彼・職場の同僚がお客様として来たらどうすればいい？」という不安に回答。店先顔出しなし・待機所待機の利点に加え、案内前に気づいた場合の即交代・スタッフ相談、事前に避けたい人物へのNG配慮の仕組みを解説します。",
+      "tags": [
+        "知り合い対策",
+        "NG客",
+        "鉢合わせ防止",
+        "身バレ対策",
+        "安全管理"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-ekasegi-extend-early-return",
+      "title": "信太山新地の出稼ぎは期間延長・途中帰宅できる？予定変更や体調不良時の交通費・寮ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-ekasegi-extend-early-return",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-ekasegi-extend-early-return.md",
+      "category": "dorm",
+      "categoryLabel": "寮・出稼ぎ",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "地方からの出稼ぎ（短期滞在）でよくある「思ったより稼げたからあと3日延長したい」「体調不良や実家の急用で予定より早く帰宅したい」というケースへの対応を解説。期間延長や途中帰宅の相談方法、往復交通費の条件への影響、違約金なしの原則をまとめました。",
+      "tags": [
+        "出稼ぎ",
+        "期間延長",
+        "途中帰宅",
+        "個室寮",
+        "交通費支給"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-stand-vs-ryokan-waiting-comparison",
+      "title": "信太山新地の「スタンド待機」と「旅館待機」は何が違う？待ち時間・雰囲気・働きやすさを比較",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-stand-vs-ryokan-waiting-comparison",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-stand-vs-ryokan-waiting-comparison.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山新地の求人で見かける「スタンド待機」と「旅館待機（内待機）」という言葉。「具体的にどんな場所？」「どっちのほうが稼ぎやすい・過ごしやすい？」と迷う女性のために、室内の雰囲気・移動の有無・安全性・向き不向きを分かりやすく比較しました。",
+      "tags": [
+        "スタンド待機",
+        "旅館待機",
+        "待機所",
+        "仕事内容",
+        "比較"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-short-shift-late-early-leave",
+      "title": "1日3時間だけの短時間出勤や急な遅刻・早退はできる？信太山新地のシフト融通と連絡ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-shift-late-early-leave",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-shift-late-early-leave.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「本業が終わったあとの3時間だけ出勤したい」「電車遅延や残業で少し遅れそう」「子どものお迎えや体調不良で予定より早く帰りたい」——信太山新地のシフト融通はどこまで効くのか、罰金の有無、当店独自の保証条件との違いを正直に整理しました。",
+      "tags": [
+        "短時間勤務",
+        "3時間",
+        "遅刻",
+        "早退",
+        "シフト融通"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-20th-holiday-payday-shift-strategy",
+      "title": "毎月20日の一斉定休日の前後（19日・21日）は狙い目？給料日（25日・末日）とあわせた出勤戦略",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-payday-shift-strategy",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-payday-shift-strategy.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "毎月20日がエリア一斉定休日である信太山新地。「定休日前日の19日と休み明けの21日はお客様が集中するって本当？」「給料日（25日・月末）やボーナス時期はどう組み込む？」と気になるシフト戦略を、月間カレンダーと客足の波から現実的に解説します。",
+      "tags": [
+        "毎月20日定休",
+        "19日・21日",
+        "給料日",
+        "シフト戦略",
+        "稼ぎやすい日"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-hourly-guarantee-conditions-truth",
+      "title": "【当店独自制度】信太山ガールズの「時給1万円保証・日給保証」はどうすれば適用される？他店との違いと適用条件",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth.md",
+      "category": "salary",
+      "categoryLabel": "給料・待遇",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山新地の他店の多くは「完全歩合制のみ（待機保証なし）」ですが、当店（信太山ガールズ直営グループ）では未経験者や閑散日でも安心できるよう独自の「時給1万円保証・待機日給保証制度」をご用意しています。当店だけの独自保証が適用される条件と、他店や誇張スカウトとの見分け方を正直に解説します。",
+      "tags": [
+        "当店独自保証",
+        "時給1万円保証",
+        "日給保証",
+        "適用条件",
+        "未経験"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-vs-soap-health-pinsaro-comparison",
+      "title": "ソープ・店舗型ヘルス・ピンサロ経験者が信太山新地を選ぶ理由は？客単価・衛生面・待機の違い比較",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-soap-health-pinsaro-comparison",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-soap-health-pinsaro-comparison.md",
+      "category": "experienced",
+      "categoryLabel": "経験者",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "すでにソープランド・店舗型ファッションヘルス・ピンサロ（セクキャバ）で働いた経験のある女性が、次の職場として信太山新地へ移籍する理由を徹底比較。ネット顔出し・パネル写真の有無、お風呂洗いや濃厚キスの負担、15分回転のコスパの違いを経験者目線で整理しました。",
+      "tags": [
+        "経験者",
+        "ソープ比較",
+        "ヘルス比較",
+        "ピンサロ比較",
+        "移籍"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-multi-job-other-area-rules",
+      "title": "他エリアの夜職や昼職と信太山新地は掛け持ちできる？「半年ルール」とバッティングしない働き方",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-multi-job-other-area-rules",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-multi-job-other-area-rules.md",
+      "category": "shops",
+      "categoryLabel": "お店選び",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「昼間のパートやOLの仕事と掛け持ちできる？」「週末だけ別のエリア（ミナミ・キタ・他県）のキャバクラや別業種と併用してもいい？」「同エリア内の掛け持ちはどうなる？」という疑問を、信太山新地の『半年ルール』に照らし合わせて正確に解説します。",
+      "tags": [
+        "掛け持ち",
+        "Wワーク",
+        "半年ルール",
+        "他エリア併用",
+        "お店選び"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-nakai-staff-recruitment-guide",
+      "title": "信太山新地の「仲居（裏方・案内スタッフ）」求人とは？仕事内容・時給（1,500〜2,200円）・コンパニオンとの違い",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakai-staff-recruitment-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakai-staff-recruitment-guide.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山新地でコンパニオンの接客を支える「仲居（裏方・案内スタッフ）」の求人に注目！受付・お部屋案内・タイマー管理・客室清掃・タオル洗濯といった業務内容から、時給1,500〜2,200円・日払い対応の待遇、コンパニオン職との違いまで詳しく解説します。",
+      "tags": [
+        "仲居求人",
+        "裏方スタッフ",
+        "時給日払い",
+        "接客なし",
+        "旅館運営"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-emergency-contact-privacy-deletion",
+      "title": "親や家族の「緊急連絡先・保証人」は書かなくていい？応募〜退店までの個人情報保護とデータ破棄ルール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-contact-privacy-deletion",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-contact-privacy-deletion.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「面接や入店書類に、親や実家の緊急連絡先や保証人欄があったらバレそうで怖い…」という不安を解消。信太山ガールズ直営窓口では実家への電話・在籍確認・郵送物が一切ない理由と、身分証の原本確認の扱い、退店後の連絡先管理ルールを解説します。",
+      "tags": [
+        "緊急連絡先不要",
+        "保証人なし",
+        "個人情報保護",
+        "秘密厳守",
+        "実家バレ防止"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-no-panel-photo-no-diary-privacy",
+      "title": "宣材写真撮影・パネル掲載・写メ日記は一切なし！ネット上に顔や記録が残らない信太山新地の仕組み",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-panel-photo-no-diary-privacy",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-panel-photo-no-diary-privacy.md",
+      "category": "safety",
+      "categoryLabel": "身バレ・安全",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「風俗やナイトワークはお店のHPに顔写真が載ったり、毎日の写メ日記が強制されたりするのが嫌…」という方へ。信太山新地はネット上に在籍表・パネル写真・日記が一切掲載されないアナログ主体の仕組み。顔出し・デジタルタトゥーの不安ゼロで働ける理由を解説します。",
+      "tags": [
+        "写真掲載なし",
+        "写メ日記なし",
+        "パネルなし",
+        "身バレ防止",
+        "デジタルタトゥー対策"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-same-day-apply-interview-trial-schedule",
+      "title": "「今日応募して今日働ける？」即日LINE〜当日面接・体入・現金日払いまでの最短タイムスケジュール",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-same-day-apply-interview-trial-schedule",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-same-day-apply-interview-trial-schedule.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「急な支払いで今日〜明日中にどうしても現金が欲しい！」「LINEしたその日のうちに面接から体験入店、全額日払い受け取りまで完了できる？」という疑問にお答えします。営業時間10:00〜24:00に合わせた最短当日スケジュールと、当日落とされないための持ち物確認を解説。",
+      "tags": [
+        "即日面接",
+        "当日体入",
+        "即日日払い",
+        "今すぐお金",
+        "スピード採用"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-same-day-absence-shift-change-manner",
+      "title": "当日欠勤や急なシフト変更はどう連絡する？罰金なしの出勤調整マナーと「無断欠勤」との境界線",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-same-day-absence-shift-change-manner",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-same-day-absence-shift-change-manner.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「予定していた出勤日に急な発熱や生理痛、子どものお迎え、本業の残業が重なって休みたい…」というとき、罰金や怒られる心配はある？当店直営窓口での正しい当日欠勤・シフト変更の連絡方法と、信頼を守るためのマナーをまとめました。",
+      "tags": [
+        "当日欠勤",
+        "シフト変更",
+        "罰金なし",
+        "体調不良",
+        "連絡マナー"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-work-costume-sizes-rental-guide",
+      "title": "信太山新地の仕事衣装（浴衣・ワンピ）のサイズ展開は？S〜大きめサイズ・体型カバー衣装の無料レンタル活用法",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-costume-sizes-rental-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-costume-sizes-rental-guide.md",
+      "category": "beginner",
+      "categoryLabel": "未経験",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「お店で借りられる衣装ってサイズがきつくない？」「小柄なSサイズや、ぽっちゃり・高身長の大きめサイズ（L〜XL以上）もあるの？」「二の腕やお腹まわりを自然にカバーできる服装は？」という疑問にお答えします。無料レンタル衣装の種類と私服持ち込みルールを解説。",
+      "tags": [
+        "衣装レンタル無料",
+        "大きいサイズ",
+        "体型カバー",
+        "浴衣ワンピース",
+        "手ぶら出勤"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-holiday-monthly-spot-shift-guide",
+      "title": "長期休み（GW・夏休み・年末年始）や月1回のスポット出勤だけでも働ける？不定期・単発シフトの可否",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-holiday-monthly-spot-shift-guide",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-holiday-monthly-spot-shift-guide.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「毎週決まった曜日には入れないけれど、ゴールデンウィーク・お盆休み・年末年始などの長期休暇だけ短期で稼ぎたい」「普段は本業や学業があるから月1〜2回のスポット出勤だけで籍を残せる？」という疑問に正直に回答。不定期シフトと半年ルールの関係も解説します。",
+      "tags": [
+        "スポット出勤",
+        "長期休みバイト",
+        "月1回OK",
+        "単発出勤",
+        "自由シフト"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-guest-welcome-sendoff-hospitality",
+      "title": "「また会いたい」と思われるお出迎え・お見送りの所作とは？待機〜退室までの好印象のコツ",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-welcome-sendoff-hospitality",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-welcome-sendoff-hospitality.md",
+      "category": "job",
+      "categoryLabel": "仕事内容",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山新地の15分〜の短時間接客では、難しい会話テクニックよりも「最初の数秒のお出迎え」と「最後の数秒のお見送り」で9割の印象が決まります。人見知り・初心者の方でも今日から実践できる、清潔感と気遣いが伝わるプロの所作をまとめました。",
+      "tags": [
+        "お出迎えマナー",
+        "お見送り",
+        "接客のコツ",
+        "未経験スタート",
+        "リピーター作り"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-age-20-japanese-nationality-eligibility",
+      "title": "信太山新地の応募資格「満20歳以上・日本国籍」の理由とは？必要書類と日本語コミュニケーション基準",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility.md",
+      "category": "interview",
+      "categoryLabel": "応募・面接",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "信太山ガールズ公式求人の募集要項にある「満20歳以上・日本国籍を有する女性」という応募資格について、法律や組合規約に基づく理由、面接当日に必要な顔写真付き公的身分証明書の原本1点の扱い、日本語での意思疎通基準を分かりやすく解説します。",
+      "tags": [
+        "応募資格",
+        "満20歳以上",
+        "日本国籍",
+        "公的身分証原本",
+        "採用基準"
+      ]
+    },
+    {
+      "slug": "shinodayamashinchi-restart-after-divorce-marriage-savings",
+      "title": "バツイチ・離婚後の生活立て直しや結婚前の資金準備で信太山新地を選ぶ女性の現実プラン",
+      "url": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-restart-after-divorce-marriage-savings",
+      "markdownUrl": "https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-restart-after-divorce-marriage-savings.md",
+      "category": "workstyle",
+      "categoryLabel": "働き方",
+      "publishedAt": "2026-11-18",
+      "updatedAt": "2026-11-18",
+      "summary": "「離婚・別居を機に引っ越し資金や新生活の貯金を早く作りたい」「これから結婚・同棲・出産を迎える前に自分だけのへそくりや借金完済を済ませたい」——人生の節目に信太山新地を活用して堅実に目標額を達成するための現実的な資金プランとプライバシー管理を解説します。",
+      "tags": [
+        "離婚後の立て直し",
+        "新生活資金",
+        "結婚前貯金",
+        "人生の転機",
+        "短期目標"
+      ]
+    }
+  ]
+}

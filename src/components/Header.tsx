@@ -4,7 +4,6 @@
  */
 
 import { useState, useEffect, useRef, MouseEvent } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
 import LucideIcon from './LucideIcon';
 
 interface HeaderProps {
@@ -26,7 +25,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
   const dropdownTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const pageSectionLinks = [
-    { id: 'hero', desktopLabel: 'トップ', mobileLabel: '求人トップ', href: '/', action: 'recruit', target: '#hero' },
+    { id: 'hero', desktopLabel: '求人トップ', mobileLabel: '求人トップ', href: '/', action: 'recruit', target: '#hero' },
     { id: 'reasons', desktopLabel: '5つの魅力', mobileLabel: '信太山ガールズの5つの魅力', href: '#reasons', action: 'section', target: '#reasons' },
     { id: 'workstyle-finder', desktopLabel: '働き方', mobileLabel: 'あなたに合った働き方', href: '#workstyle-finder', action: 'section', target: '#workstyle-finder' },
     { id: 'job-intro', desktopLabel: '仕事内容', mobileLabel: '仕事内容の紹介', href: '#job-intro', action: 'section', target: '#job-intro' },
@@ -257,15 +256,8 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
                 />
               </button>
 
-              <AnimatePresence>
-                {guideDropdownOpen && (
-                  <motion.div
-                    initial={{ opacity: 0, y: 6 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    exit={{ opacity: 0, y: 4 }}
-                    transition={{ duration: 0.15 }}
-                    className="absolute right-0 top-full mt-2 w-[520px] bg-white rounded-2xl shadow-xl border border-[#EFE2E7] p-3.5 z-50"
-                  >
+              {guideDropdownOpen && (
+                <div className="absolute right-0 top-full mt-2 w-[520px] bg-white rounded-2xl shadow-xl border border-[#EFE2E7] p-3.5 z-50 transition-opacity duration-150">
                     <div className="flex items-center justify-between px-2 pb-2 mb-2 border-b border-[#F5EBEE]">
                       <span className="text-xs font-bold text-[#A65D79]">
                         信太山新地求人 総合ガイド（全12テーマ）
@@ -330,9 +322,8 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
                         <span>他業種との徹底比較</span>
                       </a>
                     </div>
-                  </motion.div>
-                )}
-              </AnimatePresence>
+                </div>
+              )}
             </div>
           </nav>
 
@@ -362,16 +353,11 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
       </header>
 
       {/* Mobile Drawer (Strictly Ordered by Page Flow) */}
-      <AnimatePresence>
-        {mobileMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.18 }}
-            className="fixed inset-x-0 top-[56px] sm:top-[64px] bottom-0 z-50 bg-white border-b border-[#EFE2E7] shadow-2xl lg:hidden flex flex-col overflow-hidden"
-            id="mobile-navigation-drawer"
-          >
+      {mobileMenuOpen && (
+        <div
+          className="fixed inset-x-0 top-[56px] sm:top-[64px] bottom-0 z-50 bg-white border-b border-[#EFE2E7] shadow-2xl lg:hidden flex flex-col overflow-hidden transition-opacity duration-150"
+          id="mobile-navigation-drawer"
+        >
             <div className="flex-1 overflow-y-auto overscroll-contain px-4 pt-4 pb-6 space-y-2.5">
               <div className="grid grid-cols-1 gap-1.5">
                 {[
@@ -475,9 +461,8 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
                 <span>LINEで気軽に相談する</span>
               </button>
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+        </div>
+      )}
     </>
   );
 }

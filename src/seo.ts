@@ -10,6 +10,8 @@ export interface SeoConfig {
   ogImage?: string;
   ogType?: 'website' | 'article';
   publishedTime?: string;
+  modifiedTime?: string;
+  markdownUrl?: string;
   robots?: string;
   jsonLd?: object | object[];
 }
@@ -108,9 +110,23 @@ export function updatePageSeo(config: SeoConfig) {
   setMeta('property', 'og:image', ogImage);
   setMeta('property', 'og:image:secure_url', ogImage);
   setMeta('property', 'og:image:type', ogImageType);
-  setMeta('property', 'og:image:width', '1200');
-  setMeta('property', 'og:image:height', '630');
+  if (ogImage === DEFAULT_OG_IMAGE) {
+    setMeta('property', 'og:image:width', '1129');
+    setMeta('property', 'og:image:height', '630');
+  } else {
+    document.querySelector('meta[property="og:image:width"]')?.remove();
+    document.querySelector('meta[property="og:image:height"]')?.remove();
+  }
   setMeta('property', 'og:image:alt', config.title);
+  if (config.modifiedTime) {
+    setMeta('property', 'og:updated_time', config.modifiedTime);
+    if (config.ogType === 'article') {
+      setMeta('property', 'article:modified_time', config.modifiedTime);
+    }
+  }
+  if (config.publishedTime && config.ogType === 'article') {
+    setMeta('property', 'article:published_time', config.publishedTime);
+  }
 
   // 4. Twitter Cards
   setMeta('name', 'twitter:card', 'summary_large_image');
@@ -157,6 +173,24 @@ export function updatePageSeo(config: SeoConfig) {
     syncHreflang('x-default', canonical);
   }
 
+  // Sync rel="alternate" type="text/markdown" for AI retrieval agents
+  let mdLink = document.querySelector('link[rel="alternate"][type="text/markdown"]');
+  if (config.markdownUrl && !isNoIndex) {
+    const absMd = config.markdownUrl.startsWith('http')
+      ? config.markdownUrl
+      : `${BASE_SITE_URL}${config.markdownUrl.startsWith('/') ? config.markdownUrl : `/${config.markdownUrl}`}`;
+    if (!mdLink) {
+      mdLink = document.createElement('link');
+      mdLink.setAttribute('rel', 'alternate');
+      mdLink.setAttribute('type', 'text/markdown');
+      mdLink.setAttribute('title', 'Markdown Version');
+      document.head.appendChild(mdLink);
+    }
+    mdLink.setAttribute('href', absMd);
+  } else if (mdLink) {
+    mdLink.remove();
+  }
+
   // 6. Clean up stale route schemas during SPA navigation & inject updated JSON-LD
   const isHomeRoute = canonical === `${BASE_SITE_URL}/` || canonical === BASE_SITE_URL;
   const STALE_IDS = ['dynamic-page-seo-schema', 'prerender-breadcrumb-schema', 'prerender-entity-schema', 'subpage-base-schema'];
@@ -201,6 +235,9 @@ export function updatePageSeo(config: SeoConfig) {
               '@type': 'ImageObject',
               url: `${BASE_SITE_URL}/favicon.png`
             },
+            publishingPrinciples: `${BASE_SITE_URL}/policy`,
+            correctionsPolicy: `${BASE_SITE_URL}/policy`,
+            knowsLanguage: 'ja',
             contactPoint: {
               '@type': 'ContactPoint',
               contactType: 'customer support',

@@ -12,6 +12,7 @@ interface AiSearchQueryGuideSectionProps {
   onNavigateCompare: () => void;
   onNavigateAbout: () => void;
   onNavigateFaq: () => void;
+  onNavigateWorkstyle?: (slug?: string) => void;
   onCtaclick: () => void;
 }
 
@@ -21,6 +22,7 @@ export default function AiSearchQueryGuideSection({
   onNavigateCompare,
   onNavigateAbout,
   onNavigateFaq,
+  onNavigateWorkstyle,
   onCtaclick,
 }: AiSearchQueryGuideSectionProps) {
   return (
@@ -38,7 +40,7 @@ export default function AiSearchQueryGuideSection({
                 }}
                 className="hover:text-[#A65D79] hover:underline font-medium"
               >
-                信太山新地求人トップ
+                信太山新地 求人
               </a>
             </li>
             <li aria-hidden="true">
@@ -56,14 +58,14 @@ export default function AiSearchQueryGuideSection({
             QUICK GUIDE BY TOPIC
           </p>
           <h1 className="font-display font-bold text-[22px] sm:text-3xl md:text-4xl text-[#333333] leading-snug mb-4 text-balance">
-            信太山新地求人 気になるキーワード別｜公式要点まとめ
+            信太山新地 お仕事キーワード別｜公式要点まとめ
           </h1>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
-            「給料」「未経験」「仕事内容」「待機方法・身バレ対策」「寮・出稼ぎ」など、応募前によく調べられるポイントを結論からお伝えします。
+            「給料」「未経験」「仕事内容」「待機方法・身バレ対策」「短期バイト・Wワーク」「寮・出稼ぎ」など、応募前によく調べられるポイントを結論からお伝えします。
           </p>
         </header>
 
-        {/* 8 Query Cards */}
+        {/* Query Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5 mb-12">
           {QUERY_SUMMARY_CARDS.map((card) => (
             <article
@@ -88,6 +90,7 @@ export default function AiSearchQueryGuideSection({
                     e.preventDefault();
                     if (card.actionType === 'compare') onNavigateCompare();
                     else if (card.actionType === 'about') onNavigateAbout();
+                    else if (card.actionType === 'workstyle' && onNavigateWorkstyle) onNavigateWorkstyle(card.workstyleSlug);
                     else if (card.topicId) onNavigateTopic(card.topicId);
                   }}
                   className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#A65D79] hover:text-[#E85B91] transition-colors"

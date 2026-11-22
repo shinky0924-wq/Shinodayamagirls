@@ -106,7 +106,7 @@ export default function SafetyPageContent({
     {
       title: '寮生活・通勤環境について事前に確認したいこと',
       summary: '信太山駅近辺の寮や通勤方法など、生活環境を整えてプライバシーを守るための工夫をご案内します。',
-      slug: 'shinodayamashinchi-housing-support',
+      slug: 'shinodayamashinchi-dormitory-life-real',
       tag: '住まい・通勤'
     }
   ];
@@ -123,7 +123,7 @@ export default function SafetyPageContent({
               PRIVACY & SAFETY GUIDE
             </span>
             <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-[#1F2432] leading-snug mb-3 tracking-tight text-balance">
-              信太山新地 求人の<span className="text-[#D8175D]">身バレ対策・安全配慮</span>｜店先顔出しなし・待機所待機
+              信太山新地の<span className="text-[#D8175D]">身バレ対策・安全配慮</span>｜店先顔出しなし・待機所待機
             </h1>
 
             <p className="font-bold text-sm sm:text-base text-[#1F2432] mb-3">

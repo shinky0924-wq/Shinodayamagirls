@@ -258,7 +258,7 @@ export const FAQ_66_QUESTIONS: FAQQuestionItem[] = [
     categoryId: 'job',
     categoryName: '仕事内容・接客内容',
     q: '具体的にどのような仕事をしますか？',
-    a: '旅館の個室でお客様をお迎えし、軽い挨拶や会話をしたうえで、15分単位のショートコース（15分〜60分）としてスキンシップ・フェラ・コンドーム着用厳守での本番行為などを行う1対1の接客です。お茶出しや飲酒接客、通りに座る顔見せ、お部屋の掃除・片付けはありません。'
+    a: '旅館の個室でお客様をお迎えし、軽い挨拶や会話をしたうえで、15分単位のショートコース（15分〜60分）としてスキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客を行います（安全規約違反は全面禁止）。お茶出しや飲酒接客、通りに座る顔見せ、お部屋の掃除・片付けはありません。'
   },
   {
     id: 20,
@@ -623,7 +623,7 @@ export const FAQ_RELATED_ARTICLES: FAQRelatedArticle[] = [
   {
     title: '未経験から始める方が知っておきたい仕事内容',
     summary: '通りに座らない待機所（スタンドまたは旅館）での待機や15分短時間接客の手順、仲居さんのサポート体制など、信太山新地ならではの業務内容を解説。',
-    slug: 'shinodayama-job-guide',
+    slug: 'shinodayamashinchi-work-flow-simulation',
     tag: '仕事内容',
     image: '/images/col_ryokan_manner_1792465891118.webp'
   },
@@ -637,7 +637,7 @@ export const FAQ_RELATED_ARTICLES: FAQRelatedArticle[] = [
   {
     title: '信太山新地の寮・出稼ぎについて',
     summary: '信太山駅近辺の寮や家具家電の生活設備、遠方からの交通費相談など、住まいに関する安心情報。',
-    slug: 'shinodayamashinchi-housing-support',
+    slug: 'shinodayamashinchi-dormitory-life-real',
     tag: '寮・出稼ぎ',
     image: '/images/dorm_main_studio_1794374510330.webp'
   },

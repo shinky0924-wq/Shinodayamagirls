@@ -3,8 +3,8 @@
 @theme {
   --font-display: "Plus Jakarta Sans", "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
   --font-sans: "Noto Sans JP", "Plus Jakarta Sans", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
-  --font-brand-title: "Mochiy Pop P One", "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
-  --font-brand-sub: "Zen Maru Gothic", "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
+  --font-brand-title: "Mochiy Pop P One", "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
+  --font-brand-sub: "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
   --color-primary-rose: #A65D79;
   --color-primary-rose-dark: #85465F;
   --color-accent-pink: #E85B91;
@@ -37,5 +37,10 @@
     font-family: "Noto Sans JP", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
     line-height: 1.75;
   }
+}
+
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 560px;
 }
 

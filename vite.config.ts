@@ -34,9 +34,6 @@ export default defineConfig(() => {
               if (id.includes('motion') || id.includes('framer-motion')) {
                 return 'vendor-motion';
               }
-              if (id.includes('lucide-react')) {
-                return 'vendor-icons';
-              }
               return 'vendor';
             }
             if (id.includes('blogArticlesIndex.json')) {

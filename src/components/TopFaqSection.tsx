@@ -78,6 +78,12 @@ const TOP_FAQS: TopFaqItem[] = [
     answer:
       'はい、当店ではJR信太山駅周辺に家具・家電付きの個室マンション寮をご用意しており、駅からの無料送迎や専用駐車場も完備しています。ご希望の入居時期や日額費用（0〜2,000円目安）、送迎時間帯も当店スタッフよりそのままご案内します。',
   },
+  {
+    id: 'faq-parttime',
+    question: '週1日や短期・学生やOLの掛け持ちバイト感覚で働けますか？',
+    answer:
+      'はい、アルバイト感覚の週1日・1日3〜4時間の短時間勤務や、長期休みに合わせた短期勤務・副業Wワークも当店で直接ご相談いただけます。出勤ノルマや罰金・お酒の強要・営業LINEはなく、退勤時に即日全額現金日払いで受け取れるため、本業や学業と無理なく両立しやすい環境です。',
+  },
 ];
 
 export default function TopFaqSection({
@@ -105,7 +111,7 @@ export default function TopFaqSection({
             FAQ
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            応募前によくいただく質問
+            信太山新地 求人のよくある質問（FAQ）
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
             応募やご相談の前に気になることが多い質問をまとめました。

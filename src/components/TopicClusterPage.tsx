@@ -359,7 +359,7 @@ export default function TopicClusterPage({
             {
               '@type': 'ListItem',
               'position': 1,
-              'name': '信太山新地求人トップ',
+              'name': '信太山新地 求人',
               'item': 'https://osaka-shinodayamashinchi-recruit.com/'
             },
             {
@@ -390,11 +390,13 @@ export default function TopicClusterPage({
       data.id === 'benefits' ||
       (typeof window !== 'undefined' && window.location.pathname.replace(/\/+$/, '') === '/benefits');
     updatePageSeo({
-      title: data.seoTitle || `${data.title}｜信太山新地求人 公式ガイド【信太山ガールズ】`,
+      title: data.seoTitle || `${data.title}｜信太山新地 公式ガイド【信太山ガールズ】`,
       description: data.metaDescription || `${data.overview} 信太山新地の旅館直営公式求人情報。店先顔見せなし・待機所（スタンドまたは旅館）待機・即日全額日払い。`,
       canonicalUrl: `https://osaka-shinodayamashinchi-recruit.com${canonicalPath}`,
       ogImage: data.heroImage || visualAsset.secondaryImage,
       ogType: 'article',
+      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+      markdownUrl: isBenefitsAlias ? undefined : `${canonicalPath}.md`,
       robots: isBenefitsAlias ? 'noindex, follow' : undefined,
       jsonLd: schemaData
     });
@@ -450,7 +452,7 @@ export default function TopicClusterPage({
                 id="breadcrumb-hub-home"
               >
                 <LucideIcon name="Home" size={13} className="text-rose-500" />
-                <span itemProp="name">信太山新地求人（トップ）</span>
+                <span itemProp="name">信太山新地 求人</span>
               </a>
               <meta itemProp="position" content="1" />
               <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/" />

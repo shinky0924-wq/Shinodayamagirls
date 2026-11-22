@@ -44,7 +44,7 @@ export default function Footer({
   }, []);
 
   const sectionLinks = [
-    { name: '求人トップ', action: 'section', target: '#hero' },
+    { name: '信太山新地 求人トップ', action: 'section', target: '#hero' },
     { name: '信太山ガールズの5つの魅力', action: 'section', target: '#reasons' },
     { name: 'あなたに合った働き方', action: 'section', target: '#workstyle-finder' },
     { name: '仕事内容の紹介', action: 'section', target: '#job-intro' },
@@ -196,7 +196,7 @@ export default function Footer({
             <ul className="space-y-2 text-xs sm:text-[13px]">
               <li>
                 <a
-                  href="/onayami-guide/"
+                  href="/onayami-guide"
                   onClick={(e) => {
                     e.preventDefault();
                     onChangeTab('onayami-guide');

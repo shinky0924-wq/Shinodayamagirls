@@ -84,7 +84,7 @@ export default function SalaryOverviewSection({
             SALARY &amp; CONDITIONS
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            気になるお給料について、分かりやすくご説明します
+            信太山新地のお給料（15分3,800円〜・即日全額日払い）
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
             報酬の計算方法・支給日・勤務条件・条件別の収入例を応募前にご確認いただけます。

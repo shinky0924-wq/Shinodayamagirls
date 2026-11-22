@@ -55,12 +55,12 @@ export const ONAYAMI_PAGE_META = {
   heroDescription1: '初めてのお仕事は、分からないことがあって当然です。',
   heroDescription2:
     '仕事内容やお給料、勤務条件、お店選びなど、気になることを事前に確認して、自分に合った働き方を見つけましょう。',
-  heroImage: '/images/onayami_guide_hero_1794905324227.jpg',
+  heroImage: '/images/onayami_guide_hero_1794905324227.webp',
   heroImageAlt:
     '淡いピンクと白を基調とした明るい室内で、メモやスマートフォンを見ながら落ち着いて応募前の確認をする女性（イメージ素材）',
   heroImageCaption:
     '※掲載している人物・室内の写真は、ページの雰囲気をお伝えするためのイメージ素材であり、実在の応募者・店舗設備ではありません。',
-  canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/onayami-guide/',
+  canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/onayami-guide',
 } as const;
 
 export const ONAYAMI_CATEGORIES: OnayamiCategoryItem[] = [

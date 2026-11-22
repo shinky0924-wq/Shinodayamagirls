@@ -64,6 +64,8 @@ export default function ComparisonGuidePage({
       canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/compare',
       ogImage: '/images/col_ryokan_manner_1792465891118.webp',
       ogType: 'website',
+      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+      markdownUrl: '/compare.md',
       jsonLd: {
         '@context': 'https://schema.org',
         '@graph': [
@@ -95,7 +97,7 @@ export default function ComparisonGuidePage({
               {
                 '@type': 'ListItem',
                 'position': 1,
-                'name': '信太山新地求人トップ',
+                'name': '信太山新地 求人',
                 'item': 'https://osaka-shinodayamashinchi-recruit.com/'
               },
               {
@@ -150,7 +152,7 @@ export default function ComparisonGuidePage({
                 }}
                 className="hover:text-secondary transition-colors underline cursor-pointer"
               >
-                トップ（求人総合）
+                信太山新地 求人
               </a>
               <span className="ml-2">/</span>
             </li>

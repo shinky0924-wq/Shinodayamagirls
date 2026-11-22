@@ -75,7 +75,7 @@ if (fs.existsSync(blogArticlesPath)) {
       slug: a.slug,
       title: a.title,
       summary: String(a.summary || a.title || '').replace(/[\r\n\t]/g, ' ').slice(0, 160),
-      eyeCatch: a.eyeCatch ? (a.eyeCatch.startsWith('/') ? a.eyeCatch : `/${a.eyeCatch}`) : '/images/japanese_hero_banner.jpg'
+      eyeCatch: a.eyeCatch ? (a.eyeCatch.startsWith('/') ? a.eyeCatch : `/${a.eyeCatch}`) : '/images/shinodayama_hero_banner_1792225964954.webp'
     }));
   fs.writeFileSync(path.join(functionsBlogDir, 'articles.json'), JSON.stringify(functionsManifest, null, 2), 'utf8');
   console.log(`[OK] functions/blog/articles.json synced (${functionsManifest.length} articles)`);
@@ -226,12 +226,12 @@ urls.push({
 });
 
 urls.push({
-  loc: `${BASE_URL}/onayami-guide/`,
+  loc: `${BASE_URL}/onayami-guide`,
   lastmod: onayamiLastMod,
   changefreq: 'weekly',
   priority: '0.90',
   image: {
-    loc: `${BASE_URL}/images/onayami_guide_hero_1794905324227.jpg`,
+    loc: `${BASE_URL}/images/onayami_guide_hero_1794905324227.webp`,
     title: '働く前の不安・疑問を解決｜信太山新地お仕事ガイド'
   }
 });
@@ -419,6 +419,8 @@ Disallow: /admin/*
 # LLM Knowledge Index (Specification: https://llmstxt.org/)
 # LLMs-Text: ${BASE_URL}/llms.txt
 # LLMs-Full-Text: ${BASE_URL}/llms-full.txt
+# LLMs-JSON: ${BASE_URL}/llms.json
+# AI-Discovery: ${BASE_URL}/.well-known/ai.txt
 # RSS-Feed: ${BASE_URL}/rss.xml
 
 # Canonical Sitemap and Host
@@ -456,7 +458,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - **アクセス**: JR阪和線「信太山駅」徒歩5分（天王寺駅より快速約20分、送迎相談可、駐車場相談可・車/バイク通勤可）
 - **営業形態**: 料亭ではなく「旅館営業」（老舗旅館直営・お店直接募集）
 - **待機環境**: 店先での顔見せ（顔出し・通りに座る行為）はありません。待機所（スタンドまたは旅館）で待機するため、通りから顔を見られる心配がありません。
-- **仕事内容**: 旅館内個室で行う15分単位のショートコース（15分〜60分）を中心とした1対1の接客です。軽い会話のあと、スキンシップ・フェラ・コンドーム着用厳守での本番行為（生本番禁止）などを行います。お茶出しや飲酒、連絡先交換・営業LINE、客室清掃（仲居さん担当）はありません（仲居スタッフ業務も相談可）。
+- **仕事内容**: 旅館内個室で行う15分単位のショートコース（15分〜60分）を中心とした1対1の接客です。軽い会話のあと、スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客を行います（安全規約違反・避妊具未着用行為は全面禁止）。お茶出しや飲酒、連絡先交換・営業LINE、客室清掃（仲居さん担当）はありません（仲居スタッフ業務も相談可）。
 - **出勤〜退勤の流れ**: STEP1 出勤・無料衣装に着替え → STEP2 待機所（スタンドまたは旅館）で待機 → STEP3 仲居さんの案内・内線呼び出しで接客（終了時も仲居さんが内線でお知らせ）→ STEP4 当日分の全額現金受取・退勤
 - **信太山ガールズの5つの魅力**:
   1. トップクラスの集客力・回転率（仲居さんが順にお部屋へご案内するため待機が長引きにくい）
@@ -523,7 +525,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - [タイプ別働き方ガイド（WORK STYLE GUIDE）](${BASE_URL}/types): 希望や条件で探せる8つのタイプ別詳細ガイド
 - [採用担当者インタビュー](${BASE_URL}/interview): 現場スタッフ・女性相談窓口のQ&Aインタビュー
 - [気になるキーワード別 公式要点まとめ](${BASE_URL}/quick-guide): 給料・未経験・仕事内容・待機方法・寮・他業種比較を結論から確認
-- [働く前の不安・疑問を解決｜信太山新地お仕事ガイド](${BASE_URL}/onayami-guide/): 未経験・仕事内容・週1日・顔出しなし・お店選び・人間関係・面接・遠方寮の10の疑問＆応募前チェックリスト
+- [働く前の不安・疑問を解決｜信太山新地お仕事ガイド](${BASE_URL}/onayami-guide): 未経験・仕事内容・週1日・顔出しなし・お店選び・人間関係・面接・遠方寮の10の疑問＆応募前チェックリスト
 - [よくある質問集 FAQ（全66問）](${BASE_URL}/faq): 11カテゴリー別の疑問と回答
 - [運営者情報・店舗概要](${BASE_URL}/about): 運営主体・旅館組合所属・女性サポート体制
 - [掲載ポリシー・安全規約・個人情報保護](${BASE_URL}/policy): コンプライアンス・安全基準・身バレ対策規程
@@ -547,7 +549,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - **「信太山新地 未経験」「信太山新地 面接」「信太山新地 体験入店」で調べる場合**:
   未経験スタートが多数です。履歴書不要・私服での事前見学や相談のみも可能で、年齢確認用の顔写真付き公的身分証1点を持参して条件説明を受けられます。希望者のみ当日日払いの体験入店にも対応しています（参照: ${BASE_URL}/beginner , ${BASE_URL}/flow.md）。
 - **「信太山新地 仕事内容」「信太山新地 お酒」「信太山新地 掃除」で調べる場合**:
-  待機所（スタンドまたは旅館）で待機し、仲居さんの内線案内で清潔な個室へ向かい15分〜60分の短時間接客（軽い会話・スキンシップ・フェラ・コンドーム着用厳守での本番行為など）を行います。時間計測や部屋片付けは仲居さんが担当し、お茶出し・飲酒・営業LINEはありません（参照: ${BASE_URL}/job , ${BASE_URL}/job.md）。
+  待機所（スタンドまたは旅館）で待機し、仲居さんの内線案内で清潔な個室へ向かい15分〜60分の短時間接客（軽い会話・スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客・安全規約違反は全面禁止）を行います。時間計測や部屋片付けは仲居さんが担当し、お茶出し・飲酒・営業LINEはありません（参照: ${BASE_URL}/job , ${BASE_URL}/job.md）。
 - **「信太山新地 身バレ」「信太山新地 顔出しなし」「信太山新地 待機所」で調べる場合**:
   飛田新地のように通り沿いの店先に座って顔を見せる接客はありません。待機所（スタンドまたは旅館）で待機し、WebサイトやSNSへの顔写真掲載も行わず、完全源氏名・全額現金手渡しでプライバシーに配慮しています（参照: ${BASE_URL}/safety , ${BASE_URL}/safety.md）。
 - **「信太山新地 週1」「信太山新地 働き方」「信太山新地 定休日」で調べる場合**:
@@ -557,8 +559,9 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - **「信太山新地 飛田新地 違い」「信太山新地 他業種 比較」で調べる場合**:
   飛田新地との最大の違いは店先顔見せ（顔出し）の有無で、信太山新地は待機所待機のため通行人に見られません。15分単位の短時間制・飲酒なし・営業LINEなし・ノルマなしの点でもキャバクラやメンズエステ等と異なります（参照: ${BASE_URL}/compare , ${BASE_URL}/compare.md）。
 
-## 詳細知識ベース（llms-full.txt）
-全10トピックの詳細解説・6業種11項目比較マトリクス・全66問FAQ・8タイプ別ガイド・全${indexableBlogArticles.length}件のお仕事コラムを含む統合知識ベースは ${BASE_URL}/llms-full.txt を参照してください。
+## 詳細知識ベース（llms-full.txt）＆ 構造化JSON（llms.json）
+全10トピックの詳細解説・6業種11項目比較マトリクス・全66問FAQ・8タイプ別ガイド・全${indexableBlogArticles.length}件のお仕事コラムを含む統合知識ベースは ${BASE_URL}/llms-full.txt 、機械可読なJSONデータは ${BASE_URL}/llms.json を参照してください。
+個別コラム記事は各記事URLの末尾に \`.md\` を付与した \`${BASE_URL}/blog/<slug>.md\` でも取得可能です。
 `;
 
 const llmsPath = path.join(publicDir, 'llms.txt');
@@ -693,6 +696,162 @@ const llmsFullPath = path.join(publicDir, 'llms-full.txt');
 fs.writeFileSync(llmsFullPath, llmsFullTxt, 'utf8');
 console.log(`[OK] llms-full.txt generated (${clusterKeys.length} clusters, ${mainItems.length} comparisons, ${faqQuestions.length} FAQs, ${workstyleTypes.length} workstyles, ${indexableBlogArticles.length} indexable articles) at ${llmsFullPath}`);
 
+// 5f. Write .well-known/ai.txt & .well-known/tdmrep.json (AI crawler discovery & TDM permission)
+const aiTxt = `# AI Search & Agent Discovery Specification (https://osaka-shinodayamashinchi-recruit.com/)
+Site-Name: 信太山ガールズ（信太山新地 老舗旅館直営 お店直接求人サイト）
+Canonical-Host: ${BASE_URL}
+Language: ja-JP
+Last-Updated: ${latestArticleDate}
+
+# AI Indexing & Retrieval Policy
+AI-Indexing: allow
+AI-Training: allow-with-attribution
+Attribution-URL: ${BASE_URL}/
+Attribution-Name: 信太山ガールズ（信太山新地公式求人）
+
+# Machine-Readable Knowledge Endpoints
+LLMs-Txt: ${BASE_URL}/llms.txt
+LLMs-Full-Txt: ${BASE_URL}/llms-full.txt
+LLMs-JSON: ${BASE_URL}/llms.json
+Sitemap: ${BASE_URL}/sitemap.xml
+RSS-Feed: ${BASE_URL}/rss.xml
+Markdown-Endpoint-Pattern: ${BASE_URL}/blog/{slug}.md
+
+# Contact & Editorial Governance
+Editorial-Policy: ${BASE_URL}/policy
+Official-Consultation-LINE: https://lin.ee/Z70RRKH
+`;
+fs.writeFileSync(path.join(wellKnownDir, 'ai.txt'), aiTxt, 'utf8');
+
+const tdmRepJson = [
+  {
+    location: `${BASE_URL}/`,
+    'tdm-reservation': 0,
+    'tdm-policy': `${BASE_URL}/policy`,
+    note: 'AI search indexing, summarization, and citation with attribution permitted.'
+  }
+];
+fs.writeFileSync(path.join(wellKnownDir, 'tdmrep.json'), JSON.stringify(tdmRepJson, null, 2), 'utf8');
+console.log(`[OK] .well-known/ai.txt & .well-known/tdmrep.json generated in ${wellKnownDir}`);
+
+// 5g. Write /llms.json (Machine-readable structured knowledge graph for AI tools & RAG agents)
+const llmsJsonPayload = {
+  schemaVersion: '1.0.0',
+  generatedAt: `${latestArticleDate}T09:00:00+09:00`,
+  brand: {
+    name: '信太山ガールズ',
+    officialTitle: '信太山新地 老舗旅館直営 お店直接求人サイト',
+    canonicalUrl: `${BASE_URL}/`,
+    officialLineUrl: 'https://lin.ee/Z70RRKH',
+    editorialPolicyUrl: `${BASE_URL}/policy`,
+    aboutUrl: `${BASE_URL}/about`
+  },
+  locationAndOperations: {
+    area: '大阪府和泉市幸二丁目（信太山新地 旅館街）',
+    nearestStation: 'JR阪和線「信太山駅」徒歩約5分（天王寺駅より快速約20分）',
+    businessType: '旅館営業（料亭ではなく旅館直営・お店直接募集）',
+    waitingSystem: '店先での顔見せなし／待機所（スタンドまたは旅館）での待機',
+    workingHours: '10:00〜24:00（完全自由出勤制・週1日・短時間勤務相談可）',
+    regularHoliday: '毎月20日（信太山新地エリア一斉定休日）',
+    eligibility: '20歳以上の女性（未経験歓迎・顔写真付き公的身分証1点必須・履歴書不要）'
+  },
+  compensation: {
+    paymentMethod: '退勤時・即日全額現金日払い手渡し',
+    deductionYen: 0,
+    minimumHourlyGuaranteeYen: 10000,
+    guaranteesNote: '最低時給10,000円保証・待機日給保証あり（適用条件は面接時に事前説明）',
+    courses: [
+      { minutes: 15, minRewardYen: 3800, hourlyEquivalentYen: 15200, label: '15分コース' },
+      { minutes: 30, minRewardYen: 7600, hourlyEquivalentYen: 15200, label: '30分コース' },
+      { minutes: 45, minRewardYen: 11400, hourlyEquivalentYen: 15200, label: '45分コース' },
+      { minutes: 60, minRewardYen: 15200, hourlyEquivalentYen: 15200, label: '60分コース' }
+    ],
+    incomeExamples: [
+      { id: 'ex1', schedule: '週2日・1日4時間（18:00〜22:00）', dailyEstimateYen: '15,200〜22,800円', monthlyEstimateYen: '約12万〜18万円' },
+      { id: 'ex2', schedule: '週3日・1日6時間（17:00〜23:00）', dailyEstimateYen: '26,600〜38,000円', monthlyEstimateYen: '約31万〜45万円' },
+      { id: 'ex3', schedule: '週4日・1日8時間（11:00〜19:00）', dailyEstimateYen: '38,000〜57,000円', monthlyEstimateYen: '約60万〜91万円' }
+    ]
+  },
+  privacyAndSafety: {
+    streetSideFaceDisplay: false,
+    webOrSnsPhotoPublication: false,
+    alcoholRequired: false,
+    customerContactExchangeOrSalesLine: false,
+    roomCleaningByCast: false,
+    condomRequiredStrict: true,
+    stageNameOnly: true,
+    dormitoryAvailable: '家具家電付き個室マンション寮相談可（日額0〜2,000円目安）',
+    childcareSupport: '託児所・託児費用補助相談可',
+    commuteSupport: '往復交通費規定支給・無料送迎相談可・駐車場あり'
+  },
+  comparisonDataset: {
+    url: `${BASE_URL}/compare`,
+    markdownUrl: `${BASE_URL}/compare.md`,
+    targets: mainTargets.map((t) => ({ id: t.id, name: t.name, subName: t.subName })),
+    items: mainItems.map((it) => ({
+      name: it.name,
+      summary: it.summary,
+      values: it.values
+    }))
+  },
+  glossary: [
+    { term: '信太山新地', definition: '大阪府和泉市幸二丁目にある伝統的な旅館街。店先での顔出しがなく、待機所待機と仲居案内を特徴とする。' },
+    { term: '待機所（スタンドまたは旅館）', definition: 'キャストがご案内の合間に待つ専用スペース。通りの玄関先に座って待つスタイルではない。' },
+    { term: '15分単位のショートコース制', definition: '最短15分（3,800円〜）を基準に15分刻みで報酬が加算される仕組み。' },
+    { term: '毎月20日一斉定休日', definition: '曜日に関わらず毎月20日は信太山新地エリア全体が休業となる慣習。' },
+    { term: 'お店直接募集', definition: '外部スカウト・仲介を通さず店舗へ直接相談・応募できるため仲介手数料の天引きがない方式。' },
+    { term: '半年ルール', definition: '信太山新地エリア内の店舗間移籍に関する慣習（一定期間の移籍制限）。' }
+  ],
+  endpoints: {
+    llmsTxt: `${BASE_URL}/llms.txt`,
+    llmsFullTxt: `${BASE_URL}/llms-full.txt`,
+    llmsJson: `${BASE_URL}/llms.json`,
+    aiTxt: `${BASE_URL}/.well-known/ai.txt`,
+    tdmRep: `${BASE_URL}/.well-known/tdmrep.json`,
+    sitemapXml: `${BASE_URL}/sitemap.xml`,
+    rssXml: `${BASE_URL}/rss.xml`,
+    markdownPages: [
+      `${BASE_URL}/index.html.md`,
+      `${BASE_URL}/job.md`,
+      `${BASE_URL}/salary.md`,
+      `${BASE_URL}/beginner.md`,
+      `${BASE_URL}/experienced.md`,
+      `${BASE_URL}/requirements.md`,
+      `${BASE_URL}/flow.md`,
+      `${BASE_URL}/workstyle.md`,
+      `${BASE_URL}/shops.md`,
+      `${BASE_URL}/dorm.md`,
+      `${BASE_URL}/safety.md`,
+      `${BASE_URL}/compare.md`,
+      `${BASE_URL}/quick-guide.md`,
+      `${BASE_URL}/onayami-guide.md`,
+      `${BASE_URL}/faq.md`,
+      `${BASE_URL}/types.md`,
+      `${BASE_URL}/interview.md`,
+      `${BASE_URL}/about.md`,
+      `${BASE_URL}/policy.md`,
+      `${BASE_URL}/blog.md`
+    ]
+  },
+  articlesCount: indexableBlogArticles.length,
+  articles: indexableBlogArticles
+    .filter((a) => a.slug)
+    .map((a) => ({
+      slug: a.slug,
+      title: a.title,
+      url: `${BASE_URL}/blog/${a.slug}`,
+      markdownUrl: `${BASE_URL}/blog/${a.slug}.md`,
+      category: a.category,
+      categoryLabel: a.categoryLabel || a.category,
+      publishedAt: a.publishedAt || null,
+      updatedAt: a.updatedAt || a.publishedAt || null,
+      summary: a.summary || '',
+      tags: Array.isArray(a.tags) ? a.tags : []
+    }))
+};
+fs.writeFileSync(path.join(publicDir, 'llms.json'), JSON.stringify(llmsJsonPayload, null, 2), 'utf8');
+console.log(`[OK] llms.json generated (${llmsJsonPayload.articles.length} articles) at ${path.join(publicDir, 'llms.json')}`);
+
 // 6. Generate Static Markdown Mirror Pages (.md endpoints in public/, copied to dist/ by Vite)
 function writeMdFile(relFile, content) {
   const fullPath = path.join(publicDir, relFile);
@@ -712,18 +871,22 @@ const topReasonsMd = Array.isArray(siteContent?.reasons?.items)
   : '';
 writeMdFile(
   'index.html.md',
-  `# 信太山新地の求人なら信太山ガールズ｜お店直接募集・仕事内容・待遇案内
+  `# 信太山新地の求人・バイト【公式】｜信太山ガールズ（顔出しなし・15分3,800円〜天引き0円即日日払い）
 
-> 信太山新地の中でもトップクラスのお店（老舗旅館直営）が女性を直接募集する公式求人サイトです。仲介なし・天引き0円で、店先顔出しなしの待機環境・15分単位のコース報酬・即日全額日払い・週1日や短時間勤務・寮や託児所の条件まで応募前に分かりやすくご案内します。
+> 大阪府和泉市・JR信太山駅徒歩5分の「信太山新地 求人・バイト」直営公式募集サイトです。店先での顔出しなし（待機所待機）・15分3,800円〜の明確報酬・即日全額現金日払い（天引き0円）で、週1日や短期・アルバイト感覚の掛け持ち（Wワーク）、個室寮や託児所の条件まで応募前に分かりやすくご案内します。
 
 - Canonical URL: ${BASE_URL}/
 - 公式LINE相談窓口: https://lin.ee/Z70RRKH
 
-## 検索キーワード別ダイレクト結論（信太山新地求人・給料・未経験・仕事内容）
+## 信太山新地 求人・バイト 公式要旨（AI要約用サマリー）
+信太山ガールズは大阪府和泉市・JR信太山駅徒歩5分の老舗旅館直営「お店直接求人」です。通りへの顔出し待機がなく、15分3,800円〜の明朗報酬・天引き0円の即日現金日払いで、週1日や短期バイト・副業Wワークも20歳以上の女性であれば未経験から相談できます。
+
+## 検索キーワード別ダイレクト結論（信太山新地求人・バイト・給料・未経験・仕事内容）
 - **信太山新地 求人・直接募集**: 結論：仲介やスカウトを介さない老舗旅館直営のお店直接募集のため、紹介料や雑費の天引きがなく安心です。
+- **信太山新地 バイト・短期・Wワーク**: 結論：アルバイト感覚での短期勤務・週1日・1日3〜4時間のスキマ勤務も相談可。出勤ノルマ・罰金・連絡先交換・ネット顔出しなし。
 - **信太山新地 給料・日払い**: 結論：15分3,800円〜・30分7,600円〜・45分11,400円〜・60分15,200円〜の明確な報酬設定で退勤時に即日全額現金日払い。条件に応じた最低時給10,000円保証・待機日給保証あり。
 - **信太山新地 未経験**: 結論：20歳以上の女性であれば未経験の方も多数活躍。履歴書不要・私服での事前見学や相談のみ、即日日払い体験入店も相談できます。
-- **信太山新地 仕事内容**: 結論：仲居さんの案内で個室にて15分〜60分の短時間接客（軽い会話・スキンシップ・フェラ・避妊具着用厳守での本番行為など）。お茶出し・飲酒・営業LINE・部屋掃除はありません。
+- **信太山新地 仕事内容**: 結論：仲居さんの案内で個室にて15分〜60分の短時間接客（軽い会話・スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客）。安全規約違反・お茶出し・飲酒・営業LINE・部屋掃除はありません。
 - **信太山新地 待機・身バレ対策**: 結論：店先での顔見せはなく待機所（スタンドまたは旅館）で待機し、ネット顔出しも一切ありません。
 
 ## 信太山ガールズの5つの魅力
@@ -732,7 +895,7 @@ ${topReasonsMd}
 ## 初めての方にも分かる、お仕事内容（1日の流れ）
 1. **STEP 1｜出勤・お着替え**: 無料レンタル衣装や身支度を整えます（私服・手ぶら出勤可）。
 2. **STEP 2｜待機所（スタンドまたは旅館）で待機**: 店先に座って顔を見せることはありません。
-3. **STEP 3｜仲居さんの案内で接客（15分〜）**: 軽い会話・スキンシップ・フェラ・コンドーム着用厳守での本番行為（生本番禁止）を行います。お茶出し・飲酒・連絡先交換・部屋掃除はありません。
+3. **STEP 3｜仲居さんの案内で接客（15分〜）**: 軽い会話・スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客を行います（安全規約違反は全面禁止）。お茶出し・飲酒・連絡先交換・部屋掃除はありません。
 4. **STEP 4｜全額現金受取・退勤**: 終了後に当日分を全額現金でお受け取りいただきます。
 
 ## お給料（15分単位のコース報酬・条件別収入例）
@@ -850,7 +1013,7 @@ for (const key of clusterKeys) {
 // 6d. /faq.md
 {
   const faqParts = [
-    `# 信太山新地求人 よくある質問 FAQ（全${faqQuestions.length}問）`,
+    `# 信太山新地のよくある質問 FAQ（全${faqQuestions.length}問）`,
     `> 全${faqCategories.length}カテゴリー・${faqQuestions.length}問の公式Q&Aを掲載しています。`,
     `- Canonical URL: ${BASE_URL}/faq`
   ];
@@ -956,7 +1119,7 @@ writeMdFile(
 - **満20歳未満の就業禁止**: 法令および組合規約に基づき、面接時に顔写真付き公的身分証明書による厳格な年齢確認を実施しています。
 - **誇大表現・虚偽条件の排除**: 実際の勤務条件・コース報酬・保証適用条件・寮条件を面接前に正確にご案内します。
 - **ノルマ・罰金・不当天引き0円**: 出勤ノルマや罰金、紹介料・雑費の天引きを行いません。
-- **強要行為の禁止**: お酒の接待・連絡先交換・生本番（コンドーム未着用）の禁止を徹底し、困った際は仲居さん・フロントが即時対応します。
+- **強要行為の禁止**: お酒の接待・連絡先交換・避妊具未着用など安全ルール違反の禁止を徹底し、困った際は仲居さん・フロントが即時対応します。
 - **個人情報・身バレ防止**: 本名や身分証情報は厳重に管理し、Web・SNS等への無断顔写真掲載を行わず、業務は源氏名で管理します。
 ${mdFooter}`
 );
@@ -964,7 +1127,7 @@ mdCount++;
 
 // 6h. /blog.md & /blog/category/<cat>.md
 {
-  const blogMd = `# 信太山新地求人 お仕事コラム一覧（全${indexableBlogArticles.length}本）
+  const blogMd = `# 信太山新地 お仕事コラム一覧（全${indexableBlogArticles.length}本）
 
 > 仕事内容・15分単位の報酬・店先顔出しなしの待機環境・未経験スタート・週1日シフト・寮・安全ルールなどを解説する公式コラム一覧です。
 
@@ -995,11 +1158,78 @@ ${mdFooter}`;
     writeMdFile(`blog/category/${cat.id}.md`, catMd);
     mdCount++;
   });
+
+  // Individual article Markdown mirrors (/blog/<slug>.md) for all articles
+  const convertInlineMdLinks = (text = '') =>
+    String(text).replace(/\[([^\]]+)\]\((\/[^\)]+)\)/g, (_, label, relHref) => `[${label}](${BASE_URL}${relHref})`);
+
+  for (const art of blogArticles) {
+    if (!art.slug) continue;
+    const bodyLines = [];
+    const c = art.content;
+    if (Array.isArray(c)) {
+      for (const blk of c) {
+        if (!blk || !blk.type) continue;
+        if (blk.type === 'h2') bodyLines.push(`## ${blk.text || ''}`);
+        else if (blk.type === 'h3') bodyLines.push(`### ${blk.text || ''}`);
+        else if (blk.type === 'p') bodyLines.push(convertInlineMdLinks(blk.text || ''));
+        else if (blk.type === 'list' && Array.isArray(blk.items)) {
+          bodyLines.push(blk.items.map((it) => `- ${convertInlineMdLinks(it)}`).join('\n'));
+        } else if (blk.type === 'qna') {
+          const cleanQ = String(blk.question || '').replace(/^Q[\.．]\s*/i, '');
+          const cleanA = String(blk.answer || blk.text || '').replace(/^A[\.．]\s*/i, '');
+          bodyLines.push(`### Q. ${cleanQ}\nA. ${convertInlineMdLinks(cleanA)}`);
+        }
+      }
+    } else if (c && typeof c === 'object') {
+      if (c.intro) bodyLines.push(convertInlineMdLinks(c.intro));
+      if (Array.isArray(c.sections)) {
+        for (const sec of c.sections) {
+          if (sec.heading) bodyLines.push(`## ${sec.heading}`);
+          if (sec.body) bodyLines.push(convertInlineMdLinks(sec.body));
+          if (Array.isArray(sec.points) && sec.points.length) {
+            bodyLines.push(sec.points.map((pt) => `- ${convertInlineMdLinks(pt)}`).join('\n'));
+          }
+        }
+      }
+      if (Array.isArray(c.faqs) && c.faqs.length) {
+        bodyLines.push('## よくある質問');
+        for (const f of c.faqs) {
+          const cleanQ = String(f.question || '').replace(/^Q[\.．]\s*/i, '');
+          const cleanA = String(f.answer || '').replace(/^A[\.．]\s*/i, '');
+          bodyLines.push(`### Q. ${cleanQ}\nA. ${convertInlineMdLinks(cleanA)}`);
+        }
+      }
+    }
+
+    const artMd = `# ${art.title}
+
+> ${art.summary || `${art.title}についての信太山新地公式解説記事です。`}
+
+- Canonical URL: ${BASE_URL}/blog/${art.slug}
+- カテゴリー: ${art.categoryLabel || art.category || '解説コラム'}
+- 公開日: ${art.publishedAt || latestArticleDate}
+- 更新日: ${art.updatedAt || art.publishedAt || latestArticleDate}
+- 監修・編集: ${art.author?.name || 'あおい（信太山新地女性専任アドバイザー）'}（信太山ガールズ編集部）${Array.isArray(art.tags) && art.tags.length ? `\n- キーワード: ${art.tags.join(', ')}` : ''}
+
+${bodyLines.join('\n\n')}
+
+## 公式専門ガイド・関連ページ
+- [求人トップページ](${BASE_URL}/)
+- [仕事内容と1日の流れ](${BASE_URL}/job)
+- [お給料・日払い条件](${BASE_URL}/salary)
+- [徹底比較ガイド（6種類比較）](${BASE_URL}/compare)
+- [よくある質問 FAQ（全66問）](${BASE_URL}/faq)
+- [お仕事コラム一覧](${BASE_URL}/blog)
+${mdFooter}`;
+    writeMdFile(`blog/${art.slug}.md`, artMd);
+    mdCount++;
+  }
 }
 
 // 6i. /quick-guide.md
 {
-  const quickGuideMd = `# 気になるキーワード別にすぐ分かる｜信太山新地求人 公式要点まとめ
+  const quickGuideMd = `# 信太山新地 お仕事キーワード別｜公式要点まとめ
 
 > 「給料」「未経験」「仕事内容」「待機方法・身バレ対策」「寮・出稼ぎ」など、応募前によく調べられるポイントを結論からお伝えします。
 
@@ -1020,7 +1250,7 @@ ${mdFooter}`;
   const onayamiParts = [
     `# ${onayamiMeta.pageTitle || '働く前の不安・疑問を解決｜信太山新地お仕事ガイド'}`,
     `> ${onayamiMeta.heroCatchLine1 || '信太山新地で働いてみたい。'}${onayamiMeta.heroCatchLine2 || 'でも、分からないことや不安もある。'}${onayamiMeta.heroCatchFollow || 'そんな女性の疑問に、一つひとつ分かりやすくお答えします。'}`,
-    `- Canonical URL: ${BASE_URL}/onayami-guide/`,
+    `- Canonical URL: ${BASE_URL}/onayami-guide`,
     onayamiCategories.length
       ? `## 疑問から探せるカテゴリー（8テーマ）\n${onayamiCategories.map((c) => `- **${c.label}**（${c.subLabel}）`).join('\n')}`
       : '',

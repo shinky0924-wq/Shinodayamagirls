@@ -71,7 +71,7 @@ export default function EnvironmentSection({ onCtaclick }: EnvironmentSectionPro
             ENVIRONMENT
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            働く環境や雰囲気のご案内
+            信太山新地の働く環境（店先顔出しなし・待機所完備）
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
             信太山新地にある当店の働く環境の特徴や過ごし方を、雰囲気イメージとあわせてご紹介します。

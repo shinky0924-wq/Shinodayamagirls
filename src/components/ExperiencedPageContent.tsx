@@ -93,7 +93,7 @@ export default function ExperiencedPageContent({
               EXPERIENCED STAFF GUIDE
             </span>
             <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-[#1F2432] leading-snug mb-2 tracking-tight text-balance">
-              信太山新地 経験者・移籍歓迎の求人ガイド
+              信太山新地 経験者・移籍歓迎ガイド｜営業・写真公開なし
             </h1>
             <p className="text-sm sm:text-base md:text-lg font-bold text-[#D8175D] mb-4 leading-snug">
               今までの経験を、もっと自分に合った環境で活かしませんか？

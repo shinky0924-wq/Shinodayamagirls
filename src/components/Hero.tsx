@@ -5,11 +5,12 @@
 
 import { HERO_IMAGE_URL } from '../data';
 import LucideIcon from './LucideIcon';
-import { SiteContent } from '../siteContent';
+import { SiteContent, getEffectiveLastUpdated } from '../siteContent';
 import type { BlogArticle } from '../blogData';
 
 interface HeroProps {
   content: SiteContent['hero'];
+  lastUpdated?: string;
   onCtaclick: () => void;
   onScrollToRequirements?: () => void;
   onBlogClick?: () => void;
@@ -19,9 +20,11 @@ interface HeroProps {
 
 export default function Hero({
   content,
+  lastUpdated,
   onCtaclick,
   onScrollToRequirements,
 }: HeroProps) {
+  const effectiveUpdated = getEffectiveLastUpdated(lastUpdated);
   const reassurancePoints = [
     { icon: 'Sparkles', label: '未経験の方も相談OK' },
     { icon: 'CalendarDays', label: '週1日から相談OK' },
@@ -44,13 +47,19 @@ export default function Hero({
       id="hero"
     >
       <div className="max-w-[960px] mx-auto px-4 sm:px-6 relative z-10 flex flex-col items-center text-center">
-        {/* Eyebrow */}
-        <p
-          className="text-xs sm:text-sm font-bold tracking-[0.12em] text-[#A65D79] mb-2.5 sm:mb-3"
-          id="hero-tagline"
-        >
-          {content.tagline}
-        </p>
+        {/* Eyebrow + Freshness Badge */}
+        <div className="flex flex-wrap items-center justify-center gap-2 mb-2.5 sm:mb-3">
+          <p
+            className="text-xs sm:text-sm font-bold tracking-[0.12em] text-[#A65D79]"
+            id="hero-tagline"
+          >
+            {content.tagline}
+          </p>
+          <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white border border-[#EFE2E7] text-[11px] font-bold text-[#7A5463] shadow-2xs">
+            <LucideIcon name="CalendarCheck" size={12} className="text-[#E85B91] shrink-0" />
+            <span>{effectiveUpdated} 最新募集情報</span>
+          </span>
+        </div>
 
         {/* Main Display Title (H1) */}
         <h1
@@ -87,14 +96,53 @@ export default function Hero({
           id="hero-description"
         >
           <p className="font-bold text-[#333333]">
-            信太山新地の中でもトップクラスのお店です。
+            {content.descriptionLine1 || '大阪府和泉市・JR信太山駅徒歩5分の「信太山新地 求人・バイト」直営公式募集サイトです。'}
           </p>
           <p>
-            当店では未経験の方も、経験のある方も歓迎。仕事内容・お給料・待遇・働く環境まで、当店の条件を応募前に分かりやすくご案内します。
+            {content.descriptionLine2 || '店先での顔出しなし（待機所待機）・15分3,800円〜の明確報酬・即日全額現金日払い（天引き0円）で、未経験の方も経験者の方も安心してお働きいただけます。'}
           </p>
           <p>
-            週1日からの勤務や1日3〜4時間の短時間勤務など、ご希望の働き方もお気軽にご相談ください。
+            {content.descriptionLine3 || '週1日や1日3〜4時間の短期・アルバイト感覚の掛け持ち（Wワーク）、個室マンション寮・託児サポートまでご希望の働き方をご案内します。'}
           </p>
+        </div>
+
+        {/* AI-Extractable Direct Definition Summary Block */}
+        <div
+          id="ai-direct-summary"
+          className="w-full max-w-2xl mb-5 sm:mb-6 rounded-2xl bg-[#FFF9FB] border border-[#EFE2E7] px-4 py-3.5 sm:px-5 sm:py-4 text-left shadow-[0_2px_10px_rgba(166,93,121,0.04)]"
+        >
+          <p className="text-[11px] font-bold tracking-wider text-[#A65D79] mb-1">
+            信太山新地 求人・バイト 公式要旨（30秒でわかるポイント）
+          </p>
+          <p className="ai-direct-answer text-xs sm:text-sm font-bold text-[#333333] leading-relaxed mb-2.5">
+            信太山ガールズは大阪府和泉市・JR信太山駅徒歩5分の老舗旅館直営「お店直接求人」です。通りへの顔出し待機がなく、15分3,800円〜の明朗報酬・天引き0円の即日現金日払いで、週1日や短期バイト・副業Wワークも20歳以上の女性であれば未経験から相談できます。
+          </p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-[11px] sm:text-xs text-[#4A4A4A]">
+            <li className="flex items-start gap-1.5">
+              <span className="text-[#E85B91] font-bold shrink-0">・</span>
+              <span>
+                <strong className="text-[#333333]">待機方法：</strong>店先顔出しなし（待機所待機）
+              </span>
+            </li>
+            <li className="flex items-start gap-1.5">
+              <span className="text-[#E85B91] font-bold shrink-0">・</span>
+              <span>
+                <strong className="text-[#333333]">報酬基準：</strong>15分3,800円〜・即日全額日払い
+              </span>
+            </li>
+            <li className="flex items-start gap-1.5">
+              <span className="text-[#E85B91] font-bold shrink-0">・</span>
+              <span>
+                <strong className="text-[#333333]">シフト例：</strong>週1日〜／1日3〜4時間の短期可
+              </span>
+            </li>
+            <li className="flex items-start gap-1.5">
+              <span className="text-[#E85B91] font-bold shrink-0">・</span>
+              <span>
+                <strong className="text-[#333333]">応募年齢：</strong>20歳以上・事前見学のみ相談可
+              </span>
+            </li>
+          </ul>
         </div>
 
         {/* 4 Reassurance Points with Subtle Icons */}
@@ -121,20 +169,22 @@ export default function Hero({
           <div className="bg-white p-2 sm:p-2.5 rounded-2xl sm:rounded-3xl border border-[#EFE2E7] shadow-[0_6px_24px_rgba(166,93,121,0.08)] overflow-hidden">
             <div className="relative rounded-xl sm:rounded-2xl overflow-hidden bg-[#F7F2EC]">
               <img
-                src={HERO_IMAGE_URL}
-                alt="信太山新地 お店直接求人 信太山ガールズ 雰囲気イメージ"
-                className="w-full h-auto object-cover aspect-[16/9] sm:aspect-[16/8.5] object-center"
+                src="/images/shinodayama_hero_banner_960w.webp"
+                srcSet="/images/shinodayama_hero_banner_640w.webp 640w, /images/shinodayama_hero_banner_960w.webp 960w, /images/shinodayama_hero_banner_1792225964954.webp 1200w"
+                sizes="(max-width: 640px) 92vw, 820px"
+                alt="信太山新地 求人 お店直接募集 信太山ガールズ 雰囲気イメージ"
+                className="w-full h-auto object-cover aspect-[1129/630] object-center"
                 decoding="async"
                 loading="eager"
                 fetchPriority="high"
-                width={820}
-                height={435}
+                width={1129}
+                height={630}
                 referrerPolicy="no-referrer"
                 id="hero-img-element"
                 onError={(e) => {
                   const target = e.currentTarget;
                   target.onerror = null;
-                  target.src = '/images/shinodayama_hero_banner_1792225964954.webp';
+                  target.src = HERO_IMAGE_URL;
                 }}
               />
               <span className="absolute bottom-2.5 right-2.5 bg-black/65 backdrop-blur-xs text-white text-[11px] font-medium px-2.5 py-1 rounded-md">

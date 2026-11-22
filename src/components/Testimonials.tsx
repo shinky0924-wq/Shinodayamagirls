@@ -228,7 +228,7 @@ export default function Testimonials({ onCtaclick }: TestimonialsProps) {
             INTERVIEW
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            働き方の例・インタビューイメージ
+            信太山新地で働く女性の働き方例・インタビュー
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
             働き始める前に気になりやすい点や、1日の過ごし方のモデルケースをご紹介します。

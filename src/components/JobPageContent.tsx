@@ -72,7 +72,7 @@ export default function JobPageContent({
 
   // 10. お仕事内容に関連する記事 (4本)
   const relatedSlugs = [
-    'shinodayama-job-guide',
+    'shinodayamashinchi-service-scope-rules-guide',
     'shinodayamashinchi-work-flow-simulation',
     'shinodayamashinchi-salary-system',
     'shinodayama-safe-recruitment'
@@ -94,7 +94,7 @@ export default function JobPageContent({
               OUR WORK
             </span>
             <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-[#1F2432] leading-snug mb-2 tracking-tight text-balance">
-              信太山新地 求人のお仕事内容｜15分短時間・顔出しなし
+              信太山新地の仕事内容と1日の流れ｜15分短時間・顔出しなし
             </h1>
             <p className="text-sm sm:text-base font-bold text-[#D8175D] mb-4">
               初めての方にも分かりやすく、仕事内容をご紹介します。
@@ -270,7 +270,7 @@ export default function JobPageContent({
             {
               num: '①',
               title: 'どんなお仕事？',
-              desc: '旅館の個室で行う1対1のマンツーマン接客です。軽い会話のあと、スキンシップ・フェラ・コンドーム着用厳守での本番行為などを行います（お茶出しや飲酒、客室清掃は一切ありません）。',
+              desc: '旅館の個室で行う1対1のマンツーマン接客です。軽い会話のあと、スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマンサービスを行います（安全規約違反・お茶出しや飲酒、客室清掃は一切ありません）。',
               icon: 'HeartHandshake'
             },
             {
@@ -496,7 +496,7 @@ export default function JobPageContent({
             {
               step: '02',
               title: 'コース確認・サービス接客',
-              desc: '15分〜60分の時間内で、軽い会話からスキンシップ・フェラ・ゴム着用での本番行為を行います（お茶出し・飲酒なし）。',
+              desc: '15分〜60分の時間内で、軽い会話からスキンシップ・避妊具（コンドーム）着用100%厳守のサービス接客を行います（お茶出し・飲酒なし）。',
               icon: 'Heart'
             },
             {
@@ -557,7 +557,7 @@ export default function JobPageContent({
           {[
             {
               title: '無理な要求やルール外の対応を強制しない',
-              desc: '泥酔客やマナーの悪い客はお断り。女性が嫌がる行為やゴムなし行為は固く禁止しています。',
+              desc: '泥酔客やマナーの悪い客はお断り。女性が嫌がる行為や避妊具未着用など安全ルール違反は固く禁止しています。',
               icon: 'ShieldOff'
             },
             {

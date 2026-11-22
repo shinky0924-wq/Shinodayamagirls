@@ -94,7 +94,7 @@ export default function SalaryBenefitsPageContent({
               SALARY & BENEFITS
             </span>
             <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-[#1F2432] leading-snug mb-2 tracking-tight text-balance">
-              信太山新地 求人の給料・待遇｜15分3,800円〜・即日全額日払い
+              信太山新地の給料・日払いシステム｜15分3,800円〜・即日現金手渡し
             </h1>
             <p className="text-sm sm:text-base font-bold text-[#D8175D] mb-4">
               頑張った分が分かりやすい給与体系。

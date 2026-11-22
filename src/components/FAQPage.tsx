@@ -51,19 +51,21 @@ export default function FAQPage({
     window.scrollTo(0, 0);
 
     updatePageSeo({
-      title: '信太山新地・信太山求人のよくある質問 FAQ（66問）【公式】',
+      title: '信太山新地のよくある質問 FAQ（66問）｜未経験・給料・顔出しなし【公式】',
       description:
         '信太山新地求人のよくある質問全66問を11カテゴリーで分かりやすく整理。未経験の面接や体験入店・店先顔出しなしの待機環境・15分単位の日払い給料・個室寮・身バレ対策・週1日シフト・半年ルールまで働く前の疑問に公式がお答えします。LINE相談も歓迎。',
       canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/faq',
       ogImage: '/images/col_interview_counseling_jp_1792475575633.webp',
       ogType: 'website',
+      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+      markdownUrl: '/faq.md',
       jsonLd: {
         '@context': 'https://schema.org',
         '@graph': [
           {
             '@type': 'WebPage',
             '@id': 'https://osaka-shinodayamashinchi-recruit.com/faq#webpage',
-            name: '信太山新地・信太山求人のよくある質問 FAQ（66問）【公式】',
+            name: '信太山新地のよくある質問 FAQ（66問）｜未経験・給料・顔出しなし【公式】',
             description:
               '信太山新地求人・信太山求人のよくある質問全66問を11カテゴリーで分かりやすく整理。未経験の面接・顔出しなしの待機環境・日払い給料・個室寮・身バレ対策・週1日シフト・半年ルールなど働く前の疑問に公式がお答えします。',
             url: 'https://osaka-shinodayamashinchi-recruit.com/faq',
@@ -92,7 +94,7 @@ export default function FAQPage({
               {
                 '@type': 'ListItem',
                 position: 1,
-                name: '信太山新地求人トップ',
+                name: '信太山新地 求人',
                 item: 'https://osaka-shinodayamashinchi-recruit.com/'
               },
               {
@@ -206,7 +208,7 @@ export default function FAQPage({
                 itemProp="item"
               >
                 <LucideIcon name="Home" size={12} className="text-zinc-400" />
-                <span itemProp="name">信太山新地求人TOP</span>
+                <span itemProp="name">信太山新地 求人</span>
               </a>
               <meta itemProp="position" content="1" />
             </li>
@@ -243,7 +245,7 @@ export default function FAQPage({
                 <span className="text-[#D8175D]">疑問や不安を解消して、</span><br />
                 安心してお仕事探し。
                 <span className="block text-base sm:text-lg md:text-xl font-bold text-[#444444] mt-2 font-sans">
-                  信太山新地求人 よくある質問FAQ
+                  信太山新地 よくある質問FAQ
                 </span>
               </h1>
 

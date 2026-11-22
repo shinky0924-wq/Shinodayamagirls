@@ -9,7 +9,9 @@ import {
   WORKSTYLE_8_TYPES,
   WORKSTYLE_OVERVIEW_FAQS,
   WorkstyleTypeItem,
-  WorkstyleRelatedLink
+  WorkstyleRelatedLink,
+  getWorkstyleSeoTitle,
+  getWorkstyleSeoDescription
 } from '../workstyleGuideData';
 import { LINE_OFFICIAL_URL } from '../data';
 import { updatePageSeo, formatMetaDescription, getIsoLastUpdated } from '../seo';
@@ -75,13 +77,11 @@ export default function ComparisonPage({
   useEffect(() => {
     const isSpecific = Boolean(initialCategorySlug && initialCategorySlug !== 'all');
     const title = isSpecific
-      ? `${activeType.title}｜信太山新地・信太山求人 働き方ガイド`
-      : '信太山新地 タイプ別働き方ガイド｜未経験・週1日・顔出しなし【公式】';
+      ? getWorkstyleSeoTitle(activeType)
+      : '信太山新地 タイプ別働き方・バイトガイド｜未経験・週1・短期【公式】';
     const rawDesc = isSpecific
-      ? formatMetaDescription(
-          `${activeType.cardDescription} 信太山新地の老舗旅館直営店が、対象となる女性の働き方や待機環境・日払い・応募前の確認ポイントを分かりやすくご案内します。`
-        )
-      : '未経験から始めたい方、お給料・収入を重視したい方、週1日や短時間勤務・身バレ対策が気になる方まで。大阪・信太山新地で働く女性の希望やライフスタイルに合わせて、知りたい信太山新地の求人情報を8つのタイプ別に詳しくご案内します。LINE相談歓迎。';
+      ? formatMetaDescription(getWorkstyleSeoDescription(activeType))
+      : '未経験から始めたい方、週1日や短期バイト・副業Wワークで働きたい方、身バレ対策や出稼ぎ寮を重視したい方まで。大阪・信太山新地で働く女性の希望に合わせて、求人・アルバイト条件を8つのタイプ別に詳しくご案内します。LINE相談歓迎。';
     const canonicalUrl = isSpecific
       ? `https://osaka-shinodayamashinchi-recruit.com/types/${activeType.slug}`
       : 'https://osaka-shinodayamashinchi-recruit.com/types';
@@ -95,7 +95,7 @@ export default function ComparisonPage({
       {
         '@type': 'ListItem',
         'position': 1,
-        'name': '信太山新地求人トップ',
+        'name': '信太山新地 求人',
         'item': 'https://osaka-shinodayamashinchi-recruit.com/'
       },
       {
@@ -125,6 +125,8 @@ export default function ComparisonPage({
       canonicalUrl,
       ogImage: HERO_ILLUSTRATION_URL,
       ogType: 'website',
+      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+      markdownUrl: isAliasPath ? undefined : '/types.md',
       robots: isAliasPath ? 'noindex, follow' : undefined,
       jsonLd: {
         '@context': 'https://schema.org',
@@ -232,7 +234,7 @@ export default function ComparisonPage({
                 }}
                 className="hover:text-[#E5004F] transition-colors underline cursor-pointer"
               >
-                トップ（求人総合）
+                信太山新地 求人
               </a>
             </li>
             <li aria-hidden="true">/</li>
@@ -254,8 +256,8 @@ export default function ComparisonPage({
           {/* ② メインタイトル */}
           <h1 className="font-display font-extrabold text-[22px] sm:text-4xl md:text-[42px] text-zinc-900 leading-snug mb-3 text-balance">
             {initialCategorySlug && initialCategorySlug !== 'all'
-              ? `${activeType.title}｜信太山新地求人 働き方ガイド`
-              : '信太山新地求人 タイプ別働き方ガイド'}
+              ? `${activeType.title}｜信太山新地 働き方ガイド`
+              : '信太山新地 タイプ別働き方ガイド'}
           </h1>
 
           {/* ③ サブタイトル */}

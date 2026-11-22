@@ -247,11 +247,13 @@ export default function BlogView({
           currentArticle.summary,
           `${currentArticle.title}についての信太山新地公式解説記事です。未経験女性が知りたい仕事内容・給料・待機環境・安全ルールまで詳しくお届けします。`
         ),
-        canonicalUrl: `https://osaka-shinodayamashinchi-recruit.com/blog/${currentArticle.slug}`,
+        canonicalUrl: `https://osaka-shinodayamashinchi-recruit.com/blog/${currentArticle.canonicalSlug || currentArticle.slug}`,
         robots: currentArticle.noindex ? 'noindex, follow' : undefined,
         ogImage: currentArticle.eyeCatch || '/images/hub_beginner_cast_1792485407920.webp',
         ogType: 'article',
         publishedTime: currentArticle.publishedAt,
+        modifiedTime: dateModified,
+        markdownUrl: `/blog/${currentArticle.slug}.md`,
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
@@ -323,7 +325,7 @@ export default function BlogView({
                 {
                   '@type': 'ListItem',
                   'position': 1,
-                  'name': '信太山新地求人トップ',
+                  'name': '信太山新地 求人',
                   'item': 'https://osaka-shinodayamashinchi-recruit.com/',
                 },
                 {
@@ -351,7 +353,7 @@ export default function BlogView({
       const catPath = activeCat ? `/blog/category/${activeCat.id}` : '/blog';
       const catTitle = activeCat
         ? `信太山新地「${activeCat.label}」コラム一覧｜信太山ガールズ公式`
-        : '信太山新地求人・信太山求人 お仕事コラム一覧｜信太山ガールズ公式';
+        : '信太山新地 お仕事コラム一覧｜体験談・給与・安全解説【信太山ガールズ】';
       const catDescription = activeCat
         ? formatMetaDescription(
             `信太山新地求人「${activeCat.label}」カテゴリの公式解説コラム一覧（全${filteredBlogArticles.length}件）。店先顔出しなしの待機環境、15分3,800円〜の日払い報酬、未経験安心サポートなど応募前に知りたい要点を詳しくご案内しています。LINE相談歓迎。`
@@ -368,13 +370,15 @@ export default function BlogView({
         robots: hasSearchQuery ? 'noindex, follow' : undefined,
         ogImage: '/images/col_search_phone_jp_1792475574840.webp',
         ogType: 'website',
+        modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+        markdownUrl: hasSearchQuery ? undefined : activeCat ? `/blog/category/${activeCat.id}.md` : '/blog.md',
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'CollectionPage',
               '@id': `https://osaka-shinodayamashinchi-recruit.com${catPath}#collection`,
-              'name': activeCat ? `${activeCat.label}｜信太山新地求人 お仕事コラム一覧` : '信太山新地求人 お仕事コラム一覧',
+              'name': activeCat ? `${activeCat.label}｜信太山新地 お仕事コラム一覧` : '信太山新地 お仕事コラム一覧',
               'description': catDescription,
               'url': `https://osaka-shinodayamashinchi-recruit.com${catPath}`,
               'dateModified': getIsoLastUpdated(),
@@ -401,7 +405,7 @@ export default function BlogView({
                     {
                       '@type': 'ListItem',
                       'position': 1,
-                      'name': '信太山新地求人トップ',
+                      'name': '信太山新地 求人',
                       'item': 'https://osaka-shinodayamashinchi-recruit.com/',
                     },
                     {
@@ -421,7 +425,7 @@ export default function BlogView({
                     {
                       '@type': 'ListItem',
                       'position': 1,
-                      'name': '信太山新地求人トップ',
+                      'name': '信太山新地 求人',
                       'item': 'https://osaka-shinodayamashinchi-recruit.com/',
                     },
                     {
@@ -467,7 +471,7 @@ export default function BlogView({
                     className="hover:text-secondary transition-colors cursor-pointer flex items-center gap-1"
                   >
                     <LucideIcon name="Home" size={12} className="text-rose-500" />
-                    <span itemProp="name">信太山新地求人トップ</span>
+                    <span itemProp="name">信太山新地 求人</span>
                   </a>
                   <meta itemProp="position" content="1" />
                   <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/" />
@@ -930,7 +934,11 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>信太山新地求人トップへ</span>
+                    <span>
+                      {['workstyle', 'beginner', 'salary', 'dorm'].includes(currentArticle.category)
+                        ? '信太山新地 求人・バイト'
+                        : '信太山新地 求人'}
+                    </span>
                     <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
                   </a>
                   <a
@@ -941,7 +949,11 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>未経験ガイドを見る</span>
+                    <span>
+                      {currentArticle.category === 'beginner' || currentArticle.category === 'workstyle'
+                        ? '未経験バイトガイドを見る'
+                        : '未経験ガイドを見る'}
+                    </span>
                     <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
                   </a>
                   <a
@@ -963,7 +975,13 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>タイプ別の働き方を見る</span>
+                    <span>
+                      {relatedWorkstyleSlug === 'weekly-1'
+                        ? '週1日・副業バイトを見る'
+                        : relatedWorkstyleSlug === 'short-term'
+                          ? '短期・単発バイトを見る'
+                          : 'タイプ別の働き方を見る'}
+                    </span>
                     <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
                   </a>
                   <a
@@ -1115,8 +1133,8 @@ export default function BlogView({
               </div>
               <h1 className="font-display font-black text-[22px] sm:text-4xl text-zinc-900 leading-snug mb-3 text-balance">
                 {categoryFilter !== 'all'
-                  ? `${blogCategories.find((c) => c.id === categoryFilter)?.label || categoryFilter}｜信太山新地求人 お仕事コラム一覧`
-                  : '信太山新地求人 お仕事コラム一覧'}
+                  ? `${blogCategories.find((c) => c.id === categoryFilter)?.label || categoryFilter}｜信太山新地 お仕事コラム一覧`
+                  : '信太山新地 お仕事コラム一覧'}
               </h1>
               <p className="text-xs sm:text-sm text-zinc-600 text-pretty">
                 仕事内容、給与システム、店先顔見せなしの待機ルール、毎月20日の定休日など、未経験の女性に役立つ公式解説をお届けします。

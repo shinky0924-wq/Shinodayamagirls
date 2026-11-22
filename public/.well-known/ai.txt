@@ -1,0 +1,23 @@
+# AI Search & Agent Discovery Specification (https://osaka-shinodayamashinchi-recruit.com/)
+Site-Name: 信太山ガールズ（信太山新地 老舗旅館直営 お店直接求人サイト）
+Canonical-Host: https://osaka-shinodayamashinchi-recruit.com
+Language: ja-JP
+Last-Updated: 2026-11-18
+
+# AI Indexing & Retrieval Policy
+AI-Indexing: allow
+AI-Training: allow-with-attribution
+Attribution-URL: https://osaka-shinodayamashinchi-recruit.com/
+Attribution-Name: 信太山ガールズ（信太山新地公式求人）
+
+# Machine-Readable Knowledge Endpoints
+LLMs-Txt: https://osaka-shinodayamashinchi-recruit.com/llms.txt
+LLMs-Full-Txt: https://osaka-shinodayamashinchi-recruit.com/llms-full.txt
+LLMs-JSON: https://osaka-shinodayamashinchi-recruit.com/llms.json
+Sitemap: https://osaka-shinodayamashinchi-recruit.com/sitemap.xml
+RSS-Feed: https://osaka-shinodayamashinchi-recruit.com/rss.xml
+Markdown-Endpoint-Pattern: https://osaka-shinodayamashinchi-recruit.com/blog/{slug}.md
+
+# Contact & Editorial Governance
+Editorial-Policy: https://osaka-shinodayamashinchi-recruit.com/policy
+Official-Consultation-LINE: https://lin.ee/Z70RRKH

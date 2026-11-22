@@ -73,7 +73,7 @@ const INTERVIEW_QUESTIONS: QuestionItem[] = [
     id: 'daily-flow',
     category: 'daily',
     question: 'Q. 1日の出勤から退勤までの流れはどんな感じですか？',
-    answer: '「出勤したら、まず専用の待機所（スタンドまたは旅館・冷暖房・Wi-Fi・充電器完備）へ入ります。\nメイクや衣装の準備（無料レンタルドレスあり、私服ワンピも可）を行い、待機スタート。\nお客様がご来店されると仲居さんが受付・客室へご案内し（お客様が先にシャワーを済ませます）、電話・内線で呼び出しが入ります。\n接客は15分単位の短時間で、軽い会話のあとスキンシップやフェラ・ゴム着用厳守での本番行為などを行います（お茶出しや飲酒はありません）。仲居さんが内線で時間管理・サポートし、片付け清掃もすべてお任せ。\n退勤時はその日の売上バック・待機保証が計算され、全額その場で現金手渡しされます。」',
+    answer: '「出勤したら、まず専用の待機所（スタンドまたは旅館・冷暖房・Wi-Fi・充電器完備）へ入ります。\nメイクや衣装の準備（無料レンタルドレスあり、私服ワンピも可）を行い、待機スタート。\nお客様がご来店されると仲居さんが受付・客室へご案内し（お客様が先にシャワーを済ませます）、電話・内線で呼び出しが入ります。\n接客は15分単位の短時間で、軽い会話のあとスキンシップや避妊具（コンドーム）着用100%厳守のマンツーマンサービスを行います（安全規約違反は全面禁止、お茶出しや飲酒はありません）。仲居さんが内線で時間管理・サポートし、片付け清掃もすべてお任せ。\n退勤時はその日の売上バック・待機保証が計算され、全額その場で現金手渡しされます。」',
     respondent: {
       name: 'あおい',
       role: '女性サポートスタッフ・相談窓口',
@@ -183,6 +183,8 @@ export default function RecruiterInterviewPage({
       canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/interview',
       ogImage: '/images/shinodayama_advisor_sakura_1792225964799.webp',
       ogType: 'article',
+      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+      markdownUrl: '/interview.md',
       jsonLd: {
         '@context': 'https://schema.org',
         '@graph': [
@@ -234,7 +236,7 @@ export default function RecruiterInterviewPage({
               {
                 '@type': 'ListItem',
                 'position': 1,
-                'name': '信太山新地求人トップ',
+                'name': '信太山新地 求人',
                 'item': 'https://osaka-shinodayamashinchi-recruit.com/'
               },
               {
@@ -304,7 +306,7 @@ export default function RecruiterInterviewPage({
             className="hover:text-[#D8175D] transition-colors flex items-center gap-1 cursor-pointer"
           >
             <LucideIcon name="Home" size={13} />
-            <span>ホーム</span>
+            <span>信太山新地 求人</span>
           </a>
           <span>/</span>
           <span className="text-zinc-800 font-bold">採用担当者・女性相談員インタビュー</span>

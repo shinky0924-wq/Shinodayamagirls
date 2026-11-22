@@ -26,7 +26,7 @@ export default function JobIntroSection({
       icon: 'HeartHandshake',
       stepLabel: '01',
       title: '具体的なお仕事内容',
-      body: '旅館内個室で行う15分単位のショートコース（15分〜60分）を中心とした1対1の接客です。軽い会話のあと、スキンシップ・フェラ・コンドーム着用厳守での本番行為（生本番禁止）などを行います。お茶出しや飲酒、連絡先交換・営業LINEはありません（仲居職も別途相談可）。',
+      body: '旅館内個室で行う15分単位のショートコース（15分〜60分）を中心とした1対1の接客です。軽い会話のあと、スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客を行います（安全規約違反・避妊具未着用行為は全面禁止）。お茶出しや飲酒、連絡先交換・営業LINEはありません（仲居職も別途相談可）。',
     },
     {
       icon: 'ListOrdered',
@@ -72,7 +72,7 @@ export default function JobIntroSection({
             JOB DESCRIPTION
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            初めての方にも分かる、お仕事内容
+            初めての方にも分かる、信太山新地の仕事内容
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
             出勤から退勤までの流れや仕事の進め方など、当店で実際にお願いしている内容をご案内します。

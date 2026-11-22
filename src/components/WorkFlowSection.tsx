@@ -63,7 +63,7 @@ export default function WorkFlowSection({
             FLOW
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            応募からお仕事開始までの流れ
+            信太山新地 求人の応募からお仕事開始までの流れ
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
             まずは相談や見学だけでも大丈夫です。納得してから始められます。

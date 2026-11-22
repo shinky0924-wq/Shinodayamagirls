@@ -4,7 +4,6 @@
  */
 
 import { useState, useEffect, lazy, Suspense } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import WorkstyleFinderSection from './components/WorkstyleFinderSection';
@@ -182,7 +181,7 @@ export default function App() {
     } else if (tab === 'quick-guide') {
       navigateTo('quick-guide', '/quick-guide');
     } else if (tab === 'onayami-guide') {
-      navigateTo('onayami-guide', '/onayami-guide/');
+      navigateTo('onayami-guide', '/onayami-guide');
     } else if (tab === 'admin') {
       navigateTo('admin', '/admin');
     } else if (tab === 'cluster') {
@@ -239,6 +238,23 @@ export default function App() {
     navigateTo('blog', nextUrl);
   };
 
+  const handleNavigatePath = (rawPath: string) => {
+    const clean = rawPath.split('?')[0].replace(/\/+$/, '') || '/';
+    if (clean === '/') {
+      navigateTo('recruit', '/');
+    } else if (clean.startsWith('/types/')) {
+      handleNavigateWorkstyles(clean.replace('/types/', ''));
+    } else if (clean === '/types') {
+      handleNavigateWorkstyles('all');
+    } else if (clean.startsWith('/blog/')) {
+      handleNavigateBlog(clean.replace('/blog/', ''));
+    } else if (clean === '/blog') {
+      handleNavigateBlog();
+    } else {
+      handleNavigateTopic(clean.slice(1));
+    }
+  };
+
   const handleScrollToSection = (sectionId: string) => {
     if (currentTab !== 'recruit') {
       setCurrentTab('recruit');
@@ -276,26 +292,30 @@ export default function App() {
   useEffect(() => {
     if (currentTab === 'recruit') {
       updatePageSeo({
-        title: '信太山新地の求人なら信太山ガールズ｜未経験歓迎・お店直接募集・日払い',
-        description: '信太山新地の老舗旅館直営店が女性を直接募集する公式求人サイトです。未経験歓迎・仲介天引き0円で、店先顔出しなしの待機環境、15分3,800円〜の明確な報酬と即日全額日払い、週1日・短時間勤務、個室寮・託児所条件まで応募前にご案内。LINE相談歓迎。',
+        title: '信太山新地 求人・バイト｜顔出しなし15分3,800円〜天引き0円即日日払い【公式】',
+        description: '信太山新地の老舗旅館直営店が女性を直接募集する公式求人・アルバイト情報サイトです。未経験バイト・短期・週1日勤務も歓迎。仲介天引き0円・店先顔出しなしの待機環境で15分3,800円〜即日全額現金日払い。個室寮・託児条件まで応募前にご案内。LINE相談歓迎。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/',
         ogImage: '/images/shinodayama_hero_banner_1792225964954.jpg',
-        ogType: 'website'
+        ogType: 'website',
+        modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+        markdownUrl: '/index.html.md'
       });
     } else if (currentTab === 'quick-guide') {
       updatePageSeo({
-        title: '信太山新地求人 キーワード別公式要点まとめ｜給料・未経験・仕事内容【公式】',
+        title: '信太山新地 お仕事キーワード別要点まとめ｜給料・未経験・仕事内容【公式】',
         description: '信太山新地の求人・お店直接募集・給料・日払い・未経験・仕事内容・待機方法（顔出しなし）・週1日シフト・個室寮や出稼ぎ・飛田新地との違いなど、応募前によく検索されるキーワード別に結論をわかりやすくまとめました。公式LINEでの無料事前相談も随時受付中です。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/quick-guide',
         ogImage: '/images/col_search_phone_jp_1792475574840.webp',
         ogType: 'website',
+        modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+        markdownUrl: '/quick-guide.md',
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'WebPage',
               '@id': 'https://osaka-shinodayamashinchi-recruit.com/quick-guide#webpage',
-              'name': '気になるキーワード別にすぐ分かる｜信太山新地求人 公式要点まとめ',
+              'name': '信太山新地 お仕事キーワード別｜公式要点まとめ',
               'description': '信太山新地の求人・給料・未経験・仕事内容・待機方法・働き方・寮出稼ぎ・他業種比較について公式結論をまとめたページ',
               'url': 'https://osaka-shinodayamashinchi-recruit.com/quick-guide',
               'dateModified': getIsoLastUpdated(),
@@ -323,7 +343,7 @@ export default function App() {
                 {
                   '@type': 'ListItem',
                   'position': 1,
-                  'name': '信太山新地求人トップ',
+                  'name': '信太山新地 求人',
                   'item': 'https://osaka-shinodayamashinchi-recruit.com/'
                 },
                 {
@@ -344,6 +364,8 @@ export default function App() {
         canonicalUrl: ONAYAMI_PAGE_META.canonicalUrl,
         ogImage: ONAYAMI_PAGE_META.heroImage,
         ogType: 'website',
+        modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+        markdownUrl: '/onayami-guide.md',
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
@@ -378,7 +400,7 @@ export default function App() {
                 {
                   '@type': 'ListItem',
                   'position': 1,
-                  'name': '信太山新地求人トップ',
+                  'name': '信太山新地 求人',
                   'item': 'https://osaka-shinodayamashinchi-recruit.com/'
                 },
                 {
@@ -432,6 +454,7 @@ export default function App() {
             {/* Section 3: First View */}
             <Hero
               content={siteContent.hero}
+              lastUpdated={siteContent.lastUpdated}
               onCtaclick={handleCtaclick}
               onScrollToRequirements={() => handleScrollToSection('jobs')}
             />
@@ -546,37 +569,118 @@ export default function App() {
             {/* Section 8: 実際に働く場所や環境をご紹介します */}
             <EnvironmentSection onCtaclick={handleCtaclick} />
 
+            {/* Area Quick Comparison: 信太山新地 vs 他エリア・他業種 */}
+            <section className="cv-auto py-12 sm:py-16 bg-[#FFF6F8] border-y border-[#F3E5EA]" id="area-comparison">
+              <div className="max-w-[960px] mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="text-center max-w-2xl mx-auto mb-7 sm:mb-9">
+                  <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
+                    AREA COMPARISON
+                  </p>
+                  <h2 className="font-display font-bold text-[20px] sm:text-2xl md:text-[28px] text-[#333333] leading-snug mb-2.5 text-balance">
+                    なぜ選ばれる？信太山新地と他新地・他業種の違い
+                  </h2>
+                  <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
+                    「顔出ししたくない」「短時間で効率よく日払いを持ち帰りたい」女性に信太山新地 求人が選ばれる理由を一目で比較できます。
+                  </p>
+                </div>
+
+                <div className="bg-white rounded-2xl border border-[#EFE2E7] shadow-2xs overflow-x-auto">
+                  <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[540px]">
+                    <thead>
+                      <tr className="bg-[#FDF2F5] border-b border-[#EFE2E7]">
+                        <th className="py-3 px-4 font-bold text-[#333333]">比較ポイント</th>
+                        <th className="py-3 px-4 font-bold text-[#A65D79] bg-[#FFF6F8]">信太山新地（当店直営）</th>
+                        <th className="py-3 px-4 font-bold text-[#666666]">飛田・松島新地</th>
+                        <th className="py-3 px-4 font-bold text-[#666666]">キャバクラ・他夜職</th>
+                      </tr>
+                    </thead>
+                    <tbody className="divide-y divide-[#F5EBEE]">
+                      <tr>
+                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">待機方法・顔出し</th>
+                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">店先顔出しなし（待機所待機）</td>
+                        <td className="py-3 px-4 text-[#555555]">店先に座って顔出しあり</td>
+                        <td className="py-3 px-4 text-[#555555]">SNS・パネル写真掲載が多い</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">報酬と手渡し</th>
+                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">15分3,800円〜・即日全額日払い</td>
+                        <td className="py-3 px-4 text-[#555555]">折半制・雑費差引の店舗あり</td>
+                        <td className="py-3 px-4 text-[#555555]">後日振込・待機カット・税引あり</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">飲酒・営業LINE</th>
+                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">一切なし（接客後はすぐ終了）</td>
+                        <td className="py-3 px-4 text-[#555555]">原則なし（店舗差あり）</td>
+                        <td className="py-3 px-4 text-[#555555]">飲酒・同伴・営業連絡あり</td>
+                      </tr>
+                      <tr>
+                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">仲介・紹介天引き</th>
+                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">0円（お店直接募集のためなし）</td>
+                        <td className="py-3 px-4 text-[#555555]">紹介経由はバック減額の場合あり</td>
+                        <td className="py-3 px-4 text-[#555555]">厚生費・送り代等の控除あり</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+
+                <div className="mt-5 text-center">
+                  <a
+                    href="/compare"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      handleNavigateCompare();
+                    }}
+                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-white hover:bg-[#FCE8EF] text-[#A65D79] font-bold text-xs sm:text-sm border border-[#E2CED6] transition-colors"
+                  >
+                    <span>6業種（飛田・メンエス・ソープ等）の11項目徹底比較を見る</span>
+                    <LucideIcon name="ChevronRight" size={15} />
+                  </a>
+                </div>
+              </div>
+            </section>
+
             {/* Section 9: 実際に働く女性の声をご紹介 */}
-            <Testimonials onCtaclick={handleCtaclick} />
+            <div className="cv-auto">
+              <Testimonials onCtaclick={handleCtaclick} />
+            </div>
 
             {/* Section 10: 信太山ガールズの募集条件 */}
-            <JobRequirementsSection
-              onCtaclick={handleCtaclick}
-              onNavigateDetail={() => handleNavigateTopic('requirements')}
-            />
+            <div className="cv-auto">
+              <JobRequirementsSection
+                onCtaclick={handleCtaclick}
+                onNavigateDetail={() => handleNavigateTopic('requirements')}
+                onNavigatePath={handleNavigatePath}
+              />
+            </div>
 
             {/* Section 11: 応募前によくいただく質問 (10 FAQs) */}
-            <TopFaqSection
-              onNavigateFullFaq={() => handleNavigateFaq()}
-              onCtaclick={handleCtaclick}
-            />
+            <div className="cv-auto">
+              <TopFaqSection
+                onNavigateFullFaq={() => handleNavigateFaq()}
+                onCtaclick={handleCtaclick}
+              />
+            </div>
 
             {/* Section 12: 応募からお仕事開始までの流れ (5 Steps) */}
-            <WorkFlowSection
-              onCtaclick={handleCtaclick}
-              onNavigateDetail={() => handleNavigateTopic('flow')}
-            />
+            <div className="cv-auto">
+              <WorkFlowSection
+                onCtaclick={handleCtaclick}
+                onNavigateDetail={() => handleNavigateTopic('flow')}
+              />
+            </div>
 
             {/* Section 13: 最終応募・LINE相談エリア */}
-            <ConsultationForm
-              content={siteContent.consultation}
-              initialMessage={consultationMessage}
-              onClearInitialMessage={() => setConsultationMessage('')}
-              onScrollToRequirements={() => handleScrollToSection('jobs')}
-            />
+            <div className="cv-auto">
+              <ConsultationForm
+                content={siteContent.consultation}
+                initialMessage={consultationMessage}
+                onClearInitialMessage={() => setConsultationMessage('')}
+                onScrollToRequirements={() => handleScrollToSection('jobs')}
+              />
+            </div>
 
             {/* Section 14: 応募前に知っておきたい情報 (12テーマ詳細ページへの導線) */}
-            <div id="hub">
+            <div id="hub" className="cv-auto">
               <RecruitHub
                 onScrollToSection={handleScrollToSection}
                 onNavigateToArticle={(slug) => handleNavigateBlog(slug)}
@@ -596,6 +700,7 @@ export default function App() {
             onNavigateCompare={handleNavigateCompare}
             onNavigateAbout={() => handleTabChange('about')}
             onNavigateFaq={() => handleNavigateFaq()}
+            onNavigateWorkstyle={(slug) => handleNavigateWorkstyles(slug)}
             onCtaclick={handleCtaclick}
           />
         )}
@@ -775,21 +880,17 @@ export default function App() {
 
       {/* 4. Enhanced Responsive Floating / Fixed Bottom LINE Bar with Reassurance Microcopy */}
       {/* Scroll-to-Top Button (Always Available Above the Bar) */}
-      <AnimatePresence>
-        {showScrollTop && (
-          <motion.button
-            type="button"
-            initial={{ opacity: 0, scale: 0.8 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.8 }}
-            onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-            className="fixed bottom-24 sm:bottom-24 right-4 sm:right-6 z-40 w-10 h-10 rounded-full bg-white text-zinc-600 shadow-lg border border-zinc-200 flex items-center justify-center hover:bg-zinc-50 transition-colors cursor-pointer"
-            title="ページ上部へ戻る"
-          >
-            <LucideIcon name="ArrowUp" size={18} />
-          </motion.button>
-        )}
-      </AnimatePresence>
+      {showScrollTop && (
+        <button
+          type="button"
+          onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          className="fixed bottom-24 sm:bottom-24 right-4 sm:right-6 z-40 w-10 h-10 rounded-full bg-white text-zinc-600 shadow-lg border border-zinc-200 flex items-center justify-center hover:bg-zinc-50 transition-all duration-200 cursor-pointer"
+          title="ページ上部へ戻る"
+          aria-label="ページ上部へ戻る"
+        >
+          <LucideIcon name="ArrowUp" size={18} />
+        </button>
+      )}
 
       {/* Mobile Sticky Bottom Dock Bar (2 Essential Actions: 募集要項 / LINEで相談) */}
       <div className="block sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#EFE2E7] shadow-[0_-4px_16px_rgba(0,0,0,0.06)] px-3 pt-2 pb-[max(0.65rem,env(safe-area-inset-bottom))]">

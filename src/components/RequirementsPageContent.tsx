@@ -97,7 +97,7 @@ export default function RequirementsPageContent({
               RECRUITMENT INFORMATION
             </span>
             <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-[#1F2432] leading-snug mb-2 tracking-tight text-balance">
-              信太山新地 求人の募集要項・応募条件一覧
+              信太山新地の応募条件・募集要項一覧
             </h1>
             <p className="text-sm sm:text-base md:text-lg font-bold text-[#D8175D] mb-4 leading-snug">
               応募前に、知りたい条件をすべて確認。
@@ -586,7 +586,7 @@ export default function RequirementsPageContent({
                 { label: '出勤日数', value: '希望に応じて相談（週1日〜・短時間・月数回OK・ノルマなし）' },
                 { label: '勤務地', value: '大阪府和泉市・信太山新地（老舗直営旅館）' },
                 { label: '最寄り駅', value: 'JR阪和線「信太山駅」徒歩5分（無料送迎車・マイカー通勤OK）' },
-                { label: '仕事内容', value: '旅館客室での15分〜短時間接客（ゴム着用厳守での本番等を含む1対1サービス・店先顔出しなし）' },
+                { label: '仕事内容', value: '旅館客室での15分〜短時間接客（避妊具（コンドーム）着用100%厳守の1対1サービス・店先顔出しなし）' },
                 { label: '待遇', value: '日払い、無料送迎、待機所（スタンドまたは旅館）待機、女性スタッフ常駐、個室寮完備、交通費支給、託児所補助' },
                 { label: '応募方法', value: '公式LINE・お電話（履歴書不要・私服手ぶらOK）' },
                 { label: '必要書類', value: '年齢確認ができる身分証明書（免許証・マイナンバーカード・パスポート等）' }
@@ -616,7 +616,7 @@ export default function RequirementsPageContent({
             { label: '出勤日数', value: '希望に応じて相談（週1日〜・短時間・月数回OK・ノルマなし）' },
             { label: '勤務地', value: '大阪府和泉市・信太山新地（老舗直営旅館）' },
             { label: '最寄り駅', value: 'JR阪和線「信太山駅」徒歩5分（無料送迎車・マイカー通勤OK）' },
-            { label: '仕事内容', value: '旅館客室での15分〜短時間接客（ゴム着用厳守での本番等を含む1対1サービス・店先顔出しなし）' },
+            { label: '仕事内容', value: '旅館客室での15分〜短時間接客（避妊具（コンドーム）着用100%厳守の1対1サービス・店先顔出しなし）' },
             { label: '待遇', value: '日払い、無料送迎、待機所（スタンドまたは旅館）待機、女性スタッフ常駐、個室寮完備、交通費支給、託児所補助' },
             { label: '応募方法', value: '公式LINE・お電話（履歴書不要・私服手ぶらOK）' },
             { label: '必要書類', value: '年齢確認ができる身分証明書（免許証・マイナンバーカード・パスポート等）' }

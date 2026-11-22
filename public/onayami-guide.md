@@ -2,7 +2,7 @@
 
 > 信太山新地で働いてみたい。でも、分からないことや不安もある。そんな女性の疑問に、一つひとつ分かりやすくお答えします。
 
-- Canonical URL: https://osaka-shinodayamashinchi-recruit.com/onayami-guide/
+- Canonical URL: https://osaka-shinodayamashinchi-recruit.com/onayami-guide
 
 ## 疑問から探せるカテゴリー（8テーマ）
 - **未経験・初めての方**（01を見る）
@@ -226,4 +226,4 @@
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-19
+- 最終更新日: 2026-11-21
