@@ -25,30 +25,30 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
   const dropdownTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   const pageSectionLinks = [
-    { id: 'hero', desktopLabel: '求人トップ', mobileLabel: '求人トップ', href: '/', action: 'recruit', target: '#hero' },
-    { id: 'reasons', desktopLabel: '5つの魅力', mobileLabel: '信太山ガールズの5つの魅力', href: '#reasons', action: 'section', target: '#reasons' },
-    { id: 'workstyle-finder', desktopLabel: '働き方', mobileLabel: 'あなたに合った働き方', href: '#workstyle-finder', action: 'section', target: '#workstyle-finder' },
-    { id: 'job-intro', desktopLabel: '仕事内容', mobileLabel: '仕事内容の紹介', href: '#job-intro', action: 'section', target: '#job-intro' },
-    { id: 'salary-overview', desktopLabel: 'お給料', mobileLabel: 'お給料・報酬について', href: '#salary-overview', action: 'section', target: '#salary-overview' },
-    { id: 'environment', desktopLabel: '働く環境', mobileLabel: '働く環境・設備', href: '#environment', action: 'section', target: '#environment' },
-    { id: 'voice', desktopLabel: '女性の声', mobileLabel: '実際に働く女性の声', href: '#voice', action: 'section', target: '#voice' },
-    { id: 'jobs', desktopLabel: '募集条件', mobileLabel: '信太山ガールズの募集条件', href: '#jobs', action: 'section', target: '#jobs' },
-    { id: 'top-faq', desktopLabel: 'FAQ', mobileLabel: 'よくある質問', href: '#top-faq', action: 'section', target: '#top-faq' },
-    { id: 'flow', desktopLabel: '流れ', mobileLabel: '応募からの流れ', href: '#flow', action: 'section', target: '#flow' },
+    { id: 'hero', desktopLabel: 'トップ', mobileLabel: '信太山ガールズ 求人トップ', href: '/', action: 'recruit', target: '#hero' },
+    { id: 'about-store', desktopLabel: 'お店紹介', mobileLabel: '信太山ガールズとは？', href: '#about-store', action: 'section', target: '#about-store' },
+    { id: 'reasons', desktopLabel: '6つの理由', mobileLabel: '当店が選ばれる6つの理由', href: '#reasons', action: 'section', target: '#reasons' },
+    { id: 'job-intro', desktopLabel: '仕事内容', mobileLabel: '仕事内容・1日の流れ', href: '#job-intro', action: 'section', target: '#job-intro' },
+    { id: 'salary-overview', desktopLabel: 'お給料', mobileLabel: 'お給料・報酬システム', href: '#salary-overview', action: 'section', target: '#salary-overview' },
+    { id: 'workstyle-finder', desktopLabel: '働き方', mobileLabel: '希望別の働き方ガイド', href: '#workstyle-finder', action: 'section', target: '#workstyle-finder' },
+    { id: 'environment', desktopLabel: '環境・設備', mobileLabel: '店舗・設備・働く環境', href: '#environment', action: 'section', target: '#environment' },
+    { id: 'jobs', desktopLabel: '募集要項', mobileLabel: '信太山新地　信太山ガールズの募集要項', href: '#jobs', action: 'section', target: '#jobs' },
+    { id: 'flow', desktopLabel: '応募の流れ', mobileLabel: '応募からお仕事開始までの流れ', href: '#flow', action: 'section', target: '#flow' },
+    { id: 'top-faq', desktopLabel: 'FAQ', mobileLabel: '信太山新地のよくある質問（16選）', href: '#top-faq', action: 'section', target: '#top-faq' },
   ];
 
   useEffect(() => {
     const orderedIds = [
       'hero',
+      'about-store',
       'reasons',
-      'workstyle-finder',
       'job-intro',
       'salary-overview',
+      'workstyle-finder',
       'environment',
-      'voice',
       'jobs',
-      'top-faq',
       'flow',
+      'top-faq',
       'consultation',
       'recruit-hub',
     ];

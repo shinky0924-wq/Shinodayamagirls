@@ -6,14 +6,15 @@
 import { useState, useEffect, lazy, Suspense } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
-import WorkstyleFinderSection from './components/WorkstyleFinderSection';
+import AboutStoreSection from './components/AboutStoreSection';
+import ReasonsSection from './components/ReasonsSection';
 import JobIntroSection from './components/JobIntroSection';
 import SalaryOverviewSection from './components/SalaryOverviewSection';
+import WorkstyleFinderSection from './components/WorkstyleFinderSection';
 import EnvironmentSection from './components/EnvironmentSection';
-import Testimonials from './components/Testimonials';
 import JobRequirementsSection from './components/JobRequirementsSection';
-import TopFaqSection from './components/TopFaqSection';
 import WorkFlowSection from './components/WorkFlowSection';
+import TopFaqSection from './components/TopFaqSection';
 import ConsultationForm from './components/ConsultationForm';
 import RecruitHub from './components/RecruitHub';
 import AiSearchQueryGuideSection from './components/AiSearchQueryGuideSection';
@@ -242,6 +243,20 @@ export default function App() {
     const clean = rawPath.split('?')[0].replace(/\/+$/, '') || '/';
     if (clean === '/') {
       navigateTo('recruit', '/');
+    } else if (clean === '/about') {
+      handleTabChange('about');
+    } else if (clean === '/policy') {
+      handleTabChange('policy');
+    } else if (clean === '/compare') {
+      handleNavigateCompare();
+    } else if (clean === '/interview') {
+      handleTabChange('interview');
+    } else if (clean === '/quick-guide') {
+      handleTabChange('quick-guide');
+    } else if (clean === '/onayami-guide') {
+      handleTabChange('onayami-guide');
+    } else if (clean === '/faq') {
+      handleNavigateFaq();
     } else if (clean.startsWith('/types/')) {
       handleNavigateWorkstyles(clean.replace('/types/', ''));
     } else if (clean === '/types') {
@@ -292,10 +307,10 @@ export default function App() {
   useEffect(() => {
     if (currentTab === 'recruit') {
       updatePageSeo({
-        title: '信太山新地 求人・バイト｜顔出しなし15分3,800円〜天引き0円即日日払い【公式】',
-        description: '信太山新地の老舗旅館直営店が女性を直接募集する公式求人・アルバイト情報サイトです。未経験バイト・短期・週1日勤務も歓迎。仲介天引き0円・店先顔出しなしの待機環境で15分3,800円〜即日全額現金日払い。個室寮・託児条件まで応募前にご案内。LINE相談歓迎。',
+        title: '信太山新地 求人・バイト｜信太山ガールズ【お店直接募集】顔出しなし15分3,800円〜即日日払い',
+        description: '信太山ガールズ（大阪府和泉市・信太山新地）の公式直接募集サイトです。店先での顔出しなし・15分3,800円〜の明確な報酬・即日全額現金日払い。週1日や短時間勤務も相談でき、未経験の方にも仕事内容や勤務条件を事前に丁寧にご案内します。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/',
-        ogImage: '/images/shinodayama_hero_banner_1792225964954.jpg',
+        ogImage: '/images/hero_ryokan_exterior_new.jpg',
         ogType: 'website',
         modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
         markdownUrl: '/index.html.md'
@@ -451,7 +466,7 @@ export default function App() {
       <main className="flex-1 pt-14 sm:pt-16 pb-20 sm:pb-12">
         {currentTab === 'recruit' && (
           <div>
-            {/* Section 3: First View */}
+            {/* Section 2: ファーストビュー */}
             <Hero
               content={siteContent.hero}
               lastUpdated={siteContent.lastUpdated}
@@ -459,192 +474,42 @@ export default function App() {
               onScrollToRequirements={() => handleScrollToSection('jobs')}
             />
 
-            {/* Section 4: 信太山ガールズの5つの魅力 */}
-            <section className="py-16 sm:py-20 bg-white" id="reasons">
-              <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center max-w-lg sm:max-w-2xl mx-auto mb-10 sm:mb-12">
-                  <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
-                    {siteContent.reasons.subtitle || 'OUR STRENGTHS'}
-                  </p>
-                  <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-                    {siteContent.reasons.title}
-                  </h2>
-                  <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
-                    {siteContent.reasons.description}
-                  </p>
-                </div>
+            {/* Section 3: 信太山ガールズはどんなお店？ */}
+            <AboutStoreSection onCtaclick={handleCtaclick} />
 
-                {/* Top Tier: 3 Highlighted Store-Unique Strengths (Large Icon Cards) */}
-                {(() => {
-                  const featuredReasons = siteContent.reasons.items.filter((item) => item.featured);
-                  const standardReasons = siteContent.reasons.items.filter((item) => !item.featured);
-                  return (
-                    <div className="space-y-6">
-                      <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6">
-                        {featuredReasons.map((reason) => (
-                          <article
-                            key={reason.number}
-                            id={`charm-card-${reason.number}`}
-                            className="rounded-3xl bg-gradient-to-b from-[#FFF6F8] to-white border-2 border-[#E85B91]/45 p-6 sm:p-7 shadow-[0_10px_28px_rgba(232,91,145,0.09)] flex flex-col justify-between"
-                          >
-                            <div>
-                              <div className="flex items-start justify-between gap-4 mb-5">
-                                <div className="w-14 h-14 rounded-2xl bg-[#E85B91] text-white flex items-center justify-center shrink-0 shadow-[0_6px_16px_rgba(232,91,145,0.28)]">
-                                  <LucideIcon name={reason.iconName} size={28} />
-                                </div>
-                                <div className="text-right">
-                                  <span className="block font-display font-bold text-2xl leading-none text-[#E85B91] tabular-nums">
-                                    {reason.number}
-                                  </span>
-                                  <span className="block text-[11px] font-bold tracking-wide text-[#A65D79] mt-1">
-                                    お店独自の強み
-                                  </span>
-                                </div>
-                              </div>
+            {/* Section 4: 当店が選ばれる6つの理由 */}
+            <ReasonsSection reasons={siteContent.reasons} />
 
-                              <h3 className="font-display font-bold text-lg sm:text-xl text-[#85465F] leading-snug mb-3">
-                                {reason.title}
-                              </h3>
-                              <p className="text-sm text-[#4A4A4A] leading-relaxed">
-                                {reason.description}
-                              </p>
-                            </div>
-                          </article>
-                        ))}
-                      </div>
-
-                      {/* Bottom Tier: 2 Supporting Points (Balanced 2-Column Row) */}
-                      {standardReasons.length > 0 && (
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 max-w-4xl mx-auto">
-                          {standardReasons.map((reason) => (
-                            <article
-                              key={reason.number}
-                              id={`charm-card-${reason.number}`}
-                              className="rounded-2xl bg-[#FAF6F8] border border-[#EFE2E7] p-5 sm:p-6 flex items-start gap-4"
-                            >
-                              <div className="w-11 h-11 rounded-xl bg-white border border-[#EFE2E7] text-[#A65D79] flex items-center justify-center shrink-0 mt-0.5">
-                                <LucideIcon name={reason.iconName} size={21} />
-                              </div>
-                              <div className="min-w-0 flex-1">
-                                <div className="flex items-center gap-2 text-xs font-bold text-[#A65D79] mb-1 tabular-nums">
-                                  <span>{reason.number}</span>
-                                  <span aria-hidden="true">·</span>
-                                  <span>安心ポイント</span>
-                                </div>
-                                <h3 className="font-display font-bold text-base sm:text-lg text-[#333333] leading-snug mb-1.5">
-                                  {reason.title}
-                                </h3>
-                                <p className="text-xs sm:text-sm text-[#4A4A4A] leading-relaxed">
-                                  {reason.description}
-                                </p>
-                              </div>
-                            </article>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })()}
-              </div>
-            </section>
-
-            {/* Section 5: あなたに合った働き方を見つけましょう (7 Cards) */}
-            <WorkstyleFinderSection
-              onSelectWorkstyle={(slug) => handleNavigateWorkstyles(slug)}
-              onViewAllWorkstyles={() => handleNavigateWorkstyles('all')}
-            />
-
-            {/* Section 6: 初めての方にも分かる、お仕事内容 */}
-            <JobIntroSection
-              onNavigateJobDetail={() => handleNavigateTopic('job')}
-              onCtaclick={handleCtaclick}
-            />
-
-            {/* Section 7: 気になるお給料について、分かりやすくご説明します */}
-            <SalaryOverviewSection
-              onNavigateSalaryDetail={() => handleNavigateTopic('salary')}
-              onCtaclick={handleCtaclick}
-            />
-
-            {/* Section 8: 実際に働く場所や環境をご紹介します */}
-            <EnvironmentSection onCtaclick={handleCtaclick} />
-
-            {/* Area Quick Comparison: 信太山新地 vs 他エリア・他業種 */}
-            <section className="cv-auto py-12 sm:py-16 bg-[#FFF6F8] border-y border-[#F3E5EA]" id="area-comparison">
-              <div className="max-w-[960px] mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="text-center max-w-2xl mx-auto mb-7 sm:mb-9">
-                  <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
-                    AREA COMPARISON
-                  </p>
-                  <h2 className="font-display font-bold text-[20px] sm:text-2xl md:text-[28px] text-[#333333] leading-snug mb-2.5 text-balance">
-                    なぜ選ばれる？信太山新地と他新地・他業種の違い
-                  </h2>
-                  <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
-                    「顔出ししたくない」「短時間で効率よく日払いを持ち帰りたい」女性に信太山新地 求人が選ばれる理由を一目で比較できます。
-                  </p>
-                </div>
-
-                <div className="bg-white rounded-2xl border border-[#EFE2E7] shadow-2xs overflow-x-auto">
-                  <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[540px]">
-                    <thead>
-                      <tr className="bg-[#FDF2F5] border-b border-[#EFE2E7]">
-                        <th className="py-3 px-4 font-bold text-[#333333]">比較ポイント</th>
-                        <th className="py-3 px-4 font-bold text-[#A65D79] bg-[#FFF6F8]">信太山新地（当店直営）</th>
-                        <th className="py-3 px-4 font-bold text-[#666666]">飛田・松島新地</th>
-                        <th className="py-3 px-4 font-bold text-[#666666]">キャバクラ・他夜職</th>
-                      </tr>
-                    </thead>
-                    <tbody className="divide-y divide-[#F5EBEE]">
-                      <tr>
-                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">待機方法・顔出し</th>
-                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">店先顔出しなし（待機所待機）</td>
-                        <td className="py-3 px-4 text-[#555555]">店先に座って顔出しあり</td>
-                        <td className="py-3 px-4 text-[#555555]">SNS・パネル写真掲載が多い</td>
-                      </tr>
-                      <tr>
-                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">報酬と手渡し</th>
-                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">15分3,800円〜・即日全額日払い</td>
-                        <td className="py-3 px-4 text-[#555555]">折半制・雑費差引の店舗あり</td>
-                        <td className="py-3 px-4 text-[#555555]">後日振込・待機カット・税引あり</td>
-                      </tr>
-                      <tr>
-                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">飲酒・営業LINE</th>
-                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">一切なし（接客後はすぐ終了）</td>
-                        <td className="py-3 px-4 text-[#555555]">原則なし（店舗差あり）</td>
-                        <td className="py-3 px-4 text-[#555555]">飲酒・同伴・営業連絡あり</td>
-                      </tr>
-                      <tr>
-                        <th className="py-3 px-4 font-bold text-[#333333] bg-[#FFFAFC]">仲介・紹介天引き</th>
-                        <td className="py-3 px-4 font-bold text-[#85465F] bg-[#FFF6F8]/60">0円（お店直接募集のためなし）</td>
-                        <td className="py-3 px-4 text-[#555555]">紹介経由はバック減額の場合あり</td>
-                        <td className="py-3 px-4 text-[#555555]">厚生費・送り代等の控除あり</td>
-                      </tr>
-                    </tbody>
-                  </table>
-                </div>
-
-                <div className="mt-5 text-center">
-                  <a
-                    href="/compare"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      handleNavigateCompare();
-                    }}
-                    className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-xl bg-white hover:bg-[#FCE8EF] text-[#A65D79] font-bold text-xs sm:text-sm border border-[#E2CED6] transition-colors"
-                  >
-                    <span>6業種（飛田・メンエス・ソープ等）の11項目徹底比較を見る</span>
-                    <LucideIcon name="ChevronRight" size={15} />
-                  </a>
-                </div>
-              </div>
-            </section>
-
-            {/* Section 9: 実際に働く女性の声をご紹介 */}
+            {/* Section 5: 初めての方にも分かる、信太山ガールズのお仕事内容 */}
             <div className="cv-auto">
-              <Testimonials onCtaclick={handleCtaclick} />
+              <JobIntroSection
+                onNavigateJobDetail={() => handleNavigateTopic('job')}
+                onCtaclick={handleCtaclick}
+              />
             </div>
 
-            {/* Section 10: 信太山ガールズの募集条件 */}
+            {/* Section 6: 信太山ガールズのお給料・報酬について */}
+            <div className="cv-auto">
+              <SalaryOverviewSection
+                onNavigateSalaryDetail={() => handleNavigateTopic('salary')}
+                onCtaclick={handleCtaclick}
+              />
+            </div>
+
+            {/* Section 7: あなたの希望に合った働き方を探してみませんか？ */}
+            <div className="cv-auto">
+              <WorkstyleFinderSection
+                onSelectWorkstyle={(slug) => handleNavigateWorkstyles(slug)}
+                onViewAllWorkstyles={() => handleNavigateWorkstyles('all')}
+              />
+            </div>
+
+            {/* Section 8: 実際に働く環境をご紹介 */}
+            <div className="cv-auto">
+              <EnvironmentSection onCtaclick={handleCtaclick} />
+            </div>
+
+            {/* Section 9: 信太山ガールズの募集要項 */}
             <div className="cv-auto">
               <JobRequirementsSection
                 onCtaclick={handleCtaclick}
@@ -653,15 +518,7 @@ export default function App() {
               />
             </div>
 
-            {/* Section 11: 応募前によくいただく質問 (10 FAQs) */}
-            <div className="cv-auto">
-              <TopFaqSection
-                onNavigateFullFaq={() => handleNavigateFaq()}
-                onCtaclick={handleCtaclick}
-              />
-            </div>
-
-            {/* Section 12: 応募からお仕事開始までの流れ (5 Steps) */}
+            {/* Section 10: 応募からお仕事開始までの流れ */}
             <div className="cv-auto">
               <WorkFlowSection
                 onCtaclick={handleCtaclick}
@@ -669,7 +526,16 @@ export default function App() {
               />
             </div>
 
-            {/* Section 13: 最終応募・LINE相談エリア */}
+            {/* Section 11: よくある質問（16選） */}
+            <div className="cv-auto">
+              <TopFaqSection
+                onNavigateFullFaq={() => handleNavigateFaq()}
+                onCtaclick={handleCtaclick}
+                items={siteContent.faq.items}
+              />
+            </div>
+
+            {/* Section 12: LINE相談・お問い合わせ */}
             <div className="cv-auto">
               <ConsultationForm
                 content={siteContent.consultation}
@@ -679,7 +545,7 @@ export default function App() {
               />
             </div>
 
-            {/* Section 14: 応募前に知っておきたい情報 (12テーマ詳細ページへの導線) */}
+            {/* テーマ別詳細ガイド・関連ページ */}
             <div id="hub" className="cv-auto">
               <RecruitHub
                 onScrollToSection={handleScrollToSection}
@@ -688,6 +554,7 @@ export default function App() {
                 onNavigateCompare={handleNavigateWorkstyles}
                 onNavigateTopic={handleNavigateTopic}
                 onNavigateFaq={() => handleNavigateFaq()}
+                onNavigatePath={handleNavigatePath}
               />
             </div>
           </div>
@@ -921,35 +788,23 @@ export default function App() {
         </div>
       </div>
 
-      {/* Desktop / Tablet Floating Pill (640px and Up) */}
+      {/* Desktop / Tablet Floating CTA (640px and Up) */}
       <div className="hidden sm:flex fixed bottom-6 right-6 z-40 flex-col items-end gap-1.5">
-        <div className="bg-white/95 backdrop-blur-xs border border-rose-200/90 rounded-full px-3 py-1 shadow-xs flex items-center gap-2 text-[11px] font-bold text-zinc-600">
-          <span className="text-emerald-600 flex items-center gap-0.5">
-            <LucideIcon name="Check" size={12} /> 女性スタッフ対応
-          </span>
-          <span>·</span>
-          <span className="text-emerald-600 flex items-center gap-0.5">
-            <LucideIcon name="Check" size={12} /> 匿名OK
-          </span>
-          <span>·</span>
-          <span>無理な勧誘なし</span>
-        </div>
-
         <a
           href={LINE_OFFICIAL_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="group relative flex items-center gap-3 bg-[#06C755] hover:bg-[#05b34c] text-white font-bold px-5 py-3 rounded-full shadow-[0_4px_18px_rgba(6,199,85,0.45)] hover:shadow-[0_6px_24px_rgba(6,199,85,0.55)] transition-all cursor-pointer hover:scale-105 active:scale-95"
+          className="group relative flex items-center gap-3 bg-[#06C755] hover:bg-[#05b34c] text-white font-bold px-5 py-3 rounded-2xl shadow-[0_4px_18px_rgba(6,199,85,0.4)] hover:shadow-[0_6px_22px_rgba(6,199,85,0.5)] transition-all cursor-pointer"
           id="desktop-floating-line-cta"
         >
-          <div className="w-7 h-7 rounded-full bg-white/20 flex items-center justify-center shrink-0">
+          <div className="w-7 h-7 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
             <LucideIcon name="MessageCircle" size={18} className="fill-white text-white" />
           </div>
           <div className="text-left">
-            <div className="text-[10px] font-black text-emerald-100 leading-tight">
-              店先顔見せなし・即日日払い
+            <div className="text-[11px] font-bold text-white/90 leading-tight">
+              質問のみOK・お店直接募集
             </div>
-            <div className="text-xs sm:text-sm font-black tracking-tight leading-tight">
+            <div className="text-xs sm:text-sm font-bold tracking-tight leading-tight">
               LINEで無料相談する
             </div>
           </div>

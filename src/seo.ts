@@ -17,7 +17,7 @@ export interface SeoConfig {
 }
 
 export const BASE_SITE_URL = 'https://osaka-shinodayamashinchi-recruit.com';
-export const DEFAULT_OG_IMAGE = `${BASE_SITE_URL}/images/shinodayama_hero_banner_1792225964954.jpg`;
+export const DEFAULT_OG_IMAGE = `${BASE_SITE_URL}/images/hero_ryokan_exterior_new.jpg`;
 const DEFAULT_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
 
 declare const __BUILD_DATE_ISO__: string | undefined;

@@ -24,32 +24,26 @@ export default function WorkFlowSection({
   const steps: StepItem[] = [
     {
       step: '01',
-      title: 'LINEでお問い合わせ',
-      desc: 'まずは当店公式LINEから、気になる点やご希望（曜日・時間帯・質問のみでも可）をお送りください。',
+      title: 'LINEで相談',
+      desc: 'まずは公式LINEから、仕事内容やシフト・寮など気になる点をお気軽にお送りください。応募前の質問だけでも大丈夫です。',
       icon: 'MessageCircle',
     },
     {
       step: '02',
-      title: '仕事内容・条件のご説明',
-      desc: '当店でのお仕事内容、報酬の仕組み、待機環境やルールについて事前に分かりやすくご案内します。',
-      icon: 'FileText',
+      title: '見学・説明',
+      desc: '実際のお店の雰囲気や待機場所をご覧いただきながら、報酬の仕組みや勤務条件・ルールを事前に丁寧にご説明します（履歴書不要・私服OK）。',
+      icon: 'Building2',
     },
     {
       step: '03',
-      title: '面接・相談',
-      desc: '信太山新地にある当店へお越しいただき（履歴書不要・私服OK）、ご希望を伺いながら館内の雰囲気もご確認いただけます。',
-      icon: 'Coffee',
-    },
-    {
-      step: '04',
-      title: '条件の確認・意思確認',
-      desc: '当店の勤務条件や待遇に納得いただいたうえで働くかどうかをご判断ください。体験入店のご相談も可能です。',
+      title: '希望者はお試し勤務',
+      desc: '条件に納得いただいたうえで、ご希望の方のみお試し勤務（体験入店・当日現金日払い）へ進めます。見学のみで持ち帰って検討しても構いません。',
       icon: 'ClipboardCheck',
     },
     {
-      step: '05',
-      title: '勤務開始',
-      desc: 'ご希望のペースに合わせてお仕事スタート。初日も当店の仲居さん・女性スタッフが近くでサポートします。',
+      step: '04',
+      title: 'お仕事開始',
+      desc: 'ご自身の希望ペースに合わせて勤務スタート。初日も専任の女性サポート担当と現場の仲居スタッフがフォローします。',
       icon: 'CheckCircle2',
     },
   ];
@@ -63,34 +57,31 @@ export default function WorkFlowSection({
             FLOW
           </p>
           <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            信太山新地 求人の応募からお仕事開始までの流れ
+            応募からお仕事開始までの流れ
           </h2>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
-            まずは相談や見学だけでも大丈夫です。納得してから始められます。
+            無理な勧誘はありません。説明を聞いてご納得いただいてから進められます。
           </p>
         </div>
 
-        {/* 5 Steps: PC 5-column cards, Mobile clean vertical timeline */}
-        <div className="grid grid-cols-1 md:grid-cols-5 gap-4 mb-10">
+        {/* 4 Steps: PC 4-column, Mobile clean vertical cards */}
+        <div className="grid grid-cols-1 md:grid-cols-4 gap-4 sm:gap-5 mb-9">
           {steps.map((st, idx) => (
             <div
               key={st.step}
               className="relative bg-[#FFF6F8]/60 rounded-2xl border border-[#EFE2E7] p-5 flex md:flex-col gap-4 md:gap-0 items-start"
             >
-              {/* Step & Icon */}
-              <div className="flex md:w-full items-center justify-between gap-2 md:mb-4 shrink-0">
-                <div className="flex flex-col md:flex-row md:items-center gap-2">
-                  <div className="w-10 h-10 rounded-xl bg-white border border-[#EFE2E7] text-[#A65D79] flex items-center justify-center shrink-0">
-                    <LucideIcon name={st.icon} size={18} />
-                  </div>
-                  <span className="font-display font-bold text-sm text-[#E85B91] text-center md:text-left">
-                    STEP {st.step}
-                  </span>
+              <div className="flex md:w-full items-center gap-2.5 md:mb-4 shrink-0">
+                <div className="w-10 h-10 rounded-xl bg-white border border-[#EFE2E7] text-[#A65D79] flex items-center justify-center shrink-0">
+                  <LucideIcon name={st.icon} size={18} />
                 </div>
+                <span className="font-display font-bold text-sm text-[#E85B91] tabular-nums">
+                  STEP {st.step}
+                </span>
               </div>
 
               <div className="flex-1">
-                <h3 className="font-display font-bold text-sm sm:text-base text-[#333333] mb-2 leading-snug">
+                <h3 className="font-display font-bold text-base text-[#333333] mb-2 leading-snug">
                   {st.title}
                 </h3>
                 <p className="text-xs sm:text-[13px] text-[#4A4A4A] leading-relaxed">
@@ -110,13 +101,13 @@ export default function WorkFlowSection({
           ))}
         </div>
 
-        {/* Reassurance Box & Links */}
+        {/* Non-pushy Reassurance & Links */}
         <div className="bg-[#F7F2EC] border border-[#E9DFD4] rounded-2xl p-6 text-center max-w-2xl mx-auto">
           <h3 className="font-display font-bold text-base sm:text-lg text-[#333333] mb-2">
-            話を聞いたうえで、お断りいただいても構いません
+            見学や説明を聞いたあとにお断りいただいても大丈夫です
           </h3>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-5">
-            当店の見学や説明を聞いたあとに「少し考えたい」という場合は、その場で無理に決める必要はありません。雰囲気や条件に納得してから決めていただけます。
+            まずは店舗の雰囲気や条件を確認して、「自分に合いそうか」をゆっくりご判断ください。その場での即決をお願いすることはありません。
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
             {onCtaclick && (
@@ -126,7 +117,7 @@ export default function WorkFlowSection({
                 className="w-full sm:w-auto px-6 py-3 rounded-xl bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-xs sm:text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <LucideIcon name="MessageCircle" size={16} className="fill-white" />
-                <span>LINEで流れや持ち物を聞く</span>
+                <span>LINEで相談・見学日程を聞く</span>
               </button>
             )}
             {onNavigateDetail && (
@@ -139,7 +130,7 @@ export default function WorkFlowSection({
                 id="flow-detail-link-btn"
                 className="w-full sm:w-auto px-5 py-3 rounded-xl bg-white hover:bg-[#FFF6F8] text-[#A65D79] font-bold text-xs sm:text-sm border border-[#E2CED6] transition-colors inline-flex items-center justify-center gap-1.5"
               >
-                <span>面接・体験の流れを詳しく見る</span>
+                <span>面接・お試し勤務の詳細を見る</span>
                 <LucideIcon name="ChevronRight" size={14} />
               </a>
             )}

@@ -59,4 +59,4 @@ A. 基本的なお化粧直し用品やヘアアイロン等は待機所に備�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-21
+- 最終更新日: 2026-11-22

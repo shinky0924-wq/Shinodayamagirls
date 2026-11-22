@@ -44,18 +44,18 @@ export default function Footer({
   }, []);
 
   const sectionLinks = [
-    { name: '信太山新地 求人トップ', action: 'section', target: '#hero' },
-    { name: '信太山ガールズの5つの魅力', action: 'section', target: '#reasons' },
-    { name: 'あなたに合った働き方', action: 'section', target: '#workstyle-finder' },
-    { name: '仕事内容の紹介', action: 'section', target: '#job-intro' },
-    { name: 'お給料・報酬について', action: 'section', target: '#salary-overview' },
-    { name: '働く環境・設備', action: 'section', target: '#environment' },
-    { name: '実際に働く女性の声', action: 'section', target: '#voice' },
-    { name: '信太山ガールズの募集条件', action: 'section', target: '#jobs' },
-    { name: 'よくある質問', action: 'section', target: '#top-faq' },
-    { name: '応募からの流れ', action: 'section', target: '#flow' },
+    { name: '信太山ガールズ 求人トップ', action: 'section', target: '#hero' },
+    { name: '信太山ガールズとは？', action: 'section', target: '#about-store' },
+    { name: '当店が選ばれる6つの理由', action: 'section', target: '#reasons' },
+    { name: '仕事内容・1日の流れ', action: 'section', target: '#job-intro' },
+    { name: 'お給料・報酬システム', action: 'section', target: '#salary-overview' },
+    { name: '希望別の働き方ガイド', action: 'section', target: '#workstyle-finder' },
+    { name: '店舗・設備・働く環境', action: 'section', target: '#environment' },
+    { name: '信太山新地　信太山ガールズの募集要項', action: 'section', target: '#jobs' },
+    { name: '応募から開始までの流れ', action: 'section', target: '#flow' },
+    { name: '信太山新地のよくある質問（16選）', action: 'section', target: '#top-faq' },
     { name: 'LINE相談・お問い合わせ', action: 'section', target: '#consultation' },
-    { name: '応募前に知っておきたい情報', action: 'section', target: '#recruit-hub' },
+    { name: 'テーマ別詳細ガイド', action: 'section', target: '#recruit-hub' },
   ];
 
   const workstyleLinks = [
