@@ -51,11 +51,12 @@ export default function Footer({
     { name: 'お給料・報酬システム', action: 'section', target: '#salary-overview' },
     { name: '希望別の働き方ガイド', action: 'section', target: '#workstyle-finder' },
     { name: '店舗・設備・働く環境', action: 'section', target: '#environment' },
+    { name: '働く女性の体験談・働き方例', action: 'section', target: '#voice' },
     { name: '信太山新地　信太山ガールズの募集要項', action: 'section', target: '#jobs' },
     { name: '応募から開始までの流れ', action: 'section', target: '#flow' },
     { name: '信太山新地のよくある質問（16選）', action: 'section', target: '#top-faq' },
     { name: 'LINE相談・お問い合わせ', action: 'section', target: '#consultation' },
-    { name: 'テーマ別詳細ガイド', action: 'section', target: '#recruit-hub' },
+    { name: 'テーマ別の詳細ガイドページ', action: 'section', target: '#recruit-hub' },
   ];
 
   const workstyleLinks = [

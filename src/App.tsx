@@ -12,6 +12,7 @@ import JobIntroSection from './components/JobIntroSection';
 import SalaryOverviewSection from './components/SalaryOverviewSection';
 import WorkstyleFinderSection from './components/WorkstyleFinderSection';
 import EnvironmentSection from './components/EnvironmentSection';
+import Testimonials from './components/Testimonials';
 import JobRequirementsSection from './components/JobRequirementsSection';
 import WorkFlowSection from './components/WorkFlowSection';
 import TopFaqSection from './components/TopFaqSection';
@@ -509,7 +510,12 @@ export default function App() {
               <EnvironmentSection onCtaclick={handleCtaclick} />
             </div>
 
-            {/* Section 9: 信太山ガールズの募集要項 */}
+            {/* 実際に働く女性の体験談・働き方例 */}
+            <div className="cv-auto">
+              <Testimonials onCtaclick={handleCtaclick} />
+            </div>
+
+            {/* Section 9: 信太山新地　信太山ガールズの募集要項 */}
             <div className="cv-auto">
               <JobRequirementsSection
                 onCtaclick={handleCtaclick}

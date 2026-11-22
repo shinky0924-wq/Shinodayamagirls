@@ -2072,6 +2072,23 @@ async function main() {
       <h2 class="text-xl font-bold text-zinc-900 mb-3">実際に働く環境をご紹介</h2>
       <p class="text-sm text-zinc-700 leading-relaxed">店舗外観（大阪府和泉市・信太山新地）、客室・室内、待機場所（店先顔出しなし・空調・Wi-Fi完備）、設備・アメニティ、JR信太山駅周辺の個室寮・住環境、JR阪和線「信太山駅」徒歩約5分のアクセスまで事前に確認いただけます。</p>
     </section>
+    <section id="voice" class="mb-8">
+      <h2 class="text-xl font-bold text-zinc-900 mb-3">信太山新地で働く女性の体験談・働き方例</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
+        <div class="p-4 rounded-2xl bg-rose-50/50 border border-rose-100">
+          <p class="font-bold text-rose-700 mb-1">まいさん（仮名・24歳｜未経験スタート）</p>
+          <p class="text-zinc-700 leading-relaxed">在籍8ヶ月・週4日・昼〜夕方。店先での顔出しがない待機方式と仲居スタッフの案内で未経験でも安心して始められ、退勤時の全額現金手渡しで両立しています。</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-rose-50/50 border border-rose-100">
+          <p class="font-bold text-rose-700 mb-1">ゆりさん（仮名・33歳｜30代・家庭と両立）</p>
+          <p class="text-zinc-700 leading-relaxed">在籍1年・週2日・平日昼11:00〜16:00。お酒を伴う接客や残業がなく、家庭の予定を優先しながら自分のペースで無理なく続けられています。</p>
+        </div>
+        <div class="p-4 rounded-2xl bg-rose-50/50 border border-rose-100">
+          <p class="font-bold text-rose-700 mb-1">あやかさん（仮名・28歳｜遠方・寮利用）</p>
+          <p class="text-zinc-700 leading-relaxed">短期滞在2週間。JR信太山駅周辺の家具・家電付き個室寮や往復交通費の条件を応募前にLINEで確認できたため、遠方からでも安心して働けました。</p>
+        </div>
+      </div>
+    </section>
     <section id="jobs" class="mb-8">
       <h2 class="text-xl font-bold text-zinc-900 mb-3">信太山新地　信太山ガールズの募集要項</h2>
       <ul class="space-y-1.5 text-xs sm:text-sm text-zinc-700 mb-4">
@@ -2101,7 +2118,7 @@ async function main() {
       <p><a href="https://lin.ee/Z70RRKH" class="inline-block px-5 py-2.5 rounded-xl bg-[#06C755] text-white font-bold text-sm">LINEで無料相談する（https://lin.ee/Z70RRKH）</a></p>
     </section>
     <section id="recruit-hub" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-2">テーマ別の詳細ガイド・関連ページ</h2>
+      <h2 class="text-xl font-bold text-zinc-900 mb-2">信太山新地　求人募集　テーマ別の詳細ガイドページ</h2>
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs sm:text-sm font-bold mb-3">
         <a href="${BASE_DOMAIN}/job" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">仕事内容・1日の流れ</a>
         <a href="${BASE_DOMAIN}/salary" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">お給料・日払い条件</a>

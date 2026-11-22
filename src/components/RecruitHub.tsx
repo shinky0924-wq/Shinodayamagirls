@@ -180,12 +180,11 @@ export default function RecruitHub({
           <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
             RECRUIT GUIDE
           </p>
-          <h2 className="font-display font-bold text-xl sm:text-2xl text-[#333333] leading-snug mb-2 text-balance">
-            テーマ別の詳細ガイド・関連ページ
+          <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug text-balance">
+            信太山新地　求人募集
+            <br />
+            テーマ別の詳細ガイドページ
           </h2>
-          <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
-            さらに詳しく知りたいテーマがある場合は、各専門ガイドページもあわせてご覧ください。
-          </p>
         </div>
 
         {/* Clean Compact Icon & Link Directory (Zero Duplicate Old Images) */}
