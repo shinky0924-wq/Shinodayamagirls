@@ -34,22 +34,22 @@ export default function AboutStoreSection({ onCtaclick }: AboutStoreSectionProps
   return (
     <section
       id="about-store"
-      className="py-16 sm:py-20 bg-[#F5EFE8]/65 border-y border-[#EAE0D5]"
+      className="py-16 sm:py-20 bg-[#FBF4F6]/70 border-y border-[#F2DFE6]"
     >
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading & Intro Copy */}
         <div className="max-w-3xl mx-auto text-center mb-10 sm:mb-12">
-          <p className="text-xs font-bold tracking-[0.18em] text-[#9E5465] uppercase mb-2">
+          <p className="text-xs font-bold tracking-[0.18em] text-[#B45A76] uppercase mb-2">
             ABOUT US
           </p>
           <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
             信太山ガールズとは？
           </h2>
-          <p className="font-display font-bold text-base sm:text-lg text-[#884353] leading-snug mb-5 text-balance">
+          <p className="font-display font-bold text-base sm:text-lg text-[#94435C] leading-snug mb-5 text-balance">
             女性一人ひとりと向き合い、正直で誠実な対応を大切にしています。
           </p>
 
-          <div className="space-y-3.5 text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-left sm:text-center bg-white rounded-2xl border border-[#EAE0D5] p-6 sm:p-8">
+          <div className="space-y-3.5 text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-left sm:text-center bg-white rounded-3xl border border-[#EFE0E6] p-6 sm:p-8 shadow-[0_6px_22px_rgba(180,90,118,0.05)]">
             <p>
               お仕事を探すとき、気になることや不安に感じることは人それぞれです。
             </p>
@@ -72,13 +72,13 @@ export default function AboutStoreSection({ onCtaclick }: AboutStoreSectionProps
             {coreValues.map((val) => (
               <article
                 key={val.number}
-                className="bg-white rounded-2xl border border-[#EAE0D5] p-6 sm:p-7 flex flex-col h-full shadow-[0_2px_10px_rgba(61,52,49,0.03)]"
+                className="bg-white rounded-3xl border border-[#EFE0E6] p-6 sm:p-7 flex flex-col h-full shadow-[0_6px_20px_rgba(180,90,118,0.05)]"
               >
                 <div className="flex items-center justify-between gap-3 mb-4">
-                  <div className="w-11 h-11 rounded-xl bg-[#F8EFF1] text-[#9E5465] flex items-center justify-center shrink-0">
+                  <div className="w-11 h-11 rounded-2xl bg-[#FDF0F4] text-[#C45B7A] flex items-center justify-center shrink-0">
                     <LucideIcon name={val.icon} size={20} />
                   </div>
-                  <span className="font-display font-bold text-sm text-[#9E5465] tabular-nums">
+                  <span className="font-display font-bold text-sm text-[#C45B7A] tabular-nums">
                     {val.number}
                   </span>
                 </div>

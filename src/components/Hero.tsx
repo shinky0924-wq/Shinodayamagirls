@@ -25,25 +25,40 @@ export default function Hero({
 }: HeroProps) {
   const effectiveUpdated = getEffectiveLastUpdated(lastUpdated);
 
-  const supportPoints = [
+  const summaryItems = [
     {
-      label: 'お店による直接募集',
-      detail: '仲介・紹介業者を介さず採用担当店が直接ご案内',
-      icon: 'Store',
+      icon: 'Sparkles',
+      label: '報酬システム',
+      value: '15分 3,800円〜',
     },
     {
-      label: '募集条件を事前に確認',
-      detail: '仕事内容・報酬・待遇・注意点を応募前に開示',
-      icon: 'FileCheck2',
+      icon: 'Wallet',
+      label: 'お支払い',
+      value: '即日全額現金日払い',
     },
     {
-      label: '希望や不安を相談できる',
-      detail: '応募を決める前の質問や見学のみのご相談も歓迎',
-      icon: 'MessageSquareHeart',
+      icon: 'Clock',
+      label: '勤務時間',
+      value: '10:00〜24:00',
+    },
+    {
+      icon: 'Calendar',
+      label: 'シフト頻度',
+      value: '週1日から相談可能',
+    },
+    {
+      icon: 'ShieldCheck',
+      label: '応募資格',
+      value: '満20歳以上',
+    },
+    {
+      icon: 'HeartHandshake',
+      label: '応募経験',
+      value: '未経験者歓迎',
     },
   ];
 
-  const handleScrollJobs = () => {
+  const handleScrollRequirements = () => {
     if (onScrollToRequirements) {
       onScrollToRequirements();
     } else {
@@ -54,11 +69,11 @@ export default function Hero({
 
   return (
     <section
-      className="relative pt-7 sm:pt-11 lg:pt-14 pb-12 sm:pb-16 bg-gradient-to-b from-[#FCFBF8] via-[#FAF5F1] to-white overflow-hidden"
+      className="relative pt-8 sm:pt-12 lg:pt-14 pb-10 sm:pb-14 bg-gradient-to-b from-[#FFF8FA] via-[#FDF4F6] to-[#FCFBF8] overflow-hidden border-b border-[#F3E5EA]"
       id="hero"
     >
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        {/* Quiet Inline Location / Date Eyebrow */}
+        {/* Quiet Top Meta */}
         <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 mb-4 text-xs text-[#786B66]">
           <span id="hero-tagline" className="font-bold text-[#9E5465]">
             {content.tagline || '信太山ガールズ｜公式直接求人'}
@@ -69,97 +84,93 @@ export default function Hero({
           <span>{effectiveUpdated} 更新</span>
         </div>
 
-        {/* Desktop Split: Left Typography + Right Original Landscape Visual / Mobile Vertical Stack */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center mb-8 sm:mb-10">
-          {/* Left Column: Main Copy, H1, Subcopy, 3 Points & Dual CTAs */}
+        {/* Main 2-Column Split */}
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-11 items-center mb-8 sm:mb-10">
+          {/* Left Column: Clean Typography + Paragraph Rhythm + Dual CTAs */}
           <div className="lg:col-span-6 text-left">
             <p className="font-sans font-bold text-sm sm:text-base text-[#9E5465] mb-2">
               {content.titleLine1 || '信太山新地でお仕事を探している女性へ。'}
             </p>
 
-            <h1
-              className="font-display font-bold text-[26px] sm:text-4xl lg:text-[40px] text-[#3D3431] leading-[1.3] mb-4 tracking-tight text-balance"
-              id="hero-title"
-            >
-              <span className="block">信太山新地の女性向け求人</span>
-              <span className="block text-[#884353] mt-1">信太山ガールズ</span>
+            <h1 className="mb-5 text-balance" id="hero-title">
+              <span className="block font-rounded font-bold text-[20px] sm:text-[26px] lg:text-[28px] text-[#5A4F4B] leading-[1.35] tracking-wide">
+                <span className="relative inline-block z-0 pb-0.5">
+                  信太山新地求人なら
+                  <span
+                    aria-hidden="true"
+                    className="absolute left-0 right-0 bottom-0.5 h-[7px] rounded-full bg-[#F4D5DF]/90 -z-10"
+                  />
+                </span>
+              </span>
+              <span className="block font-brand-title font-normal text-[31px] sm:text-[42px] lg:text-[46px] text-[#9E5465] leading-[1.22] mt-1.5 tracking-[0.02em] drop-shadow-[0_2px_0_rgba(255,255,255,0.95)]">
+                <span className="inline-flex items-center gap-0.5">
+                  <span>信太山ガールズ</span>
+                  <span className="inline-block text-[#D86A87] text-[28px] sm:text-[38px] lg:text-[42px] ml-0.5 rotate-[10deg] -translate-y-0.5 drop-shadow-[0_2px_6px_rgba(216,106,135,0.28)]">
+                    ♡
+                  </span>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    className="w-4 h-4 sm:w-5 sm:h-5 text-[#E6A3B5] -translate-y-3 -ml-0.5 shrink-0"
+                    fill="currentColor"
+                  >
+                    <path d="M12 2L14.2 8.8L21 11L14.2 13.2L12 20L9.8 13.2L3 11L9.8 8.8L12 2Z" />
+                  </svg>
+                </span>
+              </span>
             </h1>
 
             <div
-              className="font-sans text-sm sm:text-base text-[#5A4F4B] leading-relaxed mb-6 space-y-1 text-pretty"
+              className="font-sans text-[14.5px] sm:text-[15.5px] text-[#4E4440] leading-[1.85] mb-6 space-y-3 text-pretty"
               id="hero-description"
             >
-              <p className="font-bold text-[#3D3431]">
-                {content.descriptionLine1 || 'お店が直接募集・ご案内。'}
+              <p>
+                初めてでも安心できるよう、お仕事の内容やお給料の仕組み、働き方まで事前にわかりやすくご案内しています。
               </p>
               <p>
-                {content.descriptionLine2 ||
-                  '仕事内容・お給料・待遇・働き方まで、応募前に分かりやすくご紹介します。'}
+                お店が直接募集する公式求人窓口だからこそ、仲介手数料や無理な勧誘、あいまいな説明はありません。
+              </p>
+              <p>
+                「まずは話だけ聞いてみたい」「お店の雰囲気を見てみたい」という方も、気軽にLINEからご相談ください。
               </p>
             </div>
 
-            {/* 3 Honest Reassurance Points */}
-            <ul
-              className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-2.5 mb-7"
-              aria-label="募集の特徴"
-              id="hero-reassurance-points"
-            >
-              {supportPoints.map((pt) => (
-                <li
-                  key={pt.label}
-                  className="bg-white border border-[#EAE0D5] rounded-xl px-4 py-3 flex items-start gap-3"
-                >
-                  <div className="w-8 h-8 rounded-lg bg-[#F8EFF1] text-[#9E5465] flex items-center justify-center shrink-0 mt-0.5">
-                    <LucideIcon name={pt.icon} size={17} />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="font-bold text-sm text-[#3D3431] leading-snug">
-                      {pt.label}
-                    </p>
-                    <p className="text-xs text-[#786B66] leading-snug mt-0.5">
-                      {pt.detail}
-                    </p>
-                  </div>
-                </li>
-              ))}
-            </ul>
-
-            {/* Dual CTA Buttons */}
+            {/* Dual CTAs: LINE Green Primary Left + White Outlined Secondary Right */}
             <div
               className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3"
               id="hero-primary-ctas"
             >
               <button
                 type="button"
-                onClick={handleScrollJobs}
-                id="hero-requirements-btn"
-                className="sm:flex-1 min-h-[52px] bg-white hover:bg-[#F5EFE8] text-[#3D3431] font-display font-bold text-sm sm:text-base py-3.5 px-5 rounded-xl border border-[#DFD2C5] hover:border-[#9E5465] transition-colors flex items-center justify-center gap-2 cursor-pointer"
-              >
-                <LucideIcon name="ClipboardList" size={18} className="text-[#9E5465] shrink-0" />
-                <span>募集要項を見る</span>
-              </button>
-
-              <button
-                type="button"
                 onClick={onCtaclick}
                 id="hero-line-cta-btn"
-                className="sm:flex-1 min-h-[52px] bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white font-display font-bold text-sm sm:text-base py-3.5 px-5 rounded-xl shadow-[0_4px_14px_rgba(6,199,85,0.24)] transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                className="min-h-[52px] sm:px-7 bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white font-display font-bold text-sm sm:text-[15px] py-3.5 px-6 rounded-xl shadow-[0_4px_14px_rgba(6,199,85,0.25)] transition-colors flex items-center justify-center gap-2 cursor-pointer"
               >
                 <LucideIcon name="MessageCircle" size={19} className="shrink-0 fill-white" />
                 <span>{content.ctaButtonText || 'LINEで相談する'}</span>
               </button>
+
+              <button
+                type="button"
+                onClick={handleScrollRequirements}
+                id="hero-requirements-btn"
+                className="min-h-[52px] sm:px-6 bg-white hover:bg-[#FDF5F7] text-[#884353] font-display font-bold text-sm sm:text-[15px] py-3.5 px-6 rounded-xl border border-[#DFC8CE] hover:border-[#9E5465] transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-[0_2px_8px_rgba(158,84,101,0.06)]"
+              >
+                <span>募集要項を見る</span>
+                <LucideIcon name="ArrowDown" size={16} className="text-[#9E5465] shrink-0" />
+              </button>
             </div>
 
-            <p className="text-xs text-[#786B66] mt-3 flex items-center gap-1.5">
-              <LucideIcon name="Check" size={14} className="text-[#9E5465] shrink-0" />
-              <span>{content.badgeText || '応募を決める前の質問やご相談だけでも大丈夫です'}</span>
+            <p className="text-xs text-[#6E605B] mt-3.5 flex items-center gap-1.5">
+              <LucideIcon name="CheckCircle2" size={15} className="text-[#D86A87] shrink-0" />
+              <span>{content.badgeText || 'お店直接募集だから未経験の方も安心のサポート体制・事前質問だけでもOK'}</span>
             </p>
           </div>
 
-          {/* Right Column: Clean Responsive Visual (PC: Landscape 16:9 / Mobile: Portrait 3:4, Zero Text Baked on Image) */}
+          {/* Right Column: Clean White Framed Visual Card */}
           <div className="lg:col-span-6" id="hero-visual">
-            <figure className="bg-white p-2 sm:p-2.5 rounded-2xl border border-[#EAE0D5] shadow-[0_8px_28px_rgba(61,52,49,0.06)] overflow-hidden">
-              <div className="relative rounded-xl overflow-hidden bg-[#F5EFE8]">
+            <figure className="bg-white p-2.5 sm:p-3.5 rounded-3xl border border-[#EFE2E7] shadow-[0_12px_32px_rgba(158,84,101,0.08)] overflow-hidden">
+              <div className="relative rounded-2xl overflow-hidden bg-[#F5EFE8]">
                 <picture>
                   <source
                     media="(max-width: 639px)"
@@ -174,35 +185,47 @@ export default function Hero({
                   <img
                     src="/images/hero_woman_search_pc_960w.webp"
                     alt="落ち着いた空間で求人情報を確認しながら相談を検討している女性のイメージ"
-                    className="w-full h-auto object-cover aspect-[3/4] sm:aspect-[16/9] object-center"
+                    className="w-full h-auto object-cover aspect-[3/4] sm:aspect-[16/10] object-center"
                     decoding="async"
                     loading="eager"
                     fetchPriority="high"
                     width={960}
-                    height={540}
+                    height={600}
                     referrerPolicy="no-referrer"
                     id="hero-img-element"
                   />
                 </picture>
               </div>
-              <figcaption className="px-2.5 pt-2.5 pb-1 text-[11px] sm:text-xs text-[#786B66] leading-relaxed">
-                ※画像はイメージです。応募前に仕事内容・お給料・待遇・働き方をひとつずつご確認いただけます。
+              <figcaption className="px-2 pt-2.5 pb-0.5 text-[11px] sm:text-xs text-[#786B66] text-right">
+                ※落ち着いた空間で求人を確認するイメージ画像です
               </figcaption>
             </figure>
           </div>
         </div>
 
-        {/* Concise Overview Strip */}
+        {/* Bottom 6-Column Summary Strip (Matching Reference Layout with Honest Store Facts) */}
         <div
           id="ai-direct-summary"
-          className="rounded-2xl bg-[#F5EFE8]/75 border border-[#EAE0D5] px-4 py-4 sm:px-6 sm:py-4 text-left"
+          className="bg-white rounded-2xl border border-[#EFE2E7] shadow-[0_4px_20px_rgba(158,84,101,0.05)] overflow-hidden"
         >
-          <p className="text-xs font-bold text-[#884353] mb-1">
-            信太山ガールズ 求人概要（大阪府和泉市・信太山新地）
-          </p>
-          <p className="ai-direct-answer text-xs sm:text-sm text-[#3D3431] leading-relaxed">
-            信太山ガールズは、大阪府和泉市の信太山新地にある旅館スタイルのお店が女性を直接募集している公式求人サイトです。店先で顔を見せて立つことはなく、待機所で待機し仲居スタッフのご案内で個室接客（15分3,800円〜・即日全額現金日払い・週1日〜相談可）を行います。
-          </p>
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-[1px] bg-[#F3E5EA]">
+            {summaryItems.map((item) => (
+              <div key={item.label} className="bg-white px-4 py-3.5 sm:py-4 text-left">
+                <div className="flex items-center gap-1.5 text-[11px] font-bold text-[#786B66] mb-1">
+                  <LucideIcon name={item.icon} size={13} className="text-[#D86A87] shrink-0" />
+                  <span>{item.label}</span>
+                </div>
+                <p className="font-display font-bold text-[13.5px] sm:text-sm text-[#3D3431] leading-snug">
+                  {item.value}
+                </p>
+              </div>
+            ))}
+          </div>
+          <div className="border-t border-[#F4EAEF] bg-[#FFFDFE] px-4 sm:px-5 py-2.5">
+            <p className="ai-direct-answer text-[11px] sm:text-xs text-[#6E605B] leading-relaxed">
+              ※店先での顔出しなし・待機所待機スタイル（15分 3,800円〜／30分 7,600円〜／60分 15,200円〜・天引き0円）。実際の収入は出勤時間・日数・ご来店状況により変動します。満20歳未満および高校生の方は応募できません。
+            </p>
+          </div>
         </div>
       </div>
     </section>

@@ -1,17 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Plus Jakarta Sans", "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
-  --font-sans: "Noto Sans JP", "Plus Jakarta Sans", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
-  --font-brand-title: "Mochiy Pop P One", "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
-  --font-brand-sub: "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
-  --color-primary-rose: #9E5465;
-  --color-primary-rose-dark: #884353;
-  --color-accent-pink: #B9838F;
-  --color-accent-pink-hover: #9E5465;
-  --color-soft-pink: #F8EFF1;
-  --color-warm-beige: #F5EFE8;
-  --color-ivory: #FCFBF8;
+  --font-display: "Zen Maru Gothic", "Plus Jakarta Sans", "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
+  --font-sans: "Noto Sans JP", "Zen Maru Gothic", "Plus Jakarta Sans", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+  --font-brand-title: "Mochiy Pop P One", "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
+  --font-brand-sub: "Zen Maru Gothic", "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
+  --font-rounded: "Zen Maru Gothic", "Mochiy Pop P One", "Hiragino Maru Gothic ProN", "Noto Sans JP", sans-serif;
+  --color-primary-rose: #B45A76;
+  --color-primary-rose-dark: #94435C;
+  --color-accent-pink: #D8879F;
+  --color-accent-pink-hover: #B45A76;
+  --color-soft-pink: #FDF1F5;
+  --color-warm-beige: #FAF3EE;
+  --color-ivory: #FFFCFA;
   --color-charcoal: #3D3431;
   --color-secondary: #9E5465;
   --color-secondary-hover: #884353;

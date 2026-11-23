@@ -1951,6 +1951,11 @@ async function main() {
       <p class="mt-3"><a href="https://lin.ee/Z70RRKH" class="inline-block px-5 py-2.5 rounded-xl bg-[#06C755] text-white font-bold text-sm">LINEで相談する</a></p>
       <p class="mt-2 text-xs text-[#786B66]">${escapeHtml(siteContent?.hero?.badgeText || '応募を決める前の質問やご相談だけでも大丈夫です')}</p>
     </section>
+    <section id="campaign" class="mb-8 p-5 rounded-2xl bg-[#FFF8FA] border border-[#E7CFD7]">
+      <h2 class="text-xl font-bold text-[#3D3431] mb-2">年末年始 入店お祝い金 一律10万円キャンペーン</h2>
+      <p class="text-sm text-[#5A4F4B] leading-relaxed mb-2">対象期間：2026年12月1日〜2027年1月5日まで（※定員に達し次第終了）。通常のお給料（15分3,800円〜・即日全額現金日払い）とは別に、一律10万円のお祝い金を支給します。</p>
+      <p class="text-xs sm:text-sm text-[#5A4F4B]">支給条件：規定出勤日数あり（具体的な規定日数や支給時期は、応募前のLINE相談・面談時に書面と口頭で事前にご案内します）。満20歳以上の女性対象。</p>
+    </section>
     <section id="about-store" class="mb-8">
       <h2 class="text-xl font-bold text-[#3D3431] mb-2">信太山ガールズとは？</h2>
       <p class="font-bold text-sm text-[#884353] mb-2">女性一人ひとりと向き合い、正直で誠実な対応を大切にしています。</p>
@@ -2066,7 +2071,7 @@ async function main() {
   `;
 
   const rootSsrShell = buildSsrRootShell({
-    heading: '信太山新地の女性向け求人 信太山ガールズ',
+    heading: '信太山新地求人なら 信太山ガールズ♡',
     hideLeadInSsr: true,
     ssrBodyHtml: topPageBodyHtml
   });

@@ -6,6 +6,7 @@
 import React, { lazy, Suspense } from 'react';
 import {
   AlertCircle,
+  ArrowDown,
   ArrowLeft,
   ArrowRight,
   ArrowUp,
@@ -30,6 +31,7 @@ import {
   Copy,
   EyeOff,
   FileText,
+  Gift,
   HeartHandshake,
   HelpCircle,
   Home,
@@ -52,6 +54,7 @@ import {
 
 const HOME_ICON_MAP: Record<string, LucideIconComponent> = {
   AlertCircle,
+  ArrowDown,
   ArrowLeft,
   ArrowRight,
   ArrowUp,
@@ -76,6 +79,7 @@ const HOME_ICON_MAP: Record<string, LucideIconComponent> = {
   Copy,
   EyeOff,
   FileText,
+  Gift,
   HeartHandshake,
   HelpCircle,
   Home,

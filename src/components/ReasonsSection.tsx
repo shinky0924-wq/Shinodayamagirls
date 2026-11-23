@@ -34,13 +34,13 @@ export default function ReasonsSection({ reasons }: ReasonsSectionProps) {
             <article
               key={reason.number}
               id={`charm-card-${reason.number}`}
-              className="rounded-2xl bg-[#FCFBF8] border border-[#EAE0D5] p-6 sm:p-7 flex flex-col h-full shadow-[0_2px_10px_rgba(61,52,49,0.03)]"
+              className="rounded-3xl bg-[#FFF9FB] border border-[#F1DCE3] p-6 sm:p-7 flex flex-col h-full shadow-[0_6px_18px_rgba(180,90,118,0.04)]"
             >
               <div className="flex items-center justify-between gap-3 mb-4">
-                <div className="w-11 h-11 rounded-xl bg-[#F8EFF1] text-[#9E5465] flex items-center justify-center shrink-0">
+                <div className="w-11 h-11 rounded-2xl bg-[#FDEEF3] text-[#C45B7A] flex items-center justify-center shrink-0">
                   <LucideIcon name={reason.iconName} size={20} />
                 </div>
-                <span className="font-display font-bold text-base text-[#9E5465] tabular-nums">
+                <span className="font-display font-bold text-base text-[#C45B7A] tabular-nums">
                   {reason.number}
                 </span>
               </div>

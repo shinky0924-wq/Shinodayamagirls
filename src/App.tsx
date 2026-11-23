@@ -6,6 +6,7 @@
 import { useState, useEffect, lazy, Suspense } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
+import NewYearBonusBanner from './components/NewYearBonusBanner';
 import AboutStoreSection from './components/AboutStoreSection';
 import ReasonsSection from './components/ReasonsSection';
 import JobIntroSection from './components/JobIntroSection';
@@ -476,6 +477,9 @@ export default function App() {
               onCtaclick={handleCtaclick}
               onScrollToRequirements={() => handleScrollToSection('jobs')}
             />
+
+            {/* 年末年始お祝い金キャンペーン（ファーストビュー直下・1か所） */}
+            <NewYearBonusBanner onCtaclick={handleCtaclick} />
 
             {/* 02. 信太山ガールズとは？ */}
             <AboutStoreSection onCtaclick={handleCtaclick} />
