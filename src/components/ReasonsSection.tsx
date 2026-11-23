@@ -16,64 +16,41 @@ export default function ReasonsSection({ reasons }: ReasonsSectionProps) {
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center max-w-lg sm:max-w-2xl mx-auto mb-10 sm:mb-12">
-          <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
+          <p className="text-xs font-bold tracking-[0.18em] text-[#9E5465] uppercase mb-2">
             {reasons.subtitle || '6 REASONS'}
           </p>
-          <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            {reasons.title || '当店が選ばれる6つの理由'}
+          <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
+            {reasons.title || '信太山ガールズが選ばれる6つの理由'}
           </h2>
-          <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
-            {reasons.description || '初めての方も無理なく働き方を検討できるよう、信太山ガールズが大切にしている店舗運営の特徴をご紹介します。'}
+          <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
+            {reasons.description ||
+              '初めて働く女性も、経験のある女性も、納得して安心して働き始められるよう大切にしている6つのポイントをご紹介します。'}
           </p>
         </div>
 
-        {/* 6 Cards: PC 3 cols x 2 rows, Mobile 1 col */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6">
+        {/* 6 Clean Cards: PC 3 cols x 2 rows, Mobile 1 col (Zero reused old images) */}
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 sm:gap-6 items-stretch">
           {reasons.items.map((reason) => (
             <article
               key={reason.number}
               id={`charm-card-${reason.number}`}
-              className="rounded-2xl bg-[#FFF6F8]/60 border border-[#EFE2E7] overflow-hidden shadow-[0_2px_12px_rgba(166,93,121,0.05)] flex flex-col justify-between"
+              className="rounded-2xl bg-[#FCFBF8] border border-[#EAE0D5] p-6 sm:p-7 flex flex-col h-full shadow-[0_2px_10px_rgba(61,52,49,0.03)]"
             >
-              <div>
-                {/* Distinct 3:2 Photo for each card */}
-                {reason.image && (
-                  <div className="relative aspect-[3/2] bg-[#F7F2EC] overflow-hidden">
-                    <img
-                      src={reason.image}
-                      alt={`${reason.title}のイメージ`}
-                      width={720}
-                      height={480}
-                      loading="lazy"
-                      decoding="async"
-                      className="w-full h-full object-cover"
-                    />
-                    <span className="absolute bottom-2 right-2 bg-black/55 text-white text-[10px] font-medium px-2 py-0.5 rounded">
-                      ※イメージ
-                    </span>
-                  </div>
-                )}
-
-                <div className="p-5 sm:p-6">
-                  <div className="flex items-center justify-between gap-3 mb-3">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-10 h-10 rounded-xl bg-white border border-[#EFE2E7] text-[#A65D79] flex items-center justify-center shrink-0">
-                        <LucideIcon name={reason.iconName} size={19} />
-                      </div>
-                      <span className="font-display font-bold text-lg text-[#E85B91] tabular-nums">
-                        {reason.number}
-                      </span>
-                    </div>
-                  </div>
-
-                  <h3 className="font-display font-bold text-base sm:text-lg text-[#333333] leading-snug mb-2">
-                    {reason.title}
-                  </h3>
-                  <p className="text-xs sm:text-sm text-[#4A4A4A] leading-relaxed">
-                    {reason.description}
-                  </p>
+              <div className="flex items-center justify-between gap-3 mb-4">
+                <div className="w-11 h-11 rounded-xl bg-[#F8EFF1] text-[#9E5465] flex items-center justify-center shrink-0">
+                  <LucideIcon name={reason.iconName} size={20} />
                 </div>
+                <span className="font-display font-bold text-base text-[#9E5465] tabular-nums">
+                  {reason.number}
+                </span>
               </div>
+
+              <h3 className="font-display font-bold text-base sm:text-lg text-[#3D3431] leading-snug mb-2.5">
+                {reason.number}｜{reason.title}
+              </h3>
+              <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed flex-1">
+                {reason.description}
+              </p>
             </article>
           ))}
         </div>

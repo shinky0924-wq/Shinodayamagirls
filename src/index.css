@@ -5,20 +5,21 @@
   --font-sans: "Noto Sans JP", "Plus Jakarta Sans", "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
   --font-brand-title: "Mochiy Pop P One", "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
   --font-brand-sub: "Noto Sans JP", "Hiragino Maru Gothic ProN", sans-serif;
-  --color-primary-rose: #A65D79;
-  --color-primary-rose-dark: #85465F;
-  --color-accent-pink: #E85B91;
-  --color-accent-pink-hover: #D4477D;
-  --color-soft-pink: #FFF6F8;
-  --color-warm-beige: #F7F2EC;
-  --color-charcoal: #333333;
-  --color-secondary: #C85378;
-  --color-secondary-hover: #B04165;
-  --color-secondary-container: #FFE4EC;
-  --color-on-surface: #18181B;
-  --color-on-surface-variant: #52525B;
-  --color-surface: #FFF8FA;
-  --color-surface-container: #FFF1F5;
+  --color-primary-rose: #9E5465;
+  --color-primary-rose-dark: #884353;
+  --color-accent-pink: #B9838F;
+  --color-accent-pink-hover: #9E5465;
+  --color-soft-pink: #F8EFF1;
+  --color-warm-beige: #F5EFE8;
+  --color-ivory: #FCFBF8;
+  --color-charcoal: #3D3431;
+  --color-secondary: #9E5465;
+  --color-secondary-hover: #884353;
+  --color-secondary-container: #F8EFF1;
+  --color-on-surface: #3D3431;
+  --color-on-surface-variant: #5A4F4B;
+  --color-surface: #FCFBF8;
+  --color-surface-container: #F5EFE8;
 }
 
 @layer base {
@@ -27,13 +28,13 @@
     scroll-padding-top: 72px;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    color: #333333;
-    background-color: #FFFFFF;
+    color: #3D3431;
+    background-color: #FCFBF8;
   }
 
   body {
-    background-color: #FFFFFF;
-    color: #333333;
+    background-color: #FCFBF8;
+    color: #3D3431;
     font-family: "Noto Sans JP", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
     line-height: 1.75;
   }
@@ -43,4 +44,3 @@
   content-visibility: auto;
   contain-intrinsic-size: auto 560px;
 }
-

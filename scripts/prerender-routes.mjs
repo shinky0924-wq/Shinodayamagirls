@@ -9,7 +9,7 @@ const rootDir = path.resolve(__dirname, '..');
 const distDir = path.join(rootDir, 'dist');
 
 const BASE_DOMAIN = 'https://osaka-shinodayamashinchi-recruit.com';
-const DEFAULT_IMAGE = `${BASE_DOMAIN}/images/hero_ryokan_exterior_new.jpg`;
+const DEFAULT_IMAGE = `${BASE_DOMAIN}/images/hero_woman_search_pc.jpg`;
 const DEFAULT_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
 
 function getFileLastMod(relPaths = [], fallback = '2026-11-15') {
@@ -504,11 +504,11 @@ function buildRouteHtml(baseHtml, routeMeta) {
   const imageUrl = toAbsoluteUrl(routeMeta.imagePath);
   const robotsDirective = routeMeta.robots || DEFAULT_ROBOTS;
 
-  // Strip root-only JobPosting / root BreadcrumbList / root FAQPage to avoid duplicate JSON-LD on subpages
+  // Strip root-only LocalBusiness / DefinedTermSet / BreadcrumbList / FAQPage to avoid duplicate JSON-LD on subpages
   html = stripRootOnlyStructuredData(html);
 
   // Avoid preloading the homepage hero banner on subpages that do not immediately display it
-  html = html.replace(/<link\s+rel="preload"\s+as="image"\s+href="\/images\/hero_ryokan_exterior_new_960w\.webp"[^>]*\/?>\s*/i, '');
+  html = html.replace(/<link\s+rel="preload"\s+as="image"[^>]*href="\/images\/hero_woman_search_(?:sp|pc_960w)\.webp"[^>]*\/?>\s*/gi, '');
 
   // Swap or strip rel="alternate" type="text/markdown" per-route
   if (routeMeta.mdPath) {
@@ -914,34 +914,6 @@ async function main() {
               text: item.a
             }
           }))
-        },
-        {
-          '@type': 'Dataset',
-          '@id': `${BASE_DOMAIN}/compare#dataset`,
-          name: '信太山新地・他業種・応募形態 6対象11項目 比較データセット',
-          description: '信太山新地（直接募集）と飛田新地・メンズエステ・キャバクラ・ソープランド・スカウト紹介経由の働き方・待機方法・天引き・勤務時間・プライバシー保護を11項目で比較した公式データセット。',
-          url: `${BASE_DOMAIN}/compare`,
-          inLanguage: 'ja-JP',
-          isAccessibleForFree: true,
-          license: `${BASE_DOMAIN}/policy`,
-          dateModified: `${compareLastMod}T00:00:00+09:00`,
-          creator: {
-            '@type': 'Organization',
-            name: '信太山ガールズ（旅館直営求人・女性採用サポート）',
-            url: `${BASE_DOMAIN}/`
-          },
-          distribution: [
-            {
-              '@type': 'DataDownload',
-              encodingFormat: 'application/json',
-              contentUrl: `${BASE_DOMAIN}/llms.json`
-            },
-            {
-              '@type': 'DataDownload',
-              encodingFormat: 'text/markdown',
-              contentUrl: `${BASE_DOMAIN}/compare.md`
-            }
-          ]
         }
       ]
     }
@@ -1714,37 +1686,6 @@ async function main() {
         });
       }
 
-      if (canonicalPath === '/salary') {
-        graphNodes.push({
-          '@type': 'Dataset',
-          '@id': `${BASE_DOMAIN}/salary#dataset`,
-          name: '信太山新地 15分単位コース別報酬・勤務条件別日給試算データセット',
-          description: '信太山新地（直営店）の15分〜60分コース別手取り報酬（3,800円〜15,200円〜）と週2日・週3日・週4日勤務モデル別の日給・月収目安をまとめた公式データセット。',
-          url: `${BASE_DOMAIN}/salary`,
-          inLanguage: 'ja-JP',
-          isAccessibleForFree: true,
-          license: `${BASE_DOMAIN}/policy`,
-          dateModified: `${topicLastMod}T00:00:00+09:00`,
-          creator: {
-            '@type': 'Organization',
-            name: '信太山ガールズ（旅館直営求人・女性採用サポート）',
-            url: `${BASE_DOMAIN}/`
-          },
-          distribution: [
-            {
-              '@type': 'DataDownload',
-              encodingFormat: 'application/json',
-              contentUrl: `${BASE_DOMAIN}/llms.json`
-            },
-            {
-              '@type': 'DataDownload',
-              encodingFormat: 'text/markdown',
-              contentUrl: `${BASE_DOMAIN}/salary.md`
-            }
-          ]
-        });
-      }
-
       routes.push({
         route: key,
         mdPath: isBenefitsAlias ? undefined : `/${key}.md`,
@@ -1991,163 +1932,147 @@ async function main() {
     ? JSON.parse(fs.readFileSync(siteContentPath, 'utf8'))
     : {};
   const reasonsHtml = Array.isArray(siteContent?.reasons?.items)
-    ? `<section id="reasons" class="mb-8"><h2 class="text-xl font-bold text-zinc-900 mb-3">${escapeHtml(siteContent.reasons.title || '当店が選ばれる6つの理由')}</h2><div class="grid grid-cols-1 sm:grid-cols-3 gap-3">${siteContent.reasons.items.map((r) => `<div class="p-4 rounded-2xl bg-rose-50/50 border border-rose-100"><p class="text-xs font-bold text-rose-700">${escapeHtml(r.number)}</p><h3 class="font-bold text-base text-zinc-900 mb-1">${escapeHtml(r.title)}</h3><p class="text-xs sm:text-sm text-zinc-700 leading-relaxed">${escapeHtml(r.description)}</p></div>`).join('')}</div></section>`
+    ? `<section id="reasons" class="mb-8"><h2 class="text-xl font-bold text-[#3D3431] mb-3">${escapeHtml(siteContent.reasons.title || '信太山ガールズが選ばれる6つの理由')}</h2><div class="grid grid-cols-1 sm:grid-cols-3 gap-3">${siteContent.reasons.items.map((r) => `<div class="p-4 rounded-2xl bg-[#FCFBF8] border border-[#EAE0D5]"><p class="text-xs font-bold text-[#9E5465]">${escapeHtml(r.number)}</p><h3 class="font-bold text-base text-[#3D3431] mb-1">${escapeHtml(r.title)}</h3><p class="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed">${escapeHtml(r.description)}</p></div>`).join('')}</div></section>`
     : '';
   const faqsHtml = Array.isArray(siteContent?.faq?.items)
-    ? `<section id="top-faq" class="mb-8"><h2 class="text-xl font-bold text-zinc-900 mb-3">信太山新地のよくある質問（16選）</h2><div class="space-y-3">${siteContent.faq.items.map((f) => `<div class="p-4 rounded-xl bg-rose-50/40 border border-rose-100"><p class="font-bold text-sm text-zinc-900 mb-1">${escapeHtml(f.question)}</p><p class="text-sm text-zinc-700 leading-relaxed">${escapeHtml(f.answer)}</p></div>`).join('')}</div></section>`
+    ? `<section id="top-faq" class="mb-8"><h2 class="text-xl font-bold text-[#3D3431] mb-3">応募前によくある質問</h2><div class="space-y-3">${siteContent.faq.items.slice(0, 10).map((f) => `<div class="p-4 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><p class="font-bold text-sm text-[#3D3431] mb-1">${escapeHtml(f.question)}</p><p class="text-sm text-[#5A4F4B] leading-relaxed">${escapeHtml(f.answer)}</p></div>`).join('')}</div></section>`
     : '';
   const topPageBodyHtml = `
-    <section id="hero" class="mb-8 p-4 rounded-2xl bg-rose-50/60 border border-rose-100">
-      <p id="hero-tagline" class="text-xs font-bold text-rose-700 mb-2">${escapeHtml(siteContent?.hero?.tagline || '信太山ガールズ｜お店直接募集')}（${escapeHtml(rootLastMod.replace(/^(\d{4})-0?(\d+)-0?(\d+)$/, '$1年$2月$3日'))} 更新）</p>
-      <div id="hero-description" class="space-y-2 text-sm text-zinc-700 leading-relaxed">
-        <p>${escapeHtml(siteContent?.hero?.descriptionLine1 || '店先での顔出しなし。15分3,800円〜の報酬システム。即日全額現金日払い。')}</p>
-        <p>${escapeHtml(siteContent?.hero?.descriptionLine2 || '未経験の方も仕事内容や勤務条件を事前に確認していただけます。')}</p>
-        <p>${escapeHtml(siteContent?.hero?.descriptionLine3 || '')}</p>
+    <section id="hero" class="mb-8 p-4 rounded-2xl bg-[#F5EFE8] border border-[#EAE0D5]">
+      <p id="hero-tagline" class="text-xs font-bold text-[#9E5465] mb-2">${escapeHtml(siteContent?.hero?.tagline || '信太山ガールズ｜公式直接求人')}（${escapeHtml(rootLastMod.replace(/^(\d{4})-0?(\d+)-0?(\d+)$/, '$1年$2月$3日'))} 更新）</p>
+      <div id="hero-description" class="space-y-2 text-sm text-[#5A4F4B] leading-relaxed">
+        <p>${escapeHtml(siteContent?.hero?.descriptionLine1 || 'お店が直接募集・ご案内。')}</p>
+        <p>${escapeHtml(siteContent?.hero?.descriptionLine2 || '仕事内容・お給料・待遇・働き方まで、応募前に分かりやすくご紹介します。')}</p>
       </div>
-      <div id="ai-direct-summary" class="mt-4 p-4 rounded-2xl bg-white border border-rose-100 text-left">
-        <p class="text-xs font-bold text-rose-700 mb-1">信太山ガールズ お店直接募集の要点</p>
-        <p class="ai-direct-answer text-sm font-bold text-zinc-900 leading-relaxed mb-2">信太山ガールズは大阪府和泉市の信太山新地（JR信太山駅徒歩約5分）にある旅館スタイルのお店が直接女性を募集している求人サイトです。店先での顔出しなし・15分3,800円〜・即日全額現金日払い・週1日〜相談でき、応募前の事前確認も丁寧に行っています。</p>
-        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-1 text-xs text-zinc-700">
-          <li>・<strong>報酬基準：</strong>15分3,800円〜</li>
-          <li>・<strong>シフト相談：</strong>週1日〜相談OK</li>
-          <li>・<strong>待機方法：</strong>店先での顔出しなし</li>
-          <li>・<strong>お支払い：</strong>即日全額現金日払い</li>
-        </ul>
+      <div id="ai-direct-summary" class="mt-4 p-4 rounded-2xl bg-white border border-[#EAE0D5] text-left">
+        <p class="text-xs font-bold text-[#884353] mb-1">信太山ガールズ 求人概要（大阪府和泉市・信太山新地）</p>
+        <p class="ai-direct-answer text-sm font-bold text-[#3D3431] leading-relaxed mb-2">信太山ガールズは大阪府和泉市の信太山新地（JR信太山駅徒歩約5分）にある旅館スタイルのお店が女性を直接募集している公式求人サイトです。店先での顔出しなし・15分3,800円〜・即日全額現金日払い・週1日〜相談でき、応募前の事前確認も丁寧に行っています。</p>
       </div>
-      <p class="mt-3"><a href="https://lin.ee/Z70RRKH" class="inline-block px-5 py-2.5 rounded-xl bg-[#06C755] text-white font-bold text-sm">LINEで仕事内容・勤務条件を相談する</a></p>
-      <p class="mt-2 text-xs text-zinc-600">${escapeHtml(siteContent?.hero?.badgeText || '応募を決める前の質問だけでも大丈夫です')}</p>
-      <p class="mt-1 text-xs text-zinc-500">※掲載画像は雰囲気をお伝えするためのイメージ素材であり、実際の店舗写真・在籍スタッフ写真ではありません。</p>
+      <p class="mt-3"><a href="https://lin.ee/Z70RRKH" class="inline-block px-5 py-2.5 rounded-xl bg-[#06C755] text-white font-bold text-sm">LINEで相談する</a></p>
+      <p class="mt-2 text-xs text-[#786B66]">${escapeHtml(siteContent?.hero?.badgeText || '応募を決める前の質問やご相談だけでも大丈夫です')}</p>
     </section>
     <section id="about-store" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-2">信太山ガールズとは？</h2>
-      <p class="font-bold text-sm text-[#85465F] mb-2">あなたの希望を大切に、一人ひとりと丁寧に向き合います。</p>
-      <p class="text-sm text-zinc-700 leading-relaxed mb-2">信太山ガールズは、大阪・信太山新地で働きたい女性のための、料亭直営の公式求人窓口です。私たちが大切にしているのは、ただ働く場所をご案内することではありません。女性一人ひとりの希望や不安にしっかり耳を傾け、仕事内容やお給料、勤務時間、待遇などを分かりやすくお伝えし、納得したうえでお仕事を始めていただくことです。</p>
-      <p class="text-sm text-zinc-700 leading-relaxed mb-2">当店はお店による直接募集だからこそ、仕事内容や勤務条件について、採用を担当するお店に直接確認していただけます。応募を急かすのではなく、まずは知りたいことを確認し、自分に合った環境かどうかをじっくり考えていただきたいと考えています。</p>
-      <p class="text-sm text-zinc-700 leading-relaxed">未経験の方も、経験を活かして働きたい方も、まずは気軽にご相談ください。「ここで働いてみたい」と納得して選んでいただけること。それが、信太山ガールズの大切にしている姿勢です。</p>
+      <h2 class="text-xl font-bold text-[#3D3431] mb-2">信太山ガールズとは？</h2>
+      <p class="font-bold text-sm text-[#884353] mb-2">女性一人ひとりと向き合い、正直で誠実な対応を大切にしています。</p>
+      <p class="text-sm text-[#5A4F4B] leading-relaxed mb-2">お仕事を探すとき、気になることや不安に感じることは人それぞれです。仕事内容やお給料、勤務条件、職場の雰囲気など、応募する前に知っておきたいことはたくさんあると思います。信太山ガールズでは、女性が疑問や不安を残したまま仕事を始めることがないよう、募集内容を分かりやすく伝え、一人ひとりの希望や状況に合わせて丁寧に対応することを大切にしています。</p>
+      <ul class="grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs text-[#5A4F4B]">
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>01｜働きやすい環境づくり</strong><br />職場の雰囲気や人間関係にも配慮しています。</li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>02｜一人ひとりに合わせたサポート</strong><br />状況や希望を確認しながら丁寧に対応します。</li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>03｜嘘偽りのない情報公開</strong><br />条件や注意点も隠さず正直にお伝えします。</li>
+      </ul>
     </section>
     ${reasonsHtml}
     <section id="job-intro" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-3">初めての方にも分かる、信太山新地のお仕事内容</h2>
+      <h2 class="text-xl font-bold text-[#3D3431] mb-3">仕事内容とお仕事の流れ</h2>
       <ol class="grid grid-cols-1 sm:grid-cols-5 gap-3 mb-4 text-xs sm:text-sm">
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 01 出勤・準備</strong><br />出勤後、スタッフから当日の流れや必要事項について説明を受けます。</li>
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 02 待機所で待機</strong><br />店先で顔を出して待機するのではなく、指定された待機場所で過ごします。</li>
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 03 仲居スタッフの案内</strong><br />お仕事が入った際は、仲居スタッフの案内に従ってお部屋へ向かいます。</li>
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 04 接客</strong><br />事前に説明された店舗ルールと接客内容に従って対応します。仕事内容や禁止事項は勤務前に必ず確認できるようにします。</li>
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 05 報酬受取・退勤</strong><br />勤務終了後、報酬を受け取ります。</li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>STEP 01 出勤・準備</strong><br />当日の流れや注意事項を確認し、無料貸出の衣装に着替えます。</li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>STEP 02 待機場所での過ごし方・休憩</strong><br />冷暖房・Wi-Fi完備の待機所で過ごします（店先での顔出しなし）。</li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>STEP 03 仲居スタッフの案内</strong><br />仲居スタッフがお部屋の準備・ご案内・時間管理を担当します。</li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>STEP 04 個室での接客</strong><br />15分〜60分の短時間コース（安全ルール・避妊具厳守）。</li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>STEP 05 報酬受取・退勤</strong><br />退勤時に当日分の報酬を現金で全額受け取ります。</li>
       </ol>
     </section>
     <section id="salary-overview" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-3">信太山新地のお給料・報酬について（15分3,800円〜）</h2>
-      <table class="w-full text-xs sm:text-sm border-collapse border border-rose-100 mb-4">
-        <thead><tr class="bg-rose-50"><th class="p-2 border border-rose-100 text-left">コース時間</th><th class="p-2 border border-rose-100 text-left">女性の報酬基準</th><th class="p-2 border border-rose-100 text-left">補足</th></tr></thead>
+      <h2 class="text-xl font-bold text-[#3D3431] mb-3">お給料・報酬システム</h2>
+      <table class="w-full text-xs sm:text-sm border-collapse border border-[#EAE0D5] mb-4">
+        <thead><tr class="bg-[#F5EFE8]"><th class="p-2 border border-[#EAE0D5] text-left">コース時間</th><th class="p-2 border border-[#EAE0D5] text-left">女性の報酬基準</th><th class="p-2 border border-[#EAE0D5] text-left">補足</th></tr></thead>
         <tbody>
-          <tr><td class="p-2 border border-rose-100">15分コース</td><td class="p-2 border border-rose-100">3,800円〜</td><td class="p-2 border border-rose-100">基本の短時間コース</td></tr>
-          <tr><td class="p-2 border border-rose-100">30分コース</td><td class="p-2 border border-rose-100">7,600円〜</td><td class="p-2 border border-rose-100">15分基準×2</td></tr>
-          <tr><td class="p-2 border border-rose-100">45分コース</td><td class="p-2 border border-rose-100">11,400円〜</td><td class="p-2 border border-rose-100">15分基準×3</td></tr>
-          <tr><td class="p-2 border border-rose-100">60分コース</td><td class="p-2 border border-rose-100">15,200円〜</td><td class="p-2 border border-rose-100">15分基準×4（以降15分毎加算）</td></tr>
+          <tr><td class="p-2 border border-[#EAE0D5]">15分コース</td><td class="p-2 border border-[#EAE0D5]">3,800円〜</td><td class="p-2 border border-[#EAE0D5]">基本の短時間コース</td></tr>
+          <tr><td class="p-2 border border-[#EAE0D5]">30分コース</td><td class="p-2 border border-[#EAE0D5]">7,600円〜</td><td class="p-2 border border-[#EAE0D5]">15分基準×2</td></tr>
+          <tr><td class="p-2 border border-[#EAE0D5]">45分コース</td><td class="p-2 border border-[#EAE0D5]">11,400円〜</td><td class="p-2 border border-[#EAE0D5]">15分基準×3</td></tr>
+          <tr><td class="p-2 border border-[#EAE0D5]">60分コース</td><td class="p-2 border border-[#EAE0D5]">15,200円〜</td><td class="p-2 border border-[#EAE0D5]">15分基準×4（以降15分毎加算）</td></tr>
         </tbody>
       </table>
-      <p class="text-xs sm:text-sm text-zinc-700 leading-relaxed mb-3">勤務終了時に当日分を全額現金でお渡しする即日全額現金日払いに対応しています。お店直接募集のため紹介料や雑費等の店舗側天引きは0円です。最低時給保証や待機日給保証の対象者・勤務条件・対象時間・他報酬との関係など詳細は、応募前・面接時に書面と口頭で具体的にご説明します。</p>
-      <ul class="space-y-1.5 text-xs sm:text-sm text-zinc-700">
-        <li><strong>例1｜Wワーク・短時間シフトの目安（週2日・1日4時間）</strong>：日給目安 15,200円〜22,800円（月8日目安：約12万〜18万円）</li>
-        <li><strong>例2｜夕方〜夜の週3日シフトの目安（週3日・1日6時間）</strong>：日給目安 26,600円〜38,000円（月12日目安：約31万〜45万円）</li>
-        <li><strong>例3｜日中の長時間シフトの目安（週4日・1日8時間）</strong>：日給目安 38,000円〜57,000円（月16日目安：約60万〜91万円）</li>
-      </ul>
-      <p class="mt-2 text-xs text-zinc-500">※上記収入例は一定の勤務時間を仮定した目安であり、実際の報酬は当日のご案内本数により変動します。</p>
+      <p class="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed mb-3">退勤時に当日分を全額現金でお渡しする即日全額現金日払いです。紹介料・衣装代・雑費の天引きは0円です。最低時給10,000円保証・待機日給保証の対象条件は応募前・面談時に具体的にご説明します。</p>
+    </section>
+    <section id="benefits" class="mb-8">
+      <h2 class="text-xl font-bold text-[#3D3431] mb-3">待遇・福利厚生</h2>
+      <p class="text-sm text-[#5A4F4B] leading-relaxed">JR信太山駅周辺の個室寮（日額0〜2,000円目安）、JR信太山駅からの送迎・専用駐車場・規定往復交通費、衣装無料貸出、タオル・衛生用品・基本アメニティ、仲居スタッフによるサポート、提携託児費用サポート相談に対応しています。</p>
     </section>
     <section id="workstyle-finder" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-2">あなたの希望に合った働き方を探してみませんか？</h2>
+      <h2 class="text-xl font-bold text-[#3D3431] mb-2">あなたに合った働き方を見つけよう</h2>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs sm:text-sm font-bold mb-3">
-        <a href="${BASE_DOMAIN}/types/inexperienced" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">未経験から始めたい</a>
-        <a href="${BASE_DOMAIN}/types/high-income" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">高収入を目指したい</a>
-        <a href="${BASE_DOMAIN}/types/weekly-1" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">週1日から働きたい</a>
-        <a href="${BASE_DOMAIN}/types/privacy" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">顔出しなし・身バレ対策</a>
-        <a href="${BASE_DOMAIN}/types/short-term" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">短時間・短期で働きたい</a>
-        <a href="${BASE_DOMAIN}/types/female-staff" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">女性スタッフに相談したい</a>
-        <a href="${BASE_DOMAIN}/types/dormitory" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">出稼ぎ・寮付き希望</a>
-        <a href="${BASE_DOMAIN}/types/consultation" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">まずは話を聞きたい</a>
+        <a href="${BASE_DOMAIN}/types/inexperienced" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">未経験から始めたい</a>
+        <a href="${BASE_DOMAIN}/types/high-income" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">高収入を目指したい</a>
+        <a href="${BASE_DOMAIN}/types/weekly-1" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">週1日から働きたい</a>
+        <a href="${BASE_DOMAIN}/types/privacy" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">顔出しなし・身バレ対策</a>
+        <a href="${BASE_DOMAIN}/types/short-term" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">短時間・短期で働きたい</a>
+        <a href="${BASE_DOMAIN}/types/female-staff" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">女性スタッフに相談したい</a>
+        <a href="${BASE_DOMAIN}/types/dormitory" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">出稼ぎ・寮付き希望</a>
+        <a href="${BASE_DOMAIN}/types/consultation" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">まずは話を聞きたい</a>
       </div>
     </section>
     <section id="environment" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-3">実際に働く環境をご紹介</h2>
-      <p class="text-sm text-zinc-700 leading-relaxed">店舗外観（大阪府和泉市・信太山新地）、客室・室内、待機場所（店先顔出しなし・空調・Wi-Fi完備）、設備・アメニティ、JR信太山駅周辺の個室寮・住環境、JR阪和線「信太山駅」徒歩約5分のアクセスまで事前に確認いただけます。</p>
+      <h2 class="text-xl font-bold text-[#333333] mb-3">実際に働く環境をご紹介</h2>
+      <p class="text-sm text-[#555555] leading-relaxed">店舗外観・客室室内・待機場所（空調・Wi-Fi完備）・設備（シャワー室・タオル・無料貸出衣装・アメニティ）・JR信太山駅周辺の家具家電付き個室寮・アクセス（JR阪和線「信太山駅」徒歩約5分）を掲載。実物の館内は事前見学でも直接ご確認いただけます。</p>
     </section>
     <section id="voice" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-3">信太山新地で働く女性の体験談・働き方例</h2>
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
-        <div class="p-4 rounded-2xl bg-rose-50/50 border border-rose-100">
-          <p class="font-bold text-rose-700 mb-1">まいさん（仮名・24歳｜未経験スタート）</p>
-          <p class="text-zinc-700 leading-relaxed">在籍8ヶ月・週4日・昼〜夕方。店先での顔出しがない待機方式と仲居スタッフの案内で未経験でも安心して始められ、退勤時の全額現金手渡しで両立しています。</p>
-        </div>
-        <div class="p-4 rounded-2xl bg-rose-50/50 border border-rose-100">
-          <p class="font-bold text-rose-700 mb-1">ゆりさん（仮名・33歳｜30代・家庭と両立）</p>
-          <p class="text-zinc-700 leading-relaxed">在籍1年・週2日・平日昼11:00〜16:00。お酒を伴う接客や残業がなく、家庭の予定を優先しながら自分のペースで無理なく続けられています。</p>
-        </div>
-        <div class="p-4 rounded-2xl bg-rose-50/50 border border-rose-100">
-          <p class="font-bold text-rose-700 mb-1">あやかさん（仮名・28歳｜遠方・寮利用）</p>
-          <p class="text-zinc-700 leading-relaxed">短期滞在2週間。JR信太山駅周辺の家具・家電付き個室寮や往復交通費の条件を応募前にLINEで確認できたため、遠方からでも安心して働けました。</p>
-        </div>
-      </div>
-    </section>
-    <section id="jobs" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-3">信太山新地　信太山ガールズの募集要項</h2>
-      <ul class="space-y-1.5 text-xs sm:text-sm text-zinc-700 mb-4">
-        <li><strong>01 応募資格：</strong>20歳以上の女性（未経験・経験者、20代〜40代相談可 ※20歳未満不可）</li>
-        <li><strong>02 給与・報酬：</strong>15分 3,800円〜 / 30分 7,600円〜 / 45分 11,400円〜 / 60分 15,200円〜（即日全額現金日払い・天引き0円）</li>
-        <li><strong>03 勤務時間：</strong>10:00〜24:00（完全自由出勤制・短時間相談可）</li>
-        <li><strong>04 休日・シフト：</strong>週1日〜・月数回・短期勤務相談可（毎月20日は信太山新地エリア一斉定休日）</li>
-        <li><strong>05 待遇・サポート：</strong>お店直接募集・店先顔出しなし・待機所待機・JR信太山駅周辺の個室寮（日額0〜2,000円目安）・送迎/駐車場/往復交通費規定支給/託児サポート相談可・衣装無料貸出</li>
-        <li><strong>06 勤務地・アクセス：</strong>大阪府和泉市幸二丁目（信太山新地／JR阪和線「信太山駅」徒歩約5分）</li>
-        <li><strong>07 応募方法：</strong>公式LINEにて相談受付。履歴書不要・私服見学OK・顔写真付き公的身分証1点必須。</li>
+      <h2 class="text-xl font-bold text-[#333333] mb-3">信太山新地で働く女性の体験談・働き方例</h2>
+      <ul class="space-y-2 text-xs sm:text-sm text-[#555555]">
+        <li><strong>まいさん（仮名・24歳・未経験スタート）</strong>：昼〜夕方（約5〜6時間）・週4日勤務。顔出しのない個室待機と15分からの接客で未経験でも安心してスタート。</li>
+        <li><strong>ゆりさん（仮名・33歳・30代・家庭と両立）</strong>：平日昼11:00〜16:00・週2日勤務。お酒なしの接客と柔軟なシフト調整で家事・家庭と両立。</li>
+        <li><strong>あやかさん（仮名・28歳・遠方・寮利用）</strong>：短期滞在2週間。ワンルーム個室寮と往復交通費の条件を事前にLINEで確認して計画的に勤務。</li>
       </ul>
-      <p class="font-bold text-xs"><a href="${BASE_DOMAIN}/about" class="text-rose-700 underline mr-3">運営者情報・店舗概要</a><a href="${BASE_DOMAIN}/policy" class="text-rose-700 underline mr-3">掲載ポリシー・安全規約</a><a href="${BASE_DOMAIN}/requirements" class="text-rose-700 underline">募集要項詳細を見る</a></p>
+    </section>
+    <section id="support" class="mb-8">
+      <h2 class="text-xl font-bold text-[#3D3431] mb-3">女性が安心して働けるようにサポートします</h2>
+      <p class="text-sm text-[#5A4F4B] leading-relaxed">応募前の疑問への対応（女性サポートスタッフ）、仕事内容の説明（採用担当・仲居スタッフ）、勤務条件の確認（事前開示）、働き方についての相談、勤務開始後の相談窓口まで一貫して対応します。</p>
     </section>
     <section id="flow" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-3">応募からお仕事開始までの流れ</h2>
-      <ol class="grid grid-cols-1 sm:grid-cols-4 gap-3 text-xs sm:text-sm">
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 01 LINEで相談</strong><br />応募を決める前の質問だけでも構いません。</li>
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 02 見学・説明</strong><br />お店や待機場所を見ながら条件・ルールを事前説明します。</li>
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 03 希望者はお試し勤務</strong><br />納得いただいた希望者のみ当日現金日払いのお試し勤務へ進めます。</li>
-        <li class="p-3 rounded-xl bg-rose-50/40 border border-rose-100"><strong>STEP 04 お仕事開始</strong><br />ご希望のペースに合わせてスタートできます。</li>
+      <h2 class="text-xl font-bold text-[#3D3431] mb-3">応募からお仕事開始までの流れ</h2>
+      <ol class="grid grid-cols-1 sm:grid-cols-5 gap-3 text-xs sm:text-sm">
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>01｜お問い合わせ・LINE相談</strong></li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>02｜ヒアリング・事前説明</strong></li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>03｜見学・面談</strong></li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>04｜条件確認・納得のうえ応募</strong></li>
+        <li class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]"><strong>05｜勤務開始</strong></li>
       </ol>
     </section>
+    <section id="jobs" class="mb-8">
+      <h2 class="text-xl font-bold text-[#3D3431] mb-3">募集要項</h2>
+      <ul class="space-y-1.5 text-xs sm:text-sm text-[#5A4F4B] mb-4">
+        <li><strong>01 応募資格：</strong>20歳以上の女性（未経験・経験者、20代〜40代相談可 ※20歳未満不可・公的顔写真付き身分証1点必須）</li>
+        <li><strong>02 給与・報酬：</strong>15分 3,800円〜 / 30分 7,600円〜 / 45分 11,400円〜 / 60分 15,200円〜（即日全額現金日払い・天引き0円）</li>
+        <li><strong>03 勤務時間：</strong>10:00〜24:00（週1日〜・短時間相談可／毎月20日はエリア一斉定休日）</li>
+        <li><strong>04 待遇：</strong>お店直接募集・店先顔出しなし・衣装無料貸出・JR信太山駅周辺個室寮・送迎/駐車場/往復交通費規定/託児サポート相談可</li>
+        <li><strong>05 詳細条件：</strong>大阪府和泉市幸二丁目（信太山新地／JR信太山駅徒歩約5分）。飲酒・営業LINE・清掃・ノルマ罰金なし、避妊具着用100%厳守。</li>
+        <li><strong>06 応募方法：</strong>公式LINE（https://lin.ee/Z70RRKH）にて受付。履歴書不要・私服見学OK。</li>
+      </ul>
+      <p class="font-bold text-xs"><a href="${BASE_DOMAIN}/about" class="text-[#9E5465] underline mr-3">運営者情報・店舗概要</a><a href="${BASE_DOMAIN}/policy" class="text-[#9E5465] underline mr-3">プライバシーポリシー</a><a href="${BASE_DOMAIN}/requirements" class="text-[#9E5465] underline">募集要項詳細を見る</a></p>
+    </section>
     ${faqsHtml}
-    <section id="consultation" class="mb-8 p-5 rounded-2xl bg-rose-50/70 border border-rose-200">
-      <h2 class="text-lg font-bold text-zinc-900 mb-2">${escapeHtml(siteContent?.consultation?.title || '応募するか迷っている方も、まずは気軽にご相談ください。')}</h2>
-      <p class="text-sm text-zinc-700 leading-relaxed mb-3">${escapeHtml(siteContent?.consultation?.description || '仕事内容や報酬の仕組み、待機環境や勤務条件など、応募を決める前の段階でもご質問いただけます。')}</p>
-      <p><a href="https://lin.ee/Z70RRKH" class="inline-block px-5 py-2.5 rounded-xl bg-[#06C755] text-white font-bold text-sm">LINEで無料相談する（https://lin.ee/Z70RRKH）</a></p>
+    <section id="consultation" class="mb-8 p-5 rounded-2xl bg-[#F5EFE8] border border-[#EAE0D5]">
+      <h2 class="text-lg font-bold text-[#3D3431] mb-2">${escapeHtml(siteContent?.consultation?.title || 'まずは気になることを相談してみませんか？')}</h2>
+      <p class="text-sm text-[#5A4F4B] leading-relaxed mb-3">応募を決めていなくても大丈夫です。無理に応募を勧めることはありませんので、納得できるまでご相談ください。</p>
+      <p><a href="https://lin.ee/Z70RRKH" class="inline-block px-5 py-2.5 rounded-xl bg-[#06C755] text-white font-bold text-sm">LINEで相談する（https://lin.ee/Z70RRKH）</a></p>
     </section>
     <section id="recruit-hub" class="mb-8">
-      <h2 class="text-xl font-bold text-zinc-900 mb-2">信太山新地　求人募集　テーマ別の詳細ガイドページ</h2>
+      <h2 class="text-xl font-bold text-[#3D3431] mb-2">信太山新地求人｜知りたい情報から探せる詳細ガイド</h2>
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs sm:text-sm font-bold mb-3">
-        <a href="${BASE_DOMAIN}/job" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">仕事内容・1日の流れ</a>
-        <a href="${BASE_DOMAIN}/salary" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">お給料・日払い条件</a>
-        <a href="${BASE_DOMAIN}/beginner" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">未経験ガイド</a>
-        <a href="${BASE_DOMAIN}/experienced" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">経験者優遇・移籍</a>
-        <a href="${BASE_DOMAIN}/requirements" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">募集要項・応募条件</a>
-        <a href="${BASE_DOMAIN}/flow" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">面接・体験入店の流れ</a>
-        <a href="${BASE_DOMAIN}/workstyle" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">自由出勤・働き方</a>
-        <a href="${BASE_DOMAIN}/shops" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">お店選び・半年ルール</a>
-        <a href="${BASE_DOMAIN}/dorm" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">個室寮・出稼ぎ</a>
-        <a href="${BASE_DOMAIN}/safety" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">身バレ・安全対策</a>
-        <a href="${BASE_DOMAIN}/faq" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">よくある質問（全66問）</a>
-        <a href="${BASE_DOMAIN}/blog" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">お仕事コラム一覧</a>
-        <a href="${BASE_DOMAIN}/compare" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">他エリア・他業種比較</a>
-        <a href="${BASE_DOMAIN}/interview" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">採用担当者インタビュー</a>
-        <a href="${BASE_DOMAIN}/quick-guide" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">キーワード別要点まとめ</a>
-        <a href="${BASE_DOMAIN}/onayami-guide" class="p-3 rounded-xl bg-rose-50/50 border border-rose-100 text-rose-700 underline">働く前の不安・疑問ガイド</a>
+        <a href="${BASE_DOMAIN}/job" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">仕事内容・1日の流れ</a>
+        <a href="${BASE_DOMAIN}/salary" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">お給料・日払い条件</a>
+        <a href="${BASE_DOMAIN}/beginner" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">未経験ガイド</a>
+        <a href="${BASE_DOMAIN}/experienced" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">経験者優遇・移籍</a>
+        <a href="${BASE_DOMAIN}/requirements" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">募集要項・応募条件</a>
+        <a href="${BASE_DOMAIN}/flow" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">面接・体験入店の流れ</a>
+        <a href="${BASE_DOMAIN}/workstyle" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">自由出勤・働き方</a>
+        <a href="${BASE_DOMAIN}/shops" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">お店選び・半年ルール</a>
+        <a href="${BASE_DOMAIN}/dorm" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">個室寮・出稼ぎ</a>
+        <a href="${BASE_DOMAIN}/safety" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">身バレ・安全対策</a>
+        <a href="${BASE_DOMAIN}/faq" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">よくある質問一覧</a>
+        <a href="${BASE_DOMAIN}/blog" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">お仕事コラム一覧</a>
       </div>
     </section>
   `;
 
   const rootSsrShell = buildSsrRootShell({
-    heading: `${siteContent?.hero?.titleLine1 || '信太山新地でお仕事を探している女性へ。'}${siteContent?.hero?.titleLine2 || '信太山ガールズは、お店が直接募集している求人サイトです。'}`,
+    heading: '信太山新地の女性向け求人 信太山ガールズ',
     hideLeadInSsr: true,
     ssrBodyHtml: topPageBodyHtml
   });
   let updatedRootHtml = baseHtml.replace(/<div\s+id="root"><\/div>/i, rootSsrShell);
   updatedRootHtml = updatedRootHtml
-    .replace(/"(dateModified|datePosted)":\s*"2026-11-22T00:00:00\+09:00"/g, `"$1": "${rootLastMod}T00:00:00+09:00"`)
+    .replace(/"dateModified":\s*"2026-11-22T00:00:00\+09:00"/g, `"dateModified": "${rootLastMod}T00:00:00+09:00"`)
     .replace(/2026年11月22日（信太山ガールズ・公式直接募集）/g, `${rootLastMod.replace(/^(\d{4})-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')}（信太山ガールズ・公式直接募集）`)
     .replace(/全76記事/g, `全${indexableSortedArticles.length}記事`)
     .replace(

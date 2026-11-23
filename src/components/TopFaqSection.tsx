@@ -22,7 +22,9 @@ export default function TopFaqSection({
   onCtaclick,
   items,
 }: TopFaqSectionProps) {
-  const faqItems = (items && items.length >= 16) ? items : defaultSiteContent.faq.items;
+  const faqItems =
+    items && items.length > 0 ? items.slice(0, 10) : defaultSiteContent.faq.items.slice(0, 10);
+
   const [openIds, setOpenIds] = useState<Record<string, boolean>>({
     'faq-1': true,
     'faq-3': true,
@@ -36,56 +38,56 @@ export default function TopFaqSection({
   };
 
   return (
-    <section id="top-faq" className="py-16 sm:py-20 bg-[#FFF6F8] border-y border-[#F3E5EA]">
+    <section id="top-faq" className="py-16 sm:py-20 bg-white">
       <div className="max-w-[920px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center max-w-lg sm:max-w-2xl mx-auto mb-10 sm:mb-12">
-          <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
+          <p className="text-xs font-bold tracking-[0.18em] text-[#9E5465] uppercase mb-2">
             FAQ
           </p>
-          <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            信太山新地のよくある質問（16選）
+          <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
+            応募前によくある質問
           </h2>
-          <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
-            未経験の方や働き方を検討中の方からよくいただく疑問をまとめました。
+          <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
+            応募前や働き方を検討中の女性から特によくいただくご質問と回答をまとめました。
           </p>
         </div>
 
-        {/* 16 Accordions */}
+        {/* 10 Accordions */}
         <div className="space-y-3 mb-10">
           {faqItems.map((item, idx) => {
             const isOpen = !!openIds[item.id];
             return (
               <div
                 key={item.id}
-                className="bg-white rounded-2xl border border-[#EFE2E7] overflow-hidden shadow-[0_2px_8px_rgba(166,93,121,0.03)]"
+                className="bg-[#FCFBF8] rounded-2xl border border-[#EAE0D5] overflow-hidden"
               >
                 <button
                   type="button"
                   onClick={() => toggleItem(item.id)}
                   aria-expanded={isOpen}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-3 hover:bg-[#FFF9FB] transition-colors cursor-pointer min-h-[52px]"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-3 hover:bg-[#F5EFE8]/60 transition-colors cursor-pointer min-h-[54px]"
                 >
                   <div className="flex items-start gap-3">
-                    <span className="font-display font-bold text-sm sm:text-base text-[#E85B91] shrink-0 tabular-nums">
+                    <span className="font-display font-bold text-sm sm:text-base text-[#9E5465] shrink-0 tabular-nums">
                       Q{idx + 1}.
                     </span>
-                    <span className="font-bold text-sm sm:text-base text-[#333333] leading-snug">
+                    <span className="font-bold text-sm sm:text-base text-[#3D3431] leading-snug">
                       {item.question}
                     </span>
                   </div>
                   <LucideIcon
                     name={isOpen ? 'ChevronUp' : 'ChevronDown'}
                     size={18}
-                    className="text-[#A65D79] shrink-0"
+                    className="text-[#9E5465] shrink-0"
                   />
                 </button>
                 {isOpen && (
-                  <div className="px-4 sm:px-5 pb-4 sm:pb-5 pt-2 border-t border-[#FAF2F5] flex items-start gap-3">
-                    <span className="font-display font-bold text-sm text-[#A65D79] shrink-0 mt-0.5">
+                  <div className="px-4 sm:px-5 pb-4 sm:pb-5 pt-2.5 bg-white border-t border-[#EAE0D5] flex items-start gap-3">
+                    <span className="font-display font-bold text-sm text-[#884353] shrink-0 mt-0.5">
                       A.
                     </span>
-                    <p className="text-xs sm:text-sm text-[#4A4A4A] leading-relaxed">
+                    <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed">
                       {item.answer}
                     </p>
                   </div>
@@ -104,18 +106,18 @@ export default function TopFaqSection({
               onNavigateFullFaq();
             }}
             id="top-faq-all-btn"
-            className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-[#F7F2EC] text-[#A65D79] font-bold text-sm border border-[#E2CED6] transition-colors flex items-center justify-center gap-2"
+            className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-[#F5EFE8] text-[#3D3431] font-bold text-sm border border-[#DFD2C5] transition-colors flex items-center justify-center gap-2"
           >
-            <span>よくある質問一覧（全66問）を見る</span>
-            <LucideIcon name="ArrowRight" size={15} />
+            <span>よくある質問一覧を見る</span>
+            <LucideIcon name="ArrowRight" size={15} className="text-[#9E5465]" />
           </a>
           <button
             type="button"
             onClick={onCtaclick}
-            className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-sm transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-[0_2px_10px_rgba(6,199,85,0.22)]"
+            className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white font-bold text-sm shadow-[0_3px_12px_rgba(6,199,85,0.22)] transition-colors flex items-center justify-center gap-2 cursor-pointer"
           >
             <LucideIcon name="MessageCircle" size={17} className="fill-white" />
-            <span>分からないことをLINEで質問する</span>
+            <span>分からないことをLINEで相談する</span>
           </button>
         </div>
       </div>

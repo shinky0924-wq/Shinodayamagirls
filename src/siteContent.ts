@@ -84,13 +84,13 @@ export interface SiteContent {
 
 declare const __BUILD_DATE__: string | undefined;
 
-const STORAGE_KEY = 'shinodayama_site_content_v25';
+const STORAGE_KEY = 'shinodayama_site_content_v26';
 
 export function getEffectiveLastUpdated(configuredDate?: string): string {
   if (typeof __BUILD_DATE__ !== 'undefined' && __BUILD_DATE__) {
     return __BUILD_DATE__;
   }
-  return configuredDate || defaultSiteContent.lastUpdated || '2026年10月28日';
+  return configuredDate || defaultSiteContent.lastUpdated || '2026年11月23日';
 }
 
 export function getStoredSiteContent(): SiteContent {

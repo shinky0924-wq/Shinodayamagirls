@@ -120,7 +120,7 @@ export const HUB_TOPIC_ITEMS: HubTopicItem[] = [
     id: 'faq',
     path: '/faq',
     number: '11',
-    title: 'よくある質問（全66問）を見る',
+    title: 'よくある質問一覧を見る',
     shortTitle: 'よくある質問',
     description: 'お仕事内容・給料・年齢・面接・寮・プライバシーなど、応募前に多い疑問を網羅しています。',
     icon: 'HelpCircle',
@@ -173,21 +173,22 @@ export default function RecruitHub({
   ];
 
   return (
-    <section className="py-14 sm:py-16 bg-[#F7F2EC]/65 border-t border-[#E9DFD4]" id="recruit-hub">
+    <section className="py-14 sm:py-16 bg-white" id="recruit-hub">
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center max-w-lg sm:max-w-2xl mx-auto mb-9 sm:mb-10">
-          <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
-            RECRUIT GUIDE
+          <p className="text-xs font-bold tracking-[0.18em] text-[#9E5465] uppercase mb-2">
+            DETAIL GUIDES
           </p>
-          <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug text-balance">
-            信太山新地　求人募集
-            <br />
-            テーマ別の詳細ガイドページ
+          <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#3D3431] leading-snug text-balance mb-2">
+            信太山新地求人｜知りたい情報から探せる詳細ガイド
           </h2>
+          <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed">
+            トップページをご覧になってさらに詳しく確認したいテーマがあれば、各専門ガイドページからご覧いただけます。
+          </p>
         </div>
 
-        {/* Clean Compact Icon & Link Directory (Zero Duplicate Old Images) */}
+        {/* 12 Category Directory */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4 mb-6">
           {HUB_TOPIC_ITEMS.map((topic) => (
             <a
@@ -198,19 +199,19 @@ export default function RecruitHub({
                 e.preventDefault();
                 handleCardClick(topic);
               }}
-              className="group bg-white rounded-2xl border border-[#EFE2E7] hover:border-[#A65D79]/50 p-4 sm:p-5 flex items-start gap-3.5 transition-all shadow-[0_2px_8px_rgba(166,93,121,0.03)] hover:shadow-[0_4px_14px_rgba(166,93,121,0.09)]"
+              className="group bg-[#FCFBF8] hover:bg-white rounded-2xl border border-[#EAE0D5] hover:border-[#9E5465]/50 p-4 sm:p-5 flex items-start gap-3.5 transition-all"
             >
-              <div className="w-10 h-10 rounded-xl bg-[#FFF6F8] border border-[#EFE2E7] text-[#A65D79] group-hover:bg-[#A65D79] group-hover:text-white transition-colors flex items-center justify-center shrink-0 mt-0.5">
+              <div className="w-10 h-10 rounded-xl bg-[#F8EFF1] text-[#9E5465] group-hover:bg-[#9E5465] group-hover:text-white transition-colors flex items-center justify-center shrink-0 mt-0.5">
                 <LucideIcon name={topic.icon} size={18} />
               </div>
               <div className="min-w-0 flex-1">
-                <p className="text-[11px] font-bold text-[#A65D79] tabular-nums mb-0.5">
+                <p className="text-[11px] font-bold text-[#9E5465] tabular-nums mb-0.5">
                   {topic.number}｜{topic.shortTitle}
                 </p>
-                <h3 className="font-display font-bold text-sm sm:text-[15px] text-[#333333] group-hover:text-[#A65D79] transition-colors mb-1 leading-snug">
+                <h3 className="font-display font-bold text-sm sm:text-[15px] text-[#3D3431] group-hover:text-[#884353] transition-colors mb-1 leading-snug">
                   {topic.title}
                 </h3>
-                <p className="text-xs text-[#666666] leading-relaxed line-clamp-2">
+                <p className="text-xs text-[#5A4F4B] leading-relaxed line-clamp-2">
                   {topic.description}
                 </p>
               </div>
@@ -228,13 +229,13 @@ export default function RecruitHub({
                 e.preventDefault();
                 handleSubLinkClick(lnk.path);
               }}
-              className="px-4 py-3 rounded-xl bg-white hover:bg-[#FFF6F8] border border-[#E9DFD4] text-xs font-bold text-[#333333] hover:text-[#A65D79] flex items-center justify-between gap-2 transition-colors"
+              className="px-4 py-3 rounded-xl bg-[#FCFBF8] hover:bg-[#F8EFF1] border border-[#EAE0D5] text-xs font-bold text-[#3D3431] hover:text-[#884353] flex items-center justify-between gap-2 transition-colors"
             >
               <span className="flex items-center gap-2 min-w-0">
-                <LucideIcon name={lnk.icon} size={14} className="text-[#A65D79] shrink-0" />
+                <LucideIcon name={lnk.icon} size={14} className="text-[#9E5465] shrink-0" />
                 <span className="truncate">{lnk.label}</span>
               </span>
-              <LucideIcon name="ChevronRight" size={14} className="text-[#A65D79] shrink-0" />
+              <LucideIcon name="ChevronRight" size={14} className="text-[#9E5465] shrink-0" />
             </a>
           ))}
         </div>

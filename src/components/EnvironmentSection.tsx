@@ -133,7 +133,7 @@ export default function EnvironmentSection({ onCtaclick }: EnvironmentSectionPro
           <button
             type="button"
             onClick={onCtaclick}
-            className="shrink-0 w-full sm:w-auto px-5 py-3 rounded-xl bg-white hover:bg-[#FFF6F8] text-[#A65D79] font-bold text-xs sm:text-sm border border-[#E2CED6] transition-colors flex items-center justify-center gap-2 cursor-pointer"
+            className="shrink-0 w-full sm:w-auto px-5 py-3 rounded-xl bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white font-bold text-xs sm:text-sm shadow-[0_3px_12px_rgba(6,199,85,0.22)] transition-colors flex items-center justify-center gap-2 cursor-pointer"
           >
             <LucideIcon name="Calendar" size={16} />
             <span>お店見学についてLINEで相談する</span>

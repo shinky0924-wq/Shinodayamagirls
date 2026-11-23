@@ -782,9 +782,9 @@ export default function BlogView({
                           <button
                             type="button"
                             onClick={onCtaclick}
-                            className="shrink-0 px-5 py-2.5 rounded-full bg-rose-600 hover:bg-rose-700 text-white font-bold text-xs shadow-sm transition-all flex items-center gap-2 cursor-pointer"
+                            className="shrink-0 px-5 py-2.5 rounded-full bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-xs shadow-sm transition-all flex items-center gap-2 cursor-pointer"
                           >
-                            <LucideIcon name="MessageCircle" size={14} />
+                            <LucideIcon name="MessageCircle" size={14} className="fill-white" />
                             <span>信太山新地の当店へLINEで応募・相談</span>
                           </button>
                         </div>
@@ -1086,9 +1086,9 @@ export default function BlogView({
                   <button
                     type="button"
                     onClick={onCtaclick}
-                    className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-white hover:bg-rose-50 text-rose-600 font-black text-sm shadow-md transition-all cursor-pointer inline-flex items-center justify-center gap-2"
+                    className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#06C755] hover:bg-[#05b34c] text-white font-black text-sm shadow-md shadow-[#06C755]/25 transition-all cursor-pointer inline-flex items-center justify-center gap-2"
                   >
-                    <LucideIcon name="MessageCircle" size={18} />
+                    <LucideIcon name="MessageCircle" size={18} className="fill-white" />
                     <span>当店へLINEで応募・無料相談する</span>
                   </button>
                   <a

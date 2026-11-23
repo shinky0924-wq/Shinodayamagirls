@@ -84,24 +84,24 @@ export default function WorkstyleFinderSection({
   return (
     <section
       id="workstyle-finder"
-      className="py-16 sm:py-20 bg-[#F7F2EC]/70 border-y border-[#ECE3D8]"
+      className="py-16 sm:py-20 bg-white"
     >
       <div className="max-w-[1120px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="text-center max-w-lg sm:max-w-2xl mx-auto mb-10 sm:mb-12">
-          <p className="text-xs font-bold tracking-[0.18em] text-[#A65D79] uppercase mb-2">
+          <p className="text-xs font-bold tracking-[0.18em] text-[#9E5465] uppercase mb-2">
             WORKSTYLE GUIDE
           </p>
-          <h2 className="font-display font-bold text-[22px] sm:text-3xl text-[#333333] leading-snug mb-3 text-balance">
-            あなたの希望に合った働き方を探してみませんか？
+          <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
+            あなたに合った働き方を見つけよう
           </h2>
-          <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
-            ご希望の条件や不安に思っているテーマから、詳しい解説ページへお進みいただけます。
+          <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
+            ご希望の条件や気になっているテーマに合わせて、それぞれの詳しい働き方ガイドページをご覧いただけます。
           </p>
         </div>
 
-        {/* 8 Cards: PC 4 cols, Tablet 2 cols, Mobile 1 col */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+        {/* 8 Cards */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 items-stretch">
           {WORKSTYLE_CARDS.map((card) => (
             <a
               key={card.slug}
@@ -111,28 +111,28 @@ export default function WorkstyleFinderSection({
                 onSelectWorkstyle(card.slug);
               }}
               id={`workstyle-card-${card.slug}`}
-              className="group bg-white rounded-2xl border border-[#EFE2E7] p-5 shadow-[0_2px_10px_rgba(166,93,121,0.04)] hover:shadow-[0_6px_18px_rgba(166,93,121,0.1)] hover:border-[#A65D79]/45 transition-all flex flex-col justify-between text-left"
+              className="group bg-[#FCFBF8] hover:bg-white rounded-2xl border border-[#EAE0D5] hover:border-[#9E5465]/55 p-5 shadow-[0_2px_10px_rgba(61,52,49,0.03)] hover:shadow-[0_6px_18px_rgba(158,84,101,0.09)] transition-all flex flex-col justify-between text-left h-full"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-3.5">
-                  <div className="w-11 h-11 rounded-xl bg-[#FFF6F8] border border-[#EFE2E7] text-[#A65D79] group-hover:bg-[#A65D79] group-hover:text-white transition-colors flex items-center justify-center shrink-0">
-                    <LucideIcon name={card.icon} size={20} />
+                  <div className="w-10 h-10 rounded-xl bg-[#F8EFF1] text-[#9E5465] group-hover:bg-[#9E5465] group-hover:text-white transition-colors flex items-center justify-center shrink-0">
+                    <LucideIcon name={card.icon} size={19} />
                   </div>
-                  <span className="font-display font-bold text-xs text-[#A65D79] tabular-nums">
+                  <span className="font-display font-bold text-xs text-[#9E5465] tabular-nums">
                     {card.number}
                   </span>
                 </div>
 
-                <h3 className="font-display font-bold text-base text-[#333333] group-hover:text-[#A65D79] transition-colors leading-snug mb-2">
+                <h3 className="font-display font-bold text-base text-[#3D3431] group-hover:text-[#884353] transition-colors leading-snug mb-2">
                   {card.title}
                 </h3>
-                <p className="text-xs sm:text-[13px] text-[#555555] leading-relaxed">
+                <p className="text-xs sm:text-[13px] text-[#5A4F4B] leading-relaxed">
                   {card.description}
                 </p>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-[#FAF2F5] flex items-center justify-end">
-                <span className="inline-flex items-center gap-1 text-xs font-bold text-[#A65D79] group-hover:text-[#E85B91] transition-colors">
+              <div className="mt-4 pt-3 border-t border-[#EFE7DE] flex items-center justify-end">
+                <span className="inline-flex items-center gap-1 text-xs font-bold text-[#9E5465] group-hover:text-[#884353] transition-colors">
                   <span>詳しく見る</span>
                   <LucideIcon
                     name="ChevronRight"
@@ -153,10 +153,10 @@ export default function WorkstyleFinderSection({
               e.preventDefault();
               onViewAllWorkstyles();
             }}
-            className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white hover:bg-[#FFF6F8] text-[#A65D79] font-bold text-xs sm:text-sm border border-[#E2CED6] transition-colors"
+            className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-[#F8EFF1] text-[#884353] font-bold text-xs sm:text-sm border border-[#DFC8CE] transition-colors"
             id="workstyle-finder-all-btn"
           >
-            <span>働き方ガイド一覧（全8タイプ）を見る</span>
+            <span>タイプ別・働き方ガイド一覧（全8タイプ）を見る</span>
             <LucideIcon name="ArrowRight" size={14} />
           </a>
         </div>

@@ -10,11 +10,13 @@ import AboutStoreSection from './components/AboutStoreSection';
 import ReasonsSection from './components/ReasonsSection';
 import JobIntroSection from './components/JobIntroSection';
 import SalaryOverviewSection from './components/SalaryOverviewSection';
+import BenefitsOverviewSection from './components/BenefitsOverviewSection';
 import WorkstyleFinderSection from './components/WorkstyleFinderSection';
 import EnvironmentSection from './components/EnvironmentSection';
 import Testimonials from './components/Testimonials';
-import JobRequirementsSection from './components/JobRequirementsSection';
+import SupportSystemSection from './components/SupportSystemSection';
 import WorkFlowSection from './components/WorkFlowSection';
+import JobRequirementsSection from './components/JobRequirementsSection';
 import TopFaqSection from './components/TopFaqSection';
 import ConsultationForm from './components/ConsultationForm';
 import RecruitHub from './components/RecruitHub';
@@ -309,9 +311,9 @@ export default function App() {
     if (currentTab === 'recruit') {
       updatePageSeo({
         title: '信太山新地 求人・バイト｜信太山ガールズ【お店直接募集】顔出しなし15分3,800円〜即日日払い',
-        description: '信太山ガールズ（大阪府和泉市・信太山新地）の公式直接募集サイトです。店先での顔出しなし・15分3,800円〜の明確な報酬・即日全額現金日払い。週1日や短時間勤務も相談でき、未経験の方にも仕事内容や勤務条件を事前に丁寧にご案内します。',
+        description: '信太山ガールズ（大阪府和泉市・信太山新地）の公式直接募集サイトです。店先での顔出しなし・15分3,800円〜の明確な報酬・即日全額現金日払い。仕事内容・お給料・待遇・働き方・サポート体制まで応募前に丁寧にご案内します。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/',
-        ogImage: '/images/hero_ryokan_exterior_new.jpg',
+        ogImage: '/images/hero_woman_search_pc.jpg',
         ogType: 'website',
         modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
         markdownUrl: '/index.html.md'
@@ -453,7 +455,7 @@ export default function App() {
   }, [currentTab, selectedBlogSlug, blogCategoryFilter, selectedTopicId, selectedCategorySlug]);
 
   return (
-    <div className="min-h-screen bg-white flex flex-col font-sans text-[#333333] antialiased selection:bg-[#FCE8EF] selection:text-[#85465F]">
+    <div className="min-h-screen bg-[#FCFBF8] flex flex-col font-sans text-[#3D3431] antialiased selection:bg-[#F8EFF1] selection:text-[#884353]">
       {/* Top Header */}
       <Header
         currentTab={currentTab}
@@ -464,10 +466,10 @@ export default function App() {
       />
 
       {/* Main Content Router */}
-      <main className="flex-1 pt-14 sm:pt-16 pb-20 sm:pb-12">
+      <main className="flex-1 pt-14 sm:pt-16 pb-20 sm:pb-0">
         {currentTab === 'recruit' && (
           <div>
-            {/* Section 2: ファーストビュー */}
+            {/* 01. ファーストビュー */}
             <Hero
               content={siteContent.hero}
               lastUpdated={siteContent.lastUpdated}
@@ -475,13 +477,13 @@ export default function App() {
               onScrollToRequirements={() => handleScrollToSection('jobs')}
             />
 
-            {/* Section 3: 信太山ガールズはどんなお店？ */}
+            {/* 02. 信太山ガールズとは？ */}
             <AboutStoreSection onCtaclick={handleCtaclick} />
 
-            {/* Section 4: 当店が選ばれる6つの理由 */}
+            {/* 03. 信太山ガールズが選ばれる6つの理由 */}
             <ReasonsSection reasons={siteContent.reasons} />
 
-            {/* Section 5: 初めての方にも分かる、信太山ガールズのお仕事内容 */}
+            {/* 04. 仕事内容・1日の流れ */}
             <div className="cv-auto">
               <JobIntroSection
                 onNavigateJobDetail={() => handleNavigateTopic('job')}
@@ -489,7 +491,7 @@ export default function App() {
               />
             </div>
 
-            {/* Section 6: 信太山ガールズのお給料・報酬について */}
+            {/* 05. 給与・報酬システム */}
             <div className="cv-auto">
               <SalaryOverviewSection
                 onNavigateSalaryDetail={() => handleNavigateTopic('salary')}
@@ -497,7 +499,12 @@ export default function App() {
               />
             </div>
 
-            {/* Section 7: あなたの希望に合った働き方を探してみませんか？ */}
+            {/* 06. 待遇・福利厚生 */}
+            <div className="cv-auto">
+              <BenefitsOverviewSection onCtaclick={handleCtaclick} />
+            </div>
+
+            {/* 07. タイプ別・働き方ガイド */}
             <div className="cv-auto">
               <WorkstyleFinderSection
                 onSelectWorkstyle={(slug) => handleNavigateWorkstyles(slug)}
@@ -505,17 +512,30 @@ export default function App() {
               />
             </div>
 
-            {/* Section 8: 実際に働く環境をご紹介 */}
+            {/* 08. 設備・施設紹介 */}
             <div className="cv-auto">
               <EnvironmentSection onCtaclick={handleCtaclick} />
             </div>
 
-            {/* 実際に働く女性の体験談・働き方例 */}
+            {/* 09. 実際に働く女性の声・体験談 */}
             <div className="cv-auto">
               <Testimonials onCtaclick={handleCtaclick} />
             </div>
 
-            {/* Section 9: 信太山新地　信太山ガールズの募集要項 */}
+            {/* 10. 女性へのサポート体制 */}
+            <div className="cv-auto">
+              <SupportSystemSection onCtaclick={handleCtaclick} />
+            </div>
+
+            {/* 11. 応募から勤務開始まで */}
+            <div className="cv-auto">
+              <WorkFlowSection
+                onCtaclick={handleCtaclick}
+                onNavigateDetail={() => handleNavigateTopic('flow')}
+              />
+            </div>
+
+            {/* 12. 募集要項 */}
             <div className="cv-auto">
               <JobRequirementsSection
                 onCtaclick={handleCtaclick}
@@ -524,15 +544,7 @@ export default function App() {
               />
             </div>
 
-            {/* Section 10: 応募からお仕事開始までの流れ */}
-            <div className="cv-auto">
-              <WorkFlowSection
-                onCtaclick={handleCtaclick}
-                onNavigateDetail={() => handleNavigateTopic('flow')}
-              />
-            </div>
-
-            {/* Section 11: よくある質問（16選） */}
+            {/* 13. よくある質問 */}
             <div className="cv-auto">
               <TopFaqSection
                 onNavigateFullFaq={() => handleNavigateFaq()}
@@ -541,7 +553,7 @@ export default function App() {
               />
             </div>
 
-            {/* Section 12: LINE相談・お問い合わせ */}
+            {/* 14. 最後のLINE相談案内 */}
             <div className="cv-auto">
               <ConsultationForm
                 content={siteContent.consultation}
@@ -551,7 +563,7 @@ export default function App() {
               />
             </div>
 
-            {/* テーマ別詳細ガイド・関連ページ */}
+            {/* 15. 信太山新地 求人募集｜テーマ別の詳細ガイド */}
             <div id="hub" className="cv-auto">
               <RecruitHub
                 onScrollToSection={handleScrollToSection}
@@ -581,11 +593,10 @@ export default function App() {
         <Suspense
           fallback={
             <div className="min-h-[60vh] flex items-center justify-center">
-              <div className="w-8 h-8 border-2 border-rose-500 border-t-transparent rounded-full animate-spin" aria-label="読み込み中" />
+              <div className="w-8 h-8 border-2 border-[#9E5465] border-t-transparent rounded-full animate-spin" aria-label="読み込み中" />
             </div>
           }
         >
-          {/* About / Policy Page View */}
           {(currentTab === 'about' || currentTab === 'policy') && (
             <AboutPage
               mode={currentTab === 'policy' ? 'policy' : 'about'}
@@ -595,7 +606,6 @@ export default function App() {
             />
           )}
 
-          {/* Dedicated Comparison Guide Page View (徹底比較ページ) */}
           {currentTab === 'compare' && (
             <ComparisonGuidePage
               onNavigateHome={() => navigateTo('recruit', '/')}
@@ -605,7 +615,6 @@ export default function App() {
             />
           )}
 
-          {/* Workstyle & Reasons Guide View (当店が選ばれる理由＆タイプ別働き方ガイド) */}
           {currentTab === 'workstyle' && (
             <ComparisonPage
               onNavigateHome={() => navigateTo('recruit', '/')}
@@ -623,7 +632,6 @@ export default function App() {
             />
           )}
 
-          {/* FAQ Page View */}
           {currentTab === 'faq' && (
             <FAQPage
               initialCategory={initialFaqCategory}
@@ -634,7 +642,6 @@ export default function App() {
             />
           )}
 
-          {/* Topic Cluster Page View */}
           {currentTab === 'cluster' && (
             <TopicClusterPage
               topicId={selectedTopicId}
@@ -648,7 +655,6 @@ export default function App() {
             />
           )}
 
-          {/* Recruiter & Staff Interview Page View */}
           {currentTab === 'interview' && (
             <RecruiterInterviewPage
               onNavigateHome={() => navigateTo('recruit', '/')}
@@ -658,7 +664,6 @@ export default function App() {
             />
           )}
 
-          {/* Onayami Guide Page View (/onayami-guide/) */}
           {currentTab === 'onayami-guide' && (
             <OnayamiGuidePage
               onNavigateHome={() => navigateTo('recruit', '/')}
@@ -673,7 +678,6 @@ export default function App() {
             />
           )}
 
-          {/* Admin Panel View */}
           {currentTab === 'admin' && (
             <AdminPanel
               onNavigateHome={() => navigateTo('recruit', '/')}
@@ -682,32 +686,32 @@ export default function App() {
           )}
         </Suspense>
 
-        {/* 404 Not Found View (prevents Soft 404 indexing) */}
+        {/* 404 Not Found View */}
         {currentTab === 'notfound' && (
-          <div className="bg-surface min-h-[70vh] py-16 px-4 flex items-center justify-center">
-            <div className="max-w-xl w-full bg-white rounded-3xl p-8 sm:p-10 border border-rose-100 shadow-sm text-center">
-              <div className="w-14 h-14 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center mx-auto mb-4">
+          <div className="bg-[#FCFBF8] min-h-[70vh] py-16 px-4 flex items-center justify-center">
+            <div className="max-w-xl w-full bg-white rounded-3xl p-8 sm:p-10 border border-[#EAE0D5] shadow-sm text-center">
+              <div className="w-14 h-14 rounded-2xl bg-[#F8EFF1] text-[#9E5465] flex items-center justify-center mx-auto mb-4">
                 <LucideIcon name="AlertCircle" size={28} />
               </div>
-              <p className="text-xs font-mono font-bold text-rose-500 tracking-widest mb-1">404 NOT FOUND</p>
-              <h1 className="font-display font-black text-[22px] sm:text-3xl text-zinc-900 leading-snug mb-3 text-balance max-w-md sm:max-w-xl mx-auto">
+              <p className="text-xs font-mono font-bold text-[#9E5465] tracking-widest mb-1">404 NOT FOUND</p>
+              <h1 className="font-display font-bold text-[22px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance max-w-md sm:max-w-xl mx-auto">
                 お探しのページが見つかりません
               </h1>
-              <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed mb-6">
+              <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed mb-6">
                 URLが変更されたか、ページが削除された可能性があります。下記の公式メニューから目的の情報をご覧ください。
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs font-bold mb-6">
-                <a href="/" onClick={(e) => { e.preventDefault(); navigateTo('recruit', '/'); }} className="p-3 rounded-xl bg-rose-50 text-rose-700 hover:bg-rose-100 transition-colors">トップページ</a>
-                <a href="/job" onClick={(e) => { e.preventDefault(); handleNavigateTopic('job'); }} className="p-3 rounded-xl bg-zinc-50 text-zinc-700 hover:bg-rose-50 transition-colors">仕事内容</a>
-                <a href="/salary" onClick={(e) => { e.preventDefault(); handleNavigateTopic('salary'); }} className="p-3 rounded-xl bg-zinc-50 text-zinc-700 hover:bg-rose-50 transition-colors">給料・待遇</a>
-                <a href="/types" onClick={(e) => { e.preventDefault(); handleNavigateWorkstyles(); }} className="p-3 rounded-xl bg-zinc-50 text-zinc-700 hover:bg-rose-50 transition-colors">働き方ガイド</a>
-                <a href="/compare" onClick={(e) => { e.preventDefault(); handleNavigateCompare(); }} className="p-3 rounded-xl bg-zinc-50 text-zinc-700 hover:bg-rose-50 transition-colors">徹底比較ガイド</a>
-                <a href="/faq" onClick={(e) => { e.preventDefault(); handleNavigateFaq(); }} className="p-3 rounded-xl bg-zinc-50 text-zinc-700 hover:bg-rose-50 transition-colors">よくある質問</a>
+                <a href="/" onClick={(e) => { e.preventDefault(); navigateTo('recruit', '/'); }} className="p-3 rounded-xl bg-[#F8EFF1] text-[#884353] hover:bg-[#EFE0E4] transition-colors">トップページ</a>
+                <a href="/job" onClick={(e) => { e.preventDefault(); handleNavigateTopic('job'); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">仕事内容</a>
+                <a href="/salary" onClick={(e) => { e.preventDefault(); handleNavigateTopic('salary'); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">給料・待遇</a>
+                <a href="/types" onClick={(e) => { e.preventDefault(); handleNavigateWorkstyles(); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">働き方ガイド</a>
+                <a href="/compare" onClick={(e) => { e.preventDefault(); handleNavigateCompare(); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">徹底比較ガイド</a>
+                <a href="/faq" onClick={(e) => { e.preventDefault(); handleNavigateFaq(); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">よくある質問</a>
               </div>
               <a
                 href="/blog"
                 onClick={(e) => { e.preventDefault(); handleNavigateBlog(); }}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:underline"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#9E5465] hover:underline"
               >
                 <LucideIcon name="BookOpen" size={14} />
                 <span>お仕事コラム一覧を見る</span>
@@ -716,12 +720,12 @@ export default function App() {
           </div>
         )}
 
-        {/* Blog / Column View (Lazy-loaded so initial bundle stays lightweight on /) */}
+        {/* Blog / Column View */}
         {currentTab === 'blog' && (
           <Suspense
             fallback={
               <div className="min-h-[60vh] flex items-center justify-center">
-                <div className="w-8 h-8 border-2 border-rose-500 border-t-transparent rounded-full animate-spin" aria-label="コラムを読み込み中" />
+                <div className="w-8 h-8 border-2 border-[#9E5465] border-t-transparent rounded-full animate-spin" aria-label="コラムを読み込み中" />
               </div>
             }
           >
@@ -751,13 +755,12 @@ export default function App() {
         )}
       </main>
 
-      {/* 4. Enhanced Responsive Floating / Fixed Bottom LINE Bar with Reassurance Microcopy */}
-      {/* Scroll-to-Top Button (Always Available Above the Bar) */}
+      {/* Scroll-to-Top Button */}
       {showScrollTop && (
         <button
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          className="fixed bottom-24 sm:bottom-24 right-4 sm:right-6 z-40 w-10 h-10 rounded-full bg-white text-zinc-600 shadow-lg border border-zinc-200 flex items-center justify-center hover:bg-zinc-50 transition-all duration-200 cursor-pointer"
+          className="fixed bottom-24 sm:bottom-24 right-4 sm:right-6 z-40 w-10 h-10 rounded-full bg-white text-[#5A4F4B] shadow-md border border-[#EAE0D5] flex items-center justify-center hover:bg-[#F5EFE8] transition-all duration-200 cursor-pointer"
           title="ページ上部へ戻る"
           aria-label="ページ上部へ戻る"
         >
@@ -765,8 +768,8 @@ export default function App() {
         </button>
       )}
 
-      {/* Mobile Sticky Bottom Dock Bar (2 Essential Actions: 募集要項 / LINEで相談) */}
-      <div className="block sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#EFE2E7] shadow-[0_-4px_16px_rgba(0,0,0,0.06)] px-3 pt-2 pb-[max(0.65rem,env(safe-area-inset-bottom))]">
+      {/* Mobile Sticky Bottom Dock Bar (Compact, Calm Dusty Pink CTA) */}
+      <div className="block sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#FCFBF8]/95 backdrop-blur-md border-t border-[#EAE0D5] shadow-[0_-4px_16px_rgba(61,52,49,0.06)] px-3 pt-2 pb-[max(0.65rem,env(safe-area-inset-bottom))]">
         <div className="grid grid-cols-12 gap-2.5 items-center">
           <a
             href="/#jobs"
@@ -775,9 +778,9 @@ export default function App() {
               handleScrollToSection('jobs');
             }}
             id="mobile-sticky-requirements-btn"
-            className="col-span-5 py-2.5 px-3 rounded-xl bg-[#FFF6F8] hover:bg-[#FCE8EF] text-[#A65D79] border border-[#E2CED6] font-bold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
+            className="col-span-5 py-2.5 px-3 rounded-xl bg-white hover:bg-[#F5EFE8] text-[#3D3431] border border-[#DFD2C5] font-bold text-xs flex items-center justify-center gap-1.5 cursor-pointer"
           >
-            <LucideIcon name="ClipboardList" size={15} className="shrink-0" />
+            <LucideIcon name="ClipboardList" size={15} className="text-[#9E5465] shrink-0" />
             <span>募集要項</span>
           </a>
 
@@ -785,39 +788,39 @@ export default function App() {
             href={LINE_OFFICIAL_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="col-span-7 bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white py-2.5 px-3 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-[0_3px_10px_rgba(6,199,85,0.28)] cursor-pointer"
+            className="col-span-7 bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white py-2.5 px-3 rounded-xl font-bold text-xs flex items-center justify-center gap-1.5 shadow-[0_3px_10px_rgba(6,199,85,0.24)] cursor-pointer"
             id="mobile-sticky-line-cta"
           >
-            <LucideIcon name="MessageCircle" size={16} className="fill-white text-white shrink-0" />
-            <span>LINEで相談</span>
+            <LucideIcon name="MessageCircle" size={16} className="shrink-0 fill-white" />
+            <span>LINEで相談する</span>
           </a>
         </div>
       </div>
 
-      {/* Desktop / Tablet Floating CTA (640px and Up) */}
+      {/* Desktop / Tablet Floating CTA */}
       <div className="hidden sm:flex fixed bottom-6 right-6 z-40 flex-col items-end gap-1.5">
         <a
           href={LINE_OFFICIAL_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="group relative flex items-center gap-3 bg-[#06C755] hover:bg-[#05b34c] text-white font-bold px-5 py-3 rounded-2xl shadow-[0_4px_18px_rgba(6,199,85,0.4)] hover:shadow-[0_6px_22px_rgba(6,199,85,0.5)] transition-all cursor-pointer"
+          className="group relative flex items-center gap-3 bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white font-bold px-5 py-3 rounded-2xl shadow-[0_6px_18px_rgba(6,199,85,0.28)] transition-colors cursor-pointer"
           id="desktop-floating-line-cta"
         >
-          <div className="w-7 h-7 rounded-xl bg-white/20 flex items-center justify-center shrink-0">
-            <LucideIcon name="MessageCircle" size={18} className="fill-white text-white" />
+          <div className="w-7 h-7 rounded-xl bg-white/15 flex items-center justify-center shrink-0">
+            <LucideIcon name="MessageCircle" size={17} className="fill-white" />
           </div>
           <div className="text-left">
             <div className="text-[11px] font-bold text-white/90 leading-tight">
               質問のみOK・お店直接募集
             </div>
             <div className="text-xs sm:text-sm font-bold tracking-tight leading-tight">
-              LINEで無料相談する
+              LINEで相談する
             </div>
           </div>
         </a>
       </div>
 
-      {/* Global Footer */}
+      {/* 16. フッター */}
       <Footer
         currentTab={currentTab}
         onChangeTab={handleTabChange}

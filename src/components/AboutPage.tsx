@@ -644,9 +644,9 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
           <div className="flex flex-col sm:flex-row justify-center items-center gap-3">
             <button
               onClick={onCtaclick}
-              className="w-full sm:w-auto bg-white text-rose-600 hover:bg-rose-50 font-bold px-7 py-3.5 rounded-xl shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer text-sm"
+              className="w-full sm:w-auto bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white font-bold px-7 py-3.5 rounded-xl shadow-md shadow-[#06C755]/25 transition-all flex items-center justify-center gap-2 cursor-pointer text-sm"
             >
-              <LucideIcon name="MessageCircle" size={18} />
+              <LucideIcon name="MessageCircle" size={18} className="fill-white" />
               <span>信太山新地の当店へLINEで無料相談・見学予約</span>
             </button>
             <a
