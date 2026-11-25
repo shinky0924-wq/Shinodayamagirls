@@ -28,6 +28,9 @@ interface CastInterview {
   workPeriod: string;
   weeklyDays: string;
   dailyHours: string;
+  avgDailyIncome: string;
+  monthlyIncome: string;
+  incomeNote?: string;
   highlights: InterviewHighlight[];
   qas: InterviewQA[];
 }
@@ -42,7 +45,9 @@ const CAST_INTERVIEWS: CastInterview[] = [
     headline: '「初めてでも、一つずつ教えてもらえました」',
     workPeriod: '在籍8ヶ月',
     weeklyDays: '週4日勤務',
-    dailyHours: '昼〜夕方（約5〜6時間）',
+    dailyHours: '11:00〜17:00（約5〜6時間）',
+    avgDailyIncome: '約30,000円〜38,000円',
+    monthlyIncome: '約48万〜60万円',
     highlights: [
       {
         label: '働き始める前に不安だったこと',
@@ -62,7 +67,7 @@ const CAST_INTERVIEWS: CastInterview[] = [
       },
       {
         label: '働き方について',
-        answer: '昼〜夕方メインで週4日ほど、退勤時にその日の分を現金で受け取れるので生活リズムと両立しやすいです。',
+        answer: '11:00〜17:00の昼〜夕方中心で週4日ほど、退勤時にその日の分を現金で受け取れるので生活リズムと両立しやすいです。',
       },
       {
         label: 'これから応募を考えている女性へのメッセージ',
@@ -100,6 +105,8 @@ const CAST_INTERVIEWS: CastInterview[] = [
     workPeriod: '在籍1年',
     weeklyDays: '週2日（月8日ほど）',
     dailyHours: '平日昼 11:00〜16:00',
+    avgDailyIncome: '約19,000円〜26,600円',
+    monthlyIncome: '約15万〜21万円',
     highlights: [
       {
         label: '働き始める前に不安だったこと',
@@ -151,6 +158,9 @@ const CAST_INTERVIEWS: CastInterview[] = [
     workPeriod: '短期滞在2週間',
     weeklyDays: '希望期間集中（相談シフト）',
     dailyHours: '11:00〜23:00（休憩あり）',
+    avgDailyIncome: '約45,000円〜60,000円',
+    monthlyIncome: '約60万〜80万円目安',
+    incomeNote: '※2週間集中で約30万〜40万円目安',
     highlights: [
       {
         label: '働き始める前に不安だったこと',
@@ -236,6 +246,9 @@ export default function Testimonials({ onCtaclick }: TestimonialsProps) {
           <p className="text-[11px] text-[#666666] mt-1.5">
             ※プライバシー保護のため、掲載写真はすべてイメージ素材を使用しています（実際の在籍スタッフの顔写真ではありません）。
           </p>
+          <p className="text-[11px] text-[#666666] mt-0.5">
+            ※勤務時間・1日の平均・月収はモデルケースの目安であり、実際の収入を保証するものではありません。
+          </p>
         </div>
 
         {/* Mobile horizontal swipe hint */}
@@ -296,6 +309,32 @@ export default function Testimonials({ onCtaclick }: TestimonialsProps) {
                       <p className="text-xs text-[#666666] bg-[#F7F2EC] rounded-xl px-3 py-2">
                         {cast.workPeriod} · {cast.weeklyDays} · {cast.dailyHours}
                       </p>
+                      {/* Income estimate grid */}
+                      <div className="mt-2.5 rounded-xl bg-[#FFF6F8] border border-[#F0DFE5] p-2.5">
+                        <div className="grid grid-cols-2 gap-2">
+                          <div className="bg-white rounded-lg px-2.5 py-2 border border-[#F5E8ED]">
+                            <span className="block text-[10px] font-bold text-[#888888] mb-0.5">
+                              1日の平均（目安）
+                            </span>
+                            <span className="block font-display font-bold text-xs sm:text-[13px] text-[#333333] tabular-nums">
+                              {cast.avgDailyIncome}
+                            </span>
+                          </div>
+                          <div className="bg-white rounded-lg px-2.5 py-2 border border-[#F5E8ED]">
+                            <span className="block text-[10px] font-bold text-[#A65D79] mb-0.5">
+                              月収（目安）
+                            </span>
+                            <span className="block font-display font-bold text-xs sm:text-[13px] text-[#A65D79] tabular-nums">
+                              {cast.monthlyIncome}
+                            </span>
+                          </div>
+                        </div>
+                        {cast.incomeNote && (
+                          <p className="text-[10px] text-[#666666] mt-1.5 px-0.5">
+                            {cast.incomeNote}
+                          </p>
+                        )}
+                      </div>
                     </div>
 
                     {/* Required 6 Interview Points */}
