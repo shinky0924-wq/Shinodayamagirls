@@ -45,6 +45,7 @@ export interface BlogArticle {
     avatar?: string;
   };
   tags?: string[];
+  keyPoints?: string[];
   noindex?: boolean;
   canonicalSlug?: string;
   content?: 
@@ -57,7 +58,26 @@ export interface BlogArticle {
       };
 }
 
-export const BLOG_ARTICLES: BlogArticle[] = rawArticleIndex as BlogArticle[];
+export function sortBlogArticlesNewestFirst<T extends { id?: string; publishedAt?: string }>(articles: T[]): T[] {
+  return articles
+    .map((article, idx) => ({ article, idx }))
+    .sort((a, b) => {
+      const dateA = String(a.article.publishedAt || '');
+      const dateB = String(b.article.publishedAt || '');
+      if (dateB !== dateA) {
+        return dateB.localeCompare(dateA);
+      }
+      const numA = /^\d+$/.test(String(a.article.id || '')) ? Number(a.article.id) : -1;
+      const numB = /^\d+$/.test(String(b.article.id || '')) ? Number(b.article.id) : -1;
+      if (numB !== numA) {
+        return numB - numA;
+      }
+      return b.idx - a.idx;
+    })
+    .map((entry) => entry.article);
+}
+
+export const BLOG_ARTICLES: BlogArticle[] = sortBlogArticlesNewestFirst(rawArticleIndex as BlogArticle[]);
 
 // Strict 1-to-1 unique mapping for photographic assets so NO image is reused ("画像は２度使わないようにして / 画像が被ってる記事あるよ")
 // ALL photos feature Japanese people or authentic Japanese ryotei/cafe/interior scenes - NO foreigners ("外国人の画像は使わないで日本人にして")
@@ -216,6 +236,76 @@ export const ARTICLE_EXCLUSIVE_IMAGES: Record<string, string> = {
   'shinodayamashinchi-guest-welcome-sendoff-hospitality': '/images/guest_welcome_jp_1795022677235.webp',
   'shinodayamashinchi-age-20-japanese-nationality-eligibility': '/images/eligibility_id_jp_1795022677719.webp',
   'shinodayamashinchi-restart-after-divorce-marriage-savings': '/images/fresh_start_jp_1795022678759.webp',
+  'shinodayamashinchi-rumors-vs-reality-reviews': '/images/blog_rumors_reality_jp.webp',
+  'shinodayamashinchi-quit-anytime-trial-decline': '/images/blog_quit_freedom_jp.webp',
+  'shinodayamashinchi-year-end-new-year-bonus-guide': '/images/blog_newyear_bonus_jp.webp',
+  'shinodayamashinchi-real-take-home-pay-expenses': '/images/blog_takehome_pay_jp.webp',
+  'shinodayamashinchi-interview-clothes-checklist': '/images/blog_interview_prep_jp.webp',
+  'shinodayamashinchi-best-days-times-rainy-season': '/images/blog_busy_days_rain_jp.webp',
+  'shinodayamashinchi-apply-with-friend-interview-guide': '/images/blog_friends_visit_jp.webp',
+  'shinodayamashinchi-car-commute-parking-privacy-guide': '/images/blog_car_commute_jp.webp',
+  'shinodayamashinchi-age-20-rule-preparing-before-birthday': '/images/blog_age_twenty_prep_jp.webp',
+  'shinodayamashinchi-shinkansen-nightbus-ekasegi-packing': '/images/blog_suitcase_travel_jp.webp',
+  'shinodayamashinchi-tobita-matsushima-comparison-guide': '/images/blog_osaka_shinchi_map_jp.webp',
+  'shinodayamashinchi-my-number-tax-company-privacy': '/images/blog_tax_stealth_desk_jp.webp',
+  'shinodayamashinchi-mom-kindergarten-pickup-day-routine': '/images/blog_mom_day_planner_jp.webp',
+  'shinodayamashinchi-first-time-15min-room-flow': '/images/blog_ryokan_room_tea_jp.webp',
+  'shinodayamashinchi-winter-cold-heating-care-guide': '/images/blog_winter_warm_lounge_jp.webp',
+  'shinodayamashinchi-interview-rejection-reasons-pass-tips': '/images/blog_interview_mirror_jp.webp',
+  'shinodayamashinchi-line-consult-questions-list': '/images/blog_line_memo_cafe_jp.webp',
+  'shinodayamashinchi-phone-gps-location-privacy-guide': '/images/blog_smartphone_privacy_jp.webp',
+  'shinodayamashinchi-skin-whitening-makeup-lighting-tips': '/images/blog_ryokan_vanity_makeup_jp.webp',
+  'shinodayamashinchi-target-savings-50man-100man-pace': '/images/blog_savings_envelope_goal_jp.webp',
+  'shinodayamashinchi-dependent-scholarship-allowance-limit': '/images/blog_fuyou_budget_notebook_jp.webp',
+  'shinodayamashinchi-last-train-tennoji-wakayama-route': '/images/blog_hanwa_evening_station_jp.webp',
+  'shinodayamashinchi-between-jobs-short-term-plan': '/images/blog_career_break_coffee_jp.webp',
+  'shinodayamashinchi-long-course-45-60min-pacing': '/images/blog_ryokan_long_course_jp.webp',
+  'shinodayamashinchi-trial-shift-same-day-pay-rules': '/images/blog_trial_cash_envelope_jp.webp',
+  'shinodayamashinchi-summer-heat-sweat-humidity-care': '/images/blog_summer_care_pouch_jp.webp',
+  'shinodayamashinchi-unspoken-manners-standby-etiquette': '/images/blog_standby_courtesy_tea_jp.webp',
+  'shinodayamashinchi-reentry-half-year-rule-after-quitting': '/images/blog_calm_return_calendar_jp.webp',
+  'shinodayamashinchi-handling-personal-guest-questions': '/images/blog_smiling_chat_teatime_jp.webp',
+  'shinodayamashinchi-dialect-standard-japanese-guest-impression': '/images/blog_kansai_trip_window_jp.webp',
+  'shinodayamashinchi-street-atmosphere-tour-checklist': '/images/blog_shop_tour_notes_jp.webp',
+  'shinodayamashinchi-introvert-pacing-guest-limit': '/images/blog_calm_rest_break_jp.webp',
+  'shinodayamashinchi-staff-gender-support-environment': '/images/blog_female_staff_support_jp.webp',
+  'shinodayamashinchi-same-day-spot-urgent-cash-truth': '/images/blog_urgent_wallet_plan_jp.webp',
+  'shinodayamashinchi-meeting-guest-on-train-privacy': '/images/blog_commute_glasses_mask_jp.webp',
+  'shinodayamashinchi-nail-pierce-accessories-rules': '/images/blog_short_nail_care_jp.webp',
+  'shinodayamashinchi-ekasegi-dorm-vs-hotel-cost-comparison': '/images/blog_dorm_studio_room_jp.webp',
+  'shinodayamashinchi-slow-day-waiting-mindset-guarantee': '/images/blog_quiet_reading_wait_jp.webp',
+  'shinodayamashinchi-too-good-to-be-true-recruit-red-flags': '/images/blog_safe_recruit_check_jp.webp',
+  'shinodayamashinchi-explaining-extra-income-to-family-boyfriend': '/images/blog_modest_lifestyle_home_jp.webp',
+  'shinodayamashinchi-interview-timing-before-start-date': '/images/blog_early_plan_calendar_jp.webp',
+  'shinodayamashinchi-first-day-awkward-silence-conversation': '/images/blog_calm_tea_hospitality_jp.webp',
+  'shinodayamashinchi-hair-damage-bleach-color-appearance': '/images/blog_hair_clip_vanity_jp.webp',
+  'shinodayamashinchi-izumi-area-safety-living-convenience': '/images/blog_izumi_station_walk_jp.webp',
+  'shinodayamashinchi-quit-kyabakura-girlsbar-comparison': '/images/blog_alcohol_free_relax_jp.webp',
+  'shinodayamashinchi-interview-no-resume-photo-reasons': '/images/blog_simple_id_check_jp.webp',
+  'shinodayamashinchi-scratches-hickeys-marks-prevention': '/images/blog_gentle_skin_care_jp.webp',
+  'shinodayamashinchi-night-owl-vs-morning-shift-lifestyle': '/images/blog_morning_rhythm_clock_jp.webp',
+  'shinodayamashinchi-daily-cash-budgeting-envelopes': '/images/blog_cash_envelope_budget_jp.webp',
+  'shinodayamashinchi-declining-uncomfortable-guest-requests': '/images/blog_ryokan_safe_corridor_jp.webp',
+  'shinodayamashinchi-overcoming-first-day-nerves': '/images/blog_first_day_calm_tea_jp.webp',
+  'shinodayamashinchi-natural-fragrance-deodorant-etiquette': '/images/blog_clean_soap_scent_jp.webp',
+  'shinodayamashinchi-choosing-between-shops-questions': '/images/blog_shop_comparison_desk_jp.webp',
+  'shinodayamashinchi-working-while-job-hunting-students': '/images/blog_jobhunt_student_desk_jp.webp',
+  'shinodayamashinchi-returning-after-other-area-short-stay': '/images/blog_osaka_train_return_jp.webp',
+  'shinodayamashinchi-staying-hydrated-restroom-breaks': '/images/blog_breakroom_tea_snack_jp.webp',
+  'shinodayamashinchi-bank-loan-apartment-rental-proof': '/images/blog_apartment_key_hope_jp.webp',
+  'shinodayamashinchi-second-visit-repeater-hospitality': '/images/blog_ryokan_genkan_sendoff_jp.webp',
+  'shinodayamashinchi-weekend-saturday-sunday-crowd-rhythm': '/images/blog_weekend_schedule_cafe_jp.webp',
+  'shinodayamashinchi-handling-mail-tax-documents-at-home': '/images/blog_private_mail_folder_jp.webp',
+  'shinodayamashinchi-age-verification-why-strict': '/images/blog_twenty_age_policy_jp.webp',
+  'shinodayamashinchi-remote-ekasegi-meals-cooking-guide': '/images/blog_dorm_meal_life_jp.webp',
+  'shinodayamashinchi-makeup-touchup-pouch-essentials': '/images/blog_mini_touchup_pouch_jp.webp',
+  'shinodayamashinchi-fake-alibi-job-for-friends-family': '/images/blog_natural_weekend_alibi_jp.webp',
+  'shinodayamashinchi-first-month-vs-third-month-earnings': '/images/blog_steady_growth_desk_jp.webp',
+  'shinodayamashinchi-footwear-sandals-boots-rules': '/images/blog_footwear_slippers_jp.webp',
+  'shinodayamashinchi-older-or-drunk-guest-etiquette': '/images/blog_calm_hospitality_tray_jp.webp',
+  'shinodayamashinchi-rainy-typhoon-weather-commute-shifts': '/images/blog_rainy_day_window_jp.webp',
+  'shinodayamashinchi-sending-luggage-delivery-before-ekasegi': '/images/blog_light_ekasegi_luggage_jp.webp',
+  'shinodayamashinchi-choosing-stage-name-nickname-tips': '/images/blog_choosing_nickname_desk_jp.webp',
 };
 
 // All available 100% verified authentic Japanese photographic assets
@@ -369,6 +459,76 @@ export const ALL_JAPANESE_PHOTO_ASSETS: string[] = [
   '/images/guest_welcome_jp_1795022677235.webp',
   '/images/eligibility_id_jp_1795022677719.webp',
   '/images/fresh_start_jp_1795022678759.webp',
+  '/images/blog_rumors_reality_jp.webp',
+  '/images/blog_quit_freedom_jp.webp',
+  '/images/blog_newyear_bonus_jp.webp',
+  '/images/blog_takehome_pay_jp.webp',
+  '/images/blog_interview_prep_jp.webp',
+  '/images/blog_busy_days_rain_jp.webp',
+  '/images/blog_friends_visit_jp.webp',
+  '/images/blog_car_commute_jp.webp',
+  '/images/blog_age_twenty_prep_jp.webp',
+  '/images/blog_suitcase_travel_jp.webp',
+  '/images/blog_osaka_shinchi_map_jp.webp',
+  '/images/blog_tax_stealth_desk_jp.webp',
+  '/images/blog_mom_day_planner_jp.webp',
+  '/images/blog_ryokan_room_tea_jp.webp',
+  '/images/blog_winter_warm_lounge_jp.webp',
+  '/images/blog_interview_mirror_jp.webp',
+  '/images/blog_line_memo_cafe_jp.webp',
+  '/images/blog_smartphone_privacy_jp.webp',
+  '/images/blog_ryokan_vanity_makeup_jp.webp',
+  '/images/blog_savings_envelope_goal_jp.webp',
+  '/images/blog_fuyou_budget_notebook_jp.webp',
+  '/images/blog_hanwa_evening_station_jp.webp',
+  '/images/blog_career_break_coffee_jp.webp',
+  '/images/blog_ryokan_long_course_jp.webp',
+  '/images/blog_trial_cash_envelope_jp.webp',
+  '/images/blog_summer_care_pouch_jp.webp',
+  '/images/blog_standby_courtesy_tea_jp.webp',
+  '/images/blog_calm_return_calendar_jp.webp',
+  '/images/blog_smiling_chat_teatime_jp.webp',
+  '/images/blog_kansai_trip_window_jp.webp',
+  '/images/blog_shop_tour_notes_jp.webp',
+  '/images/blog_calm_rest_break_jp.webp',
+  '/images/blog_female_staff_support_jp.webp',
+  '/images/blog_urgent_wallet_plan_jp.webp',
+  '/images/blog_commute_glasses_mask_jp.webp',
+  '/images/blog_short_nail_care_jp.webp',
+  '/images/blog_dorm_studio_room_jp.webp',
+  '/images/blog_quiet_reading_wait_jp.webp',
+  '/images/blog_safe_recruit_check_jp.webp',
+  '/images/blog_modest_lifestyle_home_jp.webp',
+  '/images/blog_early_plan_calendar_jp.webp',
+  '/images/blog_calm_tea_hospitality_jp.webp',
+  '/images/blog_hair_clip_vanity_jp.webp',
+  '/images/blog_izumi_station_walk_jp.webp',
+  '/images/blog_alcohol_free_relax_jp.webp',
+  '/images/blog_simple_id_check_jp.webp',
+  '/images/blog_gentle_skin_care_jp.webp',
+  '/images/blog_morning_rhythm_clock_jp.webp',
+  '/images/blog_cash_envelope_budget_jp.webp',
+  '/images/blog_ryokan_safe_corridor_jp.webp',
+  '/images/blog_first_day_calm_tea_jp.webp',
+  '/images/blog_clean_soap_scent_jp.webp',
+  '/images/blog_shop_comparison_desk_jp.webp',
+  '/images/blog_jobhunt_student_desk_jp.webp',
+  '/images/blog_osaka_train_return_jp.webp',
+  '/images/blog_breakroom_tea_snack_jp.webp',
+  '/images/blog_apartment_key_hope_jp.webp',
+  '/images/blog_ryokan_genkan_sendoff_jp.webp',
+  '/images/blog_weekend_schedule_cafe_jp.webp',
+  '/images/blog_private_mail_folder_jp.webp',
+  '/images/blog_twenty_age_policy_jp.webp',
+  '/images/blog_dorm_meal_life_jp.webp',
+  '/images/blog_mini_touchup_pouch_jp.webp',
+  '/images/blog_natural_weekend_alibi_jp.webp',
+  '/images/blog_steady_growth_desk_jp.webp',
+  '/images/blog_footwear_slippers_jp.webp',
+  '/images/blog_calm_hospitality_tray_jp.webp',
+  '/images/blog_rainy_day_window_jp.webp',
+  '/images/blog_light_ekasegi_luggage_jp.webp',
+  '/images/blog_choosing_nickname_desk_jp.webp',
 ];
 
 export function getValidArticleEyeCatch(article?: BlogArticle | null): string {
@@ -395,6 +555,39 @@ export function getValidArticleEyeCatch(article?: BlogArticle | null): string {
   }
   const index = Math.abs(hash) % ALL_JAPANESE_PHOTO_ASSETS.length;
   return ALL_JAPANESE_PHOTO_ASSETS[index];
+}
+
+export function getArticleKeyPoints(article?: BlogArticle | null): string[] {
+  if (!article) return [];
+  if (Array.isArray(article.keyPoints) && article.keyPoints.length > 0) {
+    return article.keyPoints.filter((pt) => typeof pt === 'string' && pt.trim().length > 0).slice(0, 3);
+  }
+  const derived: string[] = [];
+  const seen = new Set<string>();
+  const addPoint = (raw: string) => {
+    const cleaned = String(raw || '')
+      .replace(/\s+/g, ' ')
+      .replace(/^([0-9０-９]+[\.\．\)\）\:]|[①-⑳・■◆●★📌✅])\s*/, '')
+      .trim();
+    if (!cleaned || cleaned.length < 8 || seen.has(cleaned)) return;
+    seen.add(cleaned);
+    derived.push(cleaned.length > 74 ? `${cleaned.slice(0, 72)}…` : cleaned);
+  };
+  if (Array.isArray(article.content)) {
+    for (const block of article.content) {
+      if (derived.length >= 3) break;
+      if (block.type === 'h2' && block.text) {
+        addPoint(block.text);
+      }
+    }
+  }
+  if (derived.length < 3 && article.summary) {
+    for (const sentence of article.summary.split('。')) {
+      if (derived.length >= 3) break;
+      if (sentence.trim()) addPoint(`${sentence.trim()}。`);
+    }
+  }
+  return derived.slice(0, 3);
 }
 
 export function getArticleBySlug(slug: string): BlogArticle | undefined {

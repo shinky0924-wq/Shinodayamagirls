@@ -46,6 +46,7 @@ export default function Footer({
 
   const sectionLinks = [
     { name: 'トップ（求人概要）', action: 'section', target: '#hero' },
+    { name: '年末年始お祝い金（一律10万円）', action: 'section', target: '#campaign' },
     { name: '信太山ガールズとは？', action: 'section', target: '#about-store' },
     { name: '選ばれる6つの理由', action: 'section', target: '#reasons' },
     { name: '仕事内容とお仕事の流れ', action: 'section', target: '#job-intro' },

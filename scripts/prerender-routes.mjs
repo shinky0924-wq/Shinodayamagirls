@@ -252,12 +252,16 @@ function renderBlogArticleContentHtml(article, allArticles = [], clusters = {}) 
       }
     });
   }
-  if (tocItems.length >= 2) {
-    const topPoints = tocItems
-      .slice(0, 3)
-      .map((item) => `<li><strong>${escapeHtml(item.title)}</strong>について現場基準・具体例をもとに詳しく解説</li>`)
+  const customPoints = Array.isArray(article.keyPoints) && article.keyPoints.length > 0
+    ? article.keyPoints.slice(0, 3)
+    : tocItems.slice(0, 3).map((item) => item.title);
+  if (customPoints.length > 0) {
+    const topPoints = customPoints
+      .map((pt) => `<li><strong>${escapeHtml(pt)}</strong></li>`)
       .join('');
-    chunks.push(`<section aria-label="この記事で分かるポイント" class="bg-rose-50/60 rounded-2xl p-4 border border-rose-100 mb-6"><p class="font-bold text-sm text-zinc-900 mb-2">この記事で分かる主なポイント（結論まとめ）</p><ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-zinc-700">${topPoints}</ul></section>`);
+    chunks.push(`<section aria-label="この記事で分かるポイント" class="bg-rose-50/60 rounded-2xl p-4 border border-rose-100 mb-6"><p class="font-bold text-sm text-zinc-900 mb-2">この記事のポイント（30秒でわかる3行要約）</p><ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-zinc-700">${topPoints}</ul></section>`);
+  }
+  if (tocItems.length >= 2) {
     const tocList = tocItems
       .map((item, idx) => `<li><a href="#${item.id}" class="text-rose-700 hover:underline">${String(idx + 1).padStart(2, '0')}. ${escapeHtml(item.title)}</a></li>`)
       .join('');
@@ -1610,9 +1614,18 @@ async function main() {
   const rawArticles = fs.existsSync(articlesPath)
     ? JSON.parse(fs.readFileSync(articlesPath, 'utf8'))
     : [];
-  const sortedArticles = [...rawArticles].sort((a, b) =>
-    String(b.publishedAt || '').localeCompare(String(a.publishedAt || ''))
-  );
+  const sortedArticles = [...rawArticles]
+    .map((article, idx) => ({ article, idx }))
+    .sort((a, b) => {
+      const dateA = String(a.article.publishedAt || '');
+      const dateB = String(b.article.publishedAt || '');
+      if (dateB !== dateA) return dateB.localeCompare(dateA);
+      const numA = /^\d+$/.test(String(a.article.id || '')) ? Number(a.article.id) : -1;
+      const numB = /^\d+$/.test(String(b.article.id || '')) ? Number(b.article.id) : -1;
+      if (numB !== numA) return numB - numA;
+      return b.idx - a.idx;
+    })
+    .map((entry) => entry.article);
 
   const topicClustersPath = path.join(rootDir, 'data', 'topicClusters.json');
   const clusters = fs.existsSync(topicClustersPath)

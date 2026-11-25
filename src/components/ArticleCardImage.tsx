@@ -261,7 +261,7 @@ export function ArticleCardImage({
         onError={() => setHasError(true)}
         className="w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent pointer-events-none" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none" />
       
       {/* Top-left Content Badge */}
       <div className="absolute top-3 left-3 z-10 flex items-center gap-1.5">
@@ -269,16 +269,6 @@ export function ArticleCardImage({
           <LucideIcon name={topic.icon} size={11} className="text-rose-300" />
           <span>{categoryLabel || topic.tag}</span>
         </span>
-      </div>
-
-      {/* Bottom Title Watermark */}
-      <div className="absolute bottom-3 left-3 right-3 z-10 text-white pointer-events-none">
-        <span className="text-[9px] font-mono tracking-widest text-white/70 block mb-0.5">
-          SHINODAYAMA SPECIAL PHOTO #{issueNum}
-        </span>
-        <p className="text-xs font-bold line-clamp-1 drop-shadow-md text-white/95">
-          {topic.subtext}
-        </p>
       </div>
     </div>
   );

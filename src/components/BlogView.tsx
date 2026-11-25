@@ -6,7 +6,7 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
 import LucideIcon from './LucideIcon';
 import ArticleCardImage from './ArticleCardImage';
-import { BLOG_ARTICLES, BlogArticle, getValidArticleEyeCatch, loadFullBlogArticle } from '../blogData';
+import { BLOG_ARTICLES, BlogArticle, getArticleKeyPoints, getValidArticleEyeCatch, loadFullBlogArticle, sortBlogArticlesNewestFirst } from '../blogData';
 import { TOPIC_CLUSTERS } from '../topicClusterData';
 import { updatePageSeo, formatBlogSeoTitle, formatMetaDescription, getIsoLastUpdated } from '../seo';
 
@@ -47,6 +47,7 @@ export default function BlogView({
 }: BlogViewProps) {
   const [loadedFullArticle, setLoadedFullArticle] = useState<BlogArticle | null>(null);
   const [currentPage, setCurrentPage] = useState<number>(1);
+  const [viewMode, setViewMode] = useState<'card' | 'list'>('card');
   const listTopRef = useRef<HTMLDivElement>(null);
 
   // Reset pagination when category or search query changes
@@ -150,7 +151,7 @@ export default function BlogView({
 
   const filteredBlogArticles = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    return BLOG_ARTICLES.filter((a) => {
+    const matched = BLOG_ARTICLES.filter((a) => {
       if (a.noindex) return false;
       if (categoryFilter !== 'all' && a.category !== categoryFilter) {
         return false;
@@ -159,6 +160,7 @@ export default function BlogView({
       const haystack = `${a.title} ${a.summary || ''} ${a.categoryLabel || ''} ${(a.tags || []).join(' ')}`.toLowerCase();
       return haystack.includes(q);
     });
+    return sortBlogArticlesNewestFirst(matched);
   }, [searchQuery, categoryFilter]);
 
   const totalPages = Math.max(1, Math.ceil(filteredBlogArticles.length / PAGE_SIZE));
@@ -578,13 +580,7 @@ export default function BlogView({
                   </div>
 
                   <div className="space-y-2 mb-4">
-                    {[
-                      currentArticle.title.includes('給料') || currentArticle.title.includes('稼')
-                        ? '信太山新地の給料システム・15分3,800円〜の明朗報酬＆即日手渡し日払い'
-                        : '信太山新地は店先顔見せなし・待機所（スタンドまたは旅館）待機でプライバシーに配慮',
-                      'ノルマ・罰金・飲酒・客との連絡先交換（営業LINE）は一切不要',
-                      '老舗旅館直営の専任仲居さん＆女性スタッフによる丁寧な事前サポート',
-                    ].map((pt, idx) => (
+                    {getArticleKeyPoints(currentArticle).map((pt, idx) => (
                       <div key={idx} className="flex items-start gap-2.5 p-2.5 rounded-xl bg-white/95 border border-rose-100/90 shadow-2xs">
                         <span className="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-[11px] font-black shrink-0 mt-0.5 shadow-2xs">
                           ✓
@@ -1195,6 +1191,39 @@ export default function BlogView({
                   </a>
                 ))}
               </nav>
+              <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-rose-100/70">
+                <p className="text-xs text-zinc-500">
+                  全<span className="font-bold text-zinc-800">{filteredBlogArticles.length}</span>件（新しい記事順に表示中）
+                </p>
+                <div className="inline-flex items-center rounded-xl bg-rose-50/70 p-1 border border-rose-100">
+                  <button
+                    type="button"
+                    onClick={() => setViewMode('card')}
+                    id="blog-view-mode-card"
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 ${
+                      viewMode === 'card'
+                        ? 'bg-white text-secondary shadow-2xs border border-rose-100'
+                        : 'text-zinc-600 hover:text-secondary'
+                    }`}
+                  >
+                    <LucideIcon name="BookOpen" size={13} />
+                    <span>カード表示</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setViewMode('list')}
+                    id="blog-view-mode-list"
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 ${
+                      viewMode === 'list'
+                        ? 'bg-white text-secondary shadow-2xs border border-rose-100'
+                        : 'text-zinc-600 hover:text-secondary'
+                    }`}
+                  >
+                    <LucideIcon name="ClipboardList" size={13} />
+                    <span>タイトル一覧</span>
+                  </button>
+                </div>
+              </div>
             </div>
 
             {/* Grid of Articles (staged pagination for crisp rendering performance) */}
@@ -1216,48 +1245,95 @@ export default function BlogView({
               </div>
             ) : (
               <div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                  {visibleArticles.map((article) => (
-                    <a
-                      key={article.id}
-                      href={`/blog/${article.slug}`}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        onNavigateBlog(article.slug);
-                      }}
-                      className="bg-white rounded-3xl overflow-hidden border border-rose-100/80 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between group cursor-pointer hover:-translate-y-1 text-left"
-                    >
-                      <div>
-                        <div className="w-full h-48 bg-rose-50 overflow-hidden relative">
-                          <ArticleCardImage
-                            src={getValidArticleEyeCatch(article)}
-                            alt={article.title}
-                            title={article.title}
-                            articleId={article.id}
-                            slug={article.slug}
-                            category={article.category}
-                            categoryLabel={article.categoryLabel}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                          />
+                {viewMode === 'card' ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    {visibleArticles.map((article) => (
+                      <a
+                        key={article.id}
+                        href={`/blog/${article.slug}`}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onNavigateBlog(article.slug);
+                        }}
+                        className="bg-white rounded-3xl overflow-hidden border border-rose-100/80 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between group cursor-pointer hover:-translate-y-1 text-left"
+                      >
+                        <div>
+                          <div className="w-full h-44 sm:h-48 bg-rose-50 overflow-hidden relative">
+                            <ArticleCardImage
+                              src={getValidArticleEyeCatch(article)}
+                              alt={article.title}
+                              title={article.title}
+                              articleId={article.id}
+                              slug={article.slug}
+                              category={article.category}
+                              categoryLabel={article.categoryLabel}
+                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                            />
+                          </div>
+                          <div className="p-5">
+                            <div className="flex items-center justify-between gap-2 mb-2">
+                              <span className="inline-block px-2.5 py-0.5 rounded-md bg-rose-50 text-secondary text-[11px] font-bold">
+                                {article.categoryLabel || article.category}
+                              </span>
+                              <span className="text-[11px] text-zinc-400 tabular-nums">
+                                {article.publishedAt || '最新'}
+                              </span>
+                            </div>
+                            <h2 className="font-display font-bold text-[15px] sm:text-base text-zinc-900 leading-snug group-hover:text-secondary transition-colors mb-2.5">
+                              {article.title}
+                            </h2>
+                            <p className="text-xs text-zinc-500 line-clamp-2 leading-relaxed">
+                              {article.summary}
+                            </p>
+                          </div>
                         </div>
-                        <div className="p-5">
-                          <h2 className="font-bold text-sm sm:text-base text-zinc-900 line-clamp-2 group-hover:text-secondary transition-colors mb-2">
+                        <div className="px-5 py-3.5 flex items-center justify-between text-xs border-t border-zinc-100 bg-rose-50/20">
+                          <span className="text-zinc-500 font-medium">
+                            {article.readTime ? `読了目安 ${article.readTime}` : '公式ガイド'}
+                          </span>
+                          <span className="text-secondary font-bold group-hover:translate-x-1 transition-transform">
+                            記事を読む →
+                          </span>
+                        </div>
+                      </a>
+                    ))}
+                  </div>
+                ) : (
+                  <div className="bg-white rounded-3xl border border-rose-100 shadow-xs divide-y divide-rose-100/70 overflow-hidden">
+                    {visibleArticles.map((article) => (
+                      <a
+                        key={article.id}
+                        href={`/blog/${article.slug}`}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onNavigateBlog(article.slug);
+                        }}
+                        className="p-4 sm:p-5 hover:bg-rose-50/40 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3 group text-left"
+                      >
+                        <div className="min-w-0 flex-1">
+                          <div className="flex flex-wrap items-center gap-2 mb-1.5">
+                            <span className="inline-block px-2.5 py-0.5 rounded-md bg-rose-50 text-secondary text-[11px] font-bold">
+                              {article.categoryLabel || article.category}
+                            </span>
+                            <span className="text-[11px] text-zinc-400 tabular-nums">
+                              {article.publishedAt || '最新'}
+                            </span>
+                          </div>
+                          <h2 className="font-display font-bold text-sm sm:text-base text-zinc-900 leading-snug group-hover:text-secondary transition-colors">
                             {article.title}
                           </h2>
-                          <p className="text-xs text-zinc-500 line-clamp-2 leading-relaxed">
+                          <p className="text-xs text-zinc-500 line-clamp-1 mt-1">
                             {article.summary}
                           </p>
                         </div>
-                      </div>
-                      <div className="p-5 pt-0 flex items-center justify-between text-[11px] text-zinc-400 border-t border-zinc-100 mt-2">
-                        <span>{article.publishedAt || '最新'}</span>
-                        <span className="text-secondary font-bold group-hover:translate-x-1 transition-transform">
-                          続きを読む →
+                        <span className="text-xs font-bold text-secondary shrink-0 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                          <span>読む</span>
+                          <LucideIcon name="ChevronRight" size={14} />
                         </span>
-                      </div>
-                    </a>
-                  ))}
-                </div>
+                      </a>
+                    ))}
+                  </div>
+                )}
 
                 {totalPages > 1 && (
                   <nav aria-label="ページネーション" className="mt-10 flex flex-wrap items-center justify-center gap-2">

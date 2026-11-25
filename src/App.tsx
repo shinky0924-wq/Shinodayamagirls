@@ -274,19 +274,25 @@ export default function App() {
     }
   };
 
+  const scrollToElementWithOffset = (id: string) => {
+    const elem = document.getElementById(id);
+    if (!elem) return;
+    const header = document.getElementById('app-header');
+    const headerHeight = header ? header.getBoundingClientRect().height : 72;
+    const targetTop = elem.getBoundingClientRect().top + window.scrollY - headerHeight;
+    window.scrollTo({ top: Math.max(0, targetTop), behavior: 'smooth' });
+  };
+
   const handleScrollToSection = (sectionId: string) => {
+    const id = sectionId.startsWith('#') ? sectionId.slice(1) : sectionId;
     if (currentTab !== 'recruit') {
       setCurrentTab('recruit');
       window.history.pushState({}, '', '/');
       setTimeout(() => {
-        const id = sectionId.startsWith('#') ? sectionId.slice(1) : sectionId;
-        const elem = document.getElementById(id);
-        if (elem) elem.scrollIntoView({ behavior: 'smooth' });
-      }, 100);
+        scrollToElementWithOffset(id);
+      }, 120);
     } else {
-      const id = sectionId.startsWith('#') ? sectionId.slice(1) : sectionId;
-      const elem = document.getElementById(id);
-      if (elem) elem.scrollIntoView({ behavior: 'smooth' });
+      scrollToElementWithOffset(id);
     }
   };
 
@@ -488,87 +494,65 @@ export default function App() {
             <ReasonsSection reasons={siteContent.reasons} />
 
             {/* 04. 仕事内容・1日の流れ */}
-            <div className="cv-auto">
-              <JobIntroSection
-                onNavigateJobDetail={() => handleNavigateTopic('job')}
-                onCtaclick={handleCtaclick}
-              />
-            </div>
+            <JobIntroSection
+              onNavigateJobDetail={() => handleNavigateTopic('job')}
+              onCtaclick={handleCtaclick}
+            />
 
             {/* 05. 給与・報酬システム */}
-            <div className="cv-auto">
-              <SalaryOverviewSection
-                onNavigateSalaryDetail={() => handleNavigateTopic('salary')}
-                onCtaclick={handleCtaclick}
-              />
-            </div>
+            <SalaryOverviewSection
+              onNavigateSalaryDetail={() => handleNavigateTopic('salary')}
+              onCtaclick={handleCtaclick}
+            />
 
             {/* 06. 待遇・福利厚生 */}
-            <div className="cv-auto">
-              <BenefitsOverviewSection onCtaclick={handleCtaclick} />
-            </div>
+            <BenefitsOverviewSection onCtaclick={handleCtaclick} />
 
             {/* 07. タイプ別・働き方ガイド */}
-            <div className="cv-auto">
-              <WorkstyleFinderSection
-                onSelectWorkstyle={(slug) => handleNavigateWorkstyles(slug)}
-                onViewAllWorkstyles={() => handleNavigateWorkstyles('all')}
-              />
-            </div>
+            <WorkstyleFinderSection
+              onSelectWorkstyle={(slug) => handleNavigateWorkstyles(slug)}
+              onViewAllWorkstyles={() => handleNavigateWorkstyles('all')}
+            />
 
             {/* 08. 設備・施設紹介 */}
-            <div className="cv-auto">
-              <EnvironmentSection onCtaclick={handleCtaclick} />
-            </div>
+            <EnvironmentSection onCtaclick={handleCtaclick} />
 
             {/* 09. 実際に働く女性の声・体験談 */}
-            <div className="cv-auto">
-              <Testimonials onCtaclick={handleCtaclick} />
-            </div>
+            <Testimonials onCtaclick={handleCtaclick} />
 
             {/* 10. 女性へのサポート体制 */}
-            <div className="cv-auto">
-              <SupportSystemSection onCtaclick={handleCtaclick} />
-            </div>
+            <SupportSystemSection onCtaclick={handleCtaclick} />
 
             {/* 11. 応募から勤務開始まで */}
-            <div className="cv-auto">
-              <WorkFlowSection
-                onCtaclick={handleCtaclick}
-                onNavigateDetail={() => handleNavigateTopic('flow')}
-              />
-            </div>
+            <WorkFlowSection
+              onCtaclick={handleCtaclick}
+              onNavigateDetail={() => handleNavigateTopic('flow')}
+            />
 
             {/* 12. 募集要項 */}
-            <div className="cv-auto">
-              <JobRequirementsSection
-                onCtaclick={handleCtaclick}
-                onNavigateDetail={() => handleNavigateTopic('requirements')}
-                onNavigatePath={handleNavigatePath}
-              />
-            </div>
+            <JobRequirementsSection
+              onCtaclick={handleCtaclick}
+              onNavigateDetail={() => handleNavigateTopic('requirements')}
+              onNavigatePath={handleNavigatePath}
+            />
 
             {/* 13. よくある質問 */}
-            <div className="cv-auto">
-              <TopFaqSection
-                onNavigateFullFaq={() => handleNavigateFaq()}
-                onCtaclick={handleCtaclick}
-                items={siteContent.faq.items}
-              />
-            </div>
+            <TopFaqSection
+              onNavigateFullFaq={() => handleNavigateFaq()}
+              onCtaclick={handleCtaclick}
+              items={siteContent.faq.items}
+            />
 
             {/* 14. 最後のLINE相談案内 */}
-            <div className="cv-auto">
-              <ConsultationForm
-                content={siteContent.consultation}
-                initialMessage={consultationMessage}
-                onClearInitialMessage={() => setConsultationMessage('')}
-                onScrollToRequirements={() => handleScrollToSection('jobs')}
-              />
-            </div>
+            <ConsultationForm
+              content={siteContent.consultation}
+              initialMessage={consultationMessage}
+              onClearInitialMessage={() => setConsultationMessage('')}
+              onScrollToRequirements={() => handleScrollToSection('jobs')}
+            />
 
             {/* 15. 信太山新地 求人募集｜テーマ別の詳細ガイド */}
-            <div id="hub" className="cv-auto">
+            <div id="hub">
               <RecruitHub
                 onScrollToSection={handleScrollToSection}
                 onNavigateToArticle={(slug) => handleNavigateBlog(slug)}

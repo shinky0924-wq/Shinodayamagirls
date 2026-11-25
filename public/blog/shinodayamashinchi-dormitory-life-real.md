@@ -60,4 +60,4 @@ A. 結論：はい、プライバシーが完全に守られたワンルーム�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-22
+- 最終更新日: 2026-11-25

@@ -43,7 +43,19 @@ let blogArticles = [];
 let indexableBlogArticles = [];
 const blogCategoryMap = new Map();
 if (fs.existsSync(blogArticlesPath)) {
-  blogArticles = JSON.parse(fs.readFileSync(blogArticlesPath, 'utf8'));
+  const rawBlogArticles = JSON.parse(fs.readFileSync(blogArticlesPath, 'utf8'));
+  blogArticles = rawBlogArticles
+    .map((article, idx) => ({ article, idx }))
+    .sort((a, b) => {
+      const dateA = String(a.article.publishedAt || '');
+      const dateB = String(b.article.publishedAt || '');
+      if (dateB !== dateA) return dateB.localeCompare(dateA);
+      const numA = /^\d+$/.test(String(a.article.id || '')) ? Number(a.article.id) : -1;
+      const numB = /^\d+$/.test(String(b.article.id || '')) ? Number(b.article.id) : -1;
+      if (numB !== numA) return numB - numA;
+      return b.idx - a.idx;
+    })
+    .map((entry) => entry.article);
   indexableBlogArticles = blogArticles.filter((a) => !a.noindex);
   const indexOnly = indexableBlogArticles.map(({ content, ...meta }) => meta);
   fs.writeFileSync(blogArticlesIndexPath, JSON.stringify(indexOnly), 'utf8');

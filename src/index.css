@@ -41,7 +41,11 @@
   }
 }
 
-.cv-auto {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 560px;
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
