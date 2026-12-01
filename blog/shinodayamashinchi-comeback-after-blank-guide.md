@@ -3,10 +3,10 @@
 > 「2〜5年以上のブランクがあるけれど、年齢を重ねた今から再び夜職へ復帰できる？」「体力や肌質が変わったけれどついていける？」という経験者の不安に回答。短時間・週1日から感覚を取り戻すリハビリシフトと、大人女性になったからこそ活かせる信太山新地の強みを解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-comeback-after-blank-guide
-- カテゴリー: 経験者
+- カテゴリー: 経験者・移籍
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: ブランク, 夜職復帰, 出戻り, 経験者, 体力管理
 
 結論から言うと、数年〜5年以上のブランクがあっても満20歳以上であれば信太山新地で問題なく復帰・勤務できます。20代前半の頃にキャバクラや風俗を辞めて昼職・結婚・出産などを経て「やっぱり効率よくお金を貯めたい」と再スタートされる20代後半〜40代の女性は非常に多く、お酒を飲まず15分〜の短時間で終わる信太山新地はブランク明けの体に負担をかけにくい職場です。
@@ -46,6 +46,8 @@ A. はい、信太山新地は落ち着いた大人女性を求めるお客様�
 
 大人女性ならではの強みや半年ルールの詳細については、[30代・40代未経験・大人女性ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-30s-40s-beginner-guide)や、[半年ルールと出戻り・辞め方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)、[経験者向け公式ページ](https://osaka-shinodayamashinchi-recruit.com/experienced)もあわせてご参照ください。
 
+関連する公式ガイドの詳細は、[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -58,4 +60,4 @@ A. はい、信太山新地は落ち着いた大人女性を求めるお客様�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-22
+- 最終更新日: 2026-12-01

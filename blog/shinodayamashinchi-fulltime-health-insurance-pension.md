@@ -3,10 +3,10 @@
 > 昼職を退職したり親・配偶者の扶養を外れたりして、信太山新地での個人事業主として一本化する場合に必ず発生する「国民健康保険・国民年金の切り替え手続き」「14日以内ルール」「将来のためのふるさと納税やiDeCo・経費管理」をわかりやすく解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-fulltime-health-insurance-pension
-- カテゴリー: 給料・待遇
+- カテゴリー: 給料・報酬
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 国民健康保険, 国民年金, 扶養外れる, 個人事業主, 節税
 
 「まずはWワークで試してから、納得できたら昼職を辞めて信太山新地に一本化したい」「親や夫の扶養を外れてしっかり自分の力で稼ぎたい」という決断をしたとき、見落としがちなのが社会保険（健康保険と年金）の切り替え手続きです。これを放置すると無保険状態になったり後から一括請求が来たりするため、基本を押さえておきましょう。
@@ -39,6 +39,10 @@ A. はい、収入の受け取り方が手渡しであっても税法上の事�
 
 開業届やインボイス制度の基礎は[開業届・インボイス税金ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kaigyo-invoice-tax-basics)、賃貸・クレカ審査対策は[賃貸契約と審査対策ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-rental-credit-card-screening)もあわせてご参照ください。
 
+※保証制度・お祝い金・交通費・寮などの利用条件や詳細は、出勤日数・時間帯・空き状況によって異なるため、応募前に必ずお店へ直接ご確認ください。
+
+関連する公式ガイドの詳細は、[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)からご確認いただけます。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -51,4 +55,4 @@ A. はい、収入の受け取り方が手渡しであっても税法上の事�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-22
+- 最終更新日: 2026-12-01

@@ -3,10 +3,10 @@
 > 「お店で借りられる衣装ってサイズがきつくない？」「小柄なSサイズや、ぽっちゃり・高身長の大きめサイズ（L〜XL以上）もあるの？」「二の腕やお腹まわりを自然にカバーできる服装は？」という疑問にお答えします。無料レンタル衣装の種類と私服持ち込みルールを解説。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-costume-sizes-rental-guide
-- カテゴリー: 未経験
+- カテゴリー: 待遇
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 衣装レンタル無料, 大きいサイズ, 体型カバー, 浴衣ワンピース, 手ぶら出勤
 
 これから信太山新地で働くことを検討している女性からよくいただくのが、「仕事で着る衣装はどれくらいサイズがありますか？」「二の腕やお腹、太ももが気になる体型でも浮かない服装は借りられますか？」というご質問です。当店では無料レンタル衣装（天引き・クリーニング代0円）をご用意しているほか、ご自身の体型にぴったり合う私服ワンピースなどの持ち込みも柔軟に認められています。
@@ -37,7 +37,17 @@ A. はい、買って行く必要はまったくありません！普段着の�
 ### Q. ぽっちゃり体型（L〜LL以上）でレンタルサイズが合うか不安な場合は事前に確認できますか？
 A. もちろんです！応募前の公式LINEで身長や普段の洋服サイズ感を軽くお伝えいただければ、ご希望の雰囲気や着用しやすい衣装の在庫状況を事前にお調べしてお返事いたします。
 
-体型・容姿のリアルな採用事情や更衣室・ロッカー環境については、[低身長・高身長・バスト悩みガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-bust-size-height-complex-guide)や[更衣室・ロッカー・アメニティ解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-locker-shower-amenities-guide)もあわせてご覧ください。
+体型・容姿のリアルな採用事情や更衣室・ロッカー環境については、[低身長・高身長・バスト悩みガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-bust-size-height-complex-guide)や[更衣室・ロッカー・アメニティ解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-locker-shower-amenities-guide)もあわせてご参照ください。
+
+## まとめ：信太山新地の仕事衣装（浴衣・ワンピ）のサイズ展開はの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 浴衣・着物・ワンピースなどS〜大きめサイズ（LL・3L相当含む）まで店舗で無料レンタル完備
+- 二の腕・お腹周り・傷跡などを自然にカバーできる羽織りやAライン衣装もスタッフに相談OK
+- 衣装購入の初期費用0円で、着こなしに迷っても女性スタッフ・仲居さんが似合う一着を提案（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
@@ -51,4 +61,4 @@ A. もちろんです！応募前の公式LINEで身長や普段の洋服サイ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-22
+- 最終更新日: 2026-12-01

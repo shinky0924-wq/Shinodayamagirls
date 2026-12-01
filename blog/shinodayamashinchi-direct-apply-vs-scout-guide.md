@@ -5,8 +5,8 @@
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-direct-apply-vs-scout-guide
 - カテゴリー: お店選び
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 直接応募, スカウト, 紹介所, 手数料トラブル, お店選び
 
 結論から言うと、働きたいお店がある程度明確な場合や条件の食い違いを防ぎたい場合は、仲介を挟まない「お店への直接応募（公式求人サイト・直接窓口）」のほうが安全でメリットが大きくなります。直接応募であれば紹介手数料やマージンの懸念がなく、15分単価・当店独自の保証制度の適用条件・雑費・半年ルールの説明を店舗スタッフから直接聞けるため、「スカウトに聞いた条件と現場が違った」というトラブルを根本から防げるためです。
@@ -49,6 +49,16 @@ A. ありません。直営店の面接・見学では、待遇や待機環境�
 
 直接応募の安心ポイントや比較データは、[他業種・スカウトとの6項目徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)や、[お店選び・半年ルール解説](https://osaka-shinodayamashinchi-recruit.com/shops)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
+## まとめ：お店直接応募とスカウト・紹介所経由は何が違うの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- お給料の透明性・雑費リスク：直接応募なら店舗規程の報酬（15分 3,800円〜等）がそのまま適用され中抜きがありません。
+- リスクリスト①「半年ルール」の説明を省いて都合の良い店へ送り込む：入店後6ヶ月間は他店へ移れない重要ルールを伏せたまま紹介し、自分が紹介料を受け取ったら音信不通になるケース
+- 店舗・グループの運営情報や所在地（大阪府和泉市・JR信太山駅周辺）が明記されているか
+
+詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -61,4 +71,4 @@ A. ありません。直営店の面接・見学では、待遇や待機環境�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-22
+- 最終更新日: 2026-12-01

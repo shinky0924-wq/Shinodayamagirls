@@ -1,12 +1,12 @@
 # お客様に本名・住まい・職業・SNSを聞かれたら？角を立てずに個人情報を見せない会話術
 
-> 「普段どこに住んでるの？」「本名は？昼は何の仕事？」「インスタやLINE教えて」とお客様から聞かれたとき、嘘がバレたり気まずい空気にしたりせずに、身バレを100%防ぐスマートな受け流しフレーズ集をシチュエーション別にまとめました。
+> 「普段どこに住んでるの？」「本名は？昼は何の仕事？」「インスタやLINE教えて」とお客様から聞かれたとき、嘘がバレたり気まずい空気にしたりせずに、身バレをリスクを大きく抑えるスマートな受け流しフレーズ集をシチュエーション別にまとめました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard
-- カテゴリー: 仕事内容
+- カテゴリー: 接客テクニック
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 身バレ防止, 会話術, 個人情報, 連絡先断り方, 接客コツ
 
 信太山新地で働く際、WワークのOLさんや学生さん、地元が近い女性にとって一番気をつけたいのが「お客様との会話から自分の素性が漏れないようにすること」です。悪意のある探りではなく、世間話のつもりで「どこから来てるの？」「普段は何してるの？」と聞いてくるお客様は多いため、あらかじめ答え方を決めておくと慌てずに対応できます。
@@ -32,7 +32,17 @@ A. 本名と1文字もかすらない名前・読み方にすること、そし�
 ### Q. 連絡先交換を断ったらお客様が怒りませんか？
 A. 「個人的に嫌だから断る」のではなく「どのお客様に対しても一律で店舗規則として禁止されている」と伝えることで、お客様のプライドを傷つけずに納得してもらいやすくなります。
 
-会話が苦手な方向けの話題作りや、Wワークでの身バレ対策全体については、[人見知り向け会話フレーズ集](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips)や[身バレ3重ガードガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-privacy-protection-commute-tax)もご覧ください。
+会話が苦手な方向けの話題作りや、Wワークでの身バレ対策全体については、[人見知り向け会話フレーズ集](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips)や[身バレ3重ガードガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-identity-alibi-safety-measures)もご参照ください。
+
+## まとめ：お客様に本名・住まい・職業・SNSを聞かれたらの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 本名や下の名前を聞かれたとき → OK：「内緒〜！この場所では〇〇（源氏名）だけのほうが夢があって良くない？（笑）」と明るく冗談っぽくかわす
+- 本名と1文字もかすらない名前・読み方にすること、そして普段のSNSアカウント名やあだ名とも被らないシンプルな名前を選ぶのが一番安全です。
+- 「個人的に嫌だから断る」のではなく「どのお客様に対しても一律で店舗規則として禁止されている」と伝えることで、お客様のプライドを傷つけずに納得してもらいやすくなります（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
@@ -46,4 +56,4 @@ A. 「個人的に嫌だから断る」のではなく「どのお客様に対�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-22
+- 最終更新日: 2026-12-01
