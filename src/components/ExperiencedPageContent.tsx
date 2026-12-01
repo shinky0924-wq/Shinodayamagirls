@@ -527,6 +527,7 @@ export default function ExperiencedPageContent({
                 <button
                   type="button"
                   onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                  aria-expanded={isOpen}
                   className="w-full text-left p-4 sm:p-4.5 flex items-center justify-between gap-3 cursor-pointer"
                 >
                   <span className="font-bold text-xs sm:text-sm text-[#1F2432] flex items-start gap-2.5">
@@ -539,16 +540,21 @@ export default function ExperiencedPageContent({
                     <LucideIcon name={isOpen ? 'ChevronUp' : 'ChevronDown'} size={14} />
                   </div>
                 </button>
-                {isOpen && (
-                  <div className="px-4 sm:px-5 pb-4 pt-1 text-xs sm:text-sm text-[#555555] leading-relaxed border-t border-[#F0DDE4]/60 bg-white">
-                    <div className="flex items-start gap-2.5 pt-2">
-                      <span className="w-5 h-5 rounded-full bg-emerald-600 text-white font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
-                        A
-                      </span>
-                      <p className="leading-relaxed font-medium">{faq.a}</p>
-                    </div>
+                <div
+                  hidden={!isOpen}
+                  className={
+                    isOpen
+                      ? 'px-4 sm:px-5 pb-4 pt-1 text-xs sm:text-sm text-[#555555] leading-relaxed border-t border-[#F0DDE4]/60 bg-white'
+                      : 'hidden'
+                  }
+                >
+                  <div className="flex items-start gap-2.5 pt-2">
+                    <span className="w-5 h-5 rounded-full bg-emerald-600 text-white font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">
+                      A
+                    </span>
+                    <p className="leading-relaxed font-medium">{faq.a}</p>
                   </div>
-                )}
+                </div>
               </div>
             );
           })}

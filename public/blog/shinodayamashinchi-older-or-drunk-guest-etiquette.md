@@ -3,10 +3,10 @@
 > 「泥酔した怖いお客様が入ってきたらどうしよう」「お父さん世代の年配の方とは何を話せばいいの？」と不安になる女性も多いはず。泥酔者のご案内を断るお店の安全基準と、ほろ酔いや年配のお客様に安心してもらえる優しい接し方のコツをお伝えします。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-older-or-drunk-guest-etiquette
-- カテゴリー: 仕事内容
+- カテゴリー: 接客テクニック
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 客層の傾向, 酔客対応, 年配のお客様, 安全管理, 接客のコツ
 
 信太山新地は昼間から落ち着いた雰囲気で営業していることもあり、全体的に紳士的な会社員の方が多いエリアですが、週末の夜などには仕事帰りに少し一杯飲まれたほろ酔いのお客様や、50〜60代の落ち着いた年配のお客様がいらっしゃることもあります。あらかじめ接し方のイメージを持っておくと、当日どんな方が来ても慌てず対応できます。
@@ -33,6 +33,16 @@ A. はい、退室後にスタッフへ伝えていただければ「次回以�
 
 困ったときの断り方や緊急対応の仕組みについては、[無理なお願いの断り方とサポート体制](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-declining-uncomfortable-guest-requests)や[緊急時の仲居サポート・NG客対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety)もあわせてお読みください。
 
+## まとめ：「お酒に酔ったお客様や年配のお客様が来たらどう接するの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 足元がふらつくほど泥酔している方や横柄な方は、ご案内前にお店や仲居さんの段階で丁寧にお断りするルールが徹底されています
+- 少しお酒が入って楽しそうな方とは、自分はお酒を飲まずに笑顔でお水を差し出したりゆっくり相槌を打ったりするだけで和みます
+- 40〜60代以上の年配のお客様には「丁寧な敬語＋少し甘えを混ぜた穏やかな笑顔」が一番喜ばれ、無理に話題を作る必要はありません（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -45,4 +55,4 @@ A. はい、退室後にスタッフへ伝えていただければ「次回以�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

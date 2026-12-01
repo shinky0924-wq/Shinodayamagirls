@@ -184,7 +184,7 @@ export default function Hero({
                   />
                   <img
                     src="/images/hero_woman_search_pc_960w.webp"
-                    alt="落ち着いた空間で求人情報を確認しながら相談を検討している女性のイメージ"
+                    alt="信太山新地求人サイトを見て落ち着いた空間で相談を検討している女性のイメージ"
                     className="w-full h-auto object-cover aspect-[3/4] sm:aspect-[16/10] object-center"
                     decoding="async"
                     loading="eager"
@@ -223,7 +223,7 @@ export default function Hero({
           </div>
           <div className="border-t border-[#F4EAEF] bg-[#FFFDFE] px-4 sm:px-5 py-2.5">
             <p className="ai-direct-answer text-[11px] sm:text-xs text-[#6E605B] leading-relaxed">
-              ※店先での顔出しなし・待機所待機スタイル（15分 3,800円〜／30分 7,600円〜／60分 15,200円〜・天引き0円）。実際の収入は出勤時間・日数・ご来店状況により変動します。満20歳未満および高校生の方は応募できません。
+              信太山ガールズは大阪府和泉市の信太山新地（JR信太山駅徒歩約5分）にある老舗旅館直営・お店直接募集の公式求人サイトです。未経験からの週1日バイトや短期・副業も相談可能で、店先での顔出しなし・待機所待機で、15分3,800円〜／30分7,600円〜／60分15,200円〜を即日全額現金日払い（天引き0円）。※実際の収入は出勤時間・日数・ご来店状況により変動します。満20歳未満および高校生の方は応募できません。
             </p>
           </div>
         </div>

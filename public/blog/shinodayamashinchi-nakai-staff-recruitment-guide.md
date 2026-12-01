@@ -5,8 +5,8 @@
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakai-staff-recruitment-guide
 - カテゴリー: 仕事内容
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 仲居求人, 裏方スタッフ, 時給日払い, 接客なし, 旅館運営
 
 信太山新地の求人というとコンパニオン（キャスト）のお仕事を思い浮かべる方が多いですが、実は旅館の運営を陰で支える「仲居（スタッフ・接客補助）」の求人も募集しています。「お客さまへの直接的な接客は抵抗があるけれど、高時給で日払いの裏方ワークがしたい」「人と接する案内業務や掃除は苦にならない」という女性に選ばれている職種です。
@@ -38,7 +38,17 @@ A. はい、面接時の年齢・ご本人確認のために公的顔写真付�
 ### Q. 仲居として働く場合も、毎月20日はお休みになりますか？
 A. はい、信太山新地エリアの組合規約により毎月20日はエリア全体の一斉定休日となっているため、仲居スタッフも含めてお休みとなります。
 
-仲居さんとキャストの具体的な連携体制や現場の空気感は、[仲居さん・旅館システム徹底解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakaishiki-system-guide)や[仲居さんの本当の役割ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-obachan-role)もあわせてご覧ください。
+仲居さんとキャストの具体的な連携体制や現場の空気感は、[仲居さん・旅館システム徹底解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakaishiki-system-guide)や[仲居さんの本当の役割ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-obachan-role)もあわせてご参照ください。
+
+## まとめ：信太山新地の「仲居（裏方・案内スタッフ）」求人とはの事前確認ポイント
+
+応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+
+- お客様の呼び込み・受付とお会計案内：ご来店されたお客様を迎え入れ、ご希望コース（15分・30分・45分・60分など）の確認やご案内を行います
+- 仲居スタッフ：時給1,500円〜2,200円（日払い対応）／性的サービスや直接の接待はなく、案内・会計・時間管理・清掃・洗濯が中心
+- 個室へのご案内とシャワー案内：お客様を清潔なお部屋へお通しし、先にお風呂（シャワー）を済ませていただくよう案内します
+
+詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
@@ -52,4 +62,4 @@ A. はい、信太山新地エリアの組合規約により毎月20日はエリ
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

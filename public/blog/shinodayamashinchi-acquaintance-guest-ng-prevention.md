@@ -3,10 +3,10 @@
 > 「万が一、待機中や客室への案内時に知り合い・元彼・職場の同僚がお客様として来たらどうすればいい？」という不安に回答。店先顔出しなし・待機所待機の利点に加え、案内前に気づいた場合の即交代・スタッフ相談、事前に避けたい人物へのNG配慮の仕組みを解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-acquaintance-guest-ng-prevention
-- カテゴリー: 身バレ・安全
+- カテゴリー: 身バレ・プライバシー
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 知り合い対策, NG客, 鉢合わせ防止, 身バレ対策, 安全管理
 
 「大阪で働くなら、会社の同僚や元彼、地元の知人とお店で鉢合わせしないかが一番怖い…」というのは、身バレを厳禁にしたい女性にとって当然の心配です。信太山新地は立地的にも仕組み的にも知人と遭遇しにくい環境ですが、万が一心当たりのある人物と当たりそうになったときの「予防策」と「その場の回避手順」を知っておくと安心感が大きく変わります。
@@ -34,6 +34,16 @@ A. JR信太山駅周辺でスタッフと合流したり、私服のまま通勤
 
 会話中の個人情報ガードや安全対策の仕組みは、[会話で個人情報を見せないコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard)や[途中退室・出禁対応の仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety)もあわせてご参照ください。
 
+## まとめ：お客様が知り合い・元彼・同僚だったらどうするの事前確認ポイント
+
+応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+
+- 接客開始前（顔合わせ・入室直後）に気づいた場合：「すみません、知人の可能性があるため代わってもらえますか」とすぐに廊下へ出て仲居さん（または帳場スタッフ）へ伝えてください。
+- 知人との鉢合わせ回避による交代やNG申告で罰金・ペナルティが発生することはありません。
+- JR信太山駅周辺でスタッフと合流したり、私服のまま通勤できたりするため周囲から「夜のお店に出勤している」と判別されにくい動線になっています（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -46,4 +56,4 @@ A. JR信太山駅周辺でスタッフと合流したり、私服のまま通勤
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

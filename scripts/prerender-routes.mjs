@@ -83,9 +83,12 @@ function formatBlogSeoTitle(articleTitle = '') {
 
 function formatMetaDescription(rawDescription = '', fallback = '') {
   const base = String(rawDescription || fallback).replace(/\s+/g, ' ').trim();
-  const normalized = base.length > 0 && base.length < 120
+  let normalized = base.length > 0 && base.length < 120
     ? `${base.replace(/。$/, '')}。信太山新地の老舗旅館直営公式求人「信太山ガールズ」が詳しく解説します。`
     : base;
+  if (normalized.length > 0 && normalized.length < 105) {
+    normalized = `${normalized.replace(/。$/, '')}。仕事内容・日払い給料・待機環境・応募前確認点もわかりやすくご案内。`;
+  }
   if (normalized.length <= 158) return normalized;
   const sliced = normalized.slice(0, 155);
   const lastPeriod = sliced.lastIndexOf('。');
@@ -106,24 +109,35 @@ function renderBlogParagraphWithLinks(text = '') {
       const m = part.match(/^\[([^\]]+)\]\((\/[^\)]+)\)$/);
       if (!m) return escapeHtml(part);
       const label = escapeHtml(m[1]);
-      const href = escapeHtml(`${BASE_DOMAIN}${m[2]}`);
+      const rawPath = m[2] === '/consultation' ? '/#consultation' : m[2];
+      const href = escapeHtml(`${BASE_DOMAIN}${rawPath}`);
       return `<a href="${href}" class="text-rose-600 font-bold underline">${label}</a>`;
     })
     .join('');
 }
 
 const CATEGORY_PILLAR_MAP = {
-  job: { topic: 'job', workstyle: 'inexperienced', label: '仕事内容・1日の流れガイド' },
-  salary: { topic: 'salary', workstyle: 'high-income', label: '給料・日払いシステム解説' },
   beginner: { topic: 'beginner', workstyle: 'inexperienced', label: '未経験スタート安心ガイド' },
   experienced: { topic: 'experienced', workstyle: 'high-income', label: '経験者優遇・移籍サポート' },
+  testimonials: { topic: 'workstyle', workstyle: 'inexperienced', label: '働き方・未経験ガイド' },
+  workplace: { topic: 'shops', workstyle: 'female-staff', label: 'お店選び・職場環境ガイド' },
+  commute: { topic: 'dorm', workstyle: 'dormitory', label: '通勤アクセス・寮ガイド' },
+  job: { topic: 'job', workstyle: 'inexperienced', label: '仕事内容・1日の流れガイド' },
+  salary: { topic: 'salary', workstyle: 'high-income', label: '給料・日払いシステム解説' },
+  benefits: { topic: 'salary', workstyle: 'dormitory', label: '待遇・福利厚生ガイド' },
   workstyle: { topic: 'workstyle', workstyle: 'weekly-1', label: '働き方・週1日〜シフト解説' },
+  privacy: { topic: 'safety', workstyle: 'privacy', label: '身バレ対策・プライバシーガイド' },
+  safety: { topic: 'safety', workstyle: 'privacy', label: '安全・トラブル対策ガイド' },
   shops: { topic: 'shops', workstyle: 'consultation', label: 'お店選び・比較ポイント' },
+  support: { topic: 'beginner', workstyle: 'female-staff', label: '女性サポート体制ガイド' },
   dorm: { topic: 'dorm', workstyle: 'dormitory', label: '個室マンション寮・出稼ぎガイド' },
-  safety: { topic: 'safety', workstyle: 'privacy', label: '身バレ対策・安全ルール解説' },
-  interview: { topic: 'flow', workstyle: 'female-staff', label: '面接・見学・応募の流れ' },
+  interview: { topic: 'flow', workstyle: 'consultation', label: '応募・面接・見学の流れ' },
   faq: { topic: 'requirements', workstyle: 'consultation', label: '応募資格・募集要項ガイド' },
-  beauty: { topic: 'workstyle', workstyle: 'short-term', label: '自分に合った働き方ガイド' }
+  hospitality: { topic: 'job', workstyle: 'inexperienced', label: '接客テクニック・マナーガイド' },
+  repeat: { topic: 'job', workstyle: 'high-income', label: '接客・指名率アップガイド' },
+  beauty: { topic: 'beginner', workstyle: 'inexperienced', label: '美容・身だしなみガイド' },
+  preparation: { topic: 'flow', workstyle: 'inexperienced', label: '初出勤・お仕事の準備ガイド' },
+  quit: { topic: 'shops', workstyle: 'consultation', label: '退店・条件確認ガイド' }
 };
 
 function computeArticleWordCount(article) {
@@ -186,10 +200,10 @@ function renderBlogArticleRelatedLinksHtml(article, allArticles = [], clusters =
     .slice(0, 4)
     .map((entry) => entry.other);
 
-  const homeAnchorLabel = ['workstyle', 'beginner', 'salary', 'dorm'].includes(article.category)
+  const homeAnchorLabel = ['workstyle', 'beginner', 'salary', 'dorm', 'benefits', 'commute'].includes(article.category)
     ? '信太山新地 求人・バイト'
     : '信太山新地 求人';
-  const beginnerAnchorLabel = article.category === 'beginner' || article.category === 'workstyle'
+  const beginnerAnchorLabel = article.category === 'beginner' || article.category === 'workstyle' || article.category === 'preparation'
     ? '未経験バイトガイド'
     : '未経験ガイド';
   const workstyleAnchorLabel = mapping.workstyle === 'weekly-1'
@@ -228,7 +242,7 @@ function renderBlogArticleContentHtml(article, allArticles = [], clusters = {}) 
   if (article.summary) {
     const mapping = CATEGORY_PILLAR_MAP[article.category] || { topic: 'job', workstyle: 'inexperienced', label: '仕事内容・条件解説' };
     const topicTitle = clusters[mapping.topic]?.title || mapping.label;
-    const summaryHomeLabel = ['workstyle', 'beginner', 'salary', 'dorm'].includes(article.category)
+    const summaryHomeLabel = ['workstyle', 'beginner', 'salary', 'dorm', 'benefits', 'commute'].includes(article.category)
       ? '信太山新地 求人・バイト'
       : '信太山新地 求人';
     chunks.push(`<section class="bg-rose-50/70 rounded-2xl p-4 sm:p-5 border border-rose-200 mb-6"><p id="llm-article-summary-text" class="text-sm text-zinc-700 leading-relaxed mb-2">${escapeHtml(article.summary)}</p><p class="text-xs font-bold text-zinc-700">募集条件の全体像は<a href="${BASE_DOMAIN}/" class="text-rose-700 underline mx-1">${escapeHtml(summaryHomeLabel)}</a>公式トップ、関連する専門解説は<a href="${BASE_DOMAIN}/${escapeHtml(mapping.topic)}" class="text-rose-700 underline mx-1">${escapeHtml(topicTitle)}</a>もあわせてご覧ください。</p></section>`);
@@ -309,7 +323,7 @@ function renderBlogArticleContentHtml(article, allArticles = [], clusters = {}) 
       }
     }
   }
-  chunks.push(`<aside aria-label="監修・ファクト確認体制" class="mt-8 p-4 rounded-2xl bg-rose-50/60 border border-rose-100 text-xs text-zinc-700"><p class="font-bold text-zinc-900 mb-1">記事監修・ファクト確認：あおい（女性サポート責任者／信太山ガールズ）</p><p class="mb-2">信太山新地の老舗旅館直営店舗の現場情報および旅館組合ルールに基づき、女性スタッフが確認・更新しています。</p><p class="flex flex-wrap gap-3 font-bold"><a href="${BASE_DOMAIN}/interview" class="text-rose-700 underline">採用担当者の現場インタビュー</a><a href="${BASE_DOMAIN}/policy" class="text-rose-700 underline">編集方針・掲載ポリシー</a></p></aside>`);
+  chunks.push(`<aside aria-label="編集・確認体制" class="mt-8 p-4 rounded-2xl bg-rose-50/60 border border-rose-100 text-xs text-zinc-700"><p class="font-bold text-zinc-900 mb-1">記事作成・確認：信太山ガールズ 編集部（女性採用サポート窓口）</p><p class="mb-2">仲介・あっせん業者ではなく、募集店舗の直接窓口として現場ルールや応募前の確認事項を整理・更新しています。</p><p class="flex flex-wrap gap-3 font-bold"><a href="${BASE_DOMAIN}/interview" class="text-rose-700 underline">採用窓口への一問一答</a><a href="${BASE_DOMAIN}/policy" class="text-rose-700 underline">編集方針・掲載ポリシー</a></p></aside>`);
   const relatedMesh = renderBlogArticleRelatedLinksHtml(article, allArticles, clusters);
   if (relatedMesh) {
     chunks.push(relatedMesh);
@@ -740,6 +754,55 @@ function buildHowToNode(key) {
   return null;
 }
 
+function computeValidThroughDate(isoDate) {
+  const parsed = new Date(`${isoDate}T00:00:00Z`);
+  if (Number.isNaN(parsed.getTime())) return '2027-05-31';
+  parsed.setUTCMonth(parsed.getUTCMonth() + 6);
+  return parsed.toISOString().slice(0, 10);
+}
+
+function buildRequirementsJobPostingNode(validThrough) {
+  return {
+    '@type': 'JobPosting',
+    '@id': `${BASE_DOMAIN}/requirements#jobposting`,
+    title: '信太山新地 コンパニオン・接客スタッフ（募集要項・応募条件）',
+    description:
+      '大阪府和泉市・信太山新地（JR阪和線「信太山駅」徒歩約5分）にある老舗旅館直営店による女性直接募集。満20歳以上の女性（未経験歓迎・経験者優遇・20代〜40代相談可）、履歴書不要・顔写真付き公的身分証明書1点必須。店先顔出しなし・待機所待機で、15分3,800円〜／30分7,600円〜／60分15,200円〜を退勤時に即日全額現金日払い（天引き0円）。',
+    datePosted: '2026-10-01',
+    validThrough,
+    employmentType: ['PART_TIME', 'TEMPORARY', 'OTHER'],
+    hiringOrganization: {
+      '@id': `${BASE_DOMAIN}/#organization`
+    },
+    jobLocation: {
+      '@type': 'Place',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: '幸二丁目（信太山新地 旅館街）',
+        addressLocality: '和泉市',
+        addressRegion: '大阪府',
+        postalCode: '594-0003',
+        addressCountry: 'JP'
+      }
+    },
+    baseSalary: {
+      '@type': 'MonetaryAmount',
+      currency: 'JPY',
+      value: {
+        '@type': 'QuantitativeValue',
+        minValue: 15200,
+        unitText: 'HOUR'
+      }
+    },
+    workHours: '10:00〜24:00（完全自由出勤制・週1日〜・短時間相談可／毎月20日一斉定休日）',
+    qualifications: '満20歳以上の女性（未経験歓迎・20歳未満不可・顔写真付き公的身分証1点必須）',
+    jobBenefits:
+      '店先顔出しなし、即日全額現金日払い、天引き0円、衣装無料貸出、JR信太山駅周辺個室寮・送迎・往復交通費規定支給相談可',
+    directApply: true,
+    industry: '旅館・接客業'
+  };
+}
+
 async function main() {
   if (!fs.existsSync(distDir)) {
     console.error('[prerender] dist directory not found. Run vite build first.');
@@ -760,6 +823,7 @@ async function main() {
   const workstyleModule = await loadTsModule('src/workstyleGuideData.ts');
   const quickGuideModule = await loadTsModule('src/quickGuideData.ts');
   const onayamiModule = await loadTsModule('src/onayamiGuideData.ts');
+  const blogCatModule = await loadTsModule('src/blogCategories.ts');
 
   const mainTargets = Array.isArray(compareModule.MAIN_6_TARGETS) ? compareModule.MAIN_6_TARGETS : [];
   const mainItems = Array.isArray(compareModule.MAIN_11_COMPARISON_ITEMS) ? compareModule.MAIN_11_COMPARISON_ITEMS : [];
@@ -776,6 +840,19 @@ async function main() {
   const onayamiCategories = Array.isArray(onayamiModule.ONAYAMI_CATEGORIES) ? onayamiModule.ONAYAMI_CATEGORIES : [];
   const onayamiQuestions = Array.isArray(onayamiModule.ONAYAMI_QUESTIONS) ? onayamiModule.ONAYAMI_QUESTIONS : [];
   const onayamiChecklist = Array.isArray(onayamiModule.PRE_APPLICATION_CHECKLIST) ? onayamiModule.PRE_APPLICATION_CHECKLIST : [];
+
+  const canonicalBlogCategories = Array.isArray(blogCatModule.BLOG_CATEGORIES)
+    ? blogCatModule.BLOG_CATEGORIES.filter((c) => c.id !== 'all')
+    : [];
+  const recommendedArticleSlugs = Array.isArray(blogCatModule.RECOMMENDED_ARTICLE_SLUGS)
+    ? blogCatModule.RECOMMENDED_ARTICLE_SLUGS
+    : [];
+  const blogIndexSeo = blogCatModule.BLOG_INDEX_SEO || {
+    title: '信太山新地のお仕事コラム｜仕事内容・給料・未経験・働き方を解説',
+    description:
+      '信太山新地で働くことを考えている女性向けのお仕事コラム。仕事内容、給料・報酬、未経験からの始め方、お店選び、勤務時間、身バレ対策、接客方法など、応募前に知っておきたい情報を分かりやすく紹介します。',
+    heroImage: '/images/blog_column_hero_jp.webp'
+  };
 
   // Build clean noindex, nofollow 404.html (prevents Soft-404 duplication against '/')
   const notFoundHtml = buildRouteHtml(baseHtml, {
@@ -891,7 +968,7 @@ async function main() {
           name: '信太山新地・他業種 徹底比較ガイド',
           description: '信太山新地と飛田新地・メンズエステ・キャバクラ・ソープランド・スカウト経由との違いを11項目で比較解説。',
           url: `${BASE_DOMAIN}/compare`,
-          dateModified: compareLastMod,
+          dateModified: `${compareLastMod}T00:00:00+09:00`,
           inLanguage: 'ja-JP',
           speakable: {
             '@type': 'SpeakableSpecification',
@@ -967,7 +1044,7 @@ async function main() {
           description:
             '未経験から始めたい方、週1日や短期バイト・副業Wワークで働きたい方、身バレ対策や出稼ぎ寮を重視したい方まで。大阪・信太山新地で働く女性の希望に合わせて、求人・アルバイト条件を8つのタイプ別に詳しくご案内します。LINE相談歓迎。',
           url: `${BASE_DOMAIN}/types`,
-          dateModified: workstyleLastMod,
+          dateModified: `${workstyleLastMod}T00:00:00+09:00`,
           inLanguage: 'ja-JP',
           speakable: {
             '@type': 'SpeakableSpecification',
@@ -1020,7 +1097,7 @@ async function main() {
           name: fullTitle,
           description: fullDescription,
           url: `${BASE_DOMAIN}/types/${item.slug}`,
-          dateModified: workstyleLastMod,
+          dateModified: `${workstyleLastMod}T00:00:00+09:00`,
           inLanguage: 'ja-JP',
           speakable: {
             '@type': 'SpeakableSpecification',
@@ -1156,7 +1233,7 @@ async function main() {
           description:
             '信太山新地求人・信太山求人のよくある質問全66問を11カテゴリーで分かりやすく整理。仕事内容、給料、働き方、未経験の疑問に公式がお答えします。',
           url: `${BASE_DOMAIN}/faq`,
-          dateModified: faqLastMod,
+          dateModified: `${faqLastMod}T00:00:00+09:00`,
           inLanguage: 'ja-JP',
           speakable: {
             '@type': 'SpeakableSpecification',
@@ -1378,7 +1455,7 @@ async function main() {
       name: '運営者情報・店舗概要',
       description: '信太山新地の旅館直営公式求人「信太山ガールズ」の運営者情報・店舗概要',
       url: `${BASE_DOMAIN}/about`,
-      dateModified: aboutLastMod,
+      dateModified: `${aboutLastMod}T00:00:00+09:00`,
       inLanguage: 'ja-JP',
       speakable: {
         '@type': 'SpeakableSpecification',
@@ -1447,7 +1524,7 @@ async function main() {
       name: '求人情報掲載ポリシー・安全規約・個人情報保護方針',
       description: '信太山ガールズの求人掲載基準、コンプライアンス就労憲章、個人情報保護方針',
       url: `${BASE_DOMAIN}/policy`,
-      dateModified: policyLastMod,
+      dateModified: `${policyLastMod}T00:00:00+09:00`,
       inLanguage: 'ja-JP',
       speakable: {
         '@type': 'SpeakableSpecification',
@@ -1457,7 +1534,7 @@ async function main() {
   });
 
   // Dedicated Quick Guide Route (/quick-guide)
-  const quickGuideSsrHtml = `<section id="ai-query-summary" class="mb-8"><p class="text-sm text-zinc-700 leading-relaxed mb-6">「給料」「未経験」「仕事内容」「待機方法・身バレ対策」「短期バイト・Wワーク」「寮・出稼ぎ」など、応募前によく調べられるポイントを結論からお伝えします。</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">${quickGuideCards
+  const quickGuideSsrHtml = `<section id="ai-query-summary" class="mb-8"><p class="text-sm text-zinc-700 leading-relaxed mb-6">「バイト」「未経験」「給料・日払い」「仕事内容」「顔出しなし・身バレ」「年齢・30代」「怖い・安全性」「お店選び・半年ルール」「寮・出稼ぎ」など、応募前によく調べられるポイントを結論からお伝えします。</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm">${quickGuideCards
     .map(
       (card) =>
         `<article class="p-4 rounded-2xl bg-rose-50/40 border border-rose-100 flex flex-col justify-between"><div><p class="font-bold text-rose-700 mb-1">${escapeHtml(card.queryLabel)}</p><h2 class="font-bold text-base text-zinc-900 mb-2">${escapeHtml(card.questionHeading)}</h2><p class="ai-direct-answer text-zinc-700 leading-relaxed mb-3">${escapeHtml(card.directAnswer)}</p></div><a href="${BASE_DOMAIN}${escapeHtml(card.targetPath)}" class="text-rose-700 font-bold underline">${escapeHtml(card.targetLabel)}</a></article>`
@@ -1467,9 +1544,9 @@ async function main() {
   routes.push({
     route: 'quick-guide',
     mdPath: '/quick-guide.md',
-    title: '信太山新地 お仕事キーワード別要点まとめ｜給料・未経験・仕事内容【公式】',
+    title: '信太山新地 お仕事キーワード別要点まとめ｜バイト・未経験・給料【公式】',
     description:
-      '信太山新地の求人・お店直接募集・給料・日払い・未経験・仕事内容・待機方法（顔出しなし）・週1日シフト・個室寮や出稼ぎ・飛田新地との違いなど、応募前によく検索されるキーワード別に結論をわかりやすくまとめました。公式LINEでの無料事前相談も随時受付中です。',
+      '信太山新地の求人・バイト・未経験・給料・日払い・仕事内容・顔出しなし身バレ対策・週1日・年齢（30代・40代）・怖いや危険の安全性・お店選び（半年ルール）・寮や出稼ぎまで、女性が検索しやすいキーワード別に公式結論をまとめました。LINE相談歓迎。',
     canonicalUrl: `${BASE_DOMAIN}/quick-guide`,
     imagePath: '/images/col_search_phone_jp_1792475574840.webp',
     heading: '信太山新地 お仕事キーワード別｜公式要点まとめ',
@@ -1683,6 +1760,9 @@ async function main() {
       if (howToNode) {
         graphNodes.push(howToNode);
       }
+      if (key === 'requirements') {
+        graphNodes.push(buildRequirementsJobPostingNode(computeValidThroughDate(topicLastMod)));
+      }
 
       if (Array.isArray(data.faqs) && data.faqs.length > 0) {
         graphNodes.push({
@@ -1729,50 +1809,67 @@ async function main() {
     return d > max ? d : max;
   }, getFileLastMod(['data/blogArticles.json']));
 
-  const blogCategories = [];
-  const blogCatSeen = new Map();
+  const articlesByCat = new Map();
   for (const a of indexableSortedArticles) {
     if (!a.category) continue;
-    if (!blogCatSeen.has(a.category)) {
-      const obj = { id: a.category, label: a.categoryLabel || a.category, articles: [] };
-      blogCatSeen.set(a.category, obj);
-      blogCategories.push(obj);
-    }
-    blogCatSeen.get(a.category).articles.push(a);
+    if (!articlesByCat.has(a.category)) articlesByCat.set(a.category, []);
+    articlesByCat.get(a.category).push(a);
   }
 
+  const blogCategories = canonicalBlogCategories.map((def) => ({
+    id: def.id,
+    label: def.label,
+    description: def.description,
+    articles: articlesByCat.get(def.id) || []
+  }));
+  const activeBlogCategories = blogCategories.filter((c) => c.articles.length > 0);
+  const recommendedSsrArticles = recommendedArticleSlugs
+    .map((slug) => indexableSortedArticles.find((a) => a.slug === slug))
+    .filter(Boolean);
+
   const blogCategoryNavHtml = blogCategories.length > 0
-    ? `<nav aria-label="コラムカテゴリー" class="mb-6 flex flex-wrap gap-2 text-xs font-bold"><a href="${BASE_DOMAIN}/blog" class="px-3 py-1.5 rounded-lg bg-rose-600 text-white">すべて（${indexableSortedArticles.length}件）</a>${blogCategories
-        .map(
-          (c) =>
-            `<a href="${BASE_DOMAIN}/blog/category/${escapeHtml(c.id)}" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-100 underline">${escapeHtml(c.label)}（${c.articles.length}）</a>`
+    ? `<nav aria-label="コラムカテゴリー" class="mb-6 flex flex-wrap gap-2 text-xs font-bold"><a href="${BASE_DOMAIN}/blog" class="px-3 py-1.5 rounded-lg bg-rose-600 text-white">すべての記事（${indexableSortedArticles.length}）</a>${blogCategories
+        .map((c) =>
+          c.articles.length > 0
+            ? `<a href="${BASE_DOMAIN}/blog/category/${escapeHtml(c.id)}" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 border border-rose-100 underline">${escapeHtml(c.label)}（${c.articles.length}）</a>`
+            : `<span class="px-3 py-1.5 rounded-lg bg-zinc-50 text-zinc-500 border border-zinc-200">${escapeHtml(c.label)}（準備中）</span>`
         )
         .join('')}</nav>`
     : '';
 
+  const recommendedSsrHtml = recommendedSsrArticles.length > 0
+    ? `<section aria-label="おすすめ記事" class="mb-8"><h2 class="text-lg font-bold text-zinc-900 mb-3">おすすめ記事</h2><ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">${recommendedSsrArticles
+        .map(
+          (a) =>
+            `<li class="p-3 bg-rose-50/40 rounded-xl border border-rose-100"><p class="text-xs font-bold text-rose-700 mb-1">${escapeHtml(a.categoryLabel || '')}</p><a href="${BASE_DOMAIN}/blog/${escapeHtml(a.slug)}" class="font-bold text-zinc-900 underline block mb-1">${escapeHtml(a.title)}</a><p class="text-xs text-zinc-600 line-clamp-2">${escapeHtml(a.summary || '')}</p></li>`
+        )
+        .join('')}</ul></section>`
+    : '';
+
+  const blogCtaSsrHtml = `<section aria-label="募集要項・応募案内" class="mt-8 p-5 rounded-2xl bg-rose-50/70 border border-rose-200"><h2 class="text-lg font-bold text-zinc-900 mb-2">信太山新地でのお仕事を検討している方へ</h2><p class="text-sm text-zinc-700 leading-relaxed mb-3">募集要項・給与・待遇の詳細は以下の公式ページからもご確認いただけます。応募前のご相談だけでも受け付けています。</p><div class="flex flex-wrap gap-3 text-sm font-bold"><a href="${BASE_DOMAIN}/requirements" class="px-4 py-2 rounded-lg bg-rose-600 text-white">募集要項を見る</a><a href="${BASE_DOMAIN}/#consultation" class="px-4 py-2 rounded-lg bg-white text-rose-700 border border-rose-200">応募・お問い合わせはこちら</a></div></section>`;
+
   const blogListingSsrHtml = indexableSortedArticles.length > 0
-    ? `${blogCategoryNavHtml}<ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">${indexableSortedArticles.filter((a) => a.slug).map((a) => `<li class="p-3 bg-rose-50/40 rounded-xl border border-rose-100"><a href="${BASE_DOMAIN}/blog/${escapeHtml(a.slug)}" class="font-bold text-rose-700 underline block mb-1">${escapeHtml(a.title)}</a><p class="text-xs text-zinc-600 line-clamp-2">${escapeHtml(a.summary || '')}</p></li>`).join('')}</ul>`
+    ? `<p class="text-sm text-zinc-700 leading-relaxed mb-6">信太山新地でのお仕事を考えている女性に向けて、仕事内容・お給料・働き方・お店選び・接客・身だしなみなど、気になる情報を分かりやすくまとめています。初めての方も、経験のある方も、自分に合った記事を見つけて参考にしてください。</p>${blogCategoryNavHtml}${recommendedSsrHtml}<section aria-label="コラム記事一覧"><h2 class="text-lg font-bold text-zinc-900 mb-3">すべての記事（${indexableSortedArticles.length}件）</h2><ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">${indexableSortedArticles.filter((a) => a.slug).map((a) => `<li class="p-3 bg-rose-50/40 rounded-xl border border-rose-100"><p class="text-xs text-zinc-500 mb-1">${escapeHtml(a.categoryLabel || '')} · ${escapeHtml(a.publishedAt || '')}</p><a href="${BASE_DOMAIN}/blog/${escapeHtml(a.slug)}" class="font-bold text-rose-700 underline block mb-1">${escapeHtml(a.title)}</a><p class="text-xs text-zinc-600 line-clamp-2">${escapeHtml(a.summary || '')}</p></li>`).join('')}</ul></section>${blogCtaSsrHtml}`
     : '<p>信太山新地の公式解説コラム一覧です。</p>';
 
   routes.push({
     route: 'blog',
     mdPath: '/blog.md',
-    title: '信太山新地 お仕事コラム一覧｜体験談・給与・安全解説【信太山ガールズ】',
-    description:
-      '信太山新地の仕事内容、15分単位の給料システム、待機所（スタンドまたは旅館）での待機や顔出しなしルール、未経験向けガイド、週1日勤務、個室寮・出稼ぎ情報、身バレ対策など、働く前に役立つ公式解説コラム一覧を掲載しています。気になる点はLINEでお気軽にご質問ください。',
+    title: blogIndexSeo.title,
+    description: blogIndexSeo.description,
     canonicalUrl: `${BASE_DOMAIN}/blog`,
-    imagePath: '/images/col_search_phone_jp_1792475574840.webp',
-    heading: '信太山新地 お仕事コラム一覧',
+    imagePath: blogIndexSeo.heroImage,
+    heading: '信太山新地のお仕事コラム',
+    leadText: '働く前に知っておきたいことから、実際に働き始めてから役立つ情報まで。',
     ssrBodyHtml: blogListingSsrHtml,
     extraJsonLd: {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
       '@id': `${BASE_DOMAIN}/blog#collection`,
-      name: '信太山新地 お仕事コラム一覧',
-      description:
-        '信太山新地の仕事内容、給料システム、未経験向けガイド、安全・身バレ対策、寮・出稼ぎなど女性向け公式解説コラム一覧',
+      name: '信太山新地のお仕事コラム',
+      description: blogIndexSeo.description,
       url: `${BASE_DOMAIN}/blog`,
-      dateModified: latestArticleDate,
+      dateModified: `${latestArticleDate}T00:00:00+09:00`,
       inLanguage: 'ja-JP',
       speakable: {
         '@type': 'SpeakableSpecification',
@@ -1780,7 +1877,7 @@ async function main() {
       },
       mainEntity: {
         '@type': 'ItemList',
-        name: '信太山新地 お仕事コラム一覧',
+        name: '信太山新地のお仕事コラム',
         numberOfItems: indexableSortedArticles.length,
         itemListElement: indexableSortedArticles.slice(0, 30).map((art, idx) => ({
           '@type': 'ListItem',
@@ -1796,70 +1893,86 @@ async function main() {
   blogCategories.forEach((cat) => {
     const pillarInfo = CATEGORY_PILLAR_MAP[cat.id] || { topic: 'job', workstyle: 'inexperienced', label: cat.label };
     const catUrl = `${BASE_DOMAIN}/blog/category/${cat.id}`;
+    const isEmpty = cat.articles.length === 0;
     const catDesc = formatMetaDescription(
-      `信太山新地求人「${cat.label}」カテゴリの公式解説コラム一覧（全${cat.articles.length}件）。店先顔出しなしの待機環境、15分3,800円〜の日払い報酬、未経験安心サポートなど応募前に知りたい要点を詳しくご案内しています。LINE相談歓迎。`
+      isEmpty
+        ? `信太山新地のお仕事コラム「${cat.label}」カテゴリの案内ページです。現在、公開準備中のため他のカテゴリ記事をあわせてご覧ください。`
+        : `信太山新地求人「${cat.label}」カテゴリの公式解説コラム一覧（全${cat.articles.length}件）。${cat.description || ''}`
     );
+    const catArticlesHtml = isEmpty
+      ? `<section class="mb-6 p-5 rounded-2xl bg-rose-50/50 border border-rose-200"><h2 class="text-lg font-bold text-zinc-900 mb-2">「${escapeHtml(cat.label)}」は現在公開準備中です</h2><p class="text-sm text-zinc-700 leading-relaxed mb-4">実際に働いた女性の声は、ご本人の同意を得た内容のみを丁寧にご紹介するため準備を進めております。その他の気になる疑問や条件については、公開中のコラムからご覧いただけます。</p><a href="${BASE_DOMAIN}/blog" class="inline-block px-4 py-2 rounded-lg bg-rose-600 text-white text-sm font-bold">すべての記事を見る（${indexableSortedArticles.length}件）</a></section>`
+      : `<ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">${cat.articles
+          .filter((a) => a.slug)
+          .map(
+            (a) =>
+              `<li class="p-3 bg-rose-50/40 rounded-xl border border-rose-100"><p class="text-xs text-zinc-500 mb-1">${escapeHtml(cat.label)} · ${escapeHtml(a.publishedAt || '')}</p><a href="${BASE_DOMAIN}/blog/${escapeHtml(a.slug)}" class="font-bold text-rose-700 underline block mb-1">${escapeHtml(a.title)}</a><p class="text-xs text-zinc-600 line-clamp-2">${escapeHtml(a.summary || '')}</p></li>`
+          )
+          .join('')}</ul>`;
+
     const catSsrHtml = `
       <div class="mb-6 p-4 rounded-2xl bg-rose-50/70 border border-rose-200 text-xs sm:text-sm">
         <p class="font-bold text-zinc-900 mb-2">関連する公式詳細ガイド</p>
         <div class="flex flex-wrap gap-2 font-bold">
           <a href="${BASE_DOMAIN}/${escapeHtml(pillarInfo.topic)}" class="px-3 py-1.5 rounded-lg bg-white text-rose-700 border border-rose-100 underline">${escapeHtml(clusters[pillarInfo.topic]?.title || pillarInfo.label)}</a>
           <a href="${BASE_DOMAIN}/types/${escapeHtml(pillarInfo.workstyle)}" class="px-3 py-1.5 rounded-lg bg-white text-rose-700 border border-rose-100 underline">タイプ別働き方ガイド</a>
-          <a href="${BASE_DOMAIN}/blog" class="px-3 py-1.5 rounded-lg bg-white text-zinc-700 border border-rose-100 underline">全コラム一覧（${indexableSortedArticles.length}件）へ戻る</a>
+          <a href="${BASE_DOMAIN}/blog" class="px-3 py-1.5 rounded-lg bg-white text-zinc-700 border border-rose-100 underline">すべての記事（${indexableSortedArticles.length}件）へ戻る</a>
         </div>
       </div>
-      <nav aria-label="コラムカテゴリー" class="mb-6 flex flex-wrap gap-2 text-xs font-bold">${blogCategories
+      <nav aria-label="コラムカテゴリー" class="mb-6 flex flex-wrap gap-2 text-xs font-bold">${activeBlogCategories
         .map(
           (other) =>
             `<a href="${BASE_DOMAIN}/blog/category/${escapeHtml(other.id)}" class="px-3 py-1.5 rounded-lg ${other.id === cat.id ? 'bg-rose-600 text-white' : 'bg-rose-50 text-rose-700 border border-rose-100 underline'}">${escapeHtml(other.label)}（${other.articles.length}）</a>`
         )
         .join('')}</nav>
-      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">${cat.articles
-        .filter((a) => a.slug)
-        .map(
-          (a) =>
-            `<li class="p-3 bg-rose-50/40 rounded-xl border border-rose-100"><a href="${BASE_DOMAIN}/blog/${escapeHtml(a.slug)}" class="font-bold text-rose-700 underline block mb-1">${escapeHtml(a.title)}</a><p class="text-xs text-zinc-600 line-clamp-2">${escapeHtml(a.summary || '')}</p></li>`
-        )
-        .join('')}</ul>`;
+      ${catArticlesHtml}
+      ${blogCtaSsrHtml}`;
 
     routes.push({
       route: `blog/category/${cat.id}`,
-      mdPath: `/blog/category/${cat.id}.md`,
-      title: `信太山新地「${cat.label}」コラム一覧｜信太山ガールズ公式`,
+      mdPath: isEmpty ? undefined : `/blog/category/${cat.id}.md`,
+      title: isEmpty
+        ? `${cat.label}（準備中）｜信太山新地のお仕事コラム`
+        : `信太山新地「${cat.label}」のお仕事コラム｜仕事内容・給料・働き方を解説`,
       description: catDesc,
       canonicalUrl: catUrl,
-      imagePath: '/images/col_search_phone_jp_1792475574840.webp',
-      heading: `${cat.label}｜信太山新地 お仕事コラム一覧`,
+      robots: isEmpty ? 'noindex, follow' : undefined,
+      imagePath: blogIndexSeo.heroImage,
+      heading: `${cat.label}｜信太山新地のお仕事コラム`,
+      leadText: cat.description || '働く前に知っておきたいことから、実際に働き始めてから役立つ情報まで。',
       breadcrumbName: cat.label,
-      parentBreadcrumb: { name: 'お仕事コラム一覧', path: '/blog' },
+      parentBreadcrumb: { name: '信太山新地のお仕事コラム', path: '/blog' },
       ssrBodyHtml: catSsrHtml,
-      extraJsonLd: {
-        '@context': 'https://schema.org',
-        '@type': 'CollectionPage',
-        '@id': `${catUrl}#collection`,
-        name: `${cat.label}｜信太山新地 お仕事コラム一覧`,
-        description: catDesc,
-        url: catUrl,
-        dateModified: latestArticleDate,
-        inLanguage: 'ja-JP',
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['h1', 'h2']
-        },
-        mainEntity: {
-          '@type': 'ItemList',
-          name: `信太山新地「${cat.label}」コラム一覧`,
-          numberOfItems: cat.articles.length,
-          itemListElement: cat.articles.slice(0, 30).map((art, idx) => ({
-            '@type': 'ListItem',
-            position: idx + 1,
-            name: art.title,
-            url: `${BASE_DOMAIN}/blog/${art.slug}`
-          }))
-        }
-      }
+      extraJsonLd: isEmpty
+        ? undefined
+        : {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            '@id': `${catUrl}#collection`,
+            name: `${cat.label}｜信太山新地のお仕事コラム`,
+            description: catDesc,
+            url: catUrl,
+            dateModified: `${latestArticleDate}T00:00:00+09:00`,
+            inLanguage: 'ja-JP',
+            speakable: {
+              '@type': 'SpeakableSpecification',
+              cssSelector: ['h1', 'h2']
+            },
+            mainEntity: {
+              '@type': 'ItemList',
+              name: `信太山新地「${cat.label}」コラム一覧`,
+              numberOfItems: cat.articles.length,
+              itemListElement: cat.articles.slice(0, 30).map((art, idx) => ({
+                '@type': 'ListItem',
+                position: idx + 1,
+                name: art.title,
+                url: `${BASE_DOMAIN}/blog/${art.slug}`
+              }))
+            }
+          }
     });
   });
+
+  const toJstIso = (d) => (/^\d{4}-\d{2}-\d{2}$/.test(String(d || '')) ? `${d}T00:00:00+09:00` : d);
 
   sortedArticles.forEach((article) => {
     if (!article.slug) return;
@@ -1872,7 +1985,25 @@ async function main() {
     );
     const fullArticleHtml = renderBlogArticleContentHtml(article, sortedArticles, clusters);
     const wordCount = computeArticleWordCount(article);
-    const modifiedDate = article.updatedAt || article.publishedAt || latestArticleDate;
+    const rawModifiedDate = article.updatedAt || article.publishedAt || latestArticleDate;
+    const modifiedDate = toJstIso(rawModifiedDate);
+    const publishedDate = article.publishedAt ? toJstIso(article.publishedAt) : undefined;
+    const qnaItems = [];
+    if (Array.isArray(article.content)) {
+      for (const b of article.content) {
+        if (b && b.type === 'qna') {
+          const q = String(b.question || '').trim();
+          const a = String(b.answer || b.text || '').trim();
+          if (q && a) qnaItems.push({ question: q, answer: a });
+        }
+      }
+    } else if (article.content && typeof article.content === 'object' && Array.isArray(article.content.faqs)) {
+      for (const f of article.content.faqs) {
+        const q = String(f.question || '').trim();
+        const a = String(f.answer || '').trim();
+        if (q && a) qnaItems.push({ question: q, answer: a });
+      }
+    }
     routes.push({
       route: `blog/${article.slug}`,
       mdPath: `/blog/${article.slug}.md`,
@@ -1890,51 +2021,69 @@ async function main() {
       noscriptBodyHtml: `<p>${escapeHtml(article.summary || '')}</p>`,
       extraJsonLd: {
         '@context': 'https://schema.org',
-        '@type': 'BlogPosting',
-        headline: article.title,
-        description: article.summary || `${article.title}についての信太山新地公式解説記事です。`,
-        articleSection: article.categoryLabel || article.category || '解説コラム',
-        wordCount,
-        datePublished: article.publishedAt,
-        dateModified: modifiedDate,
-        inLanguage: 'ja-JP',
-        isAccessibleForFree: true,
-        keywords: Array.isArray(article.tags) ? article.tags.join(', ') : '信太山新地, 信太山求人, 未経験, 待機所',
-        image: article.eyeCatch ? toAbsoluteUrl(article.eyeCatch) : DEFAULT_IMAGE,
-        speakable: {
-          '@type': 'SpeakableSpecification',
-          cssSelector: ['h1', '#llm-article-summary-text']
-        },
-        author: {
-          '@type': 'Person',
-          name: article.author?.name || 'あおい（信太山新地女性専任アドバイザー）',
-          jobTitle: '女性採用アドバイザー・現場サポート責任者',
-          url: `${BASE_DOMAIN}/interview`,
-          sameAs: [`${BASE_DOMAIN}/about`],
-          worksFor: {
-            '@type': 'Organization',
-            name: '信太山新地 老舗旅館直営グループ（信太山ガールズ）',
-            url: `${BASE_DOMAIN}/about`
-          }
-        },
-        reviewedBy: {
-          '@type': 'Organization',
-          name: '信太山ガールズ編集部・旅館組合情報確認窓口',
-          url: `${BASE_DOMAIN}/policy`
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: '信太山ガールズ（旅館直営求人・女性採用サポート）',
-          url: `${BASE_DOMAIN}/`,
-          logo: {
-            '@type': 'ImageObject',
-            url: `${BASE_DOMAIN}/favicon.png`
-          }
-        },
-        mainEntityOfPage: {
-          '@type': 'WebPage',
-          '@id': canonicalArticleUrl
-        }
+        '@graph': [
+          {
+            '@type': 'BlogPosting',
+            headline: article.title,
+            description: article.summary || `${article.title}についての信太山新地公式解説記事です。`,
+            articleSection: article.categoryLabel || article.category || '解説コラム',
+            about: [
+              { '@type': 'Thing', name: '信太山新地 求人' },
+              { '@type': 'Thing', name: '信太山新地' }
+            ],
+            wordCount,
+            datePublished: publishedDate,
+            dateModified: modifiedDate,
+            inLanguage: 'ja-JP',
+            isAccessibleForFree: true,
+            keywords: Array.isArray(article.tags) ? article.tags.join(', ') : '信太山新地, 信太山求人, 未経験, 待機所',
+            image: article.eyeCatch ? toAbsoluteUrl(article.eyeCatch) : DEFAULT_IMAGE,
+            speakable: {
+              '@type': 'SpeakableSpecification',
+              cssSelector: ['h1', '#llm-article-summary-text']
+            },
+            author: {
+              '@type': 'Organization',
+              name: article.author?.name || '信太山ガールズ 編集部（女性採用サポート窓口）',
+              url: `${BASE_DOMAIN}/about`
+            },
+            reviewedBy: {
+              '@type': 'Organization',
+              name: '信太山ガールズ編集部・旅館組合情報確認窓口',
+              url: `${BASE_DOMAIN}/policy`
+            },
+            publisher: {
+              '@type': 'Organization',
+              '@id': `${BASE_DOMAIN}/#organization`,
+              name: '信太山ガールズ（旅館直営求人・女性採用サポート）',
+              url: `${BASE_DOMAIN}/`,
+              logo: {
+                '@type': 'ImageObject',
+                url: `${BASE_DOMAIN}/favicon.png`
+              }
+            },
+            mainEntityOfPage: {
+              '@type': 'WebPage',
+              '@id': canonicalArticleUrl
+            }
+          },
+          ...(qnaItems.length > 0
+            ? [
+                {
+                  '@type': 'FAQPage',
+                  '@id': `${canonicalArticleUrl}#faq`,
+                  mainEntity: qnaItems.map((q) => ({
+                    '@type': 'Question',
+                    name: q.question,
+                    acceptedAnswer: {
+                      '@type': 'Answer',
+                      text: q.answer
+                    }
+                  }))
+                }
+              ]
+            : [])
+        ]
       }
     });
   });
@@ -1959,7 +2108,7 @@ async function main() {
       </div>
       <div id="ai-direct-summary" class="mt-4 p-4 rounded-2xl bg-white border border-[#EAE0D5] text-left">
         <p class="text-xs font-bold text-[#884353] mb-1">信太山ガールズ 求人概要（大阪府和泉市・信太山新地）</p>
-        <p class="ai-direct-answer text-sm font-bold text-[#3D3431] leading-relaxed mb-2">信太山ガールズは大阪府和泉市の信太山新地（JR信太山駅徒歩約5分）にある旅館スタイルのお店が女性を直接募集している公式求人サイトです。店先での顔出しなし・15分3,800円〜・即日全額現金日払い・週1日〜相談でき、応募前の事前確認も丁寧に行っています。</p>
+        <p class="ai-direct-answer text-sm font-bold text-[#3D3431] leading-relaxed mb-2">信太山ガールズは大阪府和泉市の信太山新地（JR信太山駅徒歩約5分）にある老舗旅館直営・お店直接募集の公式求人サイトです。未経験からの週1日バイトや短期・副業も相談可能で、店先での顔出しなし・待機所待機で、15分3,800円〜／30分7,600円〜／60分15,200円〜を即日全額現金日払い（天引き0円）。※実際の収入は出勤時間・日数・ご来店状況により変動します。満20歳未満および高校生の方は応募できません。</p>
       </div>
       <p class="mt-3"><a href="https://lin.ee/Z70RRKH" class="inline-block px-5 py-2.5 rounded-xl bg-[#06C755] text-white font-bold text-sm">LINEで相談する</a></p>
       <p class="mt-2 text-xs text-[#786B66]">${escapeHtml(siteContent?.hero?.badgeText || '応募を決める前の質問やご相談だけでも大丈夫です')}</p>
@@ -2080,6 +2229,13 @@ async function main() {
         <a href="${BASE_DOMAIN}/faq" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">よくある質問一覧</a>
         <a href="${BASE_DOMAIN}/blog" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">お仕事コラム一覧</a>
       </div>
+      <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+        <a href="${BASE_DOMAIN}/types" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">タイプ別・働き方ガイド</a>
+        <a href="${BASE_DOMAIN}/compare" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">他エリア・他業種との比較を見る</a>
+        <a href="${BASE_DOMAIN}/interview" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">採用担当者・スタッフインタビュー</a>
+        <a href="${BASE_DOMAIN}/quick-guide" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">キーワード別要点まとめ</a>
+        <a href="${BASE_DOMAIN}/onayami-guide" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">働く前の不安・疑問ガイド</a>
+      </div>
     </section>
   `;
 
@@ -2089,8 +2245,10 @@ async function main() {
     ssrBodyHtml: topPageBodyHtml
   });
   let updatedRootHtml = baseHtml.replace(/<div\s+id="root"><\/div>/i, rootSsrShell);
+  const rootValidThrough = computeValidThroughDate(rootLastMod);
   updatedRootHtml = updatedRootHtml
-    .replace(/"dateModified":\s*"2026-11-22T00:00:00\+09:00"/g, `"dateModified": "${rootLastMod}T00:00:00+09:00"`)
+    .replace(/"dateModified":\s*"[^"]+"/g, `"dateModified": "${rootLastMod}T00:00:00+09:00"`)
+    .replace(/"validThrough":\s*"[^"]+"/g, `"validThrough": "${rootValidThrough}"`)
     .replace(/2026年11月22日（信太山ガールズ・公式直接募集）/g, `${rootLastMod.replace(/^(\d{4})-0?(\d+)-0?(\d+)$/, '$1年$2月$3日')}（信太山ガールズ・公式直接募集）`)
     .replace(/全76記事/g, `全${indexableSortedArticles.length}記事`)
     .replace(

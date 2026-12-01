@@ -3,10 +3,10 @@
 > 親の扶養に入っている大学生・専門学生（満20歳以上）や、児童扶養手当を受給しているママにとって気になるのが「いくら以上稼ぐと扶養や手当に影響する？」という点。現金手渡しだからと油断せず、税制上の所得ラインと社会保険（健康保険）の基準を正しく知って損しない働き方を整理しました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dependent-scholarship-allowance-limit
-- カテゴリー: 給料・待遇
+- カテゴリー: 給料・報酬
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 扶養の壁, 学生の扶養, 奨学金, 児童扶養手当, 所得管理
 
 「お給料が現金手渡しだから、どれだけ働いても親の扶養や奨学金に影響しないですよね？」とご質問いただくことがありますが、ここは後から慌てないように正直なルールを知っておくべき大切なポイントです。信太山新地での報酬は個人で受け取る所得になるため、年間の合計額によってはご家族の税金や健康保険、各種手当の基準に関わってきます。
@@ -35,6 +35,16 @@ A. 確定申告書に勤務先（お店）の屋号をそのまま書く必要�
 
 住民税やマイナンバーの実務手順については、[昼職にバレない確定申告・普通徴収の手順](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-my-number-tax-company-privacy)や[既婚者・主婦の扶養バランス解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-married-housewife-tax-dependent)もあわせてお読みください。
 
+## まとめ：学生の扶養（103万・130万の壁）や奨学金・児童扶養手当はどうの事前確認ポイント
+
+応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+
+- 現金手渡しでも税金や健康保険の扶養ライン（所得基準・年収130万円の壁等）の意識が必須
+- 親の扶養を外れると親の税金が上がったり自分の国保・年金負担が発生したりする点に注意
+- 経費メモの保管と「扶養内に収める」か「超えて大きく稼ぐ」かの事前線引きで損を防ぐコツ
+
+詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -47,4 +57,4 @@ A. 確定申告書に勤務先（お店）の屋号をそのまま書く必要�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

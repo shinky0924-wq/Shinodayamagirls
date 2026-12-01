@@ -3,10 +3,10 @@
 > お部屋での会話中、「普段はどこで働いてるの？」「住まいは堺とか？」「なんでここで働いてるの？」と悪気なくプライベートを聞いてくるお客様は少なくありません。素直に答えて身バレしたり、逆に冷たく拒否して気まずくなったりしないための、笑顔でかわす実践フレーズをまとめました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-handling-personal-guest-questions
-- カテゴリー: 仕事内容
+- カテゴリー: 接客テクニック
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 会話フレーズ, 個人情報ガード, 彼氏質問の返し方, 未経験向け, 身バレ対策
 
 接客の経験が少ない女性がいちばん焦りやすいのが、お客様からふいに飛んでくるプライベートな質問です。「普段なにしてるの？」「彼氏いるんでしょ？」「どのへんに住んでるの？」と聞かれたとき、嘘をつくのに慣れていないと固まってしまったり、つい本当の最寄り駅や職種を言いかけて後からヒヤッとしたりしがちです。
@@ -34,6 +34,16 @@ A. 「本当にお店のルールで絶対言えない決まりなんです〜�
 
 会話の苦手意識をなくすコツやNG客対応については、[人見知りでも困らない会話のコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips)や[本名・SNSを聞かれたときの会話術](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard)も参考にしてください。
 
+## まとめ：「普段なにしてるのの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 多くの質問は深い詮索ではなく会話のきっかけなので、明るくぼかして相手に質問を返すのがコツ
+- 「大阪市内の方」「普段はゆるくバイト」など、地元の特徴が出ない無難な設定を一つ決めておく
+- 連絡先・SNS・本名などルール違反のお願いは「お店の決まりで一律禁止なんです」と笑顔で伝えれば角が立たない（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -46,4 +56,4 @@ A. 「本当にお店のルールで絶対言えない決まりなんです〜�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

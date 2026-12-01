@@ -3,10 +3,10 @@
 > 今の時代、現地で誰かに会うこと以上に多い身バレの原因が「スマホの共有設定」です。iPhoneの「探す」やLife360などの位置情報アプリ、共有Googleアカウントの検索履歴、モバイルICOCAの乗車履歴まで、出勤前に10分で確認しておきたいスマホの安全点検をまとめました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-phone-gps-location-privacy-guide
-- カテゴリー: 身バレ・安全
+- カテゴリー: 身バレ・プライバシー
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 位置情報バレ対策, スマホ設定, 彼氏にバレない, デジタル身バレ, Googleマップ履歴
 
 「お店の外で顔を見られないように気をつけていたのに、実は彼氏のスマホから見られる状態になっていた…」という見落としは、現代ならではのよくあるヒヤッと体験です。お給料は現金手渡し・宣材写真や写メ日記も一切なしという恵まれた環境を活かしきるためにも、ご自身のスマホ設定だけは一度じっくり見直しておきましょう。
@@ -34,7 +34,17 @@ A. いきなり出勤日だけオフにすると不自然になりやすいで�
 ### Q. 店内でスマホを使っても大丈夫ですか？
 A. 待機時間中は空調・Wi-Fi完備の待機所で自由にスマホをご覧いただけます。ただし接客中・客室への持ち込みや撮影・録音は盗撮防止のため厳禁となっていますのでルールを守って安心してお過ごしください。
 
-同棲中や実家暮らしでのリアルな工夫は、[彼氏と同棲中の身バレ対策ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cohabiting-boyfriend-privacy-rules)や[宣材・写メ日記なし仕組みガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-panel-photo-no-diary-privacy)もあわせてご覧ください。
+同棲中や実家暮らしでのリアルな工夫は、[彼氏と同棲中の身バレ対策ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cohabiting-boyfriend-privacy-rules)や[宣材・写メ日記なし仕組みガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-panel-photo-no-diary-privacy)もあわせてご参照ください。
+
+## まとめ：スマホの位置情報共有・iPhone「探す」・PayPay履歴は大の事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- iPhoneの「探す」・Life360・Googleマップのタイムライン共有をオフにしないと滞在地が伝わるリスクあり
+- 調べる時はシークレットブラウザを使い、モバイルICOCA連携やSNSの位置タグ・LINE通知表示も見直しを
+- 写メ日記・営業LINE不要の環境を活かし、スマホ内の設定10分点検で彼氏や家族へのデジタルバレを遮断（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
@@ -48,4 +58,4 @@ A. 待機時間中は空調・Wi-Fi完備の待機所で自由にスマホをご
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

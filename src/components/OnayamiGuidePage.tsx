@@ -193,6 +193,8 @@ export default function OnayamiGuidePage({
                     <img
                       src={ONAYAMI_PAGE_META.heroImage}
                       alt={ONAYAMI_PAGE_META.heroImageAlt}
+                      width={960}
+                      height={717}
                       referrerPolicy="no-referrer"
                       onError={() => setHeroImgFailed(true)}
                       className="w-full h-full object-cover"

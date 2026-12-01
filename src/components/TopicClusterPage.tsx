@@ -318,6 +318,48 @@ export default function TopicClusterPage({
             }
           : null;
 
+    const jobPostingNode =
+      data.id === 'requirements'
+        ? {
+            '@type': 'JobPosting',
+            '@id': 'https://osaka-shinodayamashinchi-recruit.com/requirements#jobposting',
+            'title': '信太山新地 コンパニオン・接客スタッフ（募集要項・応募条件）',
+            'description':
+              '大阪府和泉市・信太山新地（JR阪和線「信太山駅」徒歩約5分）にある老舗旅館直営店による女性直接募集。満20歳以上の女性（未経験歓迎・経験者優遇・20代〜40代相談可）、履歴書不要・顔写真付き公的身分証明書1点必須。店先顔出しなし・待機所待機で、15分3,800円〜／30分7,600円〜／60分15,200円〜を退勤時に即日全額現金日払い（天引き0円）。',
+            'datePosted': '2026-10-01',
+            'validThrough': '2027-05-31',
+            'employmentType': ['PART_TIME', 'TEMPORARY', 'OTHER'],
+            'hiringOrganization': {
+              '@id': 'https://osaka-shinodayamashinchi-recruit.com/#organization'
+            },
+            'jobLocation': {
+              '@type': 'Place',
+              'address': {
+                '@type': 'PostalAddress',
+                'streetAddress': '幸二丁目（信太山新地 旅館街）',
+                'addressLocality': '和泉市',
+                'addressRegion': '大阪府',
+                'postalCode': '594-0003',
+                'addressCountry': 'JP'
+              }
+            },
+            'baseSalary': {
+              '@type': 'MonetaryAmount',
+              'currency': 'JPY',
+              'value': {
+                '@type': 'QuantitativeValue',
+                'minValue': 15200,
+                'unitText': 'HOUR'
+              }
+            },
+            'workHours': '10:00〜24:00（完全自由出勤制・週1日〜・短時間相談可／毎月20日一斉定休日）',
+            'qualifications': '満20歳以上の女性（未経験歓迎・20歳未満不可・顔写真付き公的身分証1点必須）',
+            'jobBenefits': '店先顔出しなし、即日全額現金日払い、天引き0円、衣装無料貸出、JR信太山駅周辺個室寮・送迎・往復交通費規定支給相談可',
+            'directApply': true,
+            'industry': '旅館・接客業'
+          }
+        : null;
+
     const schemaData = {
       '@context': 'https://schema.org',
       '@graph': [
@@ -352,6 +394,7 @@ export default function TopicClusterPage({
           }
         },
         ...(howToNode ? [howToNode] : []),
+        ...(jobPostingNode ? [jobPostingNode] : []),
         {
           '@type': 'BreadcrumbList',
           '@id': `https://osaka-shinodayamashinchi-recruit.com${data.path}#breadcrumb`,
@@ -1337,6 +1380,7 @@ export default function TopicClusterPage({
                   <button
                     type="button"
                     onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
                     className="w-full text-left p-4 sm:p-4.5 flex items-center justify-between gap-3 cursor-pointer hover:bg-rose-50/40 transition-colors"
                   >
                     <span className="font-bold text-xs sm:text-sm text-zinc-900 flex items-start gap-2.5">
@@ -1349,12 +1393,17 @@ export default function TopicClusterPage({
                       className="text-rose-500 shrink-0" 
                     />
                   </button>
-                  {isOpen && (
-                    <div className="p-4 sm:p-5 pt-0 text-xs sm:text-sm text-zinc-700 leading-relaxed border-t border-rose-100/60 bg-white flex items-start gap-2.5">
-                      <span className="w-5 h-5 rounded-full bg-emerald-600 text-white font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">A</span>
-                      <span className="leading-relaxed">{f.a}</span>
-                    </div>
-                  )}
+                  <div
+                    hidden={!isOpen}
+                    className={
+                      isOpen
+                        ? 'p-4 sm:p-5 pt-0 text-xs sm:text-sm text-zinc-700 leading-relaxed border-t border-rose-100/60 bg-white flex items-start gap-2.5'
+                        : 'hidden'
+                    }
+                  >
+                    <span className="w-5 h-5 rounded-full bg-emerald-600 text-white font-black text-[11px] flex items-center justify-center shrink-0 mt-0.5">A</span>
+                    <span className="leading-relaxed">{f.a}</span>
+                  </div>
                 </div>
               );
             })}

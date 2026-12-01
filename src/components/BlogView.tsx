@@ -6,7 +6,20 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
 import LucideIcon from './LucideIcon';
 import ArticleCardImage from './ArticleCardImage';
-import { BLOG_ARTICLES, BlogArticle, getArticleKeyPoints, getValidArticleEyeCatch, loadFullBlogArticle, sortBlogArticlesNewestFirst } from '../blogData';
+import {
+  BLOG_ARTICLES,
+  BlogArticle,
+  getArticleKeyPoints,
+  getValidArticleEyeCatch,
+  loadFullBlogArticle,
+  sortBlogArticlesNewestFirst,
+} from '../blogData';
+import {
+  BLOG_CATEGORIES,
+  BLOG_CATEGORY_MAP,
+  BLOG_INDEX_SEO,
+  RECOMMENDED_ARTICLE_SLUGS,
+} from '../blogCategories';
 import { TOPIC_CLUSTERS } from '../topicClusterData';
 import { updatePageSeo, formatBlogSeoTitle, formatMetaDescription, getIsoLastUpdated } from '../seo';
 
@@ -22,12 +35,13 @@ interface BlogViewProps {
   onNavigateWorkstyles: (categorySlug?: string) => void;
   onNavigateCompare: () => void;
   onNavigateFaq: () => void;
-  onNavigateTab: (tab: 'recruit' | 'about' | 'policy' | 'interview' | 'quick-guide') => void;
+  onNavigateTab: (tab: 'recruit' | 'about' | 'policy' | 'interview' | 'quick-guide' | 'onayami-guide') => void;
   onNavigateConsultation: () => void;
   onCtaclick: () => void;
 }
 
 const PAGE_SIZE = 18;
+const QUICK_KEYWORDS = ['未経験', '給料', '面接', '身バレ', '寮', '接客'];
 
 export default function BlogView({
   selectedBlogSlug,
@@ -50,7 +64,6 @@ export default function BlogView({
   const [viewMode, setViewMode] = useState<'card' | 'list'>('card');
   const listTopRef = useRef<HTMLDivElement>(null);
 
-  // Reset pagination when category or search query changes
   useEffect(() => {
     setCurrentPage(1);
   }, [categoryFilter, searchQuery, selectedBlogSlug]);
@@ -81,87 +94,84 @@ export default function BlogView({
     return BLOG_ARTICLES.find((a) => a.slug === selectedBlogSlug) || null;
   }, [selectedBlogSlug, loadedFullArticle]);
 
+  const indexableArticles = useMemo(() => BLOG_ARTICLES.filter((a) => !a.noindex), []);
+
+  // Precompute counts across the 22 canonical categories
+  const categoryCounts = useMemo(() => {
+    const counts: Record<string, number> = { all: indexableArticles.length };
+    for (const cat of BLOG_CATEGORIES) {
+      if (cat.id !== 'all') counts[cat.id] = 0;
+    }
+    for (const a of indexableArticles) {
+      if (a.category) {
+        counts[a.category] = (counts[a.category] || 0) + 1;
+      }
+    }
+    return counts;
+  }, [indexableArticles]);
+
+  const activeCategoryDef = useMemo(() => {
+    if (!categoryFilter || categoryFilter === 'all') return null;
+    return BLOG_CATEGORY_MAP.get(categoryFilter) || null;
+  }, [categoryFilter]);
+
+  const recommendedArticles = useMemo(() => {
+    const bySlug = new Map(indexableArticles.map((a) => [a.slug, a]));
+    return RECOMMENDED_ARTICLE_SLUGS.map((slug) => bySlug.get(slug)).filter(
+      (a): a is BlogArticle => Boolean(a)
+    );
+  }, [indexableArticles]);
+
   const relatedWorkstyleSlug = useMemo(() => {
     if (!currentArticle) return 'inexperienced';
-    const mapping: Record<string, string> = {
-      salary: 'high-income',
-      beginner: 'inexperienced',
-      safety: 'privacy',
-      dorm: 'dormitory',
-      job: 'inexperienced',
-      workstyle: 'weekly-1',
-      experienced: 'high-income',
-      shops: 'consultation',
-      interview: 'female-staff',
-      beauty: 'inexperienced',
-      faq: 'consultation',
-    };
-    return mapping[currentArticle.category] || 'inexperienced';
+    return BLOG_CATEGORY_MAP.get(currentArticle.category)?.workstyleSlug || 'inexperienced';
   }, [currentArticle]);
 
   const relatedClusterTopic = useMemo(() => {
     if (!currentArticle) return 'job';
-    const mapping: Record<string, string> = {
-      salary: 'salary',
-      beginner: 'beginner',
-      safety: 'safety',
-      dorm: 'dorm',
-      job: 'job',
-      workstyle: 'workstyle',
-      experienced: 'experienced',
-      shops: 'shops',
-      interview: 'job',
-      beauty: 'beginner',
-      faq: 'safety',
-    };
-    return mapping[currentArticle.category] || 'job';
+    return BLOG_CATEGORY_MAP.get(currentArticle.category)?.pillarTopic || 'job';
   }, [currentArticle]);
 
   const relatedArticles = useMemo(() => {
     if (!currentArticle) return [];
     const currentTags = new Set(Array.isArray(currentArticle.tags) ? currentArticle.tags : []);
+    const affinitySet = new Set(
+      BLOG_CATEGORY_MAP.get(currentArticle.category)?.relatedCategories || []
+    );
     const seedStr = String(currentArticle.id || currentArticle.slug || '');
     let seed = 0;
     for (let i = 0; i < seedStr.length; i++) {
       seed = (seed * 31 + seedStr.charCodeAt(i)) >>> 0;
     }
-    const indexable = BLOG_ARTICLES.filter((a) => !a.noindex && a.id !== currentArticle.id);
-    return indexable
+    return indexableArticles
+      .filter((a) => a.id !== currentArticle.id)
       .map((a, idx) => {
         const sameCategory = a.category === currentArticle.category ? 12 : 0;
+        const relatedCategory = affinitySet.has(a.category) ? 6 : 0;
         const sharedTags = (Array.isArray(a.tags) ? a.tags : []).filter((t) => currentTags.has(t)).length;
         const rotationBonus = ((seed + idx * 7) % 11) * 0.1;
-        return { article: a, score: sameCategory + sharedTags * 5 + rotationBonus };
+        return {
+          article: a,
+          score: sameCategory + relatedCategory + sharedTags * 5 + rotationBonus,
+        };
       })
       .sort((x, y) => y.score - x.score)
       .slice(0, 4)
       .map((entry) => entry.article);
-  }, [currentArticle]);
-
-  const blogCategories = useMemo(() => {
-    const map = new Map<string, string>();
-    for (const a of BLOG_ARTICLES) {
-      if (a.noindex) continue;
-      if (a.category && !map.has(a.category)) {
-        map.set(a.category, a.categoryLabel || a.category);
-      }
-    }
-    return Array.from(map.entries()).map(([id, label]) => ({ id, label }));
-  }, []);
+  }, [currentArticle, indexableArticles]);
 
   const filteredBlogArticles = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
-    const matched = BLOG_ARTICLES.filter((a) => {
-      if (a.noindex) return false;
+    const matched = indexableArticles.filter((a) => {
       if (categoryFilter !== 'all' && a.category !== categoryFilter) {
         return false;
       }
       if (!q) return true;
-      const haystack = `${a.title} ${a.summary || ''} ${a.categoryLabel || ''} ${(a.tags || []).join(' ')}`.toLowerCase();
+      const haystack = `${a.title} ${a.summary || ''} ${a.categoryLabel || ''} ${(a.tags || []).join(' ')} ${(a.keyPoints || []).join(' ')}`.toLowerCase();
       return haystack.includes(q);
     });
     return sortBlogArticlesNewestFirst(matched);
-  }, [searchQuery, categoryFilter]);
+  }, [indexableArticles, searchQuery, categoryFilter]);
 
   const totalPages = Math.max(1, Math.ceil(filteredBlogArticles.length / PAGE_SIZE));
 
@@ -210,7 +220,6 @@ export default function BlogView({
     }
   };
 
-  // Extract headings & assign stable anchor IDs (#sec-1, #sec-2...) for Table of Contents
   const tocItems = useMemo(() => {
     if (!currentArticle?.content) return [];
     const items: { id: string; title: string }[] = [];
@@ -239,21 +248,43 @@ export default function BlogView({
     window.history.replaceState({}, '', `${basePath}${qs}`);
   };
 
-  // Sync dynamic SEO metadata for /blog, /blog/category/:cat, and /blog/:slug
   useEffect(() => {
+    const toJstIso = (d: string) => (/^\d{4}-\d{2}-\d{2}$/.test(d) ? `${d}T00:00:00+09:00` : d);
     if (currentArticle) {
-      const dateModified = currentArticle.updatedAt || currentArticle.publishedAt || getIsoLastUpdated();
+      const rawDateModified = currentArticle.updatedAt || currentArticle.publishedAt || getIsoLastUpdated();
+      const dateModified = toJstIso(rawDateModified);
+      const datePublished = currentArticle.publishedAt ? toJstIso(currentArticle.publishedAt) : undefined;
+      const canonicalArticleUrl = `https://osaka-shinodayamashinchi-recruit.com/blog/${currentArticle.canonicalSlug || currentArticle.slug}`;
+      const catLabel = BLOG_CATEGORY_MAP.get(currentArticle.category)?.label || currentArticle.categoryLabel || currentArticle.category || '解説コラム';
+
+      const qnaItems: { question: string; answer: string }[] = [];
+      if (Array.isArray(currentArticle.content)) {
+        for (const b of currentArticle.content) {
+          if (b && b.type === 'qna') {
+            const q = (b.question || '').trim();
+            const a = (b.answer || b.text || '').trim();
+            if (q && a) qnaItems.push({ question: q, answer: a });
+          }
+        }
+      } else if (currentArticle.content && typeof currentArticle.content === 'object' && Array.isArray(currentArticle.content.faqs)) {
+        for (const f of currentArticle.content.faqs) {
+          const q = (f.question || '').trim();
+          const a = (f.answer || '').trim();
+          if (q && a) qnaItems.push({ question: q, answer: a });
+        }
+      }
+
       updatePageSeo({
         title: formatBlogSeoTitle(currentArticle.title),
         description: formatMetaDescription(
           currentArticle.summary,
           `${currentArticle.title}についての信太山新地公式解説記事です。未経験女性が知りたい仕事内容・給料・待機環境・安全ルールまで詳しくお届けします。`
         ),
-        canonicalUrl: `https://osaka-shinodayamashinchi-recruit.com/blog/${currentArticle.canonicalSlug || currentArticle.slug}`,
+        canonicalUrl: canonicalArticleUrl,
         robots: currentArticle.noindex ? 'noindex, follow' : undefined,
         ogImage: currentArticle.eyeCatch || '/images/hub_beginner_cast_1792485407920.webp',
         ogType: 'article',
-        publishedTime: currentArticle.publishedAt,
+        publishedTime: datePublished,
         modifiedTime: dateModified,
         markdownUrl: `/blog/${currentArticle.slug}.md`,
         jsonLd: {
@@ -263,7 +294,11 @@ export default function BlogView({
               '@type': 'BlogPosting',
               'headline': currentArticle.title,
               'description': currentArticle.summary,
-              'articleSection': currentArticle.categoryLabel || currentArticle.category || '解説コラム',
+              'articleSection': catLabel,
+              'about': [
+                { '@type': 'Thing', 'name': '信太山新地 求人' },
+                { '@type': 'Thing', 'name': '信太山新地' },
+              ],
               'wordCount': (() => {
                 let chars = (currentArticle.summary || '').length;
                 if (Array.isArray(currentArticle.content)) {
@@ -276,7 +311,7 @@ export default function BlogView({
                 }
                 return Math.max(chars, 300);
               })(),
-              'datePublished': currentArticle.publishedAt,
+              'datePublished': datePublished,
               'dateModified': dateModified,
               'inLanguage': 'ja-JP',
               'isAccessibleForFree': true,
@@ -287,16 +322,9 @@ export default function BlogView({
                 ? `https://osaka-shinodayamashinchi-recruit.com${currentArticle.eyeCatch}`
                 : undefined,
               'author': {
-                '@type': 'Person',
-                'name': currentArticle.author?.name || 'あおい（信太山新地女性専任アドバイザー）',
-                'jobTitle': '女性採用アドバイザー・現場サポート責任者',
-                'url': 'https://osaka-shinodayamashinchi-recruit.com/interview',
-                'sameAs': ['https://osaka-shinodayamashinchi-recruit.com/about'],
-                'worksFor': {
-                  '@type': 'Organization',
-                  'name': '信太山新地 老舗旅館直営グループ（信太山ガールズ）',
-                  'url': 'https://osaka-shinodayamashinchi-recruit.com/about',
-                },
+                '@type': 'Organization',
+                'name': currentArticle.author?.name || '信太山ガールズ 編集部（女性採用サポート窓口）',
+                'url': 'https://osaka-shinodayamashinchi-recruit.com/about',
               },
               'reviewedBy': {
                 '@type': 'Organization',
@@ -305,6 +333,7 @@ export default function BlogView({
               },
               'publisher': {
                 '@type': 'Organization',
+                '@id': 'https://osaka-shinodayamashinchi-recruit.com/#organization',
                 'name': '信太山ガールズ（旅館直営求人・女性採用サポート）',
                 'url': 'https://osaka-shinodayamashinchi-recruit.com/',
                 'logo': {
@@ -318,9 +347,25 @@ export default function BlogView({
               },
               'mainEntityOfPage': {
                 '@type': 'WebPage',
-                '@id': `https://osaka-shinodayamashinchi-recruit.com/blog/${currentArticle.slug}`,
+                '@id': canonicalArticleUrl,
               },
             },
+            ...(qnaItems.length > 0
+              ? [
+                  {
+                    '@type': 'FAQPage',
+                    '@id': `${canonicalArticleUrl}#faq`,
+                    'mainEntity': qnaItems.map((q) => ({
+                      '@type': 'Question',
+                      'name': q.question,
+                      'acceptedAnswer': {
+                        '@type': 'Answer',
+                        'text': q.answer,
+                      },
+                    })),
+                  },
+                ]
+              : []),
             {
               '@type': 'BreadcrumbList',
               'itemListElement': [
@@ -339,8 +384,14 @@ export default function BlogView({
                 {
                   '@type': 'ListItem',
                   'position': 3,
+                  'name': catLabel,
+                  'item': `https://osaka-shinodayamashinchi-recruit.com/blog/category/${currentArticle.category}`,
+                },
+                {
+                  '@type': 'ListItem',
+                  'position': 4,
                   'name': currentArticle.title,
-                  'item': `https://osaka-shinodayamashinchi-recruit.com/blog/${currentArticle.slug}`,
+                  'item': canonicalArticleUrl,
                 },
               ],
             },
@@ -348,42 +399,41 @@ export default function BlogView({
         },
       });
     } else {
-      const activeCat = categoryFilter !== 'all'
-        ? blogCategories.find((c) => c.id === categoryFilter)
-        : null;
       const hasSearchQuery = searchQuery.trim().length > 0;
-      const catPath = activeCat ? `/blog/category/${activeCat.id}` : '/blog';
-      const catTitle = activeCat
-        ? `信太山新地「${activeCat.label}」コラム一覧｜信太山ガールズ公式`
-        : '信太山新地 お仕事コラム一覧｜体験談・給与・安全解説【信太山ガールズ】';
-      const catDescription = activeCat
+      const catCount = activeCategoryDef ? categoryCounts[activeCategoryDef.id] || 0 : indexableArticles.length;
+      const isEmptyCategory = Boolean(activeCategoryDef && catCount === 0);
+      const catPath = activeCategoryDef ? `/blog/category/${activeCategoryDef.id}` : '/blog';
+      const catTitle = activeCategoryDef
+        ? `信太山新地「${activeCategoryDef.label}」のお仕事コラム｜仕事内容・給料・働き方を解説`
+        : BLOG_INDEX_SEO.title;
+      const catDescription = activeCategoryDef
         ? formatMetaDescription(
-            `信太山新地求人「${activeCat.label}」カテゴリの公式解説コラム一覧（全${filteredBlogArticles.length}件）。店先顔出しなしの待機環境、15分3,800円〜の日払い報酬、未経験安心サポートなど応募前に知りたい要点を詳しくご案内しています。LINE相談歓迎。`
+            `信太山新地求人「${activeCategoryDef.label}」カテゴリの解説記事一覧（全${catCount}件）。${activeCategoryDef.description}`
           )
-        : '信太山新地の仕事内容、15分単位の給料システム、待機所（スタンドまたは旅館）での待機や顔出しなしルール、未経験向けガイド、週1日勤務、個室寮・出稼ぎ情報、身バレ対策など、働く前に役立つ公式解説コラム一覧を掲載しています。気になる点はLINEでお気軽にご質問ください。';
-      const catList = activeCat
-        ? BLOG_ARTICLES.filter((a) => !a.noindex && a.category === activeCat.id)
-        : BLOG_ARTICLES.filter((a) => !a.noindex);
+        : BLOG_INDEX_SEO.description;
+      const catList = activeCategoryDef
+        ? indexableArticles.filter((a) => a.category === activeCategoryDef.id)
+        : indexableArticles;
 
       updatePageSeo({
         title: catTitle,
         description: catDescription,
         canonicalUrl: `https://osaka-shinodayamashinchi-recruit.com${catPath}`,
-        robots: hasSearchQuery ? 'noindex, follow' : undefined,
-        ogImage: '/images/col_search_phone_jp_1792475574840.webp',
+        robots: hasSearchQuery || isEmptyCategory ? 'noindex, follow' : undefined,
+        ogImage: BLOG_INDEX_SEO.heroImage,
         ogType: 'website',
         modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
-        markdownUrl: hasSearchQuery ? undefined : activeCat ? `/blog/category/${activeCat.id}.md` : '/blog.md',
+        markdownUrl: hasSearchQuery || isEmptyCategory ? undefined : activeCategoryDef ? `/blog/category/${activeCategoryDef.id}.md` : '/blog.md',
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'CollectionPage',
               '@id': `https://osaka-shinodayamashinchi-recruit.com${catPath}#collection`,
-              'name': activeCat ? `${activeCat.label}｜信太山新地 お仕事コラム一覧` : '信太山新地 お仕事コラム一覧',
+              'name': activeCategoryDef ? `${activeCategoryDef.label}｜信太山新地のお仕事コラム` : '信太山新地のお仕事コラム',
               'description': catDescription,
               'url': `https://osaka-shinodayamashinchi-recruit.com${catPath}`,
-              'dateModified': getIsoLastUpdated(),
+              'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
               'inLanguage': 'ja-JP',
               'speakable': {
                 '@type': 'SpeakableSpecification',
@@ -402,7 +452,7 @@ export default function BlogView({
             },
             {
               '@type': 'BreadcrumbList',
-              'itemListElement': activeCat
+              'itemListElement': activeCategoryDef
                 ? [
                     {
                       '@type': 'ListItem',
@@ -413,14 +463,14 @@ export default function BlogView({
                     {
                       '@type': 'ListItem',
                       'position': 2,
-                      'name': 'お仕事コラム一覧',
+                      'name': '信太山新地のお仕事コラム',
                       'item': 'https://osaka-shinodayamashinchi-recruit.com/blog',
                     },
                     {
                       '@type': 'ListItem',
                       'position': 3,
-                      'name': activeCat.label,
-                      'item': `https://osaka-shinodayamashinchi-recruit.com/blog/category/${activeCat.id}`,
+                      'name': activeCategoryDef.label,
+                      'item': `https://osaka-shinodayamashinchi-recruit.com/blog/category/${activeCategoryDef.id}`,
                     },
                   ]
                 : [
@@ -433,7 +483,7 @@ export default function BlogView({
                     {
                       '@type': 'ListItem',
                       'position': 2,
-                      'name': 'お仕事コラム一覧',
+                      'name': '信太山新地のお仕事コラム',
                       'item': 'https://osaka-shinodayamashinchi-recruit.com/blog',
                     },
                   ],
@@ -442,21 +492,23 @@ export default function BlogView({
         },
       });
     }
-  }, [currentArticle, categoryFilter, searchQuery, blogCategories, filteredBlogArticles.length]);
+  }, [currentArticle, activeCategoryDef, categoryCounts, indexableArticles, searchQuery]);
 
   let h2AnchorCounter = 0;
 
+  const isDefaultListingView = !selectedBlogSlug && categoryFilter === 'all' && !searchQuery.trim() && currentPage === 1;
+
   return (
-    <div className="bg-surface min-h-screen py-8 sm:py-12">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6">
+    <div className="bg-[#FCFBF8] min-h-screen py-6 sm:py-10">
+      <div className="max-w-[1120px] mx-auto px-4 sm:px-6">
         {currentArticle ? (
           <div>
-            {/* Article Breadcrumbs with Schema.org Microdata */}
-            <nav aria-label="Breadcrumb" className="mb-6">
+            {/* Article Breadcrumbs */}
+            <nav aria-label="Breadcrumb" className="mb-5">
               <ol
                 itemScope
                 itemType="https://schema.org/BreadcrumbList"
-                className="flex items-center gap-1.5 text-xs text-zinc-500 flex-wrap"
+                className="flex items-center gap-1.5 text-xs text-[#786B66] flex-wrap"
               >
                 <li
                   itemProp="itemListElement"
@@ -470,14 +522,14 @@ export default function BlogView({
                       e.preventDefault();
                       onNavigateHome();
                     }}
-                    className="hover:text-secondary transition-colors cursor-pointer flex items-center gap-1"
+                    className="hover:text-[#9E5465] transition-colors cursor-pointer flex items-center gap-1"
                   >
-                    <LucideIcon name="Home" size={12} className="text-rose-500" />
+                    <LucideIcon name="Home" size={12} className="text-[#9E5465]" />
                     <span itemProp="name">信太山新地 求人</span>
                   </a>
                   <meta itemProp="position" content="1" />
                   <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/" />
-                  <span>/</span>
+                  <span aria-hidden="true">/</span>
                 </li>
                 <li
                   itemProp="itemListElement"
@@ -491,13 +543,13 @@ export default function BlogView({
                       e.preventDefault();
                       onNavigateBlog();
                     }}
-                    className="hover:text-secondary transition-colors cursor-pointer"
+                    className="hover:text-[#9E5465] transition-colors cursor-pointer"
                   >
-                    <span itemProp="name">お仕事コラム一覧</span>
+                    <span itemProp="name">お仕事コラム</span>
                   </a>
                   <meta itemProp="position" content="2" />
                   <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/blog" />
-                  <span>/</span>
+                  <span aria-hidden="true">/</span>
                 </li>
                 <li
                   itemProp="itemListElement"
@@ -506,24 +558,26 @@ export default function BlogView({
                   className="flex items-center gap-1.5"
                 >
                   <a
-                    href={`/${relatedClusterTopic}`}
+                    href={`/blog/category/${currentArticle.category}`}
                     onClick={(e) => {
                       e.preventDefault();
-                      onNavigateTopic(relatedClusterTopic);
+                      onNavigateBlogCategory(currentArticle.category);
                     }}
-                    className="hover:text-secondary transition-colors cursor-pointer text-rose-600 font-medium"
+                    className="hover:text-[#9E5465] transition-colors cursor-pointer text-[#884353] font-bold"
                   >
-                    <span itemProp="name">{TOPIC_CLUSTERS[relatedClusterTopic]?.title || currentArticle.categoryLabel}</span>
+                    <span itemProp="name">
+                      {BLOG_CATEGORY_MAP.get(currentArticle.category)?.label || currentArticle.categoryLabel}
+                    </span>
                   </a>
                   <meta itemProp="position" content="3" />
-                  <meta itemProp="item" content={`https://osaka-shinodayamashinchi-recruit.com/${relatedClusterTopic}`} />
-                  <span>/</span>
+                  <meta itemProp="item" content={`https://osaka-shinodayamashinchi-recruit.com/blog/category/${currentArticle.category}`} />
+                  <span aria-hidden="true">/</span>
                 </li>
                 <li
                   itemProp="itemListElement"
                   itemScope
                   itemType="https://schema.org/ListItem"
-                  className="text-zinc-800 font-bold line-clamp-1 max-w-[280px] sm:max-w-md"
+                  className="text-[#3D3431] font-bold line-clamp-1 max-w-[260px] sm:max-w-md"
                 >
                   <span itemProp="name">{currentArticle.title}</span>
                   <meta itemProp="position" content="4" />
@@ -532,24 +586,51 @@ export default function BlogView({
               </ol>
             </nav>
 
-            <article className="bg-white rounded-3xl p-6 sm:p-10 border border-rose-100 shadow-sm mb-10">
-              <div className="inline-block bg-rose-100 text-secondary text-xs font-bold px-3 py-1 rounded-full mb-3">
-                {currentArticle.categoryLabel || currentArticle.category}
-              </div>
-              <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-zinc-900 mb-4 leading-snug text-balance">
-                {currentArticle.title}
-              </h1>
-              <div className="flex flex-wrap items-center gap-4 text-xs text-zinc-400 mb-6 pb-6 border-b border-zinc-100">
-                {currentArticle.publishedAt && <span>📅 公開 {currentArticle.publishedAt}</span>}
-                {currentArticle.updatedAt && currentArticle.updatedAt !== currentArticle.publishedAt && (
-                  <span>🔄 更新 {currentArticle.updatedAt}</span>
+            <article className="bg-white rounded-3xl p-5 sm:p-10 border border-[#EAE0D5] mb-10 max-w-4xl mx-auto">
+              {/* Unboxed Metadata Line */}
+              <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs text-[#786B66] mb-3">
+                <a
+                  href={`/blog/category/${currentArticle.category}`}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigateBlogCategory(currentArticle.category);
+                  }}
+                  className="font-bold text-[#9E5465] hover:underline"
+                >
+                  {BLOG_CATEGORY_MAP.get(currentArticle.category)?.label || currentArticle.categoryLabel || currentArticle.category}
+                </a>
+                {currentArticle.publishedAt && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span className="tabular-nums">公開 {currentArticle.publishedAt}</span>
+                  </>
                 )}
-                {currentArticle.readTime && <span>⏱️ 読了目安 {currentArticle.readTime}</span>}
-                {currentArticle.author && <span>✍️ {currentArticle.author.name}</span>}
+                {currentArticle.updatedAt && currentArticle.updatedAt !== currentArticle.publishedAt && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span className="tabular-nums">更新 {currentArticle.updatedAt}</span>
+                  </>
+                )}
+                {currentArticle.readTime && (
+                  <>
+                    <span aria-hidden="true">·</span>
+                    <span>読了目安 {currentArticle.readTime}</span>
+                  </>
+                )}
               </div>
 
+              <h1 className="font-display font-bold text-[22px] sm:text-3xl text-[#3D3431] mb-4 leading-snug text-balance">
+                {currentArticle.title}
+              </h1>
+
+              {currentArticle.author && (
+                <p className="text-xs text-[#786B66] mb-6 pb-5 border-b border-[#F0E6DE]">
+                  編集・執筆：{currentArticle.author.name}
+                </p>
+              )}
+
               {/* Eyecatch */}
-              <div className="w-full h-64 sm:h-96 rounded-2xl overflow-hidden mb-8 bg-rose-50 shadow-xs">
+              <div className="w-full aspect-[4/3] max-h-[420px] rounded-2xl overflow-hidden mb-8 bg-[#FDF1F5]">
                 <ArticleCardImage
                   src={getValidArticleEyeCatch(currentArticle)}
                   alt={currentArticle.title}
@@ -562,56 +643,45 @@ export default function BlogView({
                 />
               </div>
 
-              {/* Article 30-Second Summary Card */}
+              {/* 30-Second Summary Box */}
               {currentArticle.summary && (
                 <section
                   id="llm-article-summary"
-                  aria-label="この記事のポイント（30秒でわかる3行要約）"
+                  aria-label="この記事のポイント"
                   data-entity-type="DirectAnswer"
                   itemScope
                   itemType="https://schema.org/Answer"
-                  className="bg-gradient-to-br from-rose-50/95 via-[#fff8f8] to-amber-50/30 border-2 border-rose-200/90 p-5 sm:p-6 rounded-3xl mb-6 shadow-sm relative overflow-hidden"
+                  className="bg-[#FDF8FA] border border-[#E7CFD7] p-5 sm:p-6 rounded-2xl mb-6"
                 >
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3.5 pb-2.5 border-b border-rose-200/70">
-                    <div className="flex items-center gap-2 text-rose-900 font-black text-xs sm:text-sm">
-                      <span className="w-6 h-6 rounded-lg bg-rose-600 text-white flex items-center justify-center text-xs shadow-2xs">📌</span>
-                      <span>この記事のポイント（30秒でわかる3行要約）</span>
-                    </div>
-                  </div>
-
-                  <div className="space-y-2 mb-4">
+                  <p className="text-[#884353] font-bold text-xs sm:text-sm mb-3 pb-2 border-b border-[#EFE0E5]">
+                    この記事のポイント（30秒でわかる要点）
+                  </p>
+                  <ul className="space-y-2 mb-4">
                     {getArticleKeyPoints(currentArticle).map((pt, idx) => (
-                      <div key={idx} className="flex items-start gap-2.5 p-2.5 rounded-xl bg-white/95 border border-rose-100/90 shadow-2xs">
-                        <span className="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-[11px] font-black shrink-0 mt-0.5 shadow-2xs">
-                          ✓
-                        </span>
-                        <span className="text-xs sm:text-sm text-zinc-900 font-bold leading-relaxed">
-                          {pt}
-                        </span>
-                      </div>
+                      <li key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#3D3431] font-medium leading-relaxed">
+                        <LucideIcon name="Check" size={15} className="text-[#9E5465] shrink-0 mt-1" />
+                        <span>{pt}</span>
+                      </li>
                     ))}
-                  </div>
-
-                  <div className="pt-2 border-t border-rose-100/80">
-                    <p
-                      id="llm-article-summary-text"
-                      itemProp="text"
-                      className="text-xs sm:text-sm text-zinc-700 leading-relaxed font-medium"
-                    >
-                      {currentArticle.summary}
-                    </p>
-                  </div>
+                  </ul>
+                  <p
+                    id="llm-article-summary-text"
+                    itemProp="text"
+                    className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed pt-3 border-t border-[#EFE0E5]"
+                  >
+                    {currentArticle.summary}
+                  </p>
                 </section>
               )}
 
-              {/* Table of Contents (Jump Links for Users & Search Snippets) */}
+              {/* Table of Contents */}
               {tocItems.length >= 2 && (
                 <nav
                   aria-label="この記事の目次"
-                  className="bg-[#FFF9FB] border border-rose-100 rounded-2xl p-4 sm:p-5 mb-8 shadow-2xs"
+                  className="bg-[#FCFBF8] border border-[#EAE0D5] rounded-2xl p-4 sm:p-5 mb-8"
                 >
-                  <div className="flex items-center gap-2 text-xs sm:text-sm font-black text-zinc-900 mb-3">
-                    <LucideIcon name="List" size={16} className="text-rose-600" />
+                  <div className="flex items-center gap-2 text-xs sm:text-sm font-bold text-[#3D3431] mb-3">
+                    <LucideIcon name="List" size={16} className="text-[#9E5465]" />
                     <span>この記事の目次</span>
                   </div>
                   <ol className="space-y-1.5 text-xs sm:text-sm">
@@ -624,9 +694,9 @@ export default function BlogView({
                             const el = document.getElementById(item.id);
                             el?.scrollIntoView({ behavior: 'smooth', block: 'start' });
                           }}
-                          className="text-zinc-700 hover:text-rose-600 font-medium inline-flex items-baseline gap-2 py-0.5 transition-colors"
+                          className="text-[#5A4F4B] hover:text-[#9E5465] font-medium inline-flex items-baseline gap-2 py-0.5 transition-colors"
                         >
-                          <span className="text-[11px] font-bold text-rose-500 tabular-nums shrink-0">
+                          <span className="text-xs font-bold text-[#9E5465] tabular-nums shrink-0">
                             {String(idx + 1).padStart(2, '0')}.
                           </span>
                           <span className="underline-offset-2 hover:underline">{item.title}</span>
@@ -639,11 +709,12 @@ export default function BlogView({
 
               {/* Article Body Content */}
               {!currentArticle.content && (
-                <div className="py-10 flex items-center justify-center gap-2 text-xs text-zinc-400">
-                  <div className="w-4 h-4 border-2 border-rose-400 border-t-transparent rounded-full animate-spin" />
+                <div className="py-10 flex items-center justify-center gap-2 text-xs text-[#786B66]">
+                  <div className="w-4 h-4 border-2 border-[#9E5465] border-t-transparent rounded-full animate-spin" />
                   <span>記事本文を読み込み中...</span>
                 </div>
               )}
+
               {Array.isArray(currentArticle.content) && (
                 <div className="article-body-content space-y-2">
                   {currentArticle.content.map((block: any, idx: number) => {
@@ -651,7 +722,7 @@ export default function BlogView({
                       const rawText = String(block.text || '');
                       const parts = rawText.split(/(\[[^\]]+\]\(\/[^\)]+\))/g);
                       return (
-                        <p key={idx} className="text-sm sm:text-base text-zinc-700 leading-relaxed mb-6 font-normal whitespace-pre-line">
+                        <p key={idx} className="text-sm sm:text-base text-[#3D3431] leading-[1.85] mb-5 font-normal whitespace-pre-line">
                           {parts.map((part, pIdx) => {
                             const match = part.match(/^\[([^\]]+)\]\((\/[^\)]+)\)$/);
                             if (!match) return <span key={pIdx}>{part}</span>;
@@ -662,7 +733,9 @@ export default function BlogView({
                                 href={linkHref}
                                 onClick={(e) => {
                                   e.preventDefault();
-                                  if (linkHref.startsWith('/blog/')) {
+                                  if (linkHref.startsWith('/blog/category/')) {
+                                    onNavigateBlogCategory(linkHref.replace('/blog/category/', ''));
+                                  } else if (linkHref.startsWith('/blog/')) {
                                     onNavigateBlog(linkHref.replace('/blog/', ''));
                                   } else if (linkHref === '/blog') {
                                     onNavigateBlog();
@@ -676,10 +749,14 @@ export default function BlogView({
                                     onNavigateTab('interview');
                                   } else if (linkHref === '/quick-guide') {
                                     onNavigateTab('quick-guide');
+                                  } else if (linkHref === '/onayami-guide') {
+                                    onNavigateTab('onayami-guide');
                                   } else if (linkHref === '/about') {
                                     onNavigateTab('about');
                                   } else if (linkHref === '/policy') {
                                     onNavigateTab('policy');
+                                  } else if (linkHref === '/consultation' || linkHref === '/#consultation' || linkHref === '/contact') {
+                                    onNavigateConsultation();
                                   } else if (
                                     [
                                       '/job',
@@ -700,7 +777,7 @@ export default function BlogView({
                                     onNavigateHome();
                                   }
                                 }}
-                                className="text-rose-600 font-bold underline underline-offset-2 hover:text-rose-700 transition-colors"
+                                className="text-[#9E5465] font-bold underline underline-offset-2 hover:text-[#884353] transition-colors"
                               >
                                 {linkLabel}
                               </a>
@@ -716,28 +793,26 @@ export default function BlogView({
                         <h2
                           key={idx}
                           id={anchorId}
-                          className="scroll-mt-24 font-display font-black text-xl sm:text-2xl text-zinc-900 mt-10 mb-4 pb-2.5 border-b border-rose-100 flex items-center gap-2.5"
+                          className="scroll-mt-24 font-display font-bold text-lg sm:text-2xl text-[#3D3431] mt-10 mb-4 pb-2.5 border-b border-[#EAE0D5]"
                         >
-                          <span className="w-2.5 h-6 bg-gradient-to-b from-rose-500 to-pink-600 rounded-full inline-block shrink-0 shadow-2xs" />
-                          <span>{block.text}</span>
+                          {block.text}
                         </h2>
                       );
                     }
                     if (block.type === 'h3') {
                       return (
-                        <h3 key={idx} className="font-bold text-base sm:text-lg text-zinc-800 mt-6 mb-3 flex items-center gap-2">
-                          <span className="w-2 h-2 rounded-full bg-rose-400 shrink-0" />
-                          <span>{block.text}</span>
+                        <h3 key={idx} className="font-bold text-base sm:text-lg text-[#3D3431] mt-6 mb-3">
+                          {block.text}
                         </h3>
                       );
                     }
                     if (block.type === 'list') {
                       return (
-                        <div key={idx} className="bg-rose-50/50 border border-rose-100 rounded-2xl p-4 sm:p-5 my-6 shadow-2xs">
+                        <div key={idx} className="bg-[#FDF8FA] border border-[#EFE0E5] rounded-2xl p-4 sm:p-5 my-5">
                           <ul className="space-y-2.5">
                             {block.items?.map((item: string, i: number) => (
-                              <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-zinc-700 leading-relaxed">
-                                <span className="text-secondary font-black shrink-0 mt-0.5">✔</span>
+                              <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#3D3431] leading-relaxed">
+                                <LucideIcon name="Check" size={14} className="text-[#9E5465] shrink-0 mt-1" />
                                 <span>{item}</span>
                               </li>
                             ))}
@@ -747,15 +822,15 @@ export default function BlogView({
                     }
                     if (block.type === 'qna') {
                       return (
-                        <div key={idx} className="bg-gradient-to-r from-rose-50/80 via-pink-50/40 to-white p-4 sm:p-5 rounded-2xl border border-rose-200/80 my-6 shadow-2xs">
-                          <div className="font-bold text-sm sm:text-base text-zinc-900 mb-2 flex items-start gap-2.5">
-                            <span className="w-6 h-6 rounded-lg bg-rose-600 text-white text-xs font-black flex items-center justify-center shrink-0 shadow-2xs">
+                        <div key={idx} className="bg-[#FCFBF8] p-4 sm:p-5 rounded-2xl border border-[#EAE0D5] my-5">
+                          <div className="font-bold text-sm sm:text-base text-[#3D3431] mb-2 flex items-start gap-2.5">
+                            <span className="w-6 h-6 rounded-lg bg-[#9E5465] text-white text-xs font-bold flex items-center justify-center shrink-0">
                               Q
                             </span>
                             <span className="leading-snug">{block.question}</span>
                           </div>
-                          <div className="text-xs sm:text-sm text-zinc-700 leading-relaxed pl-8">
-                            <span className="font-bold text-rose-600 mr-1.5">A.</span>
+                          <div className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed pl-8">
+                            <span className="font-bold text-[#9E5465] mr-1.5">A.</span>
                             {block.answer || block.text}
                           </div>
                         </div>
@@ -763,25 +838,23 @@ export default function BlogView({
                     }
                     if (block.type === 'cta') {
                       return (
-                        <div key={idx} className="my-8 p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-rose-50 via-pink-50 to-amber-50/40 border border-rose-200 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-2xs">
+                        <div key={idx} className="my-8 p-5 sm:p-6 rounded-2xl bg-[#FDF8FA] border border-[#E7CFD7] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                           <div>
-                            <div className="inline-block bg-rose-600 text-white text-[10px] font-black px-2 py-0.5 rounded-full mb-1">
-                              信太山新地の当店公式募集
-                            </div>
-                            <h4 className="font-bold text-sm sm:text-base text-zinc-900 mb-1">
-                              信太山新地の当店へ応募！気になる点や不安は女性スタッフにLINEで直接質問できます
+                            <p className="text-xs font-bold text-[#9E5465] mb-1">信太山新地 お店直接募集</p>
+                            <h4 className="font-bold text-sm sm:text-base text-[#3D3431] mb-1">
+                              仕事内容や条件について、応募前にLINEで確認できます
                             </h4>
-                            <p className="text-xs text-zinc-600">
-                              面接前の給料システム・シフト・即日寮・身バレ対策など、信太山新地の当店専任スタッフが匿名で親身にお答えします。
+                            <p className="text-xs text-[#5A4F4B] leading-relaxed">
+                              報酬の仕組み、シフト、保証・交通費・寮の適用条件など、質問だけの段階から個別にお答えします。
                             </p>
                           </div>
                           <button
                             type="button"
                             onClick={onCtaclick}
-                            className="shrink-0 px-5 py-2.5 rounded-full bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-xs shadow-sm transition-all flex items-center gap-2 cursor-pointer"
+                            className="shrink-0 px-5 py-2.5 rounded-xl bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-xs transition-colors flex items-center gap-2 cursor-pointer whitespace-nowrap"
                           >
                             <LucideIcon name="MessageCircle" size={14} className="fill-white" />
-                            <span>信太山新地の当店へLINEで応募・相談</span>
+                            <span>LINEで質問・相談する</span>
                           </button>
                         </div>
                       );
@@ -791,205 +864,67 @@ export default function BlogView({
                 </div>
               )}
 
-              {/* Fallback for Object-based sections/intro */}
-              {!Array.isArray(currentArticle.content) && currentArticle.content && (
-                <div className="article-body-content">
-                  {currentArticle.content.intro && (
-                    <p className="text-sm sm:text-base text-zinc-700 leading-relaxed mb-8">
-                      {currentArticle.content.intro}
-                    </p>
-                  )}
-
-                  {currentArticle.content.sections?.map((sec: any, idx: number) => (
-                    <div key={idx} className="mb-8">
-                      <h2
-                        id={`sec-${idx + 1}`}
-                        className="scroll-mt-24 font-bold text-lg sm:text-xl text-zinc-900 mb-3 flex items-center gap-2"
-                      >
-                        <span className="w-2 h-5 bg-secondary rounded-full inline-block" />
-                        <span>{sec.heading}</span>
-                      </h2>
-                      {sec.body && (
-                        <p className="text-sm sm:text-base text-zinc-700 leading-relaxed mb-4">
-                          {sec.body}
-                        </p>
-                      )}
-                      {sec.points && sec.points.length > 0 && (
-                        <ul className="space-y-2 bg-zinc-50 p-4 rounded-2xl mb-4 text-xs sm:text-sm text-zinc-700">
-                          {sec.points.map((pt: string, pIdx: number) => (
-                            <li key={pIdx} className="flex items-start gap-2">
-                              <span className="text-secondary font-bold">✔</span>
-                              <span>{pt}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </div>
-                  ))}
-
-                  {currentArticle.content.faqs && currentArticle.content.faqs.length > 0 && (
-                    <div className="mt-8 pt-8 border-t border-zinc-100">
-                      <h3 className="font-bold text-base sm:text-lg text-zinc-900 mb-4">
-                        この記事に関するQ&A
-                      </h3>
-                      <div className="space-y-3">
-                        {currentArticle.content.faqs.map((f: any, fIdx: number) => (
-                          <div key={fIdx} className="bg-rose-50/30 p-4 rounded-2xl border border-rose-100">
-                            <div className="font-bold text-sm text-zinc-900 mb-1 flex items-start gap-2">
-                              <span className="text-secondary font-black">Q.</span>
-                              <span>{f.question}</span>
-                            </div>
-                            <div className="text-xs sm:text-sm text-zinc-700 leading-relaxed">
-                              {f.answer}
-                            </div>
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  )}
+              {/* E-E-A-T Editorial Verification Card */}
+              <div className="mt-10 p-5 sm:p-6 rounded-2xl bg-[#FCFBF8] border border-[#EAE0D5] flex flex-col sm:flex-row items-start gap-4">
+                <div className="w-12 h-12 rounded-xl bg-[#F8EFF1] text-[#9E5465] flex items-center justify-center shrink-0">
+                  <LucideIcon name="ShieldCheck" size={22} />
                 </div>
-              )}
-
-              {/* E-E-A-T Author & Supervisor Profile Card */}
-              <div className="mt-12 p-5 sm:p-6 rounded-3xl bg-gradient-to-r from-rose-50/80 via-pink-50/40 to-amber-50/30 border border-rose-100 flex flex-col sm:flex-row items-center sm:items-start gap-4 shadow-2xs">
-                <img
-                  src="/images/shinodayama_cast_ayaka_1792486845624.webp"
-                  alt="あおい（信太山新地 専任女性採用担当・相談役）"
-                  width={64}
-                  height={64}
-                  loading="lazy"
-                  decoding="async"
-                  className="w-16 h-16 rounded-2xl object-cover shrink-0 border-2 border-white shadow-xs"
-                />
-                <div className="flex-1 text-center sm:text-left">
-                  <div className="flex flex-wrap items-center justify-center sm:justify-start gap-2 mb-1.5">
-                    <span className="font-extrabold text-sm sm:text-base text-zinc-900">
-                      記事監修・執筆：あおい
+                <div className="flex-1">
+                  <div className="flex flex-wrap items-center gap-2 text-xs text-[#786B66] mb-1">
+                    <span className="font-bold text-sm text-[#3D3431]">
+                      信太山ガールズ 編集部（女性採用サポート窓口）
                     </span>
-                    <span className="text-[10px] bg-rose-600 text-white font-black px-2.5 py-0.5 rounded-full shadow-2xs">
-                      女性サポート責任者
-                    </span>
-                    <span className="text-[10px] bg-amber-100 text-amber-900 font-bold px-2 py-0.5 rounded-full">
-                      信太山新地 老舗旅館直営店 所属
-                    </span>
+                    <span aria-hidden="true">·</span>
+                    <span className="font-medium text-[#884353]">お店直接募集</span>
                   </div>
-                  <p className="text-xs text-zinc-600 leading-relaxed mb-2">
-                    信太山新地の現場旅館で女性採用とキャストサポートを担当。自身も夜職経験があり、未経験の方が抱える「身バレ」「お仕事内容」「給与」のリアルな疑問に寄り添って解説しています。
+                  <p className="text-xs text-[#5A4F4B] leading-relaxed mb-2.5">
+                    仲介・あっせん業者ではなく、募集店舗の直接窓口として現場ルールや応募前の確認事項を整理しています。保証・交通費・寮など条件によって異なる内容は、応募前にお店へ直接ご確認いただけます。
                   </p>
-                  <div className="flex flex-wrap items-center justify-center sm:justify-start gap-3 text-[11px] text-zinc-500 font-medium mb-2.5">
-                    <span className="flex items-center gap-1">
-                      <LucideIcon name="ShieldCheck" size={13} className="text-emerald-600" />
-                      信太山新地旅館組合ルール準拠
-                    </span>
-                    <span className="flex items-center gap-1">
-                      <LucideIcon name="CheckCircle2" size={13} className="text-rose-500" />
-                      店先顔見せなし・待機所待機ルール公認
-                    </span>
-                  </div>
-                  <div className="pt-2.5 border-t border-rose-200/70 flex flex-wrap items-center justify-center sm:justify-start gap-2.5 text-[11px]">
-                    <span className="font-bold text-zinc-700">監修・ファクト確認：</span>
+                  <div className="pt-2.5 border-t border-[#EAE0D5] flex flex-wrap items-center gap-3 text-xs">
                     <a
                       href="/interview"
                       onClick={(e) => {
                         e.preventDefault();
                         onNavigateTab('interview');
                       }}
-                      className="text-rose-600 font-bold hover:underline inline-flex items-center gap-1 cursor-pointer"
+                      className="text-[#9E5465] font-bold hover:underline inline-flex items-center gap-1 cursor-pointer"
                     >
                       <span>採用担当者の現場インタビュー</span>
-                      <LucideIcon name="ChevronRight" size={11} />
+                      <LucideIcon name="ChevronRight" size={12} />
                     </a>
-                    <span className="text-zinc-300">|</span>
+                    <span className="text-[#D4C8BE]" aria-hidden="true">|</span>
                     <a
                       href="/policy"
                       onClick={(e) => {
                         e.preventDefault();
                         onNavigateTab('policy');
                       }}
-                      className="text-rose-600 font-bold hover:underline inline-flex items-center gap-1 cursor-pointer"
+                      className="text-[#9E5465] font-bold hover:underline inline-flex items-center gap-1 cursor-pointer"
                     >
                       <span>編集方針・掲載ポリシー</span>
-                      <LucideIcon name="ChevronRight" size={11} />
+                      <LucideIcon name="ChevronRight" size={12} />
                     </a>
                   </div>
                 </div>
               </div>
 
-              {/* Contextual Internal Links */}
-              <div className="mt-8 p-5 rounded-2xl bg-rose-50/40 border border-rose-100">
-                <p className="text-xs font-extrabold text-rose-800 mb-3 flex items-center gap-1.5">
-                  <LucideIcon name="Compass" size={14} className="text-rose-600" />
-                  <span>あわせて読みたい公式専門ガイド</span>
+              {/* Contextual Official Guide Links */}
+              <div className="mt-8 p-5 rounded-2xl bg-[#FCFBF8] border border-[#EAE0D5]">
+                <p className="text-xs font-bold text-[#884353] mb-3 flex items-center gap-1.5">
+                  <LucideIcon name="Compass" size={14} className="text-[#9E5465]" />
+                  <span>あわせて確認したい公式ガイド</span>
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs font-bold">
                   <a
-                    href="/"
+                    href="/requirements"
                     onClick={(e) => {
                       e.preventDefault();
-                      onNavigateHome();
+                      onNavigateTopic('requirements');
                     }}
-                    className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>
-                      {['workstyle', 'beginner', 'salary', 'dorm'].includes(currentArticle.category)
-                        ? '信太山新地 求人・バイト'
-                        : '信太山新地 求人'}
-                    </span>
-                    <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
-                  </a>
-                  <a
-                    href="/beginner"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      onNavigateTopic('beginner');
-                    }}
-                    className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
-                  >
-                    <span>
-                      {currentArticle.category === 'beginner' || currentArticle.category === 'workstyle'
-                        ? '未経験バイトガイドを見る'
-                        : '未経験ガイドを見る'}
-                    </span>
-                    <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
-                  </a>
-                  <a
-                    href="/quick-guide"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      onNavigateTab('quick-guide');
-                    }}
-                    className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
-                  >
-                    <span>キーワード別要点まとめ</span>
-                    <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
-                  </a>
-                  <a
-                    href={`/types/${relatedWorkstyleSlug}`}
-                    onClick={(e) => {
-                      e.preventDefault();
-                      onNavigateWorkstyles(relatedWorkstyleSlug);
-                    }}
-                    className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
-                  >
-                    <span>
-                      {relatedWorkstyleSlug === 'weekly-1'
-                        ? '週1日・副業バイトを見る'
-                        : relatedWorkstyleSlug === 'short-term'
-                          ? '短期・単発バイトを見る'
-                          : 'タイプ別の働き方を見る'}
-                    </span>
-                    <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
-                  </a>
-                  <a
-                    href="/compare"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      onNavigateCompare();
-                    }}
-                    className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
-                  >
-                    <span>他業種との徹底比較を見る</span>
-                    <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
+                    <span>募集要項を見る</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
                     href={`/${relatedClusterTopic}`}
@@ -997,29 +932,73 @@ export default function BlogView({
                       e.preventDefault();
                       onNavigateTopic(relatedClusterTopic);
                     }}
-                    className="p-3 rounded-xl bg-white border border-rose-100 hover:border-rose-300 text-zinc-800 hover:text-rose-600 transition-colors flex items-center justify-between gap-2"
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>{TOPIC_CLUSTERS[relatedClusterTopic]?.title || '公式ガイド'}を見る</span>
-                    <LucideIcon name="ChevronRight" size={13} className="text-rose-400 shrink-0" />
+                    <span>{TOPIC_CLUSTERS[relatedClusterTopic]?.title || '関連テーマガイド'}を見る</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                  </a>
+                  <a
+                    href={`/types/${relatedWorkstyleSlug}`}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateWorkstyles(relatedWorkstyleSlug);
+                    }}
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                  >
+                    <span>タイプ別の働き方を見る</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                  </a>
+                  <a
+                    href="/faq"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateFaq();
+                    }}
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                  >
+                    <span>よくある質問（FAQ）を見る</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                  </a>
+                  <a
+                    href="/compare"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateCompare();
+                    }}
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                  >
+                    <span>他業種との違いを比較する</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                  </a>
+                  <a
+                    href="/onayami-guide"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateTab('onayami-guide');
+                    }}
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                  >
+                    <span>働く前の不安・疑問ガイド</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                 </div>
               </div>
 
-              {/* Related Articles Cards (3 Columns) */}
+              {/* Related Articles (2-4 articles based on category & tags) */}
               {relatedArticles.length > 0 && (
                 <div className="mt-8">
                   <div className="flex items-center justify-between mb-4">
-                    <h3 className="font-display font-black text-base sm:text-lg text-zinc-900 flex items-center gap-2">
-                      <LucideIcon name="BookOpen" size={17} className="text-rose-600" />
-                      <span>この記事を読んだ人におすすめの公式コラム</span>
-                    </h3>
+                    <h2 className="font-display font-bold text-base sm:text-lg text-[#3D3431] flex items-center gap-2">
+                      <LucideIcon name="BookOpen" size={17} className="text-[#9E5465]" />
+                      <span>関連するおすすめ記事</span>
+                    </h2>
                     <a
                       href="/blog"
                       onClick={(e) => {
                         e.preventDefault();
                         onNavigateBlog();
                       }}
-                      className="text-xs font-bold text-rose-600 hover:underline flex items-center gap-1 cursor-pointer"
+                      className="text-xs font-bold text-[#9E5465] hover:underline flex items-center gap-1 cursor-pointer"
                     >
                       <span>コラム一覧へ</span>
                       <LucideIcon name="ArrowRight" size={13} />
@@ -1034,9 +1013,9 @@ export default function BlogView({
                           e.preventDefault();
                           onNavigateBlog(rel.slug);
                         }}
-                        className="bg-zinc-50/70 hover:bg-white rounded-2xl border border-zinc-200/80 hover:border-rose-300 overflow-hidden shadow-2xs hover:shadow-sm transition-all duration-300 flex flex-col justify-between cursor-pointer group hover:-translate-y-0.5 text-left"
+                        className="bg-white rounded-2xl border border-[#EAE0D5] hover:border-[#9E5465] overflow-hidden transition-all duration-200 flex flex-col justify-between cursor-pointer group text-left"
                       >
-                        <div className="relative h-28 w-full overflow-hidden bg-rose-50">
+                        <div className="aspect-[4/3] w-full overflow-hidden bg-[#FDF1F5]">
                           <ArticleCardImage
                             src={getValidArticleEyeCatch(rel)}
                             alt={rel.title}
@@ -1045,19 +1024,20 @@ export default function BlogView({
                             slug={rel.slug}
                             category={rel.category}
                             categoryLabel={rel.categoryLabel}
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            className="w-full h-full object-cover"
                           />
-                          <span className="absolute top-2 left-2 bg-black/60 backdrop-blur-xs text-white text-[10px] font-bold px-2 py-0.5 rounded-md">
-                            {rel.categoryLabel}
-                          </span>
                         </div>
-                        <div className="p-3 flex-1 flex flex-col justify-between">
-                          <h4 className="font-bold text-xs text-zinc-900 group-hover:text-rose-600 transition-colors line-clamp-2 mb-1.5">
-                            {rel.title}
-                          </h4>
-                          <div className="text-[10px] text-zinc-400 flex items-center gap-2">
-                            <span>⏱️ {rel.readTime || '3分'}</span>
-                            <span>📅 {rel.publishedAt}</span>
+                        <div className="p-3.5 flex-1 flex flex-col justify-between">
+                          <div>
+                            <p className="text-[11px] font-bold text-[#9E5465] mb-1 truncate">
+                              {BLOG_CATEGORY_MAP.get(rel.category)?.label || rel.categoryLabel}
+                            </p>
+                            <h3 className="font-bold text-xs sm:text-[13px] text-[#3D3431] group-hover:text-[#884353] transition-colors line-clamp-2 mb-2 leading-snug">
+                              {rel.title}
+                            </h3>
+                          </div>
+                          <div className="text-[11px] text-[#786B66] flex items-center gap-2 tabular-nums">
+                            <span>{rel.updatedAt || rel.publishedAt}</span>
                           </div>
                         </div>
                       </a>
@@ -1066,337 +1046,695 @@ export default function BlogView({
                 </div>
               )}
 
-              {/* Article CTA Banner */}
-              <div className="mt-10 p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-rose-600 via-pink-600 to-rose-700 text-white text-center shadow-lg relative overflow-hidden">
-                <div className="inline-block bg-white/20 backdrop-blur-xs text-white text-[11px] font-black px-3.5 py-1 rounded-full mb-3 shadow-2xs">
-                  ＼ 信太山新地 老舗旅館直営グループ「信太山ガールズ」公式採用 ／
-                </div>
-                <h3 className="font-display font-black text-xl sm:text-2xl mb-2 text-white">
-                  信太山新地の当店で、あなたも高収入と安心を手に入れませんか？
-                </h3>
-                <p className="text-xs sm:text-sm text-rose-100 max-w-xl mx-auto mb-6 leading-relaxed">
-                  当店は紹介所や仲介ではなく、信太山新地の現場旅館が直接運営する正規公式求人です。<br className="hidden sm:inline" />
-                  【店先顔見せなし（待機所：スタンドまたは旅館）】【15分3,800円〜即日全額現金日払い】【当店独自の最低時給・日給保証制度（条件あり）】など、未経験の方も安心して働ける環境をご案内しています。
+              {/* Calm Article Bottom Guidance CTA */}
+              <div className="mt-10 p-6 sm:p-8 rounded-2xl bg-[#FDF8FA] border border-[#E7CFD7] text-center">
+                <h2 className="font-display font-bold text-lg sm:text-xl mb-2 text-[#3D3431]">
+                  信太山新地でのお仕事を検討している方へ
+                </h2>
+                <p className="text-xs sm:text-sm text-[#5A4F4B] max-w-xl mx-auto mb-5 leading-relaxed">
+                  仕事内容や働き方について知りたい方は、募集要項もあわせてご確認ください。
+                  <br className="hidden sm:inline" />
+                  給与・勤務時間・待遇・応募方法など、応募前に知っておきたい情報を掲載しています。
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+                  <a
+                    href="/requirements"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateTopic('requirements');
+                    }}
+                    className="w-full sm:w-auto px-7 py-3 rounded-xl bg-[#9E5465] hover:bg-[#884353] text-white font-bold text-sm transition-colors inline-flex items-center justify-center gap-2"
+                  >
+                    <span>募集要項を見る</span>
+                    <LucideIcon name="ChevronRight" size={16} />
+                  </a>
                   <button
                     type="button"
                     onClick={onCtaclick}
-                    className="w-full sm:w-auto px-8 py-3.5 rounded-full bg-[#06C755] hover:bg-[#05b34c] text-white font-black text-sm shadow-md shadow-[#06C755]/25 transition-all cursor-pointer inline-flex items-center justify-center gap-2"
+                    className="w-full sm:w-auto px-6 py-3 rounded-xl bg-white hover:bg-[#F5EFE8] text-[#3D3431] font-bold text-sm border border-[#DFD2C5] transition-colors cursor-pointer inline-flex items-center justify-center gap-2"
                   >
-                    <LucideIcon name="MessageCircle" size={18} className="fill-white" />
-                    <span>当店へLINEで応募・無料相談する</span>
+                    <LucideIcon name="MessageCircle" size={16} className="text-[#06C755]" />
+                    <span>応募・お問い合わせはこちら</span>
                   </button>
-                  <a
-                    href="/#consultation"
-                    onClick={(e) => {
-                      e.preventDefault();
-                      onNavigateConsultation();
-                    }}
-                    className="w-full sm:w-auto px-6 py-3.5 rounded-full bg-rose-800/60 hover:bg-rose-800/90 text-white font-bold text-xs border border-white/30 transition-all cursor-pointer inline-flex items-center justify-center gap-1.5"
-                  >
-                    <LucideIcon name="Calendar" size={15} />
-                    <span>体験入店・店舗見学について見る</span>
-                  </a>
                 </div>
-                <p className="text-[11px] text-rose-200 mt-4">
-                  ※履歴書不要・私服のまま手ぶらでOK！女性専任スタッフ（あおい）が親身に対応いたします。
-                </p>
               </div>
 
-              <div className="mt-8 text-center">
+              <div className="mt-7 text-center">
                 <a
                   href="/blog"
                   onClick={(e) => {
                     e.preventDefault();
                     onNavigateBlog();
                   }}
-                  className="text-xs font-bold text-zinc-500 hover:text-zinc-800 inline-flex items-center gap-1.5 cursor-pointer"
+                  className="text-xs font-bold text-[#786B66] hover:text-[#3D3431] inline-flex items-center gap-1.5 cursor-pointer"
                 >
                   <LucideIcon name="ArrowLeft" size={14} />
-                  <span>コラム一覧に戻る</span>
+                  <span>お仕事コラム一覧に戻る</span>
                 </a>
               </div>
             </article>
           </div>
         ) : (
-          /* Article Listing View */
+          /* Column Index & Category View */
           <div>
-            <div className="text-center max-w-lg sm:max-w-2xl mx-auto mb-10">
-              <div className="inline-flex items-center gap-1.5 bg-rose-100 text-secondary text-xs font-black px-4 py-1.5 rounded-full mb-3 shadow-2xs">
-                <LucideIcon name="BookOpen" size={14} />
-                <span>OFFICIAL COLUMN</span>
-              </div>
-              <h1 className="font-display font-black text-[22px] sm:text-4xl text-zinc-900 leading-snug mb-3 text-balance">
-                {categoryFilter !== 'all'
-                  ? `${blogCategories.find((c) => c.id === categoryFilter)?.label || categoryFilter}｜信太山新地 お仕事コラム一覧`
-                  : '信太山新地 お仕事コラム一覧'}
-              </h1>
-              <p className="text-xs sm:text-sm text-zinc-600 text-pretty">
-                仕事内容、給与システム、店先顔見せなしの待機ルール、毎月20日の定休日など、未経験の女性に役立つ公式解説をお届けします。
-              </p>
-            </div>
-
-            {/* Search & Category Filter Bar */}
-            <div ref={listTopRef} className="mb-8 bg-white rounded-3xl p-4 sm:p-5 border border-rose-100 shadow-2xs space-y-3 scroll-mt-20">
-              <div className="relative">
-                <LucideIcon
-                  name="Search"
-                  size={16}
-                  className="absolute left-3.5 top-1/2 -translate-y-1/2 text-zinc-400 pointer-events-none"
-                />
-                <input
-                  type="search"
-                  value={searchQuery}
-                  onChange={(e) => {
-                    const v = e.target.value;
-                    onSearchQueryChange(v);
-                    syncBlogQueryUrl(v, categoryFilter);
-                  }}
-                  placeholder="キーワードでコラムを検索（例：未経験、日払い、待機所、寮、週1日）"
-                  aria-label="お仕事コラムを検索"
-                  className="w-full pl-10 pr-4 py-2.5 text-xs sm:text-sm rounded-2xl border border-rose-100 bg-rose-50/30 focus:bg-white focus:border-rose-300 focus:outline-hidden text-zinc-800 placeholder:text-zinc-400"
-                />
-              </div>
-              <nav aria-label="コラムカテゴリー一覧" className="flex flex-wrap items-center gap-1.5">
-                <a
-                  href="/blog"
-                  onClick={(e) => {
-                    e.preventDefault();
-                    onNavigateBlogCategory('all');
-                  }}
-                  className={`px-3 py-1.5 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
-                    categoryFilter === 'all'
-                      ? 'bg-secondary text-white shadow-2xs'
-                      : 'bg-rose-50 text-zinc-600 hover:bg-rose-100'
-                  }`}
-                >
-                  すべて（{BLOG_ARTICLES.filter((a) => !a.noindex).length}件）
-                </a>
-                {blogCategories.map((cat) => (
+            {/* Breadcrumb */}
+            <nav aria-label="Breadcrumb" className="mb-4">
+              <ol className="flex items-center gap-1.5 text-xs text-[#786B66] flex-wrap">
+                <li className="flex items-center gap-1.5">
                   <a
-                    key={cat.id}
-                    href={`/blog/category/${cat.id}`}
+                    href="/"
                     onClick={(e) => {
                       e.preventDefault();
-                      onNavigateBlogCategory(cat.id);
+                      onNavigateHome();
                     }}
-                    className={`px-3 py-1.5 rounded-lg text-[11px] font-bold transition-colors cursor-pointer ${
-                      categoryFilter === cat.id
-                        ? 'bg-secondary text-white shadow-2xs'
-                        : 'bg-rose-50 text-zinc-600 hover:bg-rose-100'
-                    }`}
+                    className="hover:text-[#9E5465] transition-colors inline-flex items-center gap-1"
                   >
-                    {cat.label}
+                    <LucideIcon name="Home" size={12} className="text-[#9E5465]" />
+                    <span>トップ</span>
                   </a>
-                ))}
-              </nav>
-              <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-rose-100/70">
-                <p className="text-xs text-zinc-500">
-                  全<span className="font-bold text-zinc-800">{filteredBlogArticles.length}</span>件（新しい記事順に表示中）
-                </p>
-                <div className="inline-flex items-center rounded-xl bg-rose-50/70 p-1 border border-rose-100">
+                  <span aria-hidden="true">/</span>
+                </li>
+                {activeCategoryDef ? (
+                  <>
+                    <li className="flex items-center gap-1.5">
+                      <a
+                        href="/blog"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onNavigateBlog();
+                        }}
+                        className="hover:text-[#9E5465] transition-colors"
+                      >
+                        <span>お仕事コラム</span>
+                      </a>
+                      <span aria-hidden="true">/</span>
+                    </li>
+                    <li className="font-bold text-[#3D3431]">{activeCategoryDef.label}</li>
+                  </>
+                ) : (
+                  <li className="font-bold text-[#3D3431]">お仕事コラム</li>
+                )}
+              </ol>
+            </nav>
+
+            {/* Section 3: First View */}
+            <section className="bg-white rounded-3xl border border-[#EAE0D5] overflow-hidden mb-8">
+              <div className="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                <div className="lg:col-span-7 p-6 sm:p-8 lg:p-10 flex flex-col justify-center">
+                  <p className="text-xs font-bold tracking-[0.14em] text-[#9E5465] mb-2">
+                    信太山ガールズ 公式ガイドコラム
+                  </p>
+                  <h1 className="font-display font-bold text-[26px] sm:text-[32px] lg:text-[36px] text-[#3D3431] leading-snug mb-3 text-balance">
+                    {activeCategoryDef
+                      ? `${activeCategoryDef.label}｜信太山新地のお仕事コラム`
+                      : '信太山新地のお仕事コラム'}
+                  </h1>
+                  <p className="text-sm sm:text-base font-bold text-[#884353] mb-3 leading-relaxed">
+                    働く前に知っておきたいことから、実際に働き始めてから役立つ情報まで。
+                  </p>
+                  <div className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed space-y-2 max-w-2xl">
+                    <p>
+                      信太山新地でのお仕事を考えている女性に向けて、仕事内容・お給料・働き方・お店選び・接客・身だしなみなど、気になる情報を分かりやすくまとめています。
+                    </p>
+                    <p>
+                      初めての方も、経験のある方も、自分に合った記事を見つけて参考にしてください。
+                    </p>
+                  </div>
+
+                  {activeCategoryDef && (
+                    <div className="mt-4 pt-4 border-t border-[#F0E6DE] flex flex-wrap items-center justify-between gap-2 text-xs">
+                      <p className="text-[#5A4F4B]">{activeCategoryDef.description}</p>
+                      <button
+                        type="button"
+                        onClick={() => onNavigateBlogCategory('all')}
+                        className="text-[#9E5465] font-bold hover:underline cursor-pointer shrink-0"
+                      >
+                        すべての記事を見る
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                <div className="lg:col-span-5 bg-[#FDF1F5] min-h-[200px] sm:min-h-[240px] lg:min-h-full">
+                  <img
+                    src={BLOG_INDEX_SEO.heroImage}
+                    alt="静かなカフェでノートを開き、信太山新地のお仕事について調べる女性"
+                    width={960}
+                    height={540}
+                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover aspect-[16/9] lg:aspect-auto"
+                  />
+                </div>
+              </div>
+            </section>
+
+            {/* Section 4 & 7: Search & 22 Categories Filter */}
+            <section
+              ref={listTopRef}
+              aria-label="記事検索とカテゴリ絞り込み"
+              className="bg-white rounded-3xl p-5 sm:p-6 border border-[#EAE0D5] mb-8 scroll-mt-20"
+            >
+              {/* Search Box */}
+              <div className="mb-5">
+                <label
+                  htmlFor="blog-keyword-search"
+                  className="block font-display font-bold text-sm sm:text-base text-[#3D3431] mb-2"
+                >
+                  知りたいキーワードから記事を探す
+                </label>
+                <div className="relative flex items-center">
+                  <LucideIcon
+                    name="Search"
+                    size={17}
+                    className="absolute left-4 text-[#786B66] pointer-events-none"
+                  />
+                  <input
+                    id="blog-keyword-search"
+                    type="search"
+                    value={searchQuery}
+                    onChange={(e) => {
+                      const v = e.target.value;
+                      onSearchQueryChange(v);
+                      syncBlogQueryUrl(v, categoryFilter);
+                    }}
+                    placeholder="例：「未経験」「給料」「面接」「身バレ」「寮」「接客」など"
+                    aria-label="知りたいキーワードから記事を探す"
+                    className="w-full min-h-[44px] pl-11 pr-10 py-2.5 text-sm rounded-xl border border-[#DFD2C5] bg-[#FCFBF8] focus:bg-white focus:border-[#9E5465] focus:outline-hidden text-[#3D3431] placeholder:text-[#8E827D]"
+                  />
+                  {searchQuery && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        onSearchQueryChange('');
+                        syncBlogQueryUrl('', categoryFilter);
+                      }}
+                      aria-label="検索キーワードをクリア"
+                      className="absolute right-2 w-8 h-8 flex items-center justify-center rounded-lg text-[#786B66] hover:text-[#3D3431] hover:bg-[#F5EFE8] cursor-pointer"
+                    >
+                      <LucideIcon name="X" size={16} />
+                    </button>
+                  )}
+                </div>
+
+                {/* Quick search examples */}
+                <div className="mt-2.5 flex flex-wrap items-center gap-1.5 text-xs">
+                  <span className="text-[#786B66] mr-1">よく調べられる言葉：</span>
+                  {QUICK_KEYWORDS.map((kw) => {
+                    const isSelected = searchQuery.trim() === kw;
+                    return (
+                      <button
+                        key={kw}
+                        type="button"
+                        onClick={() => {
+                          const next = isSelected ? '' : kw;
+                          onSearchQueryChange(next);
+                          syncBlogQueryUrl(next, categoryFilter);
+                        }}
+                        className={`px-2.5 py-1 rounded-lg border text-xs font-medium transition-colors cursor-pointer whitespace-nowrap ${
+                          isSelected
+                            ? 'bg-[#9E5465] text-white border-[#9E5465]'
+                            : 'bg-[#FCFBF8] text-[#5A4F4B] border-[#EAE0D5] hover:bg-[#FDF1F5] hover:text-[#884353]'
+                        }`}
+                      >
+                        {kw}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* 22 Categories Navigation */}
+              <div className="pt-5 border-t border-[#F0E6DE]">
+                <div className="flex flex-wrap items-baseline justify-between gap-2 mb-3">
+                  <h2 className="font-display font-bold text-sm sm:text-base text-[#3D3431]">
+                    カテゴリから探す
+                  </h2>
+                  <span className="text-xs text-[#786B66] sm:hidden">
+                    左右にスクロールして選べます
+                  </span>
+                </div>
+
+                <nav
+                  aria-label="お仕事コラム 22カテゴリ"
+                  className="grid grid-rows-2 grid-flow-col auto-cols-max gap-2 overflow-x-auto pb-2 no-scrollbar sm:flex sm:flex-wrap sm:overflow-visible sm:pb-0"
+                >
+                  {BLOG_CATEGORIES.map((cat) => {
+                    const count = categoryCounts[cat.id] || 0;
+                    const isActive =
+                      cat.id === 'all' ? categoryFilter === 'all' : categoryFilter === cat.id;
+                    const isEmpty = cat.id !== 'all' && count === 0;
+                    const href = cat.id === 'all' ? '/blog' : `/blog/category/${cat.id}`;
+
+                    return (
+                      <a
+                        key={cat.id}
+                        href={href}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onNavigateBlogCategory(cat.id);
+                        }}
+                        aria-current={isActive ? 'page' : undefined}
+                        className={`inline-flex items-center gap-1.5 min-h-[40px] px-3.5 py-2 rounded-xl text-xs font-bold border transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                          isActive
+                            ? 'bg-[#9E5465] text-white border-[#9E5465]'
+                            : isEmpty
+                              ? 'bg-[#F6F3F0] text-[#786B66] border-[#EAE0D5] hover:bg-[#EFEAE5]'
+                              : 'bg-[#FDF1F5]/75 text-[#3D3431] border-[#EED9E0] hover:bg-[#F8EFF1] hover:text-[#884353]'
+                        }`}
+                      >
+                        <span>{cat.label}</span>
+                        {isEmpty ? (
+                          <span
+                            className={`text-[11px] font-normal ${
+                              isActive ? 'text-white/90' : 'text-[#8E827D]'
+                            }`}
+                          >
+                            （準備中）
+                          </span>
+                        ) : (
+                          <span
+                            className={`text-[11px] tabular-nums font-medium ${
+                              isActive ? 'text-white/90' : 'text-[#786B66]'
+                            }`}
+                          >
+                            ({count})
+                          </span>
+                        )}
+                      </a>
+                    );
+                  })}
+                </nav>
+              </div>
+
+              {/* Result Count & View Mode Switch */}
+              <div className="flex flex-wrap items-center justify-between gap-3 pt-4 mt-4 border-t border-[#F0E6DE]">
+                <div className="flex flex-wrap items-center gap-2 text-xs text-[#5A4F4B]">
+                  <span>
+                    該当記事：
+                    <strong className="text-[#3D3431] tabular-nums ml-0.5">
+                      {filteredBlogArticles.length}件
+                    </strong>
+                  </span>
+                  {(categoryFilter !== 'all' || searchQuery.trim()) && (
+                    <>
+                      <span aria-hidden="true">·</span>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          onSearchQueryChange('');
+                          onNavigateBlogCategory('all');
+                        }}
+                        className="text-[#9E5465] font-bold hover:underline cursor-pointer"
+                      >
+                        条件をリセット
+                      </button>
+                    </>
+                  )}
+                </div>
+
+                <div className="inline-flex items-center rounded-xl bg-[#F5EFE8] p-1">
                   <button
                     type="button"
                     onClick={() => setViewMode('card')}
                     id="blog-view-mode-card"
-                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 ${
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap ${
                       viewMode === 'card'
-                        ? 'bg-white text-secondary shadow-2xs border border-rose-100'
-                        : 'text-zinc-600 hover:text-secondary'
+                        ? 'bg-white text-[#884353] shadow-2xs'
+                        : 'text-[#5A4F4B] hover:text-[#3D3431]'
                     }`}
                   >
-                    <LucideIcon name="BookOpen" size={13} />
+                    <LucideIcon name="LayoutGrid" size={13} />
                     <span>カード表示</span>
                   </button>
                   <button
                     type="button"
                     onClick={() => setViewMode('list')}
                     id="blog-view-mode-list"
-                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 ${
+                    className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer flex items-center gap-1.5 whitespace-nowrap ${
                       viewMode === 'list'
-                        ? 'bg-white text-secondary shadow-2xs border border-rose-100'
-                        : 'text-zinc-600 hover:text-secondary'
+                        ? 'bg-white text-[#884353] shadow-2xs'
+                        : 'text-[#5A4F4B] hover:text-[#3D3431]'
                     }`}
                   >
-                    <LucideIcon name="ClipboardList" size={13} />
-                    <span>タイトル一覧</span>
+                    <LucideIcon name="List" size={13} />
+                    <span>一覧表示</span>
                   </button>
                 </div>
               </div>
-            </div>
+            </section>
 
-            {/* Grid of Articles (staged pagination for crisp rendering performance) */}
-            {filteredBlogArticles.length === 0 ? (
-              <div className="text-center py-12 bg-white rounded-3xl border border-rose-100 p-6">
-                <p className="text-sm font-bold text-zinc-700 mb-3">
-                  該当するコラムが見つかりませんでした。
-                </p>
-                <button
-                  type="button"
-                  onClick={() => {
-                    onSearchQueryChange('');
-                    onNavigateBlogCategory('all');
-                  }}
-                  className="px-4 py-2 rounded-xl bg-rose-50 text-rose-700 font-bold text-xs hover:bg-rose-100 cursor-pointer"
-                >
-                  検索条件をリセットする
-                </button>
-              </div>
-            ) : (
-              <div>
-                {viewMode === 'card' ? (
-                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-                    {visibleArticles.map((article) => (
-                      <a
-                        key={article.id}
-                        href={`/blog/${article.slug}`}
-                        onClick={(e) => {
-                          e.preventDefault();
-                          onNavigateBlog(article.slug);
-                        }}
-                        className="bg-white rounded-3xl overflow-hidden border border-rose-100/80 shadow-xs hover:shadow-md transition-all duration-300 flex flex-col justify-between group cursor-pointer hover:-translate-y-1 text-left"
-                      >
-                        <div>
-                          <div className="w-full h-44 sm:h-48 bg-rose-50 overflow-hidden relative">
-                            <ArticleCardImage
-                              src={getValidArticleEyeCatch(article)}
-                              alt={article.title}
-                              title={article.title}
-                              articleId={article.id}
-                              slug={article.slug}
-                              category={article.category}
-                              categoryLabel={article.categoryLabel}
-                              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                            />
-                          </div>
-                          <div className="p-5">
-                            <div className="flex items-center justify-between gap-2 mb-2">
-                              <span className="inline-block px-2.5 py-0.5 rounded-md bg-rose-50 text-secondary text-[11px] font-bold">
-                                {article.categoryLabel || article.category}
-                              </span>
-                              <span className="text-[11px] text-zinc-400 tabular-nums">
-                                {article.publishedAt || '最新'}
-                              </span>
-                            </div>
-                            <h2 className="font-display font-bold text-[15px] sm:text-base text-zinc-900 leading-snug group-hover:text-secondary transition-colors mb-2.5">
-                              {article.title}
-                            </h2>
-                            <p className="text-xs text-zinc-500 line-clamp-2 leading-relaxed">
-                              {article.summary}
-                            </p>
-                          </div>
+            {/* Section 8: Recommended Articles (on default /blog view) */}
+            {isDefaultListingView && recommendedArticles.length > 0 && (
+              <section aria-label="おすすめ記事" className="mb-10">
+                <div className="mb-4">
+                  <h2 className="font-display font-bold text-lg sm:text-xl text-[#3D3431]">
+                    おすすめ記事
+                  </h2>
+                  <p className="text-xs sm:text-sm text-[#5A4F4B] mt-1">
+                    応募前や検討段階で多くの方が最初に確認される基本テーマをまとめました。
+                  </p>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+                  {recommendedArticles.map((article) => (
+                    <a
+                      key={`rec-${article.id}`}
+                      href={`/blog/${article.slug}`}
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onNavigateBlog(article.slug);
+                      }}
+                      className="bg-white rounded-2xl overflow-hidden border border-[#E7CFD7] hover:border-[#9E5465] transition-all duration-200 flex flex-col justify-between group cursor-pointer hover:shadow-sm text-left h-full"
+                    >
+                      <div>
+                        <div className="w-full aspect-[4/3] bg-[#FDF1F5] overflow-hidden">
+                          <ArticleCardImage
+                            src={getValidArticleEyeCatch(article)}
+                            alt={article.title}
+                            title={article.title}
+                            articleId={article.id}
+                            slug={article.slug}
+                            category={article.category}
+                            categoryLabel={article.categoryLabel}
+                            className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200"
+                          />
                         </div>
-                        <div className="px-5 py-3.5 flex items-center justify-between text-xs border-t border-zinc-100 bg-rose-50/20">
-                          <span className="text-zinc-500 font-medium">
-                            {article.readTime ? `読了目安 ${article.readTime}` : '公式ガイド'}
-                          </span>
-                          <span className="text-secondary font-bold group-hover:translate-x-1 transition-transform">
-                            記事を読む →
-                          </span>
-                        </div>
-                      </a>
-                    ))}
-                  </div>
-                ) : (
-                  <div className="bg-white rounded-3xl border border-rose-100 shadow-xs divide-y divide-rose-100/70 overflow-hidden">
-                    {visibleArticles.map((article) => (
-                      <a
-                        key={article.id}
-                        href={`/blog/${article.slug}`}
-                        onClick={(e) => {
-                          e.preventDefault();
-                          onNavigateBlog(article.slug);
-                        }}
-                        className="p-4 sm:p-5 hover:bg-rose-50/40 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3 group text-left"
-                      >
-                        <div className="min-w-0 flex-1">
-                          <div className="flex flex-wrap items-center gap-2 mb-1.5">
-                            <span className="inline-block px-2.5 py-0.5 rounded-md bg-rose-50 text-secondary text-[11px] font-bold">
-                              {article.categoryLabel || article.category}
+                        <div className="p-4 sm:p-5">
+                          <div className="flex items-center gap-2 text-xs text-[#786B66] mb-1.5">
+                            <span className="font-bold text-[#9E5465]">
+                              {BLOG_CATEGORY_MAP.get(article.category)?.label || article.categoryLabel}
                             </span>
-                            <span className="text-[11px] text-zinc-400 tabular-nums">
-                              {article.publishedAt || '最新'}
+                            <span aria-hidden="true">·</span>
+                            <span className="tabular-nums">
+                              {article.updatedAt || article.publishedAt}
                             </span>
                           </div>
-                          <h2 className="font-display font-bold text-sm sm:text-base text-zinc-900 leading-snug group-hover:text-secondary transition-colors">
+                          <h3 className="font-display font-bold text-[15px] sm:text-base text-[#3D3431] leading-snug group-hover:text-[#884353] transition-colors mb-2 line-clamp-2">
                             {article.title}
-                          </h2>
-                          <p className="text-xs text-zinc-500 line-clamp-1 mt-1">
+                          </h3>
+                          <p className="text-xs text-[#5A4F4B] line-clamp-2 leading-relaxed">
                             {article.summary}
                           </p>
                         </div>
-                        <span className="text-xs font-bold text-secondary shrink-0 flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                          <span>読む</span>
-                          <LucideIcon name="ChevronRight" size={14} />
+                      </div>
+                      <div className="px-4 sm:px-5 py-3 flex items-center justify-between text-xs border-t border-[#F3ECE4] text-[#786B66]">
+                        <span>{article.readTime ? `読了目安 ${article.readTime}` : '基本ガイド'}</span>
+                        <span className="text-[#9E5465] font-bold inline-flex items-center gap-1">
+                          <span>記事を読む</span>
+                          <LucideIcon name="ChevronRight" size={13} />
                         </span>
-                      </a>
-                    ))}
-                  </div>
-                )}
+                      </div>
+                    </a>
+                  ))}
+                </div>
+              </section>
+            )}
 
+            {/* Main Article List Section */}
+            <section aria-label="コラム記事一覧">
+              <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+                <h2 className="font-display font-bold text-lg sm:text-xl text-[#3D3431]">
+                  {searchQuery.trim()
+                    ? `「${searchQuery.trim()}」の検索結果`
+                    : activeCategoryDef
+                      ? `${activeCategoryDef.label}の記事一覧`
+                      : 'すべての記事一覧'}
+                </h2>
                 {totalPages > 1 && (
-                  <nav aria-label="ページネーション" className="mt-10 flex flex-wrap items-center justify-center gap-2">
-                    <button
-                      type="button"
-                      onClick={() => handlePageChange(currentPage - 1)}
-                      disabled={currentPage === 1}
-                      aria-label="前のページへ"
-                      className={`inline-flex items-center gap-1 h-10 px-3.5 rounded-2xl text-xs sm:text-sm font-bold border transition-all ${
-                        currentPage === 1
-                          ? 'bg-white/80 text-zinc-400 border-rose-100 cursor-not-allowed'
-                          : 'bg-white text-zinc-700 border-rose-100 hover:bg-rose-50 hover:border-rose-200 cursor-pointer shadow-2xs'
-                      }`}
-                    >
-                      <LucideIcon name="ChevronLeft" size={15} />
-                      <span>前へ</span>
-                    </button>
-
-                    {paginationItems.map((item, idx) =>
-                      item === 'ellipsis' ? (
-                        <span
-                          key={`ellipsis-${idx}`}
-                          className="px-1.5 text-zinc-500 font-bold select-none text-sm"
-                          aria-hidden="true"
-                        >
-                          ...
-                        </span>
-                      ) : (
-                        <button
-                          key={item}
-                          type="button"
-                          onClick={() => handlePageChange(item)}
-                          aria-label={`${item}ページ目`}
-                          aria-current={currentPage === item ? 'page' : undefined}
-                          className={`min-w-[40px] h-10 px-3 rounded-2xl text-xs sm:text-sm font-bold border transition-all cursor-pointer ${
-                            currentPage === item
-                              ? 'bg-secondary text-white border-secondary shadow-sm shadow-secondary/25'
-                              : 'bg-white text-zinc-800 border-rose-100 hover:bg-rose-50 hover:border-rose-200 shadow-2xs'
-                          }`}
-                        >
-                          {item}
-                        </button>
-                      )
-                    )}
-
-                    <button
-                      type="button"
-                      onClick={() => handlePageChange(currentPage + 1)}
-                      disabled={currentPage === totalPages}
-                      aria-label="次のページへ"
-                      className={`inline-flex items-center gap-1 h-10 px-3.5 rounded-2xl text-xs sm:text-sm font-bold border transition-all ${
-                        currentPage === totalPages
-                          ? 'bg-white/80 text-zinc-400 border-rose-100 cursor-not-allowed'
-                          : 'bg-white text-zinc-800 border-rose-100 hover:bg-rose-50 hover:border-rose-200 cursor-pointer shadow-2xs'
-                      }`}
-                    >
-                      <span>次へ</span>
-                      <LucideIcon name="ChevronRight" size={15} />
-                    </button>
-                  </nav>
+                  <span className="text-xs text-[#786B66] tabular-nums">
+                    {currentPage} / {totalPages}ページ
+                  </span>
                 )}
               </div>
-            )}
+
+              {/* Empty / In-Preparation State */}
+              {filteredBlogArticles.length === 0 ? (
+                <div className="bg-white rounded-3xl border border-[#EAE0D5] p-6 sm:p-10 text-center">
+                  {activeCategoryDef?.id === 'testimonials' && !searchQuery.trim() ? (
+                    <>
+                      <div className="w-12 h-12 rounded-2xl bg-[#FDF1F5] text-[#9E5465] flex items-center justify-center mx-auto mb-3">
+                        <LucideIcon name="FileText" size={22} />
+                      </div>
+                      <h3 className="font-display font-bold text-base sm:text-lg text-[#3D3431] mb-2">
+                        「女性の体験談」カテゴリは現在公開準備中です
+                      </h3>
+                      <p className="text-xs sm:text-sm text-[#5A4F4B] max-w-lg mx-auto leading-relaxed mb-6">
+                        当サイトでは架空の体験談や口コミを作成せず、ご本人の同意を得た内容のみを順次掲載しています。働き方の具体的なイメージや応募前の疑問については、以下の記事も参考になさってください。
+                      </p>
+                      <div className="flex flex-wrap items-center justify-center gap-2.5">
+                        <button
+                          type="button"
+                          onClick={() => onNavigateBlogCategory('all')}
+                          className="px-5 py-2.5 rounded-xl bg-[#9E5465] hover:bg-[#884353] text-white font-bold text-xs cursor-pointer transition-colors"
+                        >
+                          すべての記事を見る
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => onNavigateBlogCategory('beginner')}
+                          className="px-5 py-2.5 rounded-xl bg-[#FDF1F5] hover:bg-[#F8EFF1] text-[#884353] font-bold text-xs border border-[#E7CFD7] cursor-pointer transition-colors"
+                        >
+                          「未経験・初めて」を見る
+                        </button>
+                        <a
+                          href="/blog/cast-direct-interview"
+                          onClick={(e) => {
+                            e.preventDefault();
+                            onNavigateBlog('cast-direct-interview');
+                          }}
+                          className="px-5 py-2.5 rounded-xl bg-white hover:bg-[#F5EFE8] text-[#3D3431] font-bold text-xs border border-[#DFD2C5] transition-colors"
+                        >
+                          働き方シミュレーションを見る
+                        </a>
+                      </div>
+                    </>
+                  ) : (
+                    <>
+                      <p className="text-sm font-bold text-[#3D3431] mb-2">
+                        条件に一致する記事が見つかりませんでした。
+                      </p>
+                      <p className="text-xs sm:text-sm text-[#5A4F4B] mb-5">
+                        キーワードを変えるか、カテゴリを「すべての記事」に戻してご確認ください。
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          onSearchQueryChange('');
+                          onNavigateBlogCategory('all');
+                        }}
+                        className="px-5 py-2.5 rounded-xl bg-[#9E5465] hover:bg-[#884353] text-white font-bold text-xs cursor-pointer transition-colors"
+                      >
+                        検索条件をリセットする
+                      </button>
+                    </>
+                  )}
+                </div>
+              ) : (
+                <div>
+                  {viewMode === 'card' ? (
+                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                      {visibleArticles.map((article) => {
+                        const catLabel =
+                          BLOG_CATEGORY_MAP.get(article.category)?.label ||
+                          article.categoryLabel ||
+                          article.category;
+                        return (
+                          <a
+                            key={article.id}
+                            href={`/blog/${article.slug}`}
+                            onClick={(e) => {
+                              e.preventDefault();
+                              onNavigateBlog(article.slug);
+                            }}
+                            className="bg-white rounded-2xl overflow-hidden border border-[#EAE0D5] hover:border-[#D8879F] transition-all duration-200 flex flex-col justify-between group cursor-pointer hover:shadow-sm text-left h-full"
+                          >
+                            <div>
+                              <div className="w-full aspect-[4/3] bg-[#FDF1F5] overflow-hidden">
+                                <ArticleCardImage
+                                  src={getValidArticleEyeCatch(article)}
+                                  alt={article.title}
+                                  title={article.title}
+                                  articleId={article.id}
+                                  slug={article.slug}
+                                  category={article.category}
+                                  categoryLabel={catLabel}
+                                  className="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-200"
+                                />
+                              </div>
+                              <div className="p-4 sm:p-5">
+                                <div className="flex items-center justify-between gap-2 text-xs mb-2">
+                                  <span className="font-bold text-[#9E5465] truncate">
+                                    {catLabel}
+                                  </span>
+                                  <span className="text-[#786B66] tabular-nums shrink-0">
+                                    {article.updatedAt || article.publishedAt || '最新'}
+                                  </span>
+                                </div>
+                                <h3 className="font-display font-bold text-[15px] sm:text-base text-[#3D3431] leading-snug group-hover:text-[#884353] transition-colors mb-2 line-clamp-2">
+                                  {article.title}
+                                </h3>
+                                <p className="text-xs sm:text-[13px] text-[#5A4F4B] line-clamp-3 leading-relaxed">
+                                  {article.summary}
+                                </p>
+                              </div>
+                            </div>
+                            <div className="px-4 sm:px-5 py-3 flex items-center justify-between text-xs border-t border-[#F3ECE4] text-[#786B66]">
+                              <span>
+                                {article.readTime ? `読了目安 ${article.readTime}` : '解説コラム'}
+                              </span>
+                              <span className="text-[#9E5465] font-bold inline-flex items-center gap-1">
+                                <span>記事を読む</span>
+                                <LucideIcon name="ChevronRight" size={13} />
+                              </span>
+                            </div>
+                          </a>
+                        );
+                      })}
+                    </div>
+                  ) : (
+                    <div className="bg-white rounded-2xl border border-[#EAE0D5] divide-y divide-[#F0E6DE] overflow-hidden">
+                      {visibleArticles.map((article) => {
+                        const catLabel =
+                          BLOG_CATEGORY_MAP.get(article.category)?.label ||
+                          article.categoryLabel ||
+                          article.category;
+                        return (
+                          <a
+                            key={article.id}
+                            href={`/blog/${article.slug}`}
+                            onClick={(e) => {
+                              e.preventDefault();
+                              onNavigateBlog(article.slug);
+                            }}
+                            className="p-4 sm:p-5 hover:bg-[#FDF8FA] transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3 group text-left"
+                          >
+                            <div className="min-w-0 flex-1">
+                              <div className="flex flex-wrap items-center gap-2 text-xs mb-1">
+                                <span className="font-bold text-[#9E5465]">{catLabel}</span>
+                                <span className="text-[#D4C8BE]" aria-hidden="true">·</span>
+                                <span className="text-[#786B66] tabular-nums">
+                                  {article.updatedAt || article.publishedAt || '最新'}
+                                </span>
+                              </div>
+                              <h3 className="font-display font-bold text-sm sm:text-base text-[#3D3431] leading-snug group-hover:text-[#884353] transition-colors">
+                                {article.title}
+                              </h3>
+                              <p className="text-xs text-[#5A4F4B] line-clamp-2 mt-1">
+                                {article.summary}
+                              </p>
+                            </div>
+                            <span className="text-xs font-bold text-[#9E5465] shrink-0 flex items-center gap-1">
+                              <span>読む</span>
+                              <LucideIcon name="ChevronRight" size={14} />
+                            </span>
+                          </a>
+                        );
+                      })}
+                    </div>
+                  )}
+
+                  {/* Pagination */}
+                  {totalPages > 1 && (
+                    <nav aria-label="ページネーション" className="mt-9 flex flex-wrap items-center justify-center gap-2">
+                      <button
+                        type="button"
+                        onClick={() => handlePageChange(currentPage - 1)}
+                        disabled={currentPage === 1}
+                        aria-label="前のページへ"
+                        className={`inline-flex items-center gap-1 min-h-[40px] px-3.5 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${
+                          currentPage === 1
+                            ? 'bg-white/70 text-[#B0A49E] border-[#EAE0D5] cursor-not-allowed'
+                            : 'bg-white text-[#3D3431] border-[#DFD2C5] hover:bg-[#FDF1F5] hover:border-[#D8879F] cursor-pointer'
+                        }`}
+                      >
+                        <LucideIcon name="ChevronLeft" size={15} />
+                        <span>前へ</span>
+                      </button>
+
+                      {paginationItems.map((item, idx) =>
+                        item === 'ellipsis' ? (
+                          <span
+                            key={`ellipsis-${idx}`}
+                            className="px-1.5 text-[#786B66] font-bold select-none text-sm"
+                            aria-hidden="true"
+                          >
+                            …
+                          </span>
+                        ) : (
+                          <button
+                            key={item}
+                            type="button"
+                            onClick={() => handlePageChange(item)}
+                            aria-label={`${item}ページ目`}
+                            aria-current={currentPage === item ? 'page' : undefined}
+                            className={`min-w-[40px] min-h-[40px] px-3 rounded-xl text-xs sm:text-sm font-bold border transition-colors cursor-pointer tabular-nums ${
+                              currentPage === item
+                                ? 'bg-[#9E5465] text-white border-[#9E5465]'
+                                : 'bg-white text-[#3D3431] border-[#DFD2C5] hover:bg-[#FDF1F5] hover:border-[#D8879F]'
+                            }`}
+                          >
+                            {item}
+                          </button>
+                        )
+                      )}
+
+                      <button
+                        type="button"
+                        onClick={() => handlePageChange(currentPage + 1)}
+                        disabled={currentPage === totalPages}
+                        aria-label="次のページへ"
+                        className={`inline-flex items-center gap-1 min-h-[40px] px-3.5 rounded-xl text-xs sm:text-sm font-bold border transition-colors ${
+                          currentPage === totalPages
+                            ? 'bg-white/70 text-[#B0A49E] border-[#EAE0D5] cursor-not-allowed'
+                            : 'bg-white text-[#3D3431] border-[#DFD2C5] hover:bg-[#FDF1F5] hover:border-[#D8879F] cursor-pointer'
+                        }`}
+                      >
+                        <span>次へ</span>
+                        <LucideIcon name="ChevronRight" size={15} />
+                      </button>
+                    </nav>
+                  )}
+                </div>
+              )}
+            </section>
+
+            {/* Section 9: Bottom Recruitment Guidance Section */}
+            <section
+              aria-label="募集要項とお問い合わせ案内"
+              className="mt-12 bg-white rounded-3xl border border-[#E7CFD7] p-6 sm:p-9 text-center"
+            >
+              <h2 className="font-display font-bold text-lg sm:text-2xl text-[#3D3431] mb-3 text-balance">
+                信太山新地でのお仕事を検討している方へ
+              </h2>
+              <p className="text-xs sm:text-sm text-[#5A4F4B] max-w-xl mx-auto leading-relaxed mb-6">
+                仕事内容や働き方について知りたい方は、募集要項もあわせてご確認ください。
+                <br className="hidden sm:inline" />
+                給与・勤務時間・待遇・応募方法など、応募前に知っておきたい情報を掲載しています。
+              </p>
+              <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <a
+                  href="/requirements"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigateTopic('requirements');
+                  }}
+                  className="w-full sm:w-auto min-h-[44px] px-7 py-3 rounded-xl bg-[#9E5465] hover:bg-[#884353] text-white font-bold text-sm transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap"
+                >
+                  <span>募集要項を見る</span>
+                  <LucideIcon name="ChevronRight" size={16} />
+                </a>
+                <a
+                  href="/#consultation"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigateConsultation();
+                  }}
+                  className="w-full sm:w-auto min-h-[44px] px-6 py-3 rounded-xl bg-[#FDF1F5] hover:bg-[#F8EFF1] text-[#884353] font-bold text-sm border border-[#E7CFD7] transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap"
+                >
+                  <span>応募・お問い合わせはこちら</span>
+                  <LucideIcon name="ArrowRight" size={15} />
+                </a>
+              </div>
+            </section>
           </div>
         )}
       </div>

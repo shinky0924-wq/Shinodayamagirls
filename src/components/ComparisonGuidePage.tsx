@@ -75,7 +75,7 @@ export default function ComparisonGuidePage({
             'name': '信太山新地・他業種 徹底比較ガイド',
             'description': '信太山新地と飛田新地・メンズエステ・キャバクラ・ソープランド・スカウト経由との違いを11項目で比較解説。',
             'url': 'https://osaka-shinodayamashinchi-recruit.com/compare',
-            'dateModified': getIsoLastUpdated(),
+            'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
             'inLanguage': 'ja-JP',
             'speakable': {
               '@type': 'SpeakableSpecification',
@@ -918,6 +918,7 @@ export default function ComparisonGuidePage({
                   <button
                     type="button"
                     onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                    aria-expanded={isOpen}
                     className="w-full p-4 sm:p-5 text-left font-bold text-xs sm:text-sm text-zinc-900 flex items-center justify-between gap-3 cursor-pointer hover:bg-rose-50/40"
                   >
                     <div className="flex items-center gap-2.5">
@@ -932,16 +933,21 @@ export default function ComparisonGuidePage({
                       className={`text-[#E5004F] transition-transform shrink-0 ${isOpen ? 'rotate-180' : ''}`} 
                     />
                   </button>
-                  {isOpen && (
-                    <div className="p-4 sm:p-5 pt-0 text-xs sm:text-sm text-zinc-600 leading-relaxed border-t border-rose-50">
-                      <div className="flex items-start gap-2.5 mt-3">
-                        <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black flex items-center justify-center shrink-0 mt-0.5">
-                          A
-                        </span>
-                        <p>{faq.a}</p>
-                      </div>
+                  <div
+                    hidden={!isOpen}
+                    className={
+                      isOpen
+                        ? 'p-4 sm:p-5 pt-0 text-xs sm:text-sm text-zinc-600 leading-relaxed border-t border-rose-50'
+                        : 'hidden'
+                    }
+                  >
+                    <div className="flex items-start gap-2.5 mt-3">
+                      <span className="w-6 h-6 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black flex items-center justify-center shrink-0 mt-0.5">
+                        A
+                      </span>
+                      <p>{faq.a}</p>
                     </div>
-                  )}
+                  </div>
                 </div>
               );
             })}

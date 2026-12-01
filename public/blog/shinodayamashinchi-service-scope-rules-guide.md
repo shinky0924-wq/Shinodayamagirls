@@ -5,8 +5,8 @@
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-service-scope-rules-guide
 - カテゴリー: 仕事内容
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 仕事内容, 接客範囲, NG行為, コンドーム着用, 仲居さん
 
 結論から言うと、信太山新地の接客は「旅館内の清潔な個室で15分〜60分（15分単位）で行う1対1のおもてなし」であり、軽い会話・スキンシップ・フェラ・コンドーム着用厳守（生本番禁止）での本番行為が基本となります。一方で飲酒・お茶出し・お部屋の片付け・営業LINE交換はなく、キスや特定のプレイに対するご自身のNGラインも事前に店舗・仲居さんへ伝えておくことで無理なく働ける仕組みです。
@@ -52,6 +52,16 @@ A. 無理を続ける必要はありません。仲居さんに事情を伝え�
 
 1日の具体的なスケジュールや仕事環境は、[仕事内容・待機環境ページ](https://osaka-shinodayamashinchi-recruit.com/job)や、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)、[他業種との徹底比較ガイド](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご参照ください。
 
+## まとめ：信太山新地の接客はどこまでの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 基本のおもてなし内容：優しい挨拶と会話、ハグやスキンシップ、フェラ（ゴム着用可否も含め店舗基準を確認）、コンドーム着用100%厳守での本番行為
+- 内線呼び出し・お部屋へ入室：待機所から旅館の個室へ移動し、笑顔でお客様をお迎え
+- ステップ① 面接時・初日前にスタッフへ共有：自分のNG項目や不安な点を包み隠さず伝えておき、店舗の方針と合うか確認する
+
+詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -64,4 +74,4 @@ A. 無理を続ける必要はありません。仲居さんに事情を伝え�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

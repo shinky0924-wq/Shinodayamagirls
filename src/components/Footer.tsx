@@ -165,7 +165,7 @@ export default function Footer({
               {sectionLinks.map((link) => (
                 <li key={link.name}>
                   <a
-                    href={link.target}
+                    href={link.target === '#hero' ? '/' : currentTab === 'recruit' ? link.target : `/${link.target}`}
                     onClick={(e) => handleSectionLink(e, link.target)}
                     className="text-[#5A4F4B] hover:text-[#884353] hover:underline transition-colors"
                   >

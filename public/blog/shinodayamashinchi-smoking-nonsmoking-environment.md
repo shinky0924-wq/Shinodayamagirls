@@ -3,10 +3,10 @@
 > 「タバコの煙や匂いが苦手だから煙たい待機所だとつらい…逆に電子タバコ（iQOS等）が吸える場所はある？」という環境面の疑問を解説。待機所・客室の禁煙や分煙・換気事情、喫煙客への配慮、見学時にチェックすべき空気環境のポイントをまとめました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-smoking-nonsmoking-environment
-- カテゴリー: 働き方
+- カテゴリー: 人間関係・職場環境
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 禁煙, 分煙, タバコ, 待機所環境, 匂い対策
 
 結論から言うと、近年は健康増進法や女性の健康配慮から、信太山新地の待機所や客室でも「屋内禁煙（指定喫煙スペースのみ可）」「加熱式タバコ限定・分煙」を取り入れている店舗が増えています。またキャバクラやスナックのように狭いボックス席でお客様のタバコの副流煙を何時間も浴び続ける仕事とは異なり、15分〜の短時間接客のあいだ客室内での喫煙を禁止している施設が一般的ですので、タバコの匂いが苦手な非喫煙女性でも働きやすい環境です。
@@ -42,6 +42,16 @@ A. 店舗によって建物内の指定場所や屋外スペースでの喫煙�
 
 待機所の設備や清潔感、過ごし方については、[待機所のリアルと設備ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality)や、[待機時間（お茶挽き中）は何してる？](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-waiting-time-activities-guide)、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
 
+## まとめ：タバコの匂いが苦手でも大丈夫の事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- お酒の席ではない：お客様の滞在が15分〜30分中心で、お酒を飲みながら何本もチェーンスモークする空間ではありません
+- 非喫煙女性への配慮：待機スペースのすぐ隣で紙巻きタバコを吸われると衣類に匂いがつくため、多くの店舗で控え室を禁煙にするか空気清浄機・分煙スペースで切り分けています
+- 私服はロッカーやバッグにしまい、匂いのつかないレンタル衣装へ着替えて勤務する（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -54,4 +64,4 @@ A. 店舗によって建物内の指定場所や屋外スペースでの喫煙�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

@@ -82,16 +82,21 @@ export default function TopFaqSection({
                     className="text-[#9E5465] shrink-0"
                   />
                 </button>
-                {isOpen && (
-                  <div className="px-4 sm:px-5 pb-4 sm:pb-5 pt-2.5 bg-white border-t border-[#EAE0D5] flex items-start gap-3">
-                    <span className="font-display font-bold text-sm text-[#884353] shrink-0 mt-0.5">
-                      A.
-                    </span>
-                    <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed">
-                      {item.answer}
-                    </p>
-                  </div>
-                )}
+                <div
+                  hidden={!isOpen}
+                  className={
+                    isOpen
+                      ? 'px-4 sm:px-5 pb-4 sm:pb-5 pt-2.5 bg-white border-t border-[#EAE0D5] flex items-start gap-3'
+                      : 'hidden'
+                  }
+                >
+                  <span className="font-display font-bold text-sm text-[#884353] shrink-0 mt-0.5">
+                    A.
+                  </span>
+                  <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed">
+                    {item.answer}
+                  </p>
+                </div>
               </div>
             );
           })}

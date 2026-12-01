@@ -433,32 +433,33 @@ export default function RecruiterInterviewPage({
                 </button>
 
                 {/* 回答本文 */}
-                {isOpen && (
-                  <div className="px-4 sm:px-5 pb-5 pt-1 border-t border-[#F0DDE4]/60">
-                    <div className="bg-[#FFFAFC] rounded-[14px] p-4 sm:p-5 border border-[#F0DDE4]">
-                      {/* 回答者情報 */}
-                      <div className="flex items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-[#F0DDE4] text-xs">
-                        <div className="flex items-center gap-2">
-                          <span className="text-base">{item.respondent.avatarEmoji}</span>
-                          <span className="font-bold text-[#1F2432]">
-                            回答者：{item.respondent.name}
-                          </span>
-                          <span className="text-[11px] text-zinc-500 hidden sm:inline">
-                            （{item.respondent.role}）
-                          </span>
-                        </div>
-                        <span className="text-[10px] font-bold text-[#D8175D] bg-white px-2.5 py-0.5 rounded-full border border-[#F0DDE4]">
-                          {item.respondent.badge}
+                <div
+                  hidden={!isOpen}
+                  className={isOpen ? 'px-4 sm:px-5 pb-5 pt-1 border-t border-[#F0DDE4]/60' : 'hidden'}
+                >
+                  <div className="bg-[#FFFAFC] rounded-[14px] p-4 sm:p-5 border border-[#F0DDE4]">
+                    {/* 回答者情報 */}
+                    <div className="flex items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-[#F0DDE4] text-xs">
+                      <div className="flex items-center gap-2">
+                        <span className="text-base">{item.respondent.avatarEmoji}</span>
+                        <span className="font-bold text-[#1F2432]">
+                          回答者：{item.respondent.name}
+                        </span>
+                        <span className="text-[11px] text-zinc-500 hidden sm:inline">
+                          （{item.respondent.role}）
                         </span>
                       </div>
-
-                      {/* 本文 */}
-                      <p className="text-xs sm:text-sm text-zinc-700 leading-relaxed whitespace-pre-line font-medium">
-                        {item.answer}
-                      </p>
+                      <span className="text-[10px] font-bold text-[#D8175D] bg-white px-2.5 py-0.5 rounded-full border border-[#F0DDE4]">
+                        {item.respondent.badge}
+                      </span>
                     </div>
+
+                    {/* 本文 */}
+                    <p className="text-xs sm:text-sm text-zinc-700 leading-relaxed whitespace-pre-line font-medium">
+                      {item.answer}
+                    </p>
                   </div>
-                )}
+                </div>
               </div>
             );
           })}

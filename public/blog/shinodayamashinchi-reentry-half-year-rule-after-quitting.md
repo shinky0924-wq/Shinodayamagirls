@@ -3,10 +3,10 @@
 > 「1〜2年前に他のお店で少しだけ働いていたことがある」「数ヶ月前に別の店を辞めたけど別のお店で復帰できる？」と、信太山新地ならではの「半年ルール」と出戻りの可否で迷う経験者の方へ。体験入店のみだった場合の扱いや、6ヶ月の数え方・LINE相談時の正直な伝え方を整理しました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-reentry-half-year-rule-after-quitting
-- カテゴリー: お店選び
+- カテゴリー: 退店・辞め方
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 出戻り, 半年ルール, 信太山経験者, 移籍, ブランク復帰
 
 「昔しばらく信太山新地で働いていたけれど、またまとまった資金が必要になった」「半年以上前に別の店を辞めたけれど、今度は条件や待機スタイルが合いそうな信太山ガールズを受けてみたい」という経験者の方からのお問い合わせはよくあります。エリア特有のルールがあるからこそ、正しい数え方と伝え方を知っておくと二度手間にならずに済みます。
@@ -35,6 +35,16 @@ A. 新しく変えて全く問題ありません。むしろ昔のお客様と�
 
 半年ルールの詳しい背景やブランク復帰のコツは、[半年ルールとスムーズな辞め方・出戻りガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)や[ブランク後の夜職復帰プラン](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-comeback-after-blank-guide)もあわせてご確認ください。
 
+## まとめ：「昔ちょっとだけ働いていたけど戻れるの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 一度別のお店に本入店（在籍）した場合、退店日から丸6ヶ月経過すれば他店への応募相談が可能に
+- 「面接・見学のみ」や「1日体験だけで終了」と「本入店後の在籍」では扱いが異なる点に注意
+- 隠して応募すると当日案内できない場合があるため、過去の在籍時期は最初のLINEで正直に共有を
+
+詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -47,4 +57,4 @@ A. 新しく変えて全く問題ありません。むしろ昔のお客様と�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

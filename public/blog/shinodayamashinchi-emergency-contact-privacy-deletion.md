@@ -3,10 +3,10 @@
 > 「面接や入店書類に、親や実家の緊急連絡先や保証人欄があったらバレそうで怖い…」という不安を解消。信太山ガールズ直営窓口では実家への電話・在籍確認・郵送物が一切ない理由と、身分証の原本確認の扱い、退店後の連絡先管理ルールを解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-contact-privacy-deletion
-- カテゴリー: 身バレ・安全
+- カテゴリー: 身バレ・プライバシー
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 緊急連絡先不要, 保証人なし, 個人情報保護, 秘密厳守, 実家バレ防止
 
 実家暮らしの方やご家族・パートナーと同居している方にとって、応募時に一番気になるのが「もし書面に実家の住所や親の緊急連絡先を書かされて、万が一連絡がいったらどうしよう」という点です。結論から言うと、当店（信太山ガールズ直営グループ）では親御さんの同意書や保証人、実家への連絡確認などは一切行っておりません。
@@ -40,6 +40,16 @@ A. 一般的な賃貸マンションを借りるような審査や連帯保証�
 
 使える身分証明書の種類やプライバシー管理の詳細は、[面接で使える身分証明書の種類ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-id-documents-privacy-handling)や[実家暮らしの親バレ対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-living-with-parents-privacy-guide)もあわせてご参照ください。
 
+## まとめ：親や家族の「緊急連絡先・保証人」は書かなくていいの事前確認ポイント
+
+応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+
+- 親の同意書・身元保証人は一切不要（満20歳以上の日本国籍女性ご本人の意思で確認）
+- 応募前LINEで個人情報（本名・現住所・勤務先・身分証写メ）の事前送信は求めません
+- ご自宅への郵便物（給与明細・源泉関連・案内ハガキ等）の発送はゼロ（お給料は毎回手渡し日払い）
+
+詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -52,4 +62,4 @@ A. 一般的な賃貸マンションを借りるような審査や連帯保証�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

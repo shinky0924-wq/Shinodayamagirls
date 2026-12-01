@@ -3,10 +3,10 @@
 > 「18歳・19歳だけど他のお仕事と同じように働けないの？」「もうすぐ20歳になるから今のうちに予約できる？」というお問い合わせは意外と多いです。信太山新地でなぜ「満20歳以上」が厳格に守られているのか、そして誕生日を迎える前に整えておける現実的な準備をお伝えします。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-rule-preparing-before-birthday
-- カテゴリー: 面接・体験入店
+- カテゴリー: よくある質問
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 年齢条件, 満20歳以上, 19歳不可, 専門学生, 身分証明書
 
 高収入バイトを探していると、「18歳以上（高校生不可）」と書かれた求人が世の中に多いこともあり、「19歳の大学生・専門学生でも信太山新地なら大丈夫ですか？」「あと2ヶ月で20歳なんですが先に体験だけ入れませんか？」とご質問いただくことがあります。
@@ -40,6 +40,8 @@ A. はい、満20歳以上で学校の休みの日や夕方以降などにご自
 
 応募資格や必要な身分証の詳しい種類については、[応募資格「満20歳以上・日本国籍」と必要書類ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)もあわせてご確認ください。
 
+関連する公式ガイドの詳細は、[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)からご確認いただけます。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -52,4 +54,4 @@ A. はい、満20歳以上で学校の休みの日や夕方以降などにご自
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

@@ -3,10 +3,10 @@
 > JR阪和線や天王寺・堺周辺で「もしかして先日お店で会ったお客様かも…」と街中でニアミスしたらどうすればいい？実はお客様側も家族や職場に絶対に知られたくない同士。お互い気まずくならない自然な切り替え方と、通勤時から「雰囲気を変えられる」オフの工夫をまとめました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-meeting-guest-on-train-privacy
-- カテゴリー: 身バレ・安全
+- カテゴリー: 身バレ・プライバシー
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 駅ですれ違い, 店外遭遇対策, JR阪和線, 身バレ回避, オンオフ切り替え
 
 信太山新地で働こうと考えたとき、「もしJR信太山駅のホームや天王寺駅・ショッピングモールで、お店に来たお客様とすれ違ったらどうしよう」「向こうから声かけられたら怖い…」と心配になる方は少なくありません。でも実は、この点に関してはお客様側の心理を知っておくとかなり気持ちが軽くなります。
@@ -35,6 +35,16 @@ A. JR信太山駅以外の実際の乗り換え駅や自宅最寄り駅は絶対
 
 出待ち・ストーカー防止の取り組みや知り合いNG対策については、[出待ち・連絡先交換NGの安全対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-contact-stalker-security)や[知り合い・元彼との鉢合わせ防止策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-acquaintance-guest-ng-prevention)もあわせてお読みください。
 
+## まとめ：もし街や電車で「あれ、お客さんかもの事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- お客様も「プライベートを知られたくない側」のため、街中では基本的に目を合わせず自然にスルーするのがマナー
+- 行き帰りは眼鏡・マスク・カジュアル私服など「仕事中の衣装・ヘアメイク」と大きく印象を変えておくのが効果的
+- 万が一視線が合っても自分から話しかけず車両や歩くペースをずらすだけでトラブルや気まずさを防げる（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -47,4 +57,4 @@ A. JR信太山駅以外の実際の乗り換え駅や自宅最寄り駅は絶対
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

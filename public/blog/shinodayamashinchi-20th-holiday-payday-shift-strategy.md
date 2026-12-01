@@ -3,10 +3,10 @@
 > 毎月20日がエリア一斉定休日である信太山新地。「定休日前日の19日と休み明けの21日はお客様が集中するって本当？」「給料日（25日・月末）やボーナス時期はどう組み込む？」と気になるシフト戦略を、月間カレンダーと客足の波から現実的に解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-payday-shift-strategy
-- カテゴリー: 働き方
+- カテゴリー: 勤務時間・シフト
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 毎月20日定休, 19日・21日, 給料日, シフト戦略, 稼ぎやすい日
 
 同じ日数・同じ時間だけ働くなら、「なるべくお客様が多くて待機時間が少ない日」を選んで効率よく稼ぎたいものです。信太山新地は毎月20日が全店一斉定休日という固有のリズムを持っているため、この20日と一般的な企業の給料日（25日・月末）を意識するだけで月の手取り効率は大きく変わります。
@@ -37,6 +37,8 @@ A. 落ち着いてスタッフや仲居さんに質問しながらペースを�
 
 年間を通じた繁忙期・閑散期カレンダーは、[GW・お盆・年末年始・梅雨の繁忙期カレンダー](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-seasonal-busy-slow-calendar)や[20日定休日とシフト計画ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-shift-plan)もあわせてご参照ください。
 
+関連する公式ガイドの詳細は、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)からご確認いただけます。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -49,4 +51,4 @@ A. 落ち着いてスタッフや仲居さんに質問しながらペースを�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

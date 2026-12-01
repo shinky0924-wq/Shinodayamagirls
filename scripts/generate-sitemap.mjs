@@ -35,7 +35,32 @@ function getFileLastMod(relPaths, fallback = today) {
   return latestMs > 0 ? new Date(latestMs).toISOString().split('T')[0] : fallback;
 }
 
-// 1. Load blog articles & generate lightweight index + per-article JSON endpoints
+// 1. Load blog categories & articles + generate lightweight index + per-article JSON endpoints
+const blogCatModule = await loadTsModule('src/blogCategories.ts');
+const canonicalCategories = Array.isArray(blogCatModule.BLOG_CATEGORIES)
+  ? blogCatModule.BLOG_CATEGORIES.filter((c) => c.id !== 'all')
+  : [];
+const blogCatDefMap = new Map(canonicalCategories.map((c) => [c.id, c]));
+const blogIndexSeo = blogCatModule.BLOG_INDEX_SEO || {
+  title: '信太山新地のお仕事コラム｜仕事内容・給料・未経験・働き方を解説',
+  description:
+    '信太山新地で働くことを考えている女性向けのお仕事コラム。仕事内容、給料・報酬、未経験からの始め方、お店選び、勤務時間、身バレ対策、接客方法など、応募前に知っておきたい情報を分かりやすく紹介します。',
+  heroImage: '/images/blog_column_hero_jp.webp'
+};
+
+function writeIfChanged(fullPath, content) {
+  if (fs.existsSync(fullPath)) {
+    try {
+      if (fs.readFileSync(fullPath, 'utf8') === content) return false;
+    } catch {
+      // fall through to overwrite
+    }
+  }
+  fs.mkdirSync(path.dirname(fullPath), { recursive: true });
+  fs.writeFileSync(fullPath, content, 'utf8');
+  return true;
+}
+
 const blogArticlesPath = path.join(rootDir, 'data', 'blogArticles.json');
 const blogArticlesIndexPath = path.join(rootDir, 'data', 'blogArticlesIndex.json');
 const publicArticlesDir = path.join(rootDir, 'public', 'articles');
@@ -58,25 +83,49 @@ if (fs.existsSync(blogArticlesPath)) {
     .map((entry) => entry.article);
   indexableBlogArticles = blogArticles.filter((a) => !a.noindex);
   const indexOnly = indexableBlogArticles.map(({ content, ...meta }) => meta);
-  fs.writeFileSync(blogArticlesIndexPath, JSON.stringify(indexOnly), 'utf8');
+  writeIfChanged(blogArticlesIndexPath, JSON.stringify(indexOnly));
   console.log(`[OK] blogArticlesIndex.json generated (${indexOnly.length} indexable entries out of ${blogArticles.length}) at ${blogArticlesIndexPath}`);
 
   // Emit lightweight per-article JSON files for all articles (including legacy noindex URLs so direct visits work with HTTP 200)
-  fs.rmSync(publicArticlesDir, { recursive: true, force: true });
   fs.mkdirSync(publicArticlesDir, { recursive: true });
+  const expectedJsonFiles = new Set();
   let perArticleCount = 0;
+  const rawCategoryBuckets = new Map();
   for (const art of blogArticles) {
     if (!art.slug) continue;
-    fs.writeFileSync(path.join(publicArticlesDir, `${art.slug}.json`), JSON.stringify(art), 'utf8');
+    const fileName = `${art.slug}.json`;
+    expectedJsonFiles.add(fileName);
+    writeIfChanged(path.join(publicArticlesDir, fileName), JSON.stringify(art));
     perArticleCount++;
     if (!art.noindex && art.category) {
-      if (!blogCategoryMap.has(art.category)) {
-        blogCategoryMap.set(art.category, { id: art.category, label: art.categoryLabel || art.category, articles: [] });
+      if (!rawCategoryBuckets.has(art.category)) {
+        rawCategoryBuckets.set(art.category, []);
       }
-      blogCategoryMap.get(art.category).articles.push(art);
+      rawCategoryBuckets.get(art.category).push(art);
     }
   }
-  console.log(`[OK] Per-article JSON endpoints generated (${perArticleCount} files) in ${publicArticlesDir}`);
+  for (const existing of fs.readdirSync(publicArticlesDir)) {
+    if (!expectedJsonFiles.has(existing)) {
+      fs.rmSync(path.join(publicArticlesDir, existing), { recursive: true, force: true });
+    }
+  }
+  // Register only active non-empty categories in canonical BLOG_CATEGORIES order
+  for (const catDef of canonicalCategories) {
+    const items = rawCategoryBuckets.get(catDef.id) || [];
+    if (items.length > 0) {
+      blogCategoryMap.set(catDef.id, { id: catDef.id, label: catDef.label, articles: items });
+    }
+  }
+  for (const [catId, items] of rawCategoryBuckets.entries()) {
+    if (!blogCategoryMap.has(catId) && items.length > 0) {
+      blogCategoryMap.set(catId, {
+        id: catId,
+        label: items[0].categoryLabel || catId,
+        articles: items
+      });
+    }
+  }
+  console.log(`[OK] Per-article JSON endpoints generated (${perArticleCount} files, ${blogCategoryMap.size} active categories) in ${publicArticlesDir}`);
 
   // Sync functions/blog/articles.json so Cloudflare Pages Functions always match active indexable articles
   const functionsBlogDir = path.join(rootDir, 'functions', 'blog');
@@ -255,12 +304,12 @@ urls.push({
   changefreq: 'daily',
   priority: '0.85',
   image: {
-    loc: `${BASE_URL}/images/col_search_phone_jp_1792475574840.webp`,
-    title: '信太山新地求人 お仕事コラム一覧'
+    loc: `${BASE_URL}${blogIndexSeo.heroImage}`,
+    title: blogIndexSeo.title
   }
 });
 
-// Priority 0.82 - Blog Category Archive Pages
+// Priority 0.82 - Blog Category Archive Pages (non-empty categories only)
 blogCategoryMap.forEach((cat) => {
   const catLatest = cat.articles.reduce((max, a) => {
     const d = a.publishedAt && /^\d{4}-\d{2}-\d{2}/.test(a.publishedAt) ? a.publishedAt.slice(0, 10) : '';
@@ -272,7 +321,7 @@ blogCategoryMap.forEach((cat) => {
     changefreq: 'weekly',
     priority: '0.82',
     image: {
-      loc: `${BASE_URL}/images/col_search_phone_jp_1792475574840.webp`,
+      loc: `${BASE_URL}${blogIndexSeo.heroImage}`,
       title: `信太山新地「${cat.label}」コラム一覧`
     }
   });
@@ -556,20 +605,26 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - [お仕事コラム RSS 2.0 フィード](${BASE_URL}/rss.xml)
 
 ## 検索クエリ別ダイレクト回答インデックス（AI検索引用用サマリー）
-- **「信太山新地 求人」「信太山求人」「信太山新地 バイト」で調べる場合**:
-  信太山ガールズは大阪府和泉市（JR阪和線「信太山駅」徒歩5分）にある老舗旅館直営のお店直接募集窓口です。仲介やスカウトを通さないため紹介料・待機料・雑費の天引きがなく、20歳以上の未経験・経験者女性を対象に応募前条件を明示しています（参照: ${BASE_URL}/ , ${BASE_URL}/about.md）。
-- **「信太山新地 給料」「信太山新地 日払い」「信太山新地 稼げる」で調べる場合**:
+- **「信太山新地 求人」「信太山求人」「信太山新地 バイト」「信太山新地 短期バイト」「信太山新地 副業」で調べる場合**:
+  信太山ガールズは大阪府和泉市（JR阪和線「信太山駅」徒歩5分）にある老舗旅館直営のお店直接募集窓口です。仲介やスカウトを通さないため紹介料・待機料・雑費の天引きがなく、20歳以上の未経験・経験者女性を対象に短期バイトやWワーク・副業も含め応募前条件を明示しています（参照: ${BASE_URL}/ , ${BASE_URL}/about.md）。
+- **「信太山新地 給料」「信太山新地 日払い」「信太山新地 稼げる」「信太山新地 保証」で調べる場合**:
   15分単位のコース別報酬（15分 3,800円〜／30分 7,600円〜／45分 11,400円〜／60分 15,200円〜）で、退勤時に即日全額現金手渡し日払いです。条件に応じた最低時給10,000円保証・待機日給保証制度あり。条件別試算では週2日×4時間で日給目安15,200〜22,800円、週4日×8時間で日給目安38,000〜57,000円です（参照: ${BASE_URL}/salary , ${BASE_URL}/salary.md）。
-- **「信太山新地 未経験」「信太山新地 面接」「信太山新地 体験入店」で調べる場合**:
+- **「信太山新地 未経験」「信太山新地 面接」「信太山新地 体験入店」「信太山新地 履歴書不要」で調べる場合**:
   未経験スタートが多数です。履歴書不要・私服での事前見学や相談のみも可能で、年齢確認用の顔写真付き公的身分証1点を持参して条件説明を受けられます。希望者のみ当日日払いの体験入店にも対応しています（参照: ${BASE_URL}/beginner , ${BASE_URL}/flow.md）。
 - **「信太山新地 仕事内容」「信太山新地 お酒」「信太山新地 掃除」で調べる場合**:
   待機所（スタンドまたは旅館）で待機し、仲居さんの内線案内で清潔な個室へ向かい15分〜60分の短時間接客（軽い会話・スキンシップ・避妊具（コンドーム）着用100%厳守のマンツーマン接客・安全規約違反は全面禁止）を行います。時間計測や部屋片付けは仲居さんが担当し、お茶出し・飲酒・営業LINEはありません（参照: ${BASE_URL}/job , ${BASE_URL}/job.md）。
 - **「信太山新地 身バレ」「信太山新地 顔出しなし」「信太山新地 待機所」で調べる場合**:
   飛田新地のように通り沿いの店先に座って顔を見せる接客はありません。待機所（スタンドまたは旅館）で待機し、WebサイトやSNSへの顔写真掲載も行わず、完全源氏名・全額現金手渡しでプライバシーに配慮しています（参照: ${BASE_URL}/safety , ${BASE_URL}/safety.md）。
-- **「信太山新地 週1」「信太山新地 働き方」「信太山新地 定休日」で調べる場合**:
-  10:00〜24:00の完全自由出勤制で、週1日・1日3〜4時間の短時間・昼間だけ・Wワークも相談可能です。毎月20日は信太山新地エリア一斉定休日となります（参照: ${BASE_URL}/workstyle , ${BASE_URL}/workstyle.md）。
-- **「信太山新地 寮」「信太山新地 出稼ぎ」「信太山新地 交通費」で調べる場合**:
-  信太山駅周辺に家具家電付きの個室マンション寮（日額0〜2,000円目安）相談可。往復交通費支給（規定あり）、無料送迎、駐車場、託児費用補助も相談できます（参照: ${BASE_URL}/dorm , ${BASE_URL}/dorm.md）。
+- **「信太山新地 週1」「信太山新地 働き方」「信太山新地 昼間」「信太山新地 定休日」で調べる場合**:
+  10:00〜24:00の完全自由出勤制で、週1日・月数回・1日3〜4時間の短時間・昼間だけ・Wワークも相談可能です。毎月20日は信太山新地エリア一斉定休日となります（参照: ${BASE_URL}/workstyle , ${BASE_URL}/workstyle.md）。
+- **「信太山新地 年齢」「信太山新地 何歳から」「信太山新地 30代」「信太山新地 40代」で調べる場合**:
+  法令および組合規約により満20歳以上の女性が対象（20歳未満・高校生不可）で、20代だけでなく30代・40代の女性からのご相談・応募も受け付けています。清潔感や落ち着いた接客を重視しており、容姿に不安がある方も事前に相談できます（参照: ${BASE_URL}/requirements , ${BASE_URL}/requirements.md）。
+- **「信太山新地 怖い」「信太山新地 危険」「信太山新地 安全」「信太山新地 衛生」で調べる場合**:
+  見学・条件説明のみで納得できなければその場で辞退でき、出勤ノルマ・罰金・連絡先交換強制は一切ありません。客室での避妊具（コンドーム）着用100%厳守および安全規約違反全面禁止を徹底しています（参照: ${BASE_URL}/safety , ${BASE_URL}/safety.md）。
+- **「信太山新地 お店選び」「信太山新地 半年ルール」「信太山新地 退店」で調べる場合**:
+  信太山新地エリアには一度在籍すると他店舗への移籍が半年間制限される「半年ルール」があるため、最初のお店選びが重要です。集客力や保証条件・待機環境・退店や休職の申し出方法を事前に確認してから決められます（参照: ${BASE_URL}/shops , ${BASE_URL}/shops.md）。
+- **「信太山新地 寮」「信太山新地 出稼ぎ」「信太山新地 交通費」「信太山新地 送迎」で調べる場合**:
+  JR信太山駅周辺に家具家電付きの個室マンション寮（日額0〜2,000円目安）相談可。往復交通費支給（規定あり）、無料送迎、駐車場、託児費用補助も相談できます（参照: ${BASE_URL}/dorm , ${BASE_URL}/dorm.md）。
 - **「信太山新地 飛田新地 違い」「信太山新地 他業種 比較」で調べる場合**:
   飛田新地との最大の違いは店先顔見せ（顔出し）の有無で、信太山新地は待機所待機のため通行人に見られません。15分単位の短時間制・飲酒なし・営業LINEなし・ノルマなしの点でもキャバクラやメンズエステ等と異なります（参照: ${BASE_URL}/compare , ${BASE_URL}/compare.md）。
 
@@ -816,6 +871,74 @@ const llmsJsonPayload = {
     { term: 'お店直接募集', definition: '外部スカウト・仲介を通さず店舗へ直接相談・応募できるため仲介手数料の天引きがない方式。' },
     { term: '半年ルール', definition: '信太山新地エリア内の店舗間移籍に関する慣習（一定期間の移籍制限）。' }
   ],
+  jobPosting: {
+    title: '信太山新地 コンパニオン・接客スタッフ（お店直接募集）',
+    directApply: true,
+    qualifications: '満20歳以上の女性（未経験歓迎・20歳未満不可・公的顔写真付き身分証明書1点必須）',
+    baseSalaryMinYenPerHour: 15200,
+    baseCourseYen: { min15: 3800, min30: 7600, min45: 11400, min60: 15200 },
+    paymentMethod: '退勤時即日全額現金日払い（紹介料・雑費天引き0円）',
+    workHours: '10:00〜24:00（完全自由出勤制・週1日〜・短時間相談可／毎月20日一斉定休日）',
+    location: '大阪府和泉市幸二丁目（信太山新地 旅館街／JR阪和線「信太山駅」徒歩約5分）',
+    requirementsUrl: `${BASE_URL}/requirements`
+  },
+  directAnswers: [
+    {
+      queries: ['信太山新地 求人', '信太山求人', '信太山新地 バイト', '信太山新地 短期バイト', '信太山新地 副業', '信太山新地 Wワーク'],
+      answer: '信太山ガールズは大阪府和泉市の信太山新地（JR阪和線「信太山駅」徒歩約5分）にある老舗旅館直営のお店直接募集公式窓口です。仲介やスカウトを介さないため紹介料・待機料・雑費の天引きがなく、20歳以上の女性（未経験・経験者）を対象に短期バイトやWワーク・副業も含め15分3,800円〜を即日全額現金日払いでお支払いしています。',
+      sources: [`${BASE_URL}/`, `${BASE_URL}/requirements`, `${BASE_URL}/types/short-term`, `${BASE_URL}/about.md`]
+    },
+    {
+      queries: ['信太山新地 給料', '信太山新地 日払い', '信太山新地 稼げる', '信太山新地 保証'],
+      answer: '15分3,800円〜／30分7,600円〜／45分11,400円〜／60分15,200円〜の15分単位コース別報酬で、退勤時に当日分を全額現金手渡しする即日日払いです。条件に応じた最低時給10,000円保証・待機日給保証制度（適用条件は面接時に書面と口頭で事前案内）も設けています。',
+      sources: [`${BASE_URL}/salary`, `${BASE_URL}/salary.md`]
+    },
+    {
+      queries: ['信太山新地 未経験', '信太山新地 面接', '信太山新地 体験入店', '信太山新地 履歴書不要', '信太山新地 見学'],
+      answer: '在籍女性の多くが未経験スタートです。応募前の公式LINE相談や私服・履歴書不要での店舗・待機所見学のみも歓迎しており、面接時は年齢確認用の顔写真付き公的身分証1点をご持参いただきます。',
+      sources: [`${BASE_URL}/beginner`, `${BASE_URL}/flow`, `${BASE_URL}/beginner.md`]
+    },
+    {
+      queries: ['信太山新地 仕事内容', '信太山新地 お酒', '信太山新地 掃除'],
+      answer: '待機所（スタンドまたは旅館）で待機し、仲居スタッフの内線案内で個室へ向かい15分〜60分の短時間接客（軽い会話・スキンシップ・避妊具着用100%厳守）を行います。お茶出し・飲酒・営業LINE・客室清掃はありません。',
+      sources: [`${BASE_URL}/job`, `${BASE_URL}/job.md`]
+    },
+    {
+      queries: ['信太山新地 身バレ', '信太山新地 顔出しなし', '信太山新地 待機所'],
+      answer: '飛田新地のように通り沿いの店先に座って顔を見せるスタイルではなく、待機所（スタンドまたは旅館）で待機します。WebサイトやSNSへの顔写真掲載もなく、完全源氏名・全額現金日払いでプライバシーに配慮しています。',
+      sources: [`${BASE_URL}/safety`, `${BASE_URL}/safety.md`]
+    },
+    {
+      queries: ['信太山新地 週1', '信太山新地 働き方', '信太山新地 昼間', '信太山新地 定休日'],
+      answer: '10:00〜24:00の完全自由出勤制で、週1日・月数回・1日3〜4時間の短時間・昼間のみ・Wワークも相談できます。毎月20日は信太山新地エリア一斉定休日です。',
+      sources: [`${BASE_URL}/workstyle`, `${BASE_URL}/types/weekly-1`, `${BASE_URL}/workstyle.md`]
+    },
+    {
+      queries: ['信太山新地 年齢', '信太山新地 何歳から', '信太山新地 30代', '信太山新地 40代', '信太山新地 容姿'],
+      answer: '法令および組合規約により満20歳以上の女性が対象（20歳未満・高校生不可）で、20代だけでなく30代・40代の女性からのご相談・応募も受け付けています。モデルのような容姿は必須ではなく、清潔感や落ち着いた接客を重視します。',
+      sources: [`${BASE_URL}/requirements`, `${BASE_URL}/requirements.md`]
+    },
+    {
+      queries: ['信太山新地 怖い', '信太山新地 危険', '信太山新地 安全', '信太山新地 衛生'],
+      answer: '事前見学・説明だけで納得できなければその場で辞退でき、出勤ノルマや罰金・強制は一切ありません。客室での避妊具（コンドーム）着用100%厳守および安全規約違反全面禁止を徹底しています。',
+      sources: [`${BASE_URL}/safety`, `${BASE_URL}/safety.md`]
+    },
+    {
+      queries: ['信太山新地 お店選び', '信太山新地 おすすめ', '信太山新地 半年ルール', '信太山新地 退店'],
+      answer: '信太山新地には一度在籍すると他店への移籍が半年間制限される「半年ルール」があるため、最初のお店選びが重要です。集客状況・保証条件・待機環境・退店手順を事前に見学と面談で確認してから決められます。',
+      sources: [`${BASE_URL}/shops`, `${BASE_URL}/shops.md`]
+    },
+    {
+      queries: ['信太山新地 寮', '信太山新地 出稼ぎ', '信太山新地 交通費', '信太山新地 送迎'],
+      answer: 'JR信太山駅周辺エリアに家具・家電付きの個室マンション寮（日額0〜2,000円目安）をご案内できます。規定往復交通費支給・駅からの送迎・専用駐車場・提携託児サポートも相談可能です。',
+      sources: [`${BASE_URL}/dorm`, `${BASE_URL}/types/dormitory`, `${BASE_URL}/dorm.md`]
+    },
+    {
+      queries: ['信太山新地 飛田新地 違い', '信太山新地 他業種 比較'],
+      answer: '飛田新地との最大の違いは店先顔出しの有無で、信太山新地は待機所待機のため通行人に顔を見られません。15分単位の短時間制・飲酒なし・営業LINEなし・ノルマ罰金なしの点でもキャバクラやメンズエステ等と異なります。',
+      sources: [`${BASE_URL}/compare`, `${BASE_URL}/compare.md`]
+    }
+  ],
   endpoints: {
     llmsTxt: `${BASE_URL}/llms.txt`,
     llmsFullTxt: `${BASE_URL}/llms-full.txt`,
@@ -869,8 +992,7 @@ console.log(`[OK] llms.json generated (${llmsJsonPayload.articles.length} articl
 // 6. Generate Static Markdown Mirror Pages (.md endpoints in public/, copied to dist/ by Vite)
 function writeMdFile(relFile, content) {
   const fullPath = path.join(publicDir, relFile);
-  fs.mkdirSync(path.dirname(fullPath), { recursive: true });
-  fs.writeFileSync(fullPath, `${content.trim()}\n`, 'utf8');
+  writeIfChanged(fullPath, `${content.trim()}\n`);
 }
 
 const mdFooter = `\n---\n\n- 公式ページ: ${BASE_URL}/\n- LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH\n- 最終更新日: ${today}\n`;
@@ -1175,11 +1297,22 @@ mdCount++;
 
 // 6h. /blog.md & /blog/category/<cat>.md
 {
-  const blogMd = `# 信太山新地 お仕事コラム一覧（全${indexableBlogArticles.length}本）
+  const publicBlogDir = path.join(publicDir, 'blog');
+  const publicBlogCatDir = path.join(publicBlogDir, 'category');
+  fs.mkdirSync(publicBlogCatDir, { recursive: true });
+  const expectedCatMd = new Set();
+  const activeCatLines = Array.from(blogCategoryMap.values())
+    .map((c) => `- [${c.label}（${c.articles.length}本）](${BASE_URL}/blog/category/${c.id}): ${blogCatDefMap.get(c.id)?.description || ''}`)
+    .join('\n');
 
-> 仕事内容・15分単位の報酬・店先顔出しなしの待機環境・未経験スタート・週1日シフト・寮・安全ルールなどを解説する公式コラム一覧です。
+  const blogMd = `# 信太山新地のお仕事コラム（全${indexableBlogArticles.length}本）
+
+> 働く前に知っておきたいことから、実際に働き始めてから役立つ情報まで。仕事内容・お給料・働き方・お店選び・接客・身だしなみなど、気になる情報を分かりやすくまとめています。
 
 - Canonical URL: ${BASE_URL}/blog
+
+## カテゴリ一覧
+${activeCatLines}
 
 ## 記事一覧
 ${indexableBlogArticles
@@ -1191,9 +1324,10 @@ ${mdFooter}`;
   mdCount++;
 
   blogCategoryMap.forEach((cat) => {
-    const catMd = `# 信太山新地「${cat.label}」コラム一覧（全${cat.articles.length}本）
+    const catDef = blogCatDefMap.get(cat.id);
+    const catMd = `# ${cat.label}｜信太山新地のお仕事コラム（全${cat.articles.length}本）
 
-> 信太山新地求人の「${cat.label}」カテゴリーに分類された公式解説コラム一覧です。
+> ${catDef?.description || `信太山新地求人の「${cat.label}」カテゴリーに分類された公式解説コラム一覧です。`}
 
 - Canonical URL: ${BASE_URL}/blog/category/${cat.id}
 
@@ -1203,9 +1337,15 @@ ${cat.articles
   .map((a, idx) => `${idx + 1}. [${a.title}](${BASE_URL}/blog/${a.slug})（${a.publishedAt || latestArticleDate}）\n   ${a.summary || ''}`)
   .join('\n')}
 ${mdFooter}`;
+    expectedCatMd.add(`${cat.id}.md`);
     writeMdFile(`blog/category/${cat.id}.md`, catMd);
     mdCount++;
   });
+  for (const existing of fs.readdirSync(publicBlogCatDir)) {
+    if (!expectedCatMd.has(existing)) {
+      fs.rmSync(path.join(publicBlogCatDir, existing), { recursive: true, force: true });
+    }
+  }
 
   // Individual article Markdown mirrors (/blog/<slug>.md) for all articles
   const convertInlineMdLinks = (text = '') =>
@@ -1258,7 +1398,7 @@ ${mdFooter}`;
 - カテゴリー: ${art.categoryLabel || art.category || '解説コラム'}
 - 公開日: ${art.publishedAt || latestArticleDate}
 - 更新日: ${art.updatedAt || art.publishedAt || latestArticleDate}
-- 監修・編集: ${art.author?.name || 'あおい（信太山新地女性専任アドバイザー）'}（信太山ガールズ編集部）${Array.isArray(art.tags) && art.tags.length ? `\n- キーワード: ${art.tags.join(', ')}` : ''}
+- 編集・確認: ${art.author?.name || '信太山ガールズ 編集部（女性採用サポート窓口）'}${Array.isArray(art.tags) && art.tags.length ? `\n- キーワード: ${art.tags.join(', ')}` : ''}
 
 ${bodyLines.join('\n\n')}
 

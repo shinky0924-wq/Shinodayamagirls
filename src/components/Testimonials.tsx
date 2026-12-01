@@ -355,23 +355,24 @@ export default function Testimonials({ onCtaclick }: TestimonialsProps) {
                     </dl>
 
                     {/* Expandable Detailed Q&A */}
-                    {isOpen && (
-                      <div className="pt-3 border-t border-[#EFE2E7] space-y-2.5">
-                        {cast.qas.map((qa) => (
-                          <div
-                            key={qa.qNumber}
-                            className="bg-[#FFF6F8] rounded-xl p-3 border border-[#F0DFE5]"
-                          >
-                            <p className="font-bold text-xs text-[#333333] mb-1">
-                              {qa.qNumber}. {qa.question}
-                            </p>
-                            <p className="text-xs text-[#4A4A4A] leading-relaxed">
-                              {qa.answer}
-                            </p>
-                          </div>
-                        ))}
-                      </div>
-                    )}
+                    <div
+                      hidden={!isOpen}
+                      className={isOpen ? 'pt-3 border-t border-[#EFE2E7] space-y-2.5' : 'hidden'}
+                    >
+                      {cast.qas.map((qa) => (
+                        <div
+                          key={qa.qNumber}
+                          className="bg-[#FFF6F8] rounded-xl p-3 border border-[#F0DFE5]"
+                        >
+                          <p className="font-bold text-xs text-[#333333] mb-1">
+                            {qa.qNumber}. {qa.question}
+                          </p>
+                          <p className="text-xs text-[#4A4A4A] leading-relaxed">
+                            {qa.answer}
+                          </p>
+                        </div>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
@@ -380,6 +381,7 @@ export default function Testimonials({ onCtaclick }: TestimonialsProps) {
                   <button
                     type="button"
                     onClick={() => toggleCard(cast.id)}
+                    aria-expanded={isOpen}
                     id={`interview-toggle-btn-${cast.id}`}
                     className="w-full py-2.5 px-4 rounded-xl bg-[#FFF6F8] hover:bg-[#FCE8EF] text-[#A65D79] font-bold text-xs sm:text-sm border border-[#EFE2E7] transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
                   >

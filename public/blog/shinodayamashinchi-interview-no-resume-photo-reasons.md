@@ -3,10 +3,10 @@
 > 一般的なアルバイトや他の夜職と違い、「履歴書不要・写真撮影なし」と書かれている信太山新地の求人。「持ち物が少なすぎて逆に不安…」と感じる方のために、なぜ書類や写真がいらないのかというプライバシー上の理由と、当日の本人確認で必ず必要になる公的身分証について解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-no-resume-photo-reasons
-- カテゴリー: 未経験
+- カテゴリー: 応募・面接
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 履歴書不要, 宣材写真なし, 身分証明書, 面接の持ち物, プライバシー保護
 
 求人ページに書かれた「履歴書不要」「宣材写真なし・その日から体入OK」という案内を見て、「普通のバイトみたいに学歴や職歴を書かなくていいって本当？」「写真も撮らないのにどうやってお店で紹介されるの？」と不思議に思う方はとても多いです。実はこれ、働く女性のプライバシーを何より守るために定着している信太山新地ならではの仕組みです。
@@ -37,6 +37,16 @@ A. 当日の確認のみで、本入店されない場合や退店後の個人�
 
 写真の有無や個人情報の扱いについてさらに詳しく知りたい方は、[宣材写真なし・写メ日記ゼロの仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-panel-photo-no-diary-privacy)や[応募資格・満20歳ルールの詳細](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)もあわせてお読みください。
 
+## まとめ：「履歴書も宣材写真も不要って本当の事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 履歴書や宣材写真が不要なのは、職歴・住所の紙データや顔写真を一切残さず身バレを防ぐための配慮です
+- 一方で法令遵守のため、満20歳以上・日本国籍であることを確かめる公的な顔写真付き身分証の原本は必須です
+- 面接は普段着のまま15〜30分程度で終わるため、見学や相談だけでも手ぶらに近い感覚でお越しいただけます（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -49,4 +59,4 @@ A. 当日の確認のみで、本入店されない場合や退店後の個人�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

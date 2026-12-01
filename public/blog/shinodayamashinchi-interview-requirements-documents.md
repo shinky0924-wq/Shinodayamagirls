@@ -5,8 +5,8 @@
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-requirements-documents
 - カテゴリー: 応募・面接
 - 公開日: 2026-08-29
-- 更新日: 2026-08-29
-- 監修・編集: あおい（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 面接準備, 必要書類, 顔写真付き身分証, 手ぶら面接, 応募資格, 採用基準
 
 信太山新地の面接に応募する際、「身分証明書は何が必要？」「何か特別な書類を取らないといけないの？」と気になる女性は多いはずです。信太山新地では、運転免許証やマイナンバーカード、パスポートなどの【顔写真付き公的身分証明書】が1点あれば、即日面接・即日体験入店が可能です。住民票は必須ではありませんので、お財布に身分証を入れて手ぶらでお越しいただけます。本記事では、応募資格と必要書類、面接時のポイントを分かりやすく解説します。
@@ -38,8 +38,6 @@ A. はい、運転免許証やマイナンバーカード、パスポートな�
 ### Q. 健康保険証しか持っていない場合はどうすればいいですか？
 A. 顔写真がない身分証（保険証など）の場合は、学生証や社員証、クレジットカード、年金手帳などの補助書類と組み合わせることで確認可能な場合があります。事前に公式LINEにてご相談いただければ女性スタッフが丁寧に対応いたします。
 
-さらに詳しい条件や全体の仕組みを確認したい方は、公式の[面接・体験入店の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)、関連コラムの[「【カフェで気軽に相談】対面・LINEでOK！信太山新地の不安を全部解消する個別カウンセリング」](https://osaka-shinodayamashinchi-recruit.com/blog/cafe-line-counseling-support-guide)もあわせてご参照ください。
-
 ## まとめ：顔写真付き身分証1点でお気軽にどうぞ
 
 信太山新地は履歴書不要、顔写真付き身分証1点でお気軽にご応募いただけます。気になることは公式LINEから何でも気軽にお問い合わせください。
@@ -51,6 +49,8 @@ A. 運転免許証やマイナンバーカード、パスポートなどの顔�
 A. 結論：履歴書は一切不要です。顔写真付き身分証のみご持参いただければ即日面接・体入が可能です。
 
 顔写真付き身分証1点をお持ちいただければ、履歴書不要・私服手ぶらで即日面接＆体入が可能です。安心の老舗旅館直営・信太山新地の当店へぜひ公式LINEよりご応募ください。
+
+関連する公式ガイドの詳細は、[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)からご確認いただけます。
 
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
@@ -64,4 +64,4 @@ A. 結論：履歴書は一切不要です。顔写真付き身分証のみご�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

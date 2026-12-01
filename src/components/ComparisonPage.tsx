@@ -137,7 +137,7 @@ export default function ComparisonPage({
             'name': title,
             'description': rawDesc,
             'url': canonicalUrl,
-            'dateModified': getIsoLastUpdated(),
+            'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
             'inLanguage': 'ja-JP',
             'speakable': {
               '@type': 'SpeakableSpecification',
@@ -589,12 +589,17 @@ export default function ComparisonPage({
                           }`}
                         />
                       </button>
-                      {isOpen && (
-                        <div className="px-4 pb-4 pt-2 border-t border-rose-100/70 text-xs sm:text-sm text-zinc-600 leading-relaxed flex items-start gap-2 bg-rose-50/25">
-                          <span className="text-[#E5004F] font-extrabold shrink-0">A.</span>
-                          <p>{faq.a}</p>
-                        </div>
-                      )}
+                      <div
+                        hidden={!isOpen}
+                        className={
+                          isOpen
+                            ? 'px-4 pb-4 pt-2 border-t border-rose-100/70 text-xs sm:text-sm text-zinc-600 leading-relaxed flex items-start gap-2 bg-rose-50/25'
+                            : 'hidden'
+                        }
+                      >
+                        <span className="text-[#E5004F] font-extrabold shrink-0">A.</span>
+                        <p>{faq.a}</p>
+                      </div>
                     </div>
                   );
                 })}
@@ -688,12 +693,17 @@ export default function ComparisonPage({
                       }`}
                     />
                   </button>
-                  {isOpen && (
-                    <div className="px-4 sm:px-5 pb-4 sm:pb-5 pt-2.5 border-t border-rose-50 text-xs sm:text-sm text-zinc-600 leading-relaxed flex items-start gap-2.5 bg-rose-50/20">
-                      <span className="text-[#E5004F] font-extrabold shrink-0">A.</span>
-                      <p>{faq.a}</p>
-                    </div>
-                  )}
+                  <div
+                    hidden={!isOpen}
+                    className={
+                      isOpen
+                        ? 'px-4 sm:px-5 pb-4 sm:pb-5 pt-2.5 border-t border-rose-50 text-xs sm:text-sm text-zinc-600 leading-relaxed flex items-start gap-2.5 bg-rose-50/20'
+                        : 'hidden'
+                    }
+                  >
+                    <span className="text-[#E5004F] font-extrabold shrink-0">A.</span>
+                    <p>{faq.a}</p>
+                  </div>
                 </div>
               );
             })}

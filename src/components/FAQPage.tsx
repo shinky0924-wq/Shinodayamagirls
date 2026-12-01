@@ -69,7 +69,7 @@ export default function FAQPage({
             description:
               '信太山新地求人・信太山求人のよくある質問全66問を11カテゴリーで分かりやすく整理。未経験の面接・顔出しなしの待機環境・日払い給料・個室寮・身バレ対策・週1日シフト・半年ルールなど働く前の疑問に公式がお答えします。',
             url: 'https://osaka-shinodayamashinchi-recruit.com/faq',
-            dateModified: getIsoLastUpdated(),
+            dateModified: `${getIsoLastUpdated()}T00:00:00+09:00`,
             inLanguage: 'ja-JP',
             speakable: {
               '@type': 'SpeakableSpecification',
@@ -505,20 +505,25 @@ export default function FAQPage({
                         </div>
                       </button>
 
-                      {isOpen && (
-                        <div className="px-4 sm:px-5 pb-4 pt-1 border-t border-[#F0DDE4]/60 bg-[#E6F4EA]/30">
-                          <div className="flex items-start gap-3 pt-2.5">
-                            <span className="w-6 h-6 rounded-full bg-emerald-600 text-white font-black text-xs flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
-                              A
-                            </span>
-                            <div className="flex-1 min-w-0">
-                              <p className="text-xs sm:text-sm text-[#333333] leading-relaxed font-medium">
-                                {item.a}
-                              </p>
-                            </div>
+                      <div
+                        hidden={!isOpen}
+                        className={
+                          isOpen
+                            ? 'px-4 sm:px-5 pb-4 pt-1 border-t border-[#F0DDE4]/60 bg-[#E6F4EA]/30'
+                            : 'hidden'
+                        }
+                      >
+                        <div className="flex items-start gap-3 pt-2.5">
+                          <span className="w-6 h-6 rounded-full bg-emerald-600 text-white font-black text-xs flex items-center justify-center shrink-0 mt-0.5 shadow-2xs">
+                            A
+                          </span>
+                          <div className="flex-1 min-w-0">
+                            <p className="text-xs sm:text-sm text-[#333333] leading-relaxed font-medium">
+                              {item.a}
+                            </p>
                           </div>
                         </div>
-                      )}
+                      </div>
                     </div>
                   );
                 })

@@ -49,9 +49,12 @@ export function formatBlogSeoTitle(articleTitle: string): string {
  */
 export function formatMetaDescription(rawDescription?: string, fallback: string = ''): string {
   const base = (rawDescription || fallback).replace(/\s+/g, ' ').trim();
-  const normalized = base.length > 0 && base.length < 120
+  let normalized = base.length > 0 && base.length < 120
     ? `${base.replace(/。$/, '')}。信太山新地の老舗旅館直営公式求人「信太山ガールズ」が詳しく解説します。`
     : base;
+  if (normalized.length > 0 && normalized.length < 105) {
+    normalized = `${normalized.replace(/。$/, '')}。仕事内容・日払い給料・待機環境・応募前確認点もわかりやすくご案内。`;
+  }
   if (normalized.length <= 158) return normalized;
   const sliced = normalized.slice(0, 155);
   const lastPeriod = sliced.lastIndexOf('。');
@@ -194,7 +197,7 @@ export function updatePageSeo(config: SeoConfig) {
   // 6. Clean up stale route schemas during SPA navigation & inject updated JSON-LD
   const isHomeRoute = canonical === `${BASE_SITE_URL}/` || canonical === BASE_SITE_URL;
   const STALE_IDS = ['dynamic-page-seo-schema', 'prerender-breadcrumb-schema', 'prerender-entity-schema', 'subpage-base-schema'];
-  if (!isHomeRoute) {
+  if (!isHomeRoute || config.jsonLd) {
     STALE_IDS.push('root-structured-data');
   }
   for (const id of STALE_IDS) {

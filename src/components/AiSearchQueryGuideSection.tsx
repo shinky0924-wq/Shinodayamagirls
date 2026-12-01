@@ -61,7 +61,7 @@ export default function AiSearchQueryGuideSection({
             信太山新地 お仕事キーワード別｜公式要点まとめ
           </h1>
           <p className="text-sm sm:text-base text-[#555555] leading-relaxed text-pretty">
-            「給料」「未経験」「仕事内容」「待機方法・身バレ対策」「短期バイト・Wワーク」「寮・出稼ぎ」など、応募前によく調べられるポイントを結論からお伝えします。
+            「バイト」「未経験」「給料・日払い」「仕事内容」「顔出しなし・身バレ」「年齢・30代」「怖い・安全性」「お店選び・半年ルール」「寮・出稼ぎ」など、応募前によく調べられるポイントを結論からお伝えします。
           </p>
         </header>
 

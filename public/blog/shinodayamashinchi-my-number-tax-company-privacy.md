@@ -3,10 +3,10 @@
 > 会社員やパート・アルバイトを続けながら信太山新地で副収入を作るとき、いちばん怖いのが「税金の通知で会社に副業がバレること」。マイナンバーの提出は必要か、確定申告書の「自分で納付（普通徴収）」はどこをチェックするのか、失敗しない手順をわかりやすく整理しました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-my-number-tax-company-privacy
-- カテゴリー: 身バレ・安全
+- カテゴリー: 身バレ・プライバシー
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 確定申告, 住民税普通徴収, マイナンバー, 昼職バレ対策, 副業
 
 「お給料は即日全額現金手渡しで、天引きもなし」と聞くと身バレしにくそうで安心する一方、年度末が近づくと頭をよぎるのが税金のことです。「もし会社に『住民税が急に増えました』と通知が届いたらどうしよう」「そもそもマイナンバーをお店に出す必要はあるの？」という不安に、実務ベースでお答えします。
@@ -37,6 +37,10 @@ A. 市区町村から届く封筒には「住民税納税通知書」と書か�
 
 社会保険や扶養・開業届まわりも含めて確認したい方は、[国民健康保険・年金の切り替えガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-fulltime-health-insurance-pension)や[開業届・税金ルール整理](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kaigyo-invoice-tax-basics)も参考にしてください。
 
+※保証制度・お祝い金・交通費・寮などの利用条件や詳細は、出勤日数・時間帯・空き状況によって異なるため、応募前に必ずお店へ直接ご確認ください。
+
+関連する公式ガイドの詳細は、[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -49,4 +53,4 @@ A. 市区町村から届く封筒には「住民税納税通知書」と書か�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

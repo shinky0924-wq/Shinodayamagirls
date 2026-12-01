@@ -3,10 +3,10 @@
 > 「未経験でも絶対毎日10〜15万円保証！」「面接なしで新幹線すぐ乗って！」とSNSや求人サイトで極端な甘い言葉を並べる募集を見て、何が本当で何が怪しいのか分からなくなっていませんか？応募前のLINEの段階で危ない窓口を見分ける5つのチェック基準をお伝えします。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-too-good-to-be-true-recruit-red-flags
-- カテゴリー: 身バレ・安全
+- カテゴリー: 安全・トラブル対策
 - 公開日: 2026-11-25
-- 更新日: 2026-11-25
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 求人詐欺対策, 悪質スカウト見分け方, 保証の嘘本当, 直営店選び, 安全確認
 
 高収入の求人を探してスマホを見ていると、目を引く大きな数字や「誰でも楽して稼げる！」というキャッチコピーばかりが並んで、かえって何が本当か信じられなくなってしまいますよね。大切なお時間と体を使って働く場所だからこそ、危ない誘いに引っかからないための現実的な見分け方を持っておくことが大切です。
@@ -39,6 +39,8 @@ A. 紹介所を通すとお店側が紹介料を支払う分、条件面の行�
 
 直営応募と紹介所の違いや質問テンプレートは、[直接応募 vs スカウト比較](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-direct-apply-vs-scout-guide)や[応募前LINEで聞くべき7つの質問](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-line-consult-questions-list)もあわせてお読みください。
 
+関連する公式ガイドの詳細は、[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -51,4 +53,4 @@ A. 紹介所を通すとお店側が紹介料を支払う分、条件面の行�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

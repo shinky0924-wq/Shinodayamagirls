@@ -3,10 +3,10 @@
 > 「私、人見知りで口下手だから、お客様と二人きりになったとき何を話せばいいか分からない…」と不安な未経験女性へ。実は信太山新地の15分・30分コースでは面白トークは不要。お客様に気持ちよく話してもらう「聞き上手の相槌」と、そのまま使える自然なフレーズ集を紹介します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips
-- カテゴリー: 未経験
+- カテゴリー: 接客テクニック
 - 公開日: 2026-11-18
-- 更新日: 2026-11-18
-- 監修・編集: 信太山ガールズ 編集部（女性採用サポート窓口）（信太山ガールズ編集部）
+- 更新日: 2026-11-26
+- 編集・確認: 信太山ガールズ 編集部（女性採用サポート窓口）
 - キーワード: 人見知り, 口下手, 会話のコツ, 15分コース, 未経験
 
 結論から言うと、人見知りや口下手であっても信太山新地で働くうえで不利になることはほとんどありません。むしろ「マシンガントークで喋り続ける女性」よりも「ニコニコ微笑みながら穏やかに話を聞いてくれる女性」を好まれる40〜60代の常連様が多く、15分〜30分の短いコースでは挨拶と2〜3個の優しい相槌フレーズさえ覚えておけば、沈黙に困ることなく喜ばれるおもてなしができます。
@@ -49,6 +49,16 @@ A. 寄り添って微笑んだり、ゆっくり息を整えたりする穏や�
 
 15分〜60分コースのリアルなタイムスケジュールや接客の流れは、[接客時間と流れの解説](https://osaka-shinodayamashinchi-recruit.com/blog/service-time-minutes-table-turning-mechanism)や、[接客範囲とNG行為の伝え方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-service-scope-rules-guide)、[未経験安心ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)もあわせてご参照ください。
 
+## まとめ：人見知り・口下手でも大丈夫の事前確認ポイント
+
+仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+
+- 基本は15分〜30分の短時間完結：お着替えや清拭・メインの接客の時間を除くと、純粋にお話しする時間は入室〜移動の数分間と終わりの数分間が中心です
+- 入室・お迎えのひと言：「はじめまして、◯◯（源氏名）です。今日は暑い（寒い）中ありがとうございます」
+- 目を見てゆっくりうなずく：相手が話している間はスマホを見たりキョロキョロせず、穏やかに微笑んでうなずく（※詳細条件は事前にお店への確認が必要です）
+
+詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -61,4 +71,4 @@ A. 寄り添って微笑んだり、ゆっくり息を整えたりする穏や�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-11-25
+- 最終更新日: 2026-12-01

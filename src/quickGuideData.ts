@@ -104,13 +104,46 @@ export const QUERY_SUMMARY_CARDS: QuerySummaryCard[] = [
   },
   {
     id: 'q-parttime',
-    queryLabel: '信太山新地 バイト・短期・学生Wワーク',
-    questionHeading: '信太山新地は短期バイトや週1日・学生・昼職の掛け持ち（Wワーク）でも働けますか？',
+    queryLabel: '信太山新地 バイト・短期・副業Wワーク',
+    questionHeading: '信太山新地は短期バイトや週1日・学生・昼職の副業（Wワーク）でも働けますか？',
     directAnswer:
-      '結論：アルバイト感覚での短期勤務や単発、週1日・1日3〜4時間のスキマ勤務も相談可能です。完全自由出勤制で出勤ノルマ・罰金・連絡先交換・営業LINEがなく、ネット顔出しもしないため昼職や学業とのWワークでも身バレを抑えて即日日払いで働けます。',
+      '結論：アルバイト感覚での短期勤務や単発、週1日・1日3〜4時間のスキマ勤務も相談可能です。完全自由出勤制で出勤ノルマ・罰金・連絡先交換・営業LINEがなく、ネット顔出しもしないため昼職や学業との副業（Wワーク）でも身バレを抑えて即日日払いで働けます。',
     targetPath: '/types/short-term',
     targetLabel: '短期・単発・3時間バイトガイドを見る',
     actionType: 'workstyle',
     workstyleSlug: 'short-term',
+  },
+  {
+    id: 'q-age',
+    queryLabel: '信太山新地 年齢・30代・40代・容姿',
+    questionHeading: '信太山新地は何歳から働けますか？30代・40代や容姿に自信がなくても大丈夫？',
+    directAnswer:
+      '結論：法令および組合規約により満20歳以上の女性が対象（20歳未満・高校生不可）で、20代だけでなく30代・40代の女性からのご相談・応募も受け付けています。モデルのような容姿は必須ではなく、清潔感や落ち着いた接客を重視するためご自身の雰囲気に合わせて相談できます。',
+    targetPath: '/requirements',
+    targetLabel: '応募資格・年齢条件の詳細を見る',
+    actionType: 'topic',
+    topicId: 'requirements',
+  },
+  {
+    id: 'q-safety-risk',
+    queryLabel: '信太山新地 怖い・危険・安全衛生',
+    questionHeading: '信太山新地は怖い・危険って本当？安全ルールや衛生面・罰金ノルマの有無は？',
+    directAnswer:
+      '結論：事前見学・説明だけで納得できなければその場で辞退でき、出勤ノルマや罰金・強制は一切ありません。客室での避妊具（コンドーム）着用は100%厳守とし、安全規約違反や飲酒・無理な要求は全面禁止のため、不安な点は応募前に女性スタッフへ確認できます。',
+    targetPath: '/safety',
+    targetLabel: '安全ルール・衛生管理体制を見る',
+    actionType: 'topic',
+    topicId: 'safety',
+  },
+  {
+    id: 'q-shops-rule',
+    queryLabel: '信太山新地 お店選び・半年ルール・退店',
+    questionHeading: '失敗しない信太山新地のお店選びと「半年ルール」・退店時の注意点は？',
+    directAnswer:
+      '結論：信太山新地には一度在籍すると他店への移籍が半年間制限される「半年ルール」があるため、最初のお店選びが重要です。集客状況や保証条件・待機環境・スタッフ対応を事前の見学と面談で比較確認し、退店や休職の申し出方法も応募前に書面と口頭で確認できます。',
+    targetPath: '/shops',
+    targetLabel: 'お店選び・半年ルール解説を見る',
+    actionType: 'topic',
+    topicId: 'shops',
   },
 ];

@@ -40,6 +40,7 @@ const BlogView = lazy(() => import('./components/BlogView'));
 import { getStoredSiteContent, SiteContent } from './siteContent';
 import { LINE_OFFICIAL_URL } from './data';
 import { updatePageSeo, getIsoLastUpdated } from './seo';
+import { getRootStructuredData } from './rootStructuredData';
 import { initAnalytics, trackPageView, trackLineCtaClick } from './analytics';
 
 type AppTab = 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'notfound';
@@ -318,17 +319,18 @@ export default function App() {
     if (currentTab === 'recruit') {
       updatePageSeo({
         title: '信太山新地 求人・バイト｜信太山ガールズ【お店直接募集】顔出しなし15分3,800円〜即日日払い',
-        description: '信太山ガールズ（大阪府和泉市・信太山新地）の公式直接募集サイトです。店先での顔出しなし・15分3,800円〜の明確な報酬・即日全額現金日払い。仕事内容・お給料・待遇・働き方・サポート体制まで応募前に丁寧にご案内します。',
+        description: '信太山ガールズ（大阪府和泉市・信太山新地）の公式直接募集サイトです。未経験からのバイトも安心の店先顔出しなし・15分3,800円〜の明確な報酬・即日全額現金日払い。仕事内容・給料・週1勤務・身バレ対策まで丁寧にご案内します。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/',
         ogImage: '/images/hero_woman_search_pc.jpg',
         ogType: 'website',
         modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
-        markdownUrl: '/index.html.md'
+        markdownUrl: '/index.html.md',
+        jsonLd: getRootStructuredData(getIsoLastUpdated())
       });
     } else if (currentTab === 'quick-guide') {
       updatePageSeo({
-        title: '信太山新地 お仕事キーワード別要点まとめ｜給料・未経験・仕事内容【公式】',
-        description: '信太山新地の求人・お店直接募集・給料・日払い・未経験・仕事内容・待機方法（顔出しなし）・週1日シフト・個室寮や出稼ぎ・飛田新地との違いなど、応募前によく検索されるキーワード別に結論をわかりやすくまとめました。公式LINEでの無料事前相談も随時受付中です。',
+        title: '信太山新地 お仕事キーワード別要点まとめ｜バイト・未経験・給料【公式】',
+        description: '信太山新地の求人・バイト・未経験・給料・日払い・仕事内容・顔出しなし身バレ対策・週1日・年齢（30代・40代）・怖いや危険の安全性・お店選び（半年ルール）・寮や出稼ぎまで、女性が検索しやすいキーワード別に公式結論をまとめました。LINE相談歓迎。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/quick-guide',
         ogImage: '/images/col_search_phone_jp_1792475574840.webp',
         ogType: 'website',
@@ -343,7 +345,7 @@ export default function App() {
               'name': '信太山新地 お仕事キーワード別｜公式要点まとめ',
               'description': '信太山新地の求人・給料・未経験・仕事内容・待機方法・働き方・寮出稼ぎ・他業種比較について公式結論をまとめたページ',
               'url': 'https://osaka-shinodayamashinchi-recruit.com/quick-guide',
-              'dateModified': getIsoLastUpdated(),
+              'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
               'inLanguage': 'ja-JP',
               'speakable': {
                 '@type': 'SpeakableSpecification',
@@ -400,7 +402,7 @@ export default function App() {
               'name': ONAYAMI_PAGE_META.pageTitle,
               'description': ONAYAMI_PAGE_META.metaDescription,
               'url': ONAYAMI_PAGE_META.canonicalUrl,
-              'dateModified': getIsoLastUpdated(),
+              'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
               'inLanguage': 'ja-JP',
               'speakable': {
                 '@type': 'SpeakableSpecification',
