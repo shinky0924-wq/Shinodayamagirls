@@ -42,4 +42,4 @@ A. 「新しい進路に進む」「体調を優先したい」など簡単な�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-01
+- 最終更新日: 2026-12-02

@@ -53,4 +53,4 @@ A. 市区町村から届く封筒には「住民税納税通知書」と書か�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-01
+- 最終更新日: 2026-12-02
