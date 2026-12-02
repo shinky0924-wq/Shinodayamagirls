@@ -1,5 +1,575 @@
 [
   {
+    "slug": "shinodayamashinchi-daiichiinshou-zentai-inshou-taisetsu",
+    "title": "信太山新地で第一印象だけでなく、接客全体の印象を大切にする方法",
+    "summary": "最初の一瞬が良くても途中で気を抜くと台無しに、逆に最初少し緊張しても最後が良ければ最高の印象に変わります。入室から退室まで一貫した接客印象の作り方を解説。",
+    "eyeCatch": "/images/blog_cat30_whole_impression_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-isogashii-hi-awatanai-junbi-list",
+    "title": "信太山新地で忙しい日でも慌てないための出勤準備リスト",
+    "summary": "昼職のあとそのまま出勤する日や、家から急いで出る朝でも忘れ物・遅刻・メイク崩れで慌てないための出勤準備リスト。バッグの整理術と前日5分の仕込みを紹介。",
+    "eyeCatch": "/images/blog_cat30_quick_list_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-seiketsukan-tamotsu-shuukan",
+    "title": "信太山新地で清潔感を保つために習慣にしたいこと",
+    "summary": "リピートされる女性に欠かせない絶対条件「清潔感」。派手な美容整形や高価なコスメよりも確実に印象を良くする、爪・髪・口元・香り・姿勢の毎日習慣を解説します。",
+    "eyeCatch": "/images/blog_cat30_beauty_prep_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kisetsu-minaosu-midashinami",
+    "title": "信太山新地で季節によって見直したい身だしなみのポイント",
+    "summary": "夏の汗・湿気対策、冬の乾燥・静電気対策など、季節が変われば快適な身だしなみのポイントも変わります。1年中いつでも清潔感と心地よさを保つ季節別の工夫を解説。",
+    "eyeCatch": "/images/blog_cat30_seasonal_groom_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-jibun-ni-niau-funiki-kangaekata",
+    "title": "信太山新地で自分に似合う雰囲気を見つけるための考え方",
+    "summary": "流行のメイクや誰かの真似をするより、自分の顔立ちや性格に合う雰囲気を作ったほうがずっと魅力的に見えます。信太山新地で選ばれやすい似合わせの見つけ方を解説。",
+    "eyeCatch": "/images/blog_cat30_personal_aura_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shukkinmae-junbi-kimochi-totonoeru",
+    "title": "信太山新地で出勤前の準備で仕事への気持ちを整える方法",
+    "summary": "「行きたくないな」という憂鬱さや緊張をほぐし、気持ちよく出勤スイッチを入れるための準備ルーティン。音楽・香り・お気に入りの飲み物など心の整え方を紹介します。",
+    "eyeCatch": "/images/blog_cat30_prework_mirror_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kekka-kiroku-kongo-mokuhyou",
+    "title": "信太山新地で仕事の結果を記録して今後の目標に活かす方法",
+    "summary": "即日現金日払いはお財布が潤う反面、手元の収支を見失いがち。プライバシーに配慮しながら出勤回数や手取り結果を見える化し、次の目標計画を賢く立てる方法を解説します。",
+    "eyeCatch": "/images/blog_cat30_income_log_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shuunyuu-dake-erabanai-kakunin",
+    "title": "信太山新地で収入だけでお店を選ばないために確認したいこと",
+    "summary": "「時給やバック率が高いから」だけで決めて後悔しないために。実際の集客バランス、天引きの有無、仲居さん・スタッフの人柄、清潔感などお店選びで本当に見るべき項目を解説。",
+    "eyeCatch": "/images/blog_cat30_shop_criteria_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-koushuunyuu-mae-kibou-seiri",
+    "title": "信太山新地で高収入を目指す前に整理しておきたい自分の希望",
+    "summary": "高収入という言葉だけに惹かれて後悔しないために。自分が本当に求めている金額・守りたいプライバシー・譲れない働き方の希望を応募前に整理しておく手順を解説。",
+    "eyeCatch": "/images/blog_cat30_high_goal_sort_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-tanjikan-juujitsu-junbi",
+    "title": "信太山新地で短時間勤務でも充実した仕事にするための準備",
+    "summary": "1日3時間〜4時間ほどの短時間シフトでも、しっかり稼げて満足感の高い勤務にするための工夫。到着時間の余裕、メイク・支度の効率化、集中力の保ち方を解説します。",
+    "eyeCatch": "/images/blog_cat30_short_shift_prep_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shuunyuu-antei-shinai-kakunin",
+    "title": "信太山新地で収入が安定しないときに確認したい働き方のポイント",
+    "summary": "「たくさん稼げる日と少ない日の差が激しい…」と感じる時に見直したい5つのポイント。出勤の規則性、時間帯の選び方、保証条件の確認、リピート定着のコツを整理。",
+    "eyeCatch": "/images/blog_cat30_income_stable_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-mokuhyou-kingaku-shukkin-keikaku",
+    "title": "信太山新地で目標金額から考える自分に合った出勤計画",
+    "summary": "「月〇〇万円手元に残したい」「〇ヶ月後までに目標額を貯めたい」から逆算して無理のない出勤日数とシフト時間を作る方法。報酬ルールを踏まえた堅実な計画を解説。",
+    "eyeCatch": "/images/blog_cat30_income_goal_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-keiken-tsugi-ikasu-furikaeri",
+    "title": "信太山新地で自分の経験を次の仕事に活かすための振り返り方",
+    "summary": "これまでの職歴や接客経験を単なる過去で終わらせず、信太山新地での働き方や次のステップへ活かすための整理方法。「できたこと・合わなかった環境」の棚卸しを解説。",
+    "eyeCatch": "/images/blog_cat30_career_review_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-nareteiru-hodo-mannerism-chuui",
+    "title": "信太山新地で慣れている女性ほど気をつけたい接客のマンネリ化",
+    "summary": "ベテラン・経験者ほど無意識にパターン化しやすい接客のクセ。「こなす」状態から抜け出し、お客様にも自分にも心地よい新鮮さを取り戻す実践ヒントを解説します。",
+    "eyeCatch": "/images/blog_cat30_veteran_fresh_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-keikensha-atarashii-yosa-ikasu",
+    "title": "信太山新地で経験者が新しいお店で自分の良さを活かす方法",
+    "summary": "経験者だから持っている「落ち着き」「会話力」「気配り」を新しい店舗で最大限に発揮するには？仲居さんへのアピール方法と新天地での立ち上がり方を解説します。",
+    "eyeCatch": "/images/blog_cat30_veteran_shine_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-izen-chigau-kankyou-kokorogamae",
+    "title": "信太山新地で以前の職場と違う環境で働くときの心構え",
+    "summary": "他エリアの風俗・キャバクラ・昼職など、これまでの職場と雰囲気やシステムが違う環境に飛び込む時の心構え。戸惑いを減らしてスムーズに馴染むコツを紹介します。",
+    "eyeCatch": "/images/blog_cat30_new_env_mind_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-blank-ake-shigoto-ishiki",
+    "title": "信太山新地でブランク明けの仕事で意識したいこと",
+    "summary": "しばらくお休みしていた後や久しぶりの夜のお仕事復帰で不安を感じている女性へ。体力の戻し方、感覚の取り戻し方、最初は無理しないシフトの組み方を解説します。",
+    "eyeCatch": "/images/blog_cat30_comeback_mind_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-keiken-tsunda-sekkyaku-kihon",
+    "title": "信太山新地で経験を積んだからこそ見直したい接客の基本",
+    "summary": "他業種やナイトワーク、新地での経験があるベテラン女性ほど、無意識の癖や慣れが出やすいもの。信太山新地で改めて大切にしたい接客の基本と初心の丁寧さを解説します。",
+    "eyeCatch": "/images/blog_cat30_experienced_woman_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-chance-nogasanai-junbi",
+    "title": "信太山新地で仕事のチャンスを逃さないために準備しておきたいこと",
+    "summary": "せっかく仲居さんから声がかかったのに支度が間に合わない、体調や持ち物で焦ってしまう…そんな機会ロスを防ぐための事前準備と待機中の心構えを解説します。",
+    "eyeCatch": "/images/blog_cat30_chance_prep_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kekka-koudou-tsugi-ikasu",
+    "title": "信太山新地で結果につながった行動を次の出勤にも活かす方法",
+    "summary": "たまたま喜ばれた対応や、うまくいった準備ルーティンを「自分の勝ちパターン」として定着させるコツ。再現性を高めて安定したリピートにつなげる方法を解説します。",
+    "eyeCatch": "/images/blog_cat30_action_reuse_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-choushi-yoi-ishiki-point",
+    "title": "信太山新地で仕事の調子が良いときに意識しておきたいこと",
+    "summary": "リピートが増えて仕事が順調なときほど大切にしたい「調子の維持」と「油断防止」。好調な流れをそのまま定着させて安定した人気につなげる考え方を解説します。",
+    "eyeCatch": "/images/blog_cat30_good_flow_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-jibun-ni-au-shigoto-mokuhyou",
+    "title": "信太山新地で自分に合った仕事の目標を設定する方法",
+    "summary": "他人の収入例やSNSの話に振り回されず、自分の生活・体力・希望期間にぴったりの目標を作る方法。短期目標と月間ペースの組み立て方を紹介します。",
+    "eyeCatch": "/images/blog_cat30_workstyle_goal_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-youbi-jikantai-minaosu-kangaekata",
+    "title": "信太山新地で出勤する曜日や時間帯を見直すときに考えたいこと",
+    "summary": "同じ働く時間でも、曜日や時間帯によってお客様の層や混み具合は異なります。自分のライフスタイルと収入効率を両立させるシフト見直しの考え方をわかりやすく解説。",
+    "eyeCatch": "/images/blog_cat30_strategy_plan_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kyakkanteki-shigoto-check",
+    "title": "信太山新地で自分の仕事を客観的に見るためのチェックポイント",
+    "summary": "主観だけで「良かった・ダメだった」と一喜一憂していませんか？出勤頻度・時間帯・身だしなみ・仲居さんとの連携・接客姿勢を冷静に見渡す客観チェックリストを公開。",
+    "eyeCatch": "/images/blog_cat30_objective_check_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-hannou-kidzuku-kansatsu-point",
+    "title": "信太山新地でお客様の反応から気づけることとは？接客中の観察ポイント",
+    "summary": "お客様の表情・視線・声のトーンから「今どう感じているか」をさりげなくキャッチする観察ポイント。気遣いのタイミングを外さず居心地を良くするコツを解説します。",
+    "eyeCatch": "/images/blog_cat30_observe_point_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-futatabi-raiten-riyuu-kangaeru",
+    "title": "信太山新地でお客様が再び来店したくなる理由を考えてみよう",
+    "summary": "一度出会ったお客様が「次も信太山新地へ行くなら、またあの子に会いたい」と思い出す瞬間とは？再来店を生む記憶の残り方と心地よい余韻の作り方を考察します。",
+    "eyeCatch": "/images/blog_cat30_return_reason_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-konomi-hitoshirezore-type-rikai",
+    "title": "信太山新地でお客様の好みは人それぞれ？タイプの違いを理解する方法",
+    "summary": "明るく話したい方、静かに癒やされたい方、丁寧な所作を好む方などお客様のタイプは様々。最初の挨拶から好みを見分け、無理なく寄り添う理解のコツを紹介します。",
+    "eyeCatch": "/images/blog_cat30_type_variety_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-igokochi-jikan-sugoshikata",
+    "title": "信太山新地でお客様が居心地よく感じる時間の過ごし方とは？",
+    "summary": "会話が途切れても気まずくならず、限られた時間が豊かに感じられる「居心地の良さ」の作り方。信太山新地の接客で大切にしたい間の取り方と気配りを解説します。",
+    "eyeCatch": "/images/blog_cat30_cozy_time_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-hajimete-mise-kinishiterukoto",
+    "title": "信太山新地で初めてのお店でお客様が気にしていることとは？",
+    "summary": "初めてお店に足を踏み入れたお客様が心の中で気にしているポイントとは？システムや雰囲気への緊張をほぐし、気持ちよく過ごしてもらうための接し方を整理しました。",
+    "eyeCatch": "/images/blog_cat30_first_guest_mind_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-okyakusama-anshinkan-point",
+    "title": "信太山新地でお客様はどんな女性に安心感を覚える？好印象につながるポイント",
+    "summary": "お客様が初対面のお部屋で「この子なら落ち着いて過ごせる」とホッとする瞬間とは？表情の柔らかさ、言葉遣いの丁寧さ、急かさないテンポなど安心感を生むポイントを解説。",
+    "eyeCatch": "/images/blog_cat30_guest_comfort_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-jibunniatta-teiki-minaoshi",
+    "title": "信太山新地で自分に合った働き方を続けるための定期的な見直し",
+    "summary": "生活状況や目標金額は少しずつ変化するもの。月1回の定期見直しで「シフト」「体調」「満足度」「人間関係」を点検し、いつまでも無理なく心地よく働く方法を解説。",
+    "eyeCatch": "/images/blog_repeat2_periodic_check_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-tsukare-tamenai-zengo-ishiki",
+    "title": "信太山新地で疲れをためないために出勤前後に意識したいこと",
+    "summary": "「出勤のたびにどっと疲れてしまう…」を防ぐために、出勤前のエネルギー準備と退勤後のリカバリー習慣をまとめました。足腰ケア・水分・睡眠のコツを解説します。",
+    "eyeCatch": "/images/blog_repeat2_recovery_care_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shigoto-private-kirikaeru",
+    "title": "信太山新地で仕事とプライベートを上手に切り替える方法",
+    "summary": "退勤後の帰り道まで仕事の反省を引きずったり、逆にお休みの日にソワソワしたりしていませんか？信太山新地でオン・オフのスイッチをパチッと切り替える実践法を解説。",
+    "eyeCatch": "/images/blog_repeat2_on_off_switch_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-nagaku-hataraku-hibi-shuukan",
+    "title": "信太山新地で長く働いている女性が大切にしたい日々の習慣",
+    "summary": "短期で燃え尽きるのではなく、自分の目標や生活に寄り添わせながら長く続けている女性にはどんなルーティンがある？心・体・お金・人間関係のシンプルな習慣を紹介。",
+    "eyeCatch": "/images/blog_repeat2_daily_grace_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-murina-onegai-mamoru-taiou",
+    "title": "信太山新地で無理なお願いをされたときに自分を守る対応方法",
+    "summary": "リピーターや初対面のお客様からルール外・負担のかかるお願いをされた時、トラブルにせずしっかり断るには？笑顔でかわす言い回しや仲居さんへのSOSの出し方を解説。",
+    "eyeCatch": "/images/blog_repeat2_safe_decline_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-private-mamorinagara-hataraku",
+    "title": "信太山新地で自分のプライベートを守りながら働くための考え方",
+    "summary": "リピーターが増えるほど気になる「身バレやプライベートへの影響」。信太山新地で仕事上の顔と私生活をしっかり切り分け、安心して働き続けるための考え方を解説。",
+    "eyeCatch": "/images/blog_repeat2_private_shield_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-awasesuginai-sekkyaku-riyuu",
+    "title": "信太山新地でお客様に合わせすぎない接客が大切な理由",
+    "summary": "喜んでもらいたくて何でも我慢したり相手に合わせすぎたりすると、仕事が苦痛になるだけでなくリピートの質も下がることも。自分を守りながら好かれる接客バランスを解説。",
+    "eyeCatch": "/images/blog_repeat2_true_stance_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-repeater-maikai-teinei-riyuu",
+    "title": "信太山新地でリピーターのお客様にも毎回丁寧に接する理由",
+    "summary": "「何度も来てくれている常連さんだから少しくらい砕けても大丈夫」は落とし穴？リピーターのお客様に対しても初対面と同じくらい丁寧さを保つべき理由を解説します。",
+    "eyeCatch": "/images/blog_repeat2_every_polite_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-tekisetsu-kyorikan-taisetsu",
+    "title": "信太山新地でお客様との適切な距離感を保つために大切なこと",
+    "summary": "優しさと馴れ馴れしさの境界線はどこ？信太山新地でリピーターに長く愛されながら、女性自身がストレスやトラブルを抱え込まないための「適切な距離感」の保ち方を解説。",
+    "eyeCatch": "/images/blog_repeat2_healthy_boundary_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-manzoku-dekinai-kaizen-houhou",
+    "title": "信太山新地で自分の接客に満足できないときの改善方法",
+    "summary": "「もっと上手に接客できるはずなのに納得いかない…」と向上心ゆえにモヤモヤする女性向け。原因の切り分け方から、すぐ試せる小さな改善アクションまで分かりやすく解説します。",
+    "eyeCatch": "/images/blog_repeat2_refine_craft_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-iyoku-sagatta-toki-kangaetai",
+    "title": "信太山新地でお仕事への意欲が下がってしまったときに考えたいこと",
+    "summary": "「最近なんとなくやる気が起きない…」と感じたとき、無理に気合いを入れ直す前に考えたい4つのこと。疲労のサイン・目標の再設定・働き方の調整方法をわかりやすく解説。",
+    "eyeCatch": "/images/blog_repeat2_energy_reset_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-sekkyaku-shippai-tsugi-ikashikata",
+    "title": "信太山新地で接客で失敗したと感じたときの次への活かし方",
+    "summary": "「会話が気まずく途切れた」「ちょっと言い方を間違えたかも…」と接客後に落ち込んだ時の切り替え方と、その経験を次の接客のプラスに変える具体的な活かし方を解説。",
+    "eyeCatch": "/images/blog_repeat2_learn_forward_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kekka-shuuikuraberu-kangaekata",
+    "title": "信太山新地で仕事の結果を周囲と比べてしまうときの考え方",
+    "summary": "「隣のあの子ばかり呼ばれている気がする…」と待機室でソワソワしてしまう時の思考リセット術。タイプ別案内の仕組みを踏まえ、他人の結果に左右されない心の持ち方を解説。",
+    "eyeCatch": "/images/blog_repeat2_self_pace_mind_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-jishin-nakunatta-chousho-minaosu",
+    "title": "信太山新地で自信がなくなったときに見直したい自分の長所",
+    "summary": "待機が長かった日や接客がうまくいかなかった日、ふと自信をなくしてしまう女性へ。元々持っていた優しさや誠実さなど、自分の長所を思い出して心を立て直すヒント。",
+    "eyeCatch": "/images/blog_repeat2_confidence_mirror_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-nare-sekkyaku-mannerism-fusegu",
+    "title": "信太山新地で慣れからくる接客のマンネリを防ぐには？",
+    "summary": "毎回同じ会話・同じ反応・同じ流れになって飽きや疲れを感じていませんか？接客が作業化してしまうのを防ぎ、新鮮な気持ちでお客様と向き合うための小さな工夫を紹介。",
+    "eyeCatch": "/images/blog_repeat2_fresh_mind_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-naretekita-koro-kiotsukeru",
+    "title": "信太山新地で仕事に慣れてきた頃に気をつけたいこと",
+    "summary": "業務の流れを覚えてホッとする数週間目〜数ヶ月目こそ注意が必要？初心の丁寧さ、衛生ルールの徹底、仲居さんへの礼儀、プライベートの口止めなど気をつけたい点を解説。",
+    "eyeCatch": "/images/blog_repeat2_getting_used_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-izen-jibun-kurabete-seichou",
+    "title": "信太山新地で以前の自分と比べて成長を確認する方法",
+    "summary": "他人のペースではなく「初日の自分」や「1ヶ月前の自分」と比べることで見える成長とは？緊張感の変化や挨拶・気配り・収入の安定度から自分の上達を実感する方法。",
+    "eyeCatch": "/images/blog_repeat2_growth_compare_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-chiisana-henka-shigoto-kiroku",
+    "title": "信太山新地で小さな変化に気づくための仕事記録のつけ方",
+    "summary": "毎日の体調や会話のコツ、お客様の反応など、小さな変化を見逃さずにリピートアップにつなげる安全な仕事記録のつけ方を紹介。身バレ防止に配慮した記録ルールも解説します。",
+    "eyeCatch": "/images/blog_repeat2_small_change_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-mokuhyou-kimekawa-murinaku",
+    "title": "信太山新地で仕事の目標はどう決める？無理なく続ける目標設定",
+    "summary": "高すぎる売上目標で自分を追い詰めていませんか？信太山新地でモチベーションを保ちながら着実に収入とリピートを伸ばせる、現実的で優しい目標の決め方を解説します。",
+    "eyeCatch": "/images/blog_repeat2_steady_goal_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-hatarakikata-minaosu-timing",
+    "title": "信太山新地で自分の働き方を見直すタイミングとは？",
+    "summary": "出勤日数・シフトの時間帯・休憩の入れ方・目標設定など、自分の働き方を調整したほうが良いサインとは？無理が限界に来る前に見直すべき最適なタイミングを解説。",
+    "eyeCatch": "/images/blog_repeat2_review_timing_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-manzokudo-takameru-5furikaeri",
+    "title": "信太山新地で接客の満足度を高めるために振り返りたい5つのこと",
+    "summary": "接客が終わったあとや帰宅後にさっと点検したい5つの振り返りポイント。お出迎え・会話の心地よさ・気遣い・衛生面・お見送りの質を少しずつ高めるコツをまとめました。",
+    "eyeCatch": "/images/blog_repeat2_five_reviews_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-umakuitta-hi-kyoutsuuten",
+    "title": "信太山新地で仕事がうまくいった日の共通点を見つけるには？",
+    "summary": "「今日はすごく手応えがあった」「お客様が満足してくれた！」という日の再現性を高めるための自己分析法。服装・体調・出勤前後の動きなど共通点の探し方を解説。",
+    "eyeCatch": "/images/blog_repeat2_analysis_notes_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-tokui-tokoro-shigoto-ikasu",
+    "title": "信太山新地で自分の得意なところを仕事に活かす方法",
+    "summary": "「聞き上手」「明るい笑い方」「落ち着いた雰囲気」「丁寧な手先」など、自分の得意分野を信太山新地の接客や仲居さんとの連携にどう活かすかを具体的に紹介します。",
+    "eyeCatch": "/images/blog_repeat2_strength_use_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kitai-jibunrashisa-balance",
+    "title": "信太山新地でお客様の期待と自分らしさのバランスを考える",
+    "summary": "お客様に喜ばれたい気持ちから無理にキャラを作りすぎて疲れてしまう…。信太山新地で「相手の期待に応えること」と「自分らしさを守ること」のちょうどいいバランスを解説。",
+    "eyeCatch": "/images/blog_repeat2_expectation_balance_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-teinei-taiou-shinrai-riyuu",
+    "title": "信太山新地で丁寧な対応が信頼につながる理由とは？",
+    "summary": "派手さや小手先のテクニックよりも「丁寧な対応」が結局いちばん強い理由。信太山新地でお客様にも仲居さんにも信頼される女性が守っている基本の姿勢を解説。",
+    "eyeCatch": "/images/blog_repeat2_polite_manner_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-anshin-sugoshitemorau-ishiki",
+    "title": "信太山新地でお客様に安心して過ごしてもらうために意識したいこと",
+    "summary": "初めて信太山新地を訪れるお客様や、普段の疲れを癒やしに来たお客様が「ここに来てよかった」とホッとできる接客とは？安心感を生む声かけや清潔感・空気づくりを解説。",
+    "eyeCatch": "/images/blog_repeat2_calm_safety_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-sekkyakuchuu-hyoujou-taido-eikyou",
+    "title": "信太山新地で接客中の表情や態度が印象に与える影響とは？",
+    "summary": "何を話すか以上に印象を左右する「表情・声のトーン・姿勢」。信太山新地の接客で、言葉以上に安心感や親しみやすさを届ける表情と態度のポイントを解説します。",
+    "eyeCatch": "/images/blog_repeat2_expression_poise_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-hajimete-okyakusama-shuukan",
+    "title": "信太山新地で初めてのお客様と接するときに気をつけたい小さな習慣",
+    "summary": "仲居さんのタイプ別紹介で初めてお会いするお客様に好印象を持ってもらうための基本習慣。最初の30秒の挨拶、姿勢、言葉遣いなど今日から意識できるポイントを整理。",
+    "eyeCatch": "/images/blog_repeat2_first_habit_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-mataaitai-shizen-kidzukai",
+    "title": "信太山新地でまた会いたいと思われる女性に共通する自然な気遣い",
+    "summary": "大げさなサービスではなく、ちょっとした仕草や声かけが「またこの子に会いたい」を生みます。信太山新地のリピートが多い女性に共通する自然な気遣いをまとめました。",
+    "eyeCatch": "/images/blog_repeat2_natural_care_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-okyakusama-tanoshikatta-jikan",
+    "title": "信太山新地でお客様が「楽しかった」と感じる時間にするために大切なこと",
+    "summary": "信太山新地の15分やロングコースで、お客様に「今日は本当に楽しかった」と感じてもらうための本質とは？会話のテンポや笑顔、心地よい余韻の作り方を解説します。",
+    "eyeCatch": "/images/blog_repeat2_pleasant_time_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-nagaku-antei-seikatsu-rhythm",
+    "title": "信太山新地で長く安定して働くために見直したい生活リズム",
+    "summary": "日払いでしっかり稼げるからこそ生活が不規則になりがち？信太山新地で健康と笑顔を保ちながら、長く安定して収入を得続けるための生活リズム・お金・睡眠の見直しポイント。",
+    "eyeCatch": "/images/blog_repeat_daily_rhythm_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-motivation-tsudzukanai-taishohou",
+    "title": "信太山新地でモチベーションが続かないときの対処法",
+    "summary": "「最近やる気が出ない」「なんとなく行くのが億劫…」そんな波が来たときに試したいモチベーション回復のヒント。小さな目標設定やご褒美、休養の取り方を解説します。",
+    "eyeCatch": "/images/blog_repeat_motivation_reset_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-isogashii-hi-jibunrashiku-ishiki",
+    "title": "信太山新地で忙しい日でも自分らしく働くために意識したいこと",
+    "summary": "週末や繁忙日に次々とお客様が入って忙しいときほど、慌てて雑にならないコツが大切。短時間休憩や水分補給、リセットの呼吸で自分らしく笑顔を保つ工夫を解説します。",
+    "eyeCatch": "/images/blog_repeat_busy_day_poise_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-oshigoto-mae-condition-shuukan",
+    "title": "信太山新地のお仕事前の過ごし方で変わる？コンディションを整える習慣",
+    "summary": "接客の質や好印象は出勤前の過ごし方で大きく変わります。睡眠・食事・スキンケア・心の余裕など、信太山新地で無理なくコンディションを整える出勤前習慣を紹介。",
+    "eyeCatch": "/images/blog_repeat_prework_condition_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shukkin-nissuu-kinmu-pace-kangaekata",
+    "title": "信太山新地は出勤日数を増やせば結果につながる？自分に合った勤務ペースの考え方",
+    "summary": "たくさん出勤するほど稼げるイメージはあるけれど、無理して増やすと逆効果になることも。信太山新地で結果と体調のバランスが取れる出勤ペースの決め方を解説します。",
+    "eyeCatch": "/images/blog_repeat_shift_frequency_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-repeater-jibunjikan-ryouritsu",
+    "title": "信太山新地でリピーターを大切にしながら自分の時間も守る方法",
+    "summary": "「常連さんに申し訳なくて休めない…」とならないために。信太山新地の自由出勤制を活かし、リピーターのお客様を大切にしながらプライベートの時間も確保する両立術。",
+    "eyeCatch": "/images/blog_repeat_private_balance_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-okyakusama-kyorikan-murinaku",
+    "title": "信太山新地でお客様との距離感はどう保つ？無理なく働くための考え方",
+    "summary": "リピーターが増えると「距離が近くなりすぎないか」と不安になることも。連絡先交換なし・店外会食なしという信太山新地のルールを活かした心地よい距離感の保ち方を解説。",
+    "eyeCatch": "/images/blog_repeat_healthy_distance_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-hisashiburi-okyakusama-sesshikata",
+    "title": "信太山新地で久しぶりに来てくれたお客様への自然な接し方",
+    "summary": "数ヶ月ぶりに再来店されたお客様にどう声をかければいい？「間が空いた理由」を問い詰めず、変わらぬ安心感で自然にお迎えするための会話例と気遣いを解説します。",
+    "eyeCatch": "/images/blog_repeat_reunion_guest_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-zenkai-sekkyaku-tsugi-ikasu-point",
+    "title": "信太山新地で前回の接客を次に活かすには？覚えておきたい振り返りのポイント",
+    "summary": "「また会いに来てくれた！」という時に喜ばれる前回の記憶の活かし方。無理に暗記しようとせず、会話のヒント・好みの接し方・距離感を自然に覚えるコツを紹介します。",
+    "eyeCatch": "/images/blog_repeat_memory_point_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-repeater-josei-taisetsu-shinrai",
+    "title": "信太山新地でリピーターがいる女性は何を大切にしている？長く信頼されるための考え方",
+    "summary": "信太山新地で長くリピーターに愛され続けている女性が共通して大切にしている姿勢とは？特別なテクニックではなく、誠実さ・安心感・変わらない笑顔の秘訣を解説。",
+    "eyeCatch": "/images/blog_repeat_long_trust_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-izen-yori-hetta-kakunin-point",
+    "title": "信太山新地で以前より仕事が減ったと感じたら？焦る前に確認したいこと",
+    "summary": "「慣れてきたのに以前より本数が減った気がする…」という時に焦る前に点検したいポイントを解説。季節要因・マンネリ・出勤リズムなどの見直し方を紹介します。",
+    "eyeCatch": "/images/blog_repeat_steady_check_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-seichou-kakunin-shigoto-kiroku",
+    "title": "信太山新地で自分の成長を確認するには？記録しておきたい仕事の振り返り",
+    "summary": "日々の感覚だけだと成長に気づきにくいことも。プライバシーを守りながら自分の上達を実感できる「お仕事の振り返りメモ」のコツと記録項目を解説します。",
+    "eyeCatch": "/images/blog_repeat_growth_note_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-sukunai-hi-kimochi-kirikaekata",
+    "title": "信太山新地でお仕事が少ない日に落ち込まないための気持ちの切り替え方",
+    "summary": "待機時間が長くてお仕事が少なかった日、帰り道に自己嫌悪にならないための気持ちの切り替え方を紹介。リラックス習慣や翌日に持ち越さない工夫をまとめました。",
+    "eyeCatch": "/images/blog_repeat_calm_shift_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kekka-denai-minaoshitai-hatarakikata",
+    "title": "信太山新地で頑張っているのに結果が出ないとき、見直したい働き方",
+    "summary": "真面目に出勤して頑張っているのに指名や本数が伸び悩むとき、無理な努力を続ける前に見直したいシフトの時間帯・準備・スタッフへの相談方法を整理しました。",
+    "eyeCatch": "/images/blog_repeat_reset_workstyle_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-oshigoto-kaisu-nami-kangaekata",
+    "title": "信太山新地でお仕事の回数に波があるのはなぜ？調子が良い日と悪い日の考え方",
+    "summary": "「昨日はたくさん呼ばれたのに今日は少ない…」信太山新地で1日の接客回数に波が生まれるリアルな理由と、調子の良い日・悪い日に振り回されないメンタル管理を解説。",
+    "eyeCatch": "/images/blog_repeat_daily_waves_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-chousho-miryoku-mitsukeru-5hints",
+    "title": "信太山新地で長所が分からない女性へ。自分の魅力を見つける5つのヒント",
+    "summary": "「私にどんな魅力があるのか分からない」と迷ったときに見直したい5つの視点。信太山新地の接客では当たり前と思っていた気遣いや雰囲気こそが大きな武器になります。",
+    "eyeCatch": "/images/blog_repeat_five_charms_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-wajutsu-fuyou-yosa-ikasu-sekkyaku",
+    "title": "信太山新地は特別な話術がなくても大丈夫？自分の良さを活かす接客方法",
+    "summary": "おしゃべりが得意でなくても信太山新地でリピートにつながる理由とは？特別なトーク術に頼らず、傾聴・穏やかなリアクション・気配りで自分の良さを活かす接客方法を解説。",
+    "eyeCatch": "/images/blog_repeat_natural_strength_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-mawari-kurabenai-jibunrashii-hatarakikata",
+    "title": "信太山新地で周りと比べて落ち込まないために。自分らしい働き方の見つけ方",
+    "summary": "待機室で他の女性が呼ばれていると焦ってしまう…。信太山新地で周りと比べすぎて落ち込まないための考え方と、自分の持ち味を活かした働き方の見つけ方を解説します。",
+    "eyeCatch": "/images/blog_repeat_no_compare_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-au-okyakusama-type-sekkyaku-hint",
+    "title": "信太山新地で自分に合うお客様のタイプは？得意な接客を見つけるヒント",
+    "summary": "信太山新地には落ち着いた方から気さくな方まで様々なお客様が来店されます。自分が自然体でいられるお客様のタイプと得意な接客スタイルを見つけるヒントを解説。",
+    "eyeCatch": "/images/blog_repeat_matching_type_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-ninki-riyuu-sekkyaku-furikaeri",
+    "title": "信太山新地で自分の人気が出る理由を知るには？接客を振り返る方法",
+    "summary": "信太山新地で「なぜかお声がかかりやすい」「リピートが増えている」ときの理由を自分の接客から見つけ出す振り返り方を解説します。仲居さんからのフィードバック活用法も紹介。",
+    "eyeCatch": "/images/blog_repeat_popular_reason_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-murinaku-nagaku-mukaikata",
+    "title": "信太山新地で無理なく長く働くために大切にしたい接客との向き合い方",
+    "summary": "リピートや収入を伸ばしつつも心身をすり減らさず、自分のペースで信太山新地のお仕事と上手に向き合い続けるための考え方（休息の確保・体調管理・境界線の引き方）をまとめました。",
+    "eyeCatch": "/images/blog_repeat_long_pace_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shukkin-aisatsu-houkoku-riyuu",
+    "title": "信太山新地で出勤時の挨拶や報告が大切な理由とは？",
+    "summary": "「挨拶やちょっとした報告だけでそんなに変わるの？」と思う女性向けに、信太山新地において出勤時の挨拶・情報共有・状況報告が安心感と案内チャンス（リピート・指名）につながる理由を解説します。",
+    "eyeCatch": "/images/blog_repeat_morning_greet_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-sekkyakugo-furikaeri-katsu",
+    "title": "信太山新地での接客後の振り返りで次のお仕事に活かせること",
+    "summary": "退勤前や接客が終わったあとに1〜2分でできる「ポジティブな振り返り習慣」を解説。良かった点の見つけ方、無理のない改善点の設定、仲居さん・スタッフへの相談の活かし方を紹介します。",
+    "eyeCatch": "/images/blog_repeat_after_note_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-kaiwa-moriagaranai-taishohou",
+    "title": "信太山新地でお客様との会話が盛り上がらないときの対処法",
+    "summary": "接客中に「話題が噛み合わない」「なんだか会話が弾まない」と感じたとき、無理に喋り続けて空回りしないための冷静な対処法と、穏やかなコミュニケーションへの切り替え方を解説します。",
+    "eyeCatch": "/images/blog_repeat_calm_silence_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-repeater-taio-ishiki-point",
+    "title": "信太山新地でリピーターのお客様と接するときに意識したいこと",
+    "summary": "2回目・3回目と再来店してくださったお客様をお迎えするときに意識したいポイント（前回の感謝・自然な会話の続け方・慣れすぎない丁寧な距離感・変化への気づき）をわかりやすく解説します。",
+    "eyeCatch": "/images/blog_repeat_reunion_care_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-jibun-ni-au-sekkyaku-style",
+    "title": "信太山新地で自分に合った接客スタイルを見つける方法",
+    "summary": "「明るく盛り上げるタイプ」「落ち着いた癒やし系」「聞き上手な寄り添いタイプ」など、他人の真似ではなく自分の性格・長所に合った接客スタイルを見つけて信太山新地で活かす方法を解説します。",
+    "eyeCatch": "/images/blog_repeat_personal_style_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shimei-nobinai-minaoshiten",
+    "title": "信太山新地で指名が思うように入らないときに見直したいこと",
+    "summary": "信太山新地で働いていて「なかなか指名やリピートが増えない…」と感じたときに見直すべき3つのポイント（出勤時間帯や頻度の傾向・仲居さんとの情報共有・接客と身だしなみの振り返り）を整理しました。",
+    "eyeCatch": "/images/blog_repeat_review_check_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-repeater-kikubari-point",
+    "title": "信太山新地でリピーターにつながる女性が大切にしている気配りとは？",
+    "summary": "リピーターが多い女性が接客の随所でさりげなく行っている「相手への気配り」を具体例つきで解説。過度な自己犠牲ではない、無理なく続けられる丁寧な心配りのコツをまとめました。",
+    "eyeCatch": "/images/blog_repeat_care_detail_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-sekkyaku-nigate-kaiwa-kufuu",
+    "title": "信太山新地の接客が苦手な女性でも実践できる会話の工夫",
+    "summary": "「話すのが苦手」「会話が続かなくなると焦る」という女性でも無理なく取り組める接客会話の工夫を解説。トーク力で勝負するのではなく、聞き役・共感・シンプルな定型フレーズを味方にする方法を紹介します。",
+    "eyeCatch": "/images/blog_repeat_listen_art_card_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shotaimen-uchitokeru-point",
+    "title": "信太山新地で初対面のお客様と自然に打ち解けるためのポイント",
+    "summary": "初めて会うお客様とお部屋に入った直後のぎこちなさをなくし、短い時間でも自然に打ち解けるためのポイント（最初の挨拶・表情・自分の緊張をほぐす伝え方）を具体的に解説します。",
+    "eyeCatch": "/images/blog_repeat_first_smile_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-mataaitai-kaiwa-kotsu",
+    "title": "信太山新地でお客様に「また会いたい」と思ってもらうための会話のコツ",
+    "summary": "短い時間でも「この子と話していると楽しい・落ち着く」と記憶に残る会話のコツを解説。自然な相づちの打ち方、相手が話しやすくなる質問、話題を自然に広げるテクニックを紹介します。",
+    "eyeCatch": "/images/blog_repeat_warm_chat_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-repeater-fuyasu-sekkyaku-kihon",
+    "title": "信太山新地でリピーターを増やすために意識したい接客の基本",
+    "summary": "一度お会いしたお客様に「また信太山新地に来たらこの子にお願いしたい」と覚えてもらうための接客の基本（丁寧な所作・会話のバランス・安心感のある気配り）を分かりやすく整理しました。",
+    "eyeCatch": "/images/blog_repeat_hospitality_base_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-nakai-communication-points",
+    "title": "信太山新地の仲居さんとのコミュニケーションで大切にしたいこと",
+    "summary": "信太山新地で気持ちよく働き、リピートや案内のチャンスを増やすために欠かせない仲居さんとの信頼関係づくり。出勤時の挨拶・接客後の報告・希望共有・日頃の小さな気配りを解説します。",
+    "eyeCatch": "/images/blog_repeat_nakai_greet_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-nakai-miryoku-tsutaekata",
+    "title": "信太山新地で仲居さんに自分の魅力を伝えるには？お仕事前に意識したいこと",
+    "summary": "タイプ別マッチングの要となる仲居さんに、自分の雰囲気・得意な接客スタイル・長所を自然に伝えて覚えてもらうための工夫を解説。初出勤前から意識したい準備をまとめました。",
+    "eyeCatch": "/images/blog_repeat_charm_share_jp.webp"
+  },
+  {
+    "slug": "shinodayamashinchi-shimei-shikumi-typebetsu",
+    "title": "信太山新地で指名につながる仕組みとは？タイプ別指名を解説",
+    "summary": "信太山新地にはネット上のパネル写真指名が原則なく、仲居さんがお客様の希望をヒアリングして女性を案内する「タイプ別指名」と再来店時のリピートが中心です。働く女性目線でその仕組みと活かし方を解説します。",
+    "eyeCatch": "/images/blog_repeat_nakai_matching_jp.webp"
+  },
+  {
     "slug": "shinodayamashinchi-tsugi-omise-iseki-chuui",
     "title": "信太山新地など次のお店へ移籍するときに気をつけたいこと",
     "summary": "今の環境を離れて信太山新地や別のお店へ移籍することを検討している女性向けに、知っておくべき「半年ルール」の確認・条件比較・今のお店を辞めるタイミング・移籍先の選び方をまとめました。",

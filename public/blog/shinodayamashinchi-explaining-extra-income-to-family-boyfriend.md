@@ -59,4 +59,4 @@ A. 年に一度の記念日程度なら自然ですが、急に毎週高い食�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-01
+- 最終更新日: 2026-12-02
