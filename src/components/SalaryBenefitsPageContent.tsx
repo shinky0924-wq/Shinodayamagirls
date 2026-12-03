@@ -122,7 +122,9 @@ export default function SalaryBenefitsPageContent({
                 src="/images/col_bonus_envelope_jp_1792476753315.webp"
                 alt="信太山新地 当店の給与・全額即日日払い"
                 className="w-full h-full object-cover object-center"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width={480}
                 height={360}
               />

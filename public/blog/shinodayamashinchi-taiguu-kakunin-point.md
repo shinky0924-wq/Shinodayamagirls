@@ -33,6 +33,8 @@ A. 信太山ガールズではお店直接募集・天引き0円で運用して�
 ### Q. 体験入店や見学だけでも待遇の説明は詳しく聞けますか？
 A. はい、応募前のLINE相談や面接時にお持ち帰りいただける形で条件をご案内しています。分からない点は納得できるまで質問してください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[他業種との待遇・控除比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -45,4 +47,4 @@ A. はい、応募前のLINE相談や面接時にお持ち帰りいただける�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

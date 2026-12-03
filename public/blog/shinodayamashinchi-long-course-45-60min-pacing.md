@@ -49,6 +49,8 @@ A. 基本は15分・30分が多いですが、タイミングによってご案�
 
 詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフに相談する](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -61,4 +63,4 @@ A. 基本は15分・30分が多いですが、タイミングによってご案�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

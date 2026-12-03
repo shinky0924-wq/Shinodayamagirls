@@ -41,6 +41,8 @@ A. 最初はほとんどの方が緊張されますが、無理に面白い話�
 ### Q. 体験談にあるような「見学だけして後日勤務」は本当に可能ですか？
 A. はい、見学と条件説明を聞いた日にそのまま働かなくても大丈夫です。一度持ち帰って検討してから、別日に初出勤を決める方も多くいます。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -53,4 +55,4 @@ A. はい、見学と条件説明を聞いた日にそのまま働かなくて�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

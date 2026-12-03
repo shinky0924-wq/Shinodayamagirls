@@ -6,6 +6,7 @@
 import { useState } from 'react';
 import LucideIcon from './LucideIcon';
 import defaultSiteContent from '../../data/siteContent.json';
+import { trackFaqOpen } from '../analytics';
 
 interface TopFaqSectionProps {
   onNavigateFullFaq: () => void;
@@ -30,11 +31,15 @@ export default function TopFaqSection({
     'faq-3': true,
   });
 
-  const toggleItem = (id: string) => {
-    setOpenIds((prev) => ({
-      ...prev,
-      [id]: !prev[id],
-    }));
+  const toggleItem = (id: string, question: string) => {
+    setOpenIds((prev) => {
+      const willOpen = !prev[id];
+      if (willOpen) trackFaqOpen(question, 'top');
+      return {
+        ...prev,
+        [id]: willOpen,
+      };
+    });
   };
 
   return (
@@ -64,7 +69,7 @@ export default function TopFaqSection({
               >
                 <button
                   type="button"
-                  onClick={() => toggleItem(item.id)}
+                  onClick={() => toggleItem(item.id, item.question)}
                   aria-expanded={isOpen}
                   className="w-full p-4 sm:p-5 text-left flex items-center justify-between gap-3 hover:bg-[#F5EFE8]/60 transition-colors cursor-pointer min-h-[54px]"
                 >

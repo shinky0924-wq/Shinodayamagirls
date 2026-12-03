@@ -46,6 +46,8 @@ A. 交通費支給や送迎には規定条件があるため、体験・勤務�
 
 通勤・アクセス周辺のお店情報や寮の案内は、[街の雰囲気と駅周辺情報](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-izumi-area-safety-living-convenience)や[寮・アクセス公式ガイド](https://osaka-shinodayamashinchi-recruit.com/dorm)もあわせてご覧ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -58,4 +60,4 @@ A. 交通費支給や送迎には規定条件があるため、体験・勤務�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

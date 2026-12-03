@@ -49,6 +49,8 @@ A. 結論：衣装（ドレス・着物）や各種メイク道具はお店で�
 
 関連する公式ガイドの詳細は、[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
 
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -61,4 +63,4 @@ A. 結論：衣装（ドレス・着物）や各種メイク道具はお店で�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

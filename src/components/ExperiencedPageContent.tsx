@@ -145,7 +145,9 @@ export default function ExperiencedPageContent({
                 src="/images/hub_experienced_cast_1792485405837.webp"
                 alt="信太山新地 経験者・移籍のご案内"
                 className="w-full h-full object-cover object-center"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width={480}
                 height={360}
               />

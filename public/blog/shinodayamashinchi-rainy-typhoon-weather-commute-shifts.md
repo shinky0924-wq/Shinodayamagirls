@@ -43,6 +43,8 @@ A. 交通機関の運休に伴う到着日時の変更は仕方ないことで�
 
 詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -55,4 +57,4 @@ A. 交通機関の運休に伴う到着日時の変更は仕方ないことで�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

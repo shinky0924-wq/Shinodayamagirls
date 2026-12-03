@@ -46,6 +46,8 @@ A. 原則として信太山新地では個人情報・プライバシー保護�
 
 詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -58,4 +60,4 @@ A. 原則として信太山新地では個人情報・プライバシー保護�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

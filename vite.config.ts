@@ -21,6 +21,16 @@ export default defineConfig(() => {
       },
     },
     build: {
+      modulePreload: {
+        resolveDependencies(_filename, deps) {
+          return deps.filter(
+            (dep) =>
+              !dep.includes('vendor-firebase') &&
+              !dep.includes('data-articles-full') &&
+              !dep.includes('AdminPanel')
+          );
+        },
+      },
       rolldownOptions: {
         output: {
           manualChunks(id) {

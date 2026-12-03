@@ -49,6 +49,8 @@ A. 直営旅館グループのように集客導線が安定しているお店�
 
 他業種との違いや半年ルールの具体策は、[6業種・11項目比較ガイド](https://osaka-shinodayamashinchi-recruit.com/compare)や、[半年ルールとお店選びページ](https://osaka-shinodayamashinchi-recruit.com/shops)、[「見学だけ」の確認チェックリスト](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-visit-only-consultation-guide)もあわせてご参照ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[まずは相談・条件比較ガイド](https://osaka-shinodayamashinchi-recruit.com/types/consultation)や[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -61,4 +63,4 @@ A. 直営旅館グループのように集客導線が安定しているお店�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

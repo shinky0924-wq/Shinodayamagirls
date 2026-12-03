@@ -36,6 +36,8 @@ A. はい！全額その日の勤務終了時に現金で手渡しいたしま�
 
 詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[女性スタッフ相談窓口ガイド](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[採用担当者・女性スタッフ対談](https://osaka-shinodayamashinchi-recruit.com/interview)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -48,4 +50,4 @@ A. はい！全額その日の勤務終了時に現金で手渡しいたしま�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

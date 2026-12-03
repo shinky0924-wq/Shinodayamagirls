@@ -14,7 +14,8 @@ import {
   getWorkstyleSeoDescription
 } from '../workstyleGuideData';
 import { LINE_OFFICIAL_URL } from '../data';
-import { updatePageSeo, formatMetaDescription, getIsoLastUpdated } from '../seo';
+import { updatePageSeo, formatMetaDescription, getIsoLastUpdated, buildSchemaImageObject } from '../seo';
+import { trackWorkstyleSelect } from '../analytics';
 
 interface ComparisonPageProps {
   onNavigateHome: () => void;
@@ -26,6 +27,7 @@ interface ComparisonPageProps {
   initialCategorySlug?: string | null;
   onSelectCategorySlug?: (slug: string) => void;
   onNavigateComparisonGuide?: () => void;
+  onNavigatePath?: (path: string) => void;
 }
 
 const HERO_ILLUSTRATION_URL = '/images/workstyle_guide_hero_1794546577303.webp';
@@ -47,7 +49,8 @@ export default function ComparisonPage({
   onInjectedScroll,
   initialCategorySlug,
   onSelectCategorySlug,
-  onNavigateComparisonGuide
+  onNavigateComparisonGuide,
+  onNavigatePath
 }: ComparisonPageProps) {
   const [activeSlug, setActiveSlug] = useState<string>(() => resolveTypeBySlug(initialCategorySlug).slug);
   const [openTypeFaqIndex, setOpenTypeFaqIndex] = useState<number | null>(0);
@@ -119,21 +122,68 @@ export default function ComparisonPage({
       ...(activeType.faqs || [])
     ];
 
-    updatePageSeo({
-      title,
-      description: rawDesc,
-      canonicalUrl,
-      ogImage: HERO_ILLUSTRATION_URL,
-      ogType: 'website',
-      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
-      markdownUrl: isAliasPath ? undefined : '/types.md',
-      robots: isAliasPath ? 'noindex, follow' : undefined,
-      jsonLd: {
-        '@context': 'https://schema.org',
-        '@graph': [
+    const pageOgImage = isSpecific && activeType.heroImage ? activeType.heroImage : HERO_ILLUSTRATION_URL;
+    const typeWebPageAndArticle = isSpecific
+      ? [
           {
             '@type': 'WebPage',
             '@id': `${canonicalUrl}#webpage`,
+            'isPartOf': { '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website' },
+            'name': title,
+            'description': rawDesc,
+            'url': canonicalUrl,
+            'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
+            'inLanguage': 'ja-JP',
+            'mainEntity': { '@id': `${canonicalUrl}#article` },
+            'speakable': {
+              '@type': 'SpeakableSpecification',
+              'cssSelector': ['h1', 'h2']
+            }
+          },
+          {
+            '@type': 'Article',
+            '@id': `${canonicalUrl}#article`,
+            'isPartOf': { '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website' },
+            'mainEntityOfPage': { '@type': 'WebPage', '@id': canonicalUrl },
+            'headline': `${activeType.title}｜信太山新地 働き方ガイド`,
+            'description': rawDesc,
+            'articleSection': `働き方タイプ ${activeType.number}`,
+            'keywords': `信太山新地, ${activeType.title}, 求人, バイト, 待機所, 日払い`,
+            'image': buildSchemaImageObject(pageOgImage),
+            'datePublished': '2026-10-01T00:00:00+09:00',
+            'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
+            'inLanguage': 'ja-JP',
+            'isAccessibleForFree': true,
+            'author': {
+              '@type': 'Organization',
+              'name': '信太山ガールズ（信太山新地 旅館直営公式採用窓口）',
+              'url': 'https://osaka-shinodayamashinchi-recruit.com/about'
+            },
+            'publisher': {
+              '@type': 'Organization',
+              '@id': 'https://osaka-shinodayamashinchi-recruit.com/#organization',
+              'name': '信太山ガールズ（旅館直営求人・女性採用サポート）',
+              'url': 'https://osaka-shinodayamashinchi-recruit.com/',
+              'logo': {
+                '@type': 'ImageObject',
+                'url': 'https://osaka-shinodayamashinchi-recruit.com/favicon.png'
+              }
+            },
+            'speakable': {
+              '@type': 'SpeakableSpecification',
+              'cssSelector': ['h1', 'h2']
+            },
+            'about': [
+              { '@type': 'Thing', 'name': `信太山新地 ${activeType.title}` },
+              { '@type': 'Thing', 'name': '信太山新地 求人' }
+            ]
+          }
+        ]
+      : [
+          {
+            '@type': 'WebPage',
+            '@id': `${canonicalUrl}#webpage`,
+            'isPartOf': { '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website' },
             'name': title,
             'description': rawDesc,
             'url': canonicalUrl,
@@ -154,7 +204,23 @@ export default function ComparisonPage({
                 'url': `https://osaka-shinodayamashinchi-recruit.com/types/${item.slug}`
               }))
             }
-          },
+          }
+        ];
+
+    updatePageSeo({
+      title,
+      description: rawDesc,
+      canonicalUrl,
+      ogImage: pageOgImage,
+      ogType: isSpecific ? 'article' : 'website',
+      publishedTime: isSpecific ? '2026-10-01T00:00:00+09:00' : undefined,
+      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+      markdownUrl: isAliasPath ? undefined : isSpecific ? `/types/${activeType.slug}.md` : '/types.md',
+      robots: isAliasPath ? 'noindex, follow' : undefined,
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          ...typeWebPageAndArticle,
           {
             '@type': 'BreadcrumbList',
             'itemListElement': breadcrumbItems
@@ -181,6 +247,7 @@ export default function ComparisonPage({
   }, [activeType, initialCategorySlug]);
 
   const handleSelectType = (slug: string, shouldScroll = true) => {
+    trackWorkstyleSelect(slug, 'types_page');
     setActiveSlug(slug);
     setOpenTypeFaqIndex(0);
     if (onSelectCategorySlug) {
@@ -280,10 +347,14 @@ export default function ComparisonPage({
             {!heroImageError ? (
               <img
                 src={HERO_ILLUSTRATION_URL}
+                srcSet="/images/workstyle_guide_hero_640w.webp 640w, /images/workstyle_guide_hero_960w.webp 960w, /images/workstyle_guide_hero_1794546577303.webp 1200w"
+                sizes="(max-width: 640px) 92vw, 576px"
                 alt="スマートフォンで求人情報を見ながら、自分に合った働き方を探している女性のイラスト"
                 width={1200}
                 height={896}
+                loading="eager"
                 decoding="async"
+                fetchPriority="high"
                 referrerPolicy="no-referrer"
                 onError={() => setHeroImageError(true)}
                 className="w-full h-auto aspect-[4/3] object-cover block"
@@ -747,6 +818,60 @@ export default function ComparisonPage({
                 <span>信太山新地・当店の公式求人トップを見る</span>
                 <LucideIcon name="ChevronRight" size={14} />
               </a>
+
+              <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 pt-2 border-t border-rose-100/80 text-xs font-bold text-zinc-600">
+                <a
+                  href="/compare"
+                  onClick={(e) => {
+                    if (onNavigateComparisonGuide) {
+                      e.preventDefault();
+                      onNavigateComparisonGuide();
+                    } else if (onNavigatePath) {
+                      e.preventDefault();
+                      onNavigatePath('/compare');
+                    }
+                  }}
+                  className="hover:text-[#E5004F] hover:underline"
+                >
+                  他業種・他エリア徹底比較
+                </a>
+                <a
+                  href="/onayami-guide"
+                  onClick={(e) => {
+                    if (onNavigatePath) {
+                      e.preventDefault();
+                      onNavigatePath('/onayami-guide');
+                    }
+                  }}
+                  className="hover:text-[#E5004F] hover:underline"
+                >
+                  働く前の不安・疑問ガイド
+                </a>
+                <a
+                  href="/quick-guide"
+                  onClick={(e) => {
+                    if (onNavigatePath) {
+                      e.preventDefault();
+                      onNavigatePath('/quick-guide');
+                    }
+                  }}
+                  className="hover:text-[#E5004F] hover:underline"
+                >
+                  キーワード別要点まとめ
+                </a>
+                <a
+                  href="/interview"
+                  onClick={(e) => {
+                    if (onNavigatePath) {
+                      e.preventDefault();
+                      onNavigatePath('/interview');
+                    }
+                  }}
+                  className="hover:text-[#E5004F] hover:underline"
+                >
+                  採用担当者インタビュー
+                </a>
+              </div>
             </div>
           </div>
         </section>

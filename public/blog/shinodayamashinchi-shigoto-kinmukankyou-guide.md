@@ -43,6 +43,8 @@ A. 昼帯はWワークの方や主婦・学生の方などが落ち着いて働�
 
 募集要項や待遇・お仕事環境の詳細については、[募集要項ページ](https://osaka-shinodayamashinchi-recruit.com/requirements)・[待遇・給料ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)・[仕事内容ガイド](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご確認ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタート安心ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[他業種との仕事内容比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -55,4 +57,4 @@ A. 昼帯はWワークの方や主婦・学生の方などが落ち着いて働�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

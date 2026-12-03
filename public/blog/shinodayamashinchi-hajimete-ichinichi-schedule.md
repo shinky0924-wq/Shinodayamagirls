@@ -65,6 +65,8 @@ A. はい、希望された場合の体験入店でも同じ流れで勤務し�
 
 1日の流れとあわせて、初日の不安を相談したい方は[仕事内容の詳細](https://osaka-shinodayamashinchi-recruit.com/job)や[応募・お問い合わせ窓口](https://osaka-shinodayamashinchi-recruit.com/#consultation)もご覧ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -77,4 +79,4 @@ A. はい、希望された場合の体験入店でも同じ流れで勤務し�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

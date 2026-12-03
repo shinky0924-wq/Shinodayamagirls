@@ -6,24 +6,39 @@
 import React from 'react';
 import LucideIcon from './LucideIcon';
 import { ALL_CLUSTER_NODES } from '../topicClusterData';
+import { TOPIC_TO_BLOG_CATEGORY } from '../blogCategories';
 
 interface TopicClusterBottomNavProps {
   currentTopicId?: string;
   onNavigateHome: () => void;
   onNavigateTopic: (topicId: string) => void;
   onNavigateBlog?: (slug?: string) => void;
+  onNavigateBlogCategory?: (catId: string) => void;
   onNavigateFaq?: () => void;
+  onNavigatePath?: (path: string) => void;
   className?: string;
 }
+
+const FEATURED_HUB_LINKS = [
+  { path: '/onayami-guide', label: '働く前の不安・疑問ガイド' },
+  { path: '/quick-guide', label: 'キーワード別要点まとめ' },
+  { path: '/compare', label: '他業種・他エリア徹底比較' },
+  { path: '/types', label: 'タイプ別働き方ガイド 8選' },
+  { path: '/interview', label: '採用担当者インタビュー' },
+];
 
 export default function TopicClusterBottomNav({
   currentTopicId,
   onNavigateHome,
   onNavigateTopic,
   onNavigateBlog,
+  onNavigateBlogCategory,
   onNavigateFaq,
+  onNavigatePath,
   className = ''
 }: TopicClusterBottomNavProps) {
+  const matchedBlogCat = currentTopicId ? TOPIC_TO_BLOG_CATEGORY[currentTopicId] : undefined;
+
   return (
     <nav
       aria-label="公式テーマ・分野別ガイド一覧"
@@ -42,17 +57,37 @@ export default function TopicClusterBottomNav({
             知りたいテーマを選んで、お仕事内容や待遇、お店選びなどを詳しくご確認いただけます。
           </p>
         </div>
-        <a
-          href="/"
-          onClick={(e) => {
-            e.preventDefault();
-            onNavigateHome();
-          }}
-          className="self-start sm:self-auto text-xs font-bold text-[#555555] hover:text-[#D8175D] flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FFF5F8] border border-[#F0DDE4] hover:bg-[#FFE8F0] transition-all cursor-pointer shrink-0"
-        >
-          <LucideIcon name="Home" size={13} className="text-[#D8175D]" />
-          <span>求人トップへ戻る</span>
-        </a>
+        <div className="flex flex-wrap items-center gap-2 self-start sm:self-auto shrink-0">
+          {matchedBlogCat && (
+            <a
+              href={`/blog/category/${matchedBlogCat.categoryId}`}
+              onClick={(e) => {
+                if (onNavigateBlogCategory) {
+                  e.preventDefault();
+                  onNavigateBlogCategory(matchedBlogCat.categoryId);
+                } else if (onNavigateBlog) {
+                  e.preventDefault();
+                  onNavigateBlog();
+                }
+              }}
+              className="text-xs font-bold text-[#884353] hover:text-[#D8175D] flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-[#F0DDE4] hover:bg-[#FFF5F8] transition-all cursor-pointer"
+            >
+              <LucideIcon name="BookOpen" size={13} className="text-[#D8175D]" />
+              <span>{matchedBlogCat.label}</span>
+            </a>
+          )}
+          <a
+            href="/"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigateHome();
+            }}
+            className="text-xs font-bold text-[#555555] hover:text-[#D8175D] flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FFF5F8] border border-[#F0DDE4] hover:bg-[#FFE8F0] transition-all cursor-pointer"
+          >
+            <LucideIcon name="Home" size={13} className="text-[#D8175D]" />
+            <span>求人トップへ戻る</span>
+          </a>
+        </div>
       </div>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 sm:gap-3">
@@ -110,6 +145,25 @@ export default function TopicClusterBottomNav({
             </a>
           );
         })}
+      </div>
+
+      <div className="mt-5 pt-4 border-t border-[#F0DDE4]/70 flex flex-wrap items-center gap-2">
+        <span className="text-[11px] font-bold text-[#884353] mr-1">あわせて確認したい特集ページ：</span>
+        {FEATURED_HUB_LINKS.map((hub) => (
+          <a
+            key={hub.path}
+            href={hub.path}
+            onClick={(e) => {
+              if (onNavigatePath) {
+                e.preventDefault();
+                onNavigatePath(hub.path);
+              }
+            }}
+            className="text-[11px] font-bold text-[#555555] hover:text-[#D8175D] px-2.5 py-1 rounded-full bg-[#FFFAFC] border border-[#F0DDE4] hover:border-[#D8175D]/50 transition-colors cursor-pointer"
+          >
+            {hub.label}
+          </a>
+        ))}
       </div>
     </nav>
   );

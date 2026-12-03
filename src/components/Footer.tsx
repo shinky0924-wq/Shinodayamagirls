@@ -123,6 +123,7 @@ export default function Footer({
                 className="w-10 h-10 rounded-xl object-cover border border-[#DFC8CE] bg-[#F8EFF1]"
                 width={40}
                 height={40}
+                loading="lazy"
                 decoding="async"
                 referrerPolicy="no-referrer"
               />

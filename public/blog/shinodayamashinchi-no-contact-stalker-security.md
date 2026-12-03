@@ -61,6 +61,8 @@ A. 通路や出入り口など共有部分の安全管理体制を整えてい�
 
 詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -73,4 +75,4 @@ A. 通路や出入り口など共有部分の安全管理体制を整えてい�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

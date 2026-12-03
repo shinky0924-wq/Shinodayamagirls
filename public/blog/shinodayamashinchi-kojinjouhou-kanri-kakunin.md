@@ -31,6 +31,8 @@ A. 応募前のご質問・ご相談の段階ではニックネームや仮名�
 ### Q. 退店したあと、お店から営業や引き止めの連絡が来ることはありますか？
 A. いいえ、退店後に無理な連絡や引き止めを行うことはありません。ご希望があれば連絡先の削除にも対応しています。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -43,4 +45,4 @@ A. いいえ、退店後に無理な連絡や引き止めを行うことはあ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

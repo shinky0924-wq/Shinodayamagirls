@@ -22,14 +22,17 @@ const DormPageContent = lazy(() => import('./DormPageContent'));
 const SafetyPageContent = lazy(() => import('./SafetyPageContent'));
 import TopicClusterBottomNav from './TopicClusterBottomNav';
 import { getStoredSiteContent } from '../siteContent';
-import { updatePageSeo, getIsoLastUpdated } from '../seo';
+import { updatePageSeo, getIsoLastUpdated, buildSchemaImageObject } from '../seo';
+import { trackFaqOpen } from '../analytics';
 
 interface TopicClusterPageProps {
   topicId: string;
   onNavigateHome: () => void;
   onNavigateTopic: (topicId: string) => void;
   onNavigateBlog: (slug?: string) => void;
+  onNavigateBlogCategory?: (catId: string) => void;
   onNavigateFaq: () => void;
+  onNavigatePath?: (path: string) => void;
   onCtaclick: () => void;
   onInjectedScroll?: (msg: string) => void;
   onNavigateCompare?: () => void;
@@ -211,12 +214,34 @@ const COMPARISON_CARDS = [
   }
 ];
 
+function computeValidThroughDate(isoDate: string): string {
+  const parsed = new Date(`${isoDate}T00:00:00Z`);
+  if (Number.isNaN(parsed.getTime())) return '2027-05-31';
+  parsed.setUTCMonth(parsed.getUTCMonth() + 6);
+  return parsed.toISOString().slice(0, 10);
+}
+
+const RESPONSIVE_BANNER_SRCSETS: Record<string, string> = {
+  '/images/shinodayama_hero_banner_1792225964954.webp':
+    '/images/shinodayama_hero_banner_640w.webp 640w, /images/shinodayama_hero_banner_960w.webp 960w, /images/shinodayama_hero_banner_1792225964954.webp 1200w',
+  '/images/hero_ryokan_exterior_new.webp':
+    '/images/hero_ryokan_exterior_new_640w.webp 640w, /images/hero_ryokan_exterior_new_960w.webp 960w, /images/hero_ryokan_exterior_new.webp 1200w',
+};
+
+function getBannerResponsiveProps(src: string | undefined, sizes: string) {
+  if (!src) return {};
+  const srcSet = RESPONSIVE_BANNER_SRCSETS[src];
+  return srcSet ? { srcSet, sizes } : {};
+}
+
 export default function TopicClusterPage({
   topicId,
   onNavigateHome,
   onNavigateTopic,
   onNavigateBlog,
+  onNavigateBlogCategory,
   onNavigateFaq,
+  onNavigatePath,
   onCtaclick,
   onInjectedScroll,
   onNavigateCompare,
@@ -318,16 +343,27 @@ export default function TopicClusterPage({
             }
           : null;
 
+    const canonicalPath = data.id === 'benefits' ? '/salary' : data.path;
+    const lastUpdatedIso = getIsoLastUpdated();
+    const isBenefitsAlias =
+      data.id === 'benefits' ||
+      (typeof window !== 'undefined' && window.location.pathname.replace(/\/+$/, '') === '/benefits');
+
     const jobPostingNode =
       data.id === 'requirements'
         ? {
             '@type': 'JobPosting',
             '@id': 'https://osaka-shinodayamashinchi-recruit.com/requirements#jobposting',
-            'title': '信太山新地 コンパニオン・接客スタッフ（募集要項・応募条件）',
+            'identifier': {
+              '@type': 'PropertyValue',
+              'name': '信太山ガールズ',
+              'value': 'SHINODAYAMA-DIRECT-01'
+            },
+            'title': '信太山新地 コンパニオン・接客スタッフ（未経験歓迎・顔出しなし・日払いバイト可）',
             'description':
               '大阪府和泉市・信太山新地（JR阪和線「信太山駅」徒歩約5分）にある老舗旅館直営店による女性直接募集。満20歳以上の女性（未経験歓迎・経験者優遇・20代〜40代相談可）、履歴書不要・顔写真付き公的身分証明書1点必須。店先顔出しなし・待機所待機で、15分3,800円〜／30分7,600円〜／60分15,200円〜を退勤時に即日全額現金日払い（天引き0円）。',
             'datePosted': '2026-10-01',
-            'validThrough': '2027-05-31',
+            'validThrough': computeValidThroughDate(lastUpdatedIso),
             'employmentType': ['PART_TIME', 'TEMPORARY', 'OTHER'],
             'hiringOrganization': {
               '@id': 'https://osaka-shinodayamashinchi-recruit.com/#organization'
@@ -343,6 +379,10 @@ export default function TopicClusterPage({
                 'addressCountry': 'JP'
               }
             },
+            'applicantLocationRequirements': {
+              '@type': 'Country',
+              'name': 'JP'
+            },
             'baseSalary': {
               '@type': 'MonetaryAmount',
               'currency': 'JPY',
@@ -354,6 +394,8 @@ export default function TopicClusterPage({
             },
             'workHours': '10:00〜24:00（完全自由出勤制・週1日〜・短時間相談可／毎月20日一斉定休日）',
             'qualifications': '満20歳以上の女性（未経験歓迎・20歳未満不可・顔写真付き公的身分証1点必須）',
+            'experienceRequirements': '未経験者歓迎（経験不問・ブランク可・事前説明と仲居スタッフによるサポートあり）',
+            'responsibilities': '店先顔出しなしの待機所（スタンドまたは旅館）での待機、仲居スタッフ案内による15分〜60分の短時間個室接客（お茶出し・飲酒・客室清掃・営業連絡なし、避妊具着用100%厳守）',
             'jobBenefits': '店先顔出しなし、即日全額現金日払い、天引き0円、衣装無料貸出、JR信太山駅周辺個室寮・送迎・往復交通費規定支給相談可',
             'directApply': true,
             'industry': '旅館・接客業'
@@ -365,13 +407,20 @@ export default function TopicClusterPage({
       '@graph': [
         {
           '@type': 'Article',
-          '@id': `https://osaka-shinodayamashinchi-recruit.com${data.path}#article`,
+          '@id': `https://osaka-shinodayamashinchi-recruit.com${canonicalPath}#article`,
           'headline': data.title,
           'description': data.metaDescription || data.overview,
-          'image': data.heroImage ? `https://osaka-shinodayamashinchi-recruit.com${data.heroImage}` : undefined,
+          'image': data.heroImage ? buildSchemaImageObject(data.heroImage) : undefined,
           'datePublished': '2026-10-01T00:00:00+09:00',
-          'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
+          'dateModified': `${lastUpdatedIso}T00:00:00+09:00`,
           'inLanguage': 'ja-JP',
+          'mainEntityOfPage': {
+            '@type': 'WebPage',
+            '@id': `https://osaka-shinodayamashinchi-recruit.com${canonicalPath}`
+          },
+          'isPartOf': {
+            '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website'
+          },
           'author': {
             '@type': 'Organization',
             'name': '信太山ガールズ（信太山新地 旅館直営公式採用窓口）'
@@ -397,7 +446,7 @@ export default function TopicClusterPage({
         ...(jobPostingNode ? [jobPostingNode] : []),
         {
           '@type': 'BreadcrumbList',
-          '@id': `https://osaka-shinodayamashinchi-recruit.com${data.path}#breadcrumb`,
+          '@id': `https://osaka-shinodayamashinchi-recruit.com${canonicalPath}#breadcrumb`,
           'itemListElement': [
             {
               '@type': 'ListItem',
@@ -409,13 +458,13 @@ export default function TopicClusterPage({
               '@type': 'ListItem',
               'position': 2,
               'name': data.title,
-              'item': `https://osaka-shinodayamashinchi-recruit.com${data.path}`
+              'item': `https://osaka-shinodayamashinchi-recruit.com${canonicalPath}`
             }
           ]
         },
         {
           '@type': 'FAQPage',
-          '@id': `https://osaka-shinodayamashinchi-recruit.com${data.path}#faq`,
+          '@id': `https://osaka-shinodayamashinchi-recruit.com${canonicalPath}#faq`,
           'mainEntity': (data.faqs || []).map((item) => ({
             '@type': 'Question',
             'name': item.q,
@@ -428,17 +477,13 @@ export default function TopicClusterPage({
       ]
     };
 
-    const canonicalPath = data.id === 'benefits' ? '/salary' : data.path;
-    const isBenefitsAlias =
-      data.id === 'benefits' ||
-      (typeof window !== 'undefined' && window.location.pathname.replace(/\/+$/, '') === '/benefits');
     updatePageSeo({
       title: data.seoTitle || `${data.title}｜信太山新地 公式ガイド【信太山ガールズ】`,
       description: data.metaDescription || `${data.overview} 信太山新地の旅館直営公式求人情報。店先顔見せなし・待機所（スタンドまたは旅館）待機・即日全額日払い。`,
       canonicalUrl: `https://osaka-shinodayamashinchi-recruit.com${canonicalPath}`,
       ogImage: data.heroImage || visualAsset.secondaryImage,
       ogType: 'article',
-      modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
+      modifiedTime: `${lastUpdatedIso}T00:00:00+09:00`,
       markdownUrl: isBenefitsAlias ? undefined : `${canonicalPath}.md`,
       robots: isBenefitsAlias ? 'noindex, follow' : undefined,
       jsonLd: schemaData
@@ -474,17 +519,8 @@ export default function TopicClusterPage({
           aria-label="Breadcrumb" 
           className="flex items-center text-xs"
         >
-          <ol
-            itemScope
-            itemType="https://schema.org/BreadcrumbList"
-            className="flex items-center gap-1.5 flex-wrap text-zinc-600"
-          >
-            <li
-              itemProp="itemListElement"
-              itemScope
-              itemType="https://schema.org/ListItem"
-              className="flex items-center gap-1"
-            >
+          <ol className="flex items-center gap-1.5 flex-wrap text-zinc-600">
+            <li className="flex items-center gap-1">
               <a
                 href="/"
                 onClick={(e) => {
@@ -495,23 +531,16 @@ export default function TopicClusterPage({
                 id="breadcrumb-hub-home"
               >
                 <LucideIcon name="Home" size={13} className="text-rose-500" />
-                <span itemProp="name">信太山新地 求人</span>
+                <span>信太山新地 求人</span>
               </a>
-              <meta itemProp="position" content="1" />
-              <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/" />
             </li>
             <li className="text-zinc-400">/</li>
             <li
-              itemProp="itemListElement"
-              itemScope
-              itemType="https://schema.org/ListItem"
               className="flex items-center gap-1 text-rose-700 font-bold"
               aria-current="page"
             >
               <span>{data.emoji}</span>
-              <span itemProp="name">{data.title}</span>
-              <meta itemProp="position" content="2" />
-              <meta itemProp="item" content={`https://osaka-shinodayamashinchi-recruit.com${data.path}`} />
+              <span>{data.title}</span>
             </li>
           </ol>
         </nav>
@@ -539,7 +568,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -557,7 +588,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -577,7 +610,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -597,7 +632,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -617,7 +654,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -637,7 +676,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -657,7 +698,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -677,7 +720,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -697,7 +742,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -717,7 +764,9 @@ export default function TopicClusterPage({
               onNavigateHome={onNavigateHome}
               onNavigateTopic={onNavigateTopic}
               onNavigateBlog={onNavigateBlog}
+              onNavigateBlogCategory={onNavigateBlogCategory}
               onNavigateFaq={onNavigateFaq}
+              onNavigatePath={onNavigatePath}
             />
           </div>
         </div>
@@ -832,12 +881,17 @@ export default function TopicClusterPage({
                 <div className="relative h-64 sm:h-80 w-full overflow-hidden bg-rose-50">
                   <img
                     src={data.heroImage || visualAsset.secondaryImage}
+                    {...getBannerResponsiveProps(
+                      data.heroImage || visualAsset.secondaryImage,
+                      '(max-width: 1024px) 92vw, 460px'
+                    )}
                     alt={data.title}
                     width={1200}
                     height={670}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
                     loading="eager"
                     decoding="async"
+                    fetchPriority="high"
                     onError={(e) => {
                       const target = e.currentTarget as HTMLImageElement;
                       target.onerror = null;
@@ -903,6 +957,7 @@ export default function TopicClusterPage({
                 alt="女性アドバイザー あおい（元信太山新地キャスト）"
                 width={80}
                 height={80}
+                loading="lazy"
                 decoding="async"
                 className="w-18 h-18 sm:w-20 sm:h-20 rounded-2xl object-cover border-2 border-rose-300 shadow-md mx-auto"
                 onError={(e) => {
@@ -961,6 +1016,10 @@ export default function TopicClusterPage({
             <div className="w-full md:w-56 h-40 sm:h-44 rounded-2xl overflow-hidden shrink-0 border border-rose-200/80 shadow-md relative">
               <img
                 src={visualAsset.secondaryImage}
+                {...getBannerResponsiveProps(
+                  visualAsset.secondaryImage,
+                  '(max-width: 768px) 92vw, 224px'
+                )}
                 alt={visualAsset.imageCaption}
                 width={1200}
                 height={670}
@@ -1298,6 +1357,10 @@ export default function TopicClusterPage({
                     <div className="relative h-36 overflow-hidden bg-rose-50">
                       <img
                         src={art.eyeCatch || '/images/shinodayama_hero_banner_1792225964954.webp'}
+                        {...getBannerResponsiveProps(
+                          art.eyeCatch || '/images/shinodayama_hero_banner_1792225964954.webp',
+                          '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 350px'
+                        )}
                         alt={art.title}
                         width={1200}
                         height={670}
@@ -1379,7 +1442,10 @@ export default function TopicClusterPage({
                 >
                   <button
                     type="button"
-                    onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
+                    onClick={() => {
+                      if (!isOpen) trackFaqOpen(f.q, 'topic');
+                      setOpenFaqIndex(isOpen ? null : idx);
+                    }}
                     aria-expanded={isOpen}
                     className="w-full text-left p-4 sm:p-4.5 flex items-center justify-between gap-3 cursor-pointer hover:bg-rose-50/40 transition-colors"
                   >
@@ -1469,7 +1535,9 @@ export default function TopicClusterPage({
           onNavigateHome={onNavigateHome}
           onNavigateTopic={onNavigateTopic}
           onNavigateBlog={onNavigateBlog}
+          onNavigateBlogCategory={onNavigateBlogCategory}
           onNavigateFaq={onNavigateFaq}
+          onNavigatePath={onNavigatePath}
         />
       </div>
     )}

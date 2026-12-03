@@ -3,11 +3,17 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
+import { IMAGE_DIMENSIONS } from './imageDimensions';
+
 export interface SeoConfig {
   title: string;
   description: string;
   canonicalUrl?: string;
+  prevUrl?: string;
+  nextUrl?: string;
   ogImage?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
   ogType?: 'website' | 'article';
   publishedTime?: string;
   modifiedTime?: string;
@@ -17,7 +23,7 @@ export interface SeoConfig {
 }
 
 export const BASE_SITE_URL = 'https://osaka-shinodayamashinchi-recruit.com';
-export const DEFAULT_OG_IMAGE = `${BASE_SITE_URL}/images/hero_ryokan_exterior_new.jpg`;
+export const DEFAULT_OG_IMAGE = `${BASE_SITE_URL}/images/hero_woman_search_pc.jpg`;
 const DEFAULT_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
 
 declare const __BUILD_DATE_ISO__: string | undefined;
@@ -29,19 +35,49 @@ export function getIsoLastUpdated(fallback: string = '2026-11-15'): string {
   return fallback;
 }
 
+export function buildSchemaImageObject(imagePath?: string) {
+  const clean = (imagePath || '').trim();
+  const absUrl = clean
+    ? (clean.startsWith('http://') || clean.startsWith('https://') ? clean : `${BASE_SITE_URL}${clean.startsWith('/') ? clean : `/${clean}`}`)
+    : DEFAULT_OG_IMAGE;
+  const relPath = absUrl.startsWith(BASE_SITE_URL) ? absUrl.slice(BASE_SITE_URL.length) : absUrl;
+  const dims = IMAGE_DIMENSIONS[relPath] || (absUrl === DEFAULT_OG_IMAGE ? { width: 1200, height: 675 } : undefined);
+  return dims
+    ? { '@type': 'ImageObject', url: absUrl, width: dims.width, height: dims.height }
+    : { '@type': 'ImageObject', url: absUrl };
+}
+
 /**
- * Formats blog article titles to stay concise for Google SERP rendering while preserving full headline in H1/JSON-LD.
+ * Formats blog article titles to stay concise for Google SERP rendering while ensuring target area/job keywords exist in every title.
  */
 export function formatBlogSeoTitle(articleTitle: string): string {
   const cleanTitle = (articleTitle || '').trim();
-  const suffix = '｜信太山ガールズ';
-  if (`${cleanTitle}${suffix}`.length <= 60) {
-    return `${cleanTitle}${suffix}`;
+  const hasArea = cleanTitle.includes('信太山');
+  const hasJobKw = /(求人|バイト|仕事|給料|日払い|未経験|寮|移籍)/.test(cleanTitle);
+
+  if (hasArea) {
+    const baseSuffixes = hasJobKw
+      ? ['｜信太山ガールズ', '']
+      : ['｜信太山新地 求人・信太山ガールズ', '｜信太山ガールズ公式求人', '｜信太山ガールズ', ''];
+    const suffixes =
+      `${cleanTitle}｜信太山ガールズ`.length < 30
+        ? ['｜信太山ガールズ（公式直接募集）', '｜信太山ガールズ公式求人', ...baseSuffixes]
+        : baseSuffixes;
+    for (const suf of suffixes) {
+      if (`${cleanTitle}${suf}`.length <= 60) {
+        return `${cleanTitle}${suf}`;
+      }
+    }
+    return `${cleanTitle.slice(0, 58)}…`;
   }
-  if (cleanTitle.length <= 60) {
-    return cleanTitle;
+
+  for (const suf of ['｜信太山新地 求人・信太山ガールズ', '｜信太山新地 求人', '｜信太山新地']) {
+    if (`${cleanTitle}${suf}`.length <= 60) {
+      return `${cleanTitle}${suf}`;
+    }
   }
-  return `${cleanTitle.slice(0, 58)}…`;
+  const minSuffix = '｜信太山新地';
+  return `${cleanTitle.slice(0, 60 - minSuffix.length - 1)}…${minSuffix}`;
 }
 
 /**
@@ -52,13 +88,13 @@ export function formatMetaDescription(rawDescription?: string, fallback: string 
   let normalized = base.length > 0 && base.length < 120
     ? `${base.replace(/。$/, '')}。信太山新地の老舗旅館直営公式求人「信太山ガールズ」が詳しく解説します。`
     : base;
-  if (normalized.length > 0 && normalized.length < 105) {
-    normalized = `${normalized.replace(/。$/, '')}。仕事内容・日払い給料・待機環境・応募前確認点もわかりやすくご案内。`;
+  if (normalized.length > 0 && normalized.length < 120) {
+    normalized = `${normalized.replace(/。$/, '')}。仕事内容・日払い給料・待機環境・応募前確認点もわかりやすくご案内（LINE相談可）。`;
   }
   if (normalized.length <= 158) return normalized;
   const sliced = normalized.slice(0, 155);
   const lastPeriod = sliced.lastIndexOf('。');
-  if (lastPeriod >= 118) {
+  if (lastPeriod >= 119) {
     return sliced.slice(0, lastPeriod + 1);
   }
   const lastClause = Math.max(sliced.lastIndexOf('、'), sliced.lastIndexOf(' '));
@@ -97,7 +133,7 @@ export function updatePageSeo(config: SeoConfig) {
   setMeta('property', 'og:description', config.description);
   setMeta('property', 'og:type', config.ogType || 'website');
   setMeta('property', 'og:locale', 'ja_JP');
-  setMeta('property', 'og:site_name', '信太山ガールズ（信太山新地 旅館直営公式求人）');
+  setMeta('property', 'og:site_name', '信太山ガールズ｜信太山新地求人公式');
 
   const canonical = config.canonicalUrl || (window.location.origin + window.location.pathname);
   setMeta('property', 'og:url', canonical);
@@ -105,6 +141,9 @@ export function updatePageSeo(config: SeoConfig) {
   const ogImage = config.ogImage
     ? (config.ogImage.startsWith('http') ? config.ogImage : `${BASE_SITE_URL}${config.ogImage}`)
     : DEFAULT_OG_IMAGE;
+  const relOgImage = ogImage.startsWith(BASE_SITE_URL)
+    ? ogImage.slice(BASE_SITE_URL.length)
+    : ogImage;
   const ogImageType = ogImage.endsWith('.webp')
     ? 'image/webp'
     : ogImage.endsWith('.png')
@@ -113,9 +152,12 @@ export function updatePageSeo(config: SeoConfig) {
   setMeta('property', 'og:image', ogImage);
   setMeta('property', 'og:image:secure_url', ogImage);
   setMeta('property', 'og:image:type', ogImageType);
-  if (ogImage === DEFAULT_OG_IMAGE) {
-    setMeta('property', 'og:image:width', '1129');
-    setMeta('property', 'og:image:height', '630');
+  const resolvedDims = (config.ogImageWidth && config.ogImageHeight)
+    ? { width: config.ogImageWidth, height: config.ogImageHeight }
+    : IMAGE_DIMENSIONS[relOgImage] || (ogImage === DEFAULT_OG_IMAGE ? { width: 1200, height: 675 } : null);
+  if (resolvedDims) {
+    setMeta('property', 'og:image:width', String(resolvedDims.width));
+    setMeta('property', 'og:image:height', String(resolvedDims.height));
   } else {
     document.querySelector('meta[property="og:image:width"]')?.remove();
     document.querySelector('meta[property="og:image:height"]')?.remove();
@@ -175,6 +217,26 @@ export function updatePageSeo(config: SeoConfig) {
     syncHreflang('ja', canonical);
     syncHreflang('x-default', canonical);
   }
+
+  // Sync rel="prev" and rel="next" pagination links
+  const syncRelLink = (rel: 'prev' | 'next', href?: string) => {
+    let el = document.querySelector(`link[rel="${rel}"]`);
+    if (href) {
+      const absHref = href.startsWith('http')
+        ? href
+        : `${BASE_SITE_URL}${href.startsWith('/') ? href : `/${href}`}`;
+      if (!el) {
+        el = document.createElement('link');
+        el.setAttribute('rel', rel);
+        document.head.appendChild(el);
+      }
+      el.setAttribute('href', absHref);
+    } else if (el) {
+      el.remove();
+    }
+  };
+  syncRelLink('prev', config.prevUrl);
+  syncRelLink('next', config.nextUrl);
 
   // Sync rel="alternate" type="text/markdown" for AI retrieval agents
   let mdLink = document.querySelector('link[rel="alternate"][type="text/markdown"]');

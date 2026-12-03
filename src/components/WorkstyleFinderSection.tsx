@@ -4,6 +4,7 @@
  */
 
 import LucideIcon from './LucideIcon';
+import { trackWorkstyleSelect } from '../analytics';
 
 interface WorkstyleFinderSectionProps {
   onSelectWorkstyle: (slug: string) => void;
@@ -108,6 +109,7 @@ export default function WorkstyleFinderSection({
               href={`/types/${card.slug}`}
               onClick={(e) => {
                 e.preventDefault();
+                trackWorkstyleSelect(card.slug, 'home_finder');
                 onSelectWorkstyle(card.slug);
               }}
               id={`workstyle-card-${card.slug}`}

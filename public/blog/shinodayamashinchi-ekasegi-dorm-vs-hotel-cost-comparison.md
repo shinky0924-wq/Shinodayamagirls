@@ -45,6 +45,8 @@ A. はい、滞在希望日数にあわせた寮費・入居ルールや往復�
 
 詳しい条件や全体のルールについては、公式の[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[短時間・短期バイトガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -57,4 +59,4 @@ A. はい、滞在希望日数にあわせた寮費・入居ルールや往復�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

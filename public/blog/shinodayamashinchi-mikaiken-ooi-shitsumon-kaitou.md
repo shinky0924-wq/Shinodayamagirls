@@ -32,6 +32,19 @@ A. もちろんです。お試し勤務分の報酬も当日現金でお渡し�
 
 未経験スタートの全体像は[未経験者向けガイドページ](https://osaka-shinodayamashinchi-recruit.com/beginner)や[初めての女性が知るべき基本解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mikaiken-hajimete-basics)もあわせてお読みください。
 
+## 応募前に迷いやすい疑問を整理して安心に変えるコツ
+
+求人ページを読んで「ここはどうなんだろう？」と少しでも引っかかった点は、そのままにせず応募前のLINE相談で聞いてしまうのが一番確実です。質問への回答の丁寧さを見ることで、お店の誠実さも自然と確かめられます。
+
+- 年齢条件（満20歳以上・20代〜40代相談可／20歳未満および高校生不可）を満たしているか
+- 15分単位の報酬・即日全額現金日払い・天引き0円の条件を細部まで把握できたか
+- 店先顔出しなし・待機所待機のスタイルが自分の希望と合っているか
+
+### Q. 匿名やニックネームのままLINEで細かい条件を質問しても問題ありませんか？
+A. はい、応募を決める前の段階では匿名やニックネームのまま、気になる点だけを箇条書きなどで気軽にご質問いただけます。
+
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)や[未経験向けタイプ別ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -44,4 +57,4 @@ A. もちろんです。お試し勤務分の報酬も当日現金でお渡し�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

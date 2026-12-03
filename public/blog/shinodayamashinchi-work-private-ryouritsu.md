@@ -44,6 +44,8 @@ A. プライベートの予定を無理に詮索したり、出勤を強要し�
 
 働き方の詳細やご相談は、[自由な働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[タイプ別働き方](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)・[公式LINEご相談窓口](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご活用ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -56,4 +58,4 @@ A. プライベートの予定を無理に詮索したり、出勤を強要し�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

@@ -192,6 +192,8 @@ export default function OnayamiGuidePage({
                   {!heroImgFailed ? (
                     <img
                       src={ONAYAMI_PAGE_META.heroImage}
+                      srcSet="/images/onayami_guide_hero_480w.webp 480w, /images/onayami_guide_hero_640w.webp 640w, /images/onayami_guide_hero_1794905324227.webp 960w"
+                      sizes="(max-width: 640px) 92vw, (max-width: 1024px) 88vw, 420px"
                       alt={ONAYAMI_PAGE_META.heroImageAlt}
                       width={960}
                       height={717}
@@ -200,6 +202,7 @@ export default function OnayamiGuidePage({
                       className="w-full h-full object-cover"
                       loading="eager"
                       decoding="async"
+                      fetchPriority="high"
                     />
                   ) : (
                     <div className="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-br from-[#FFF6F8] to-[#F7F2EC]">

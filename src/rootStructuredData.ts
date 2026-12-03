@@ -100,9 +100,9 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
         '@type': 'WebPage',
         '@id': `${BASE_SITE_URL}/#webpage`,
         url: `${BASE_SITE_URL}/`,
-        name: '信太山新地 求人・バイト｜信太山ガールズ【お店直接募集】顔出しなし15分3,800円〜即日日払い',
+        name: '信太山新地 求人・バイト・未経験｜信太山ガールズ【お店直接募集】15分3,800円〜日払い',
         description:
-          '信太山ガールズ（大阪府和泉市・信太山新地）の公式直接募集サイトです。未経験からのバイトも安心の店先顔出しなし・15分3,800円〜の明確な報酬・即日全額現金日払い。仕事内容・給料・週1勤務・身バレ対策まで丁寧にご案内します。',
+          '大阪府和泉市・信太山新地の老舗旅館直営「信太山ガールズ」公式直接募集サイトです。未経験のバイトも安心の店先顔出しなし・待機所待機で15分3,800円〜即日全額現金日払い（天引き0円）。仕事内容・給料・週1勤務・個室寮・身バレ対策まで丁寧にご案内します。',
         inLanguage: 'ja-JP',
         datePublished: '2026-10-01T00:00:00+09:00',
         dateModified: `${isoDate}T00:00:00+09:00`,
@@ -180,7 +180,12 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
       {
         '@type': 'JobPosting',
         '@id': `${BASE_SITE_URL}/#jobposting`,
-        title: '信太山新地 コンパニオン・接客スタッフ（お店直接募集・顔出しなし）',
+        identifier: {
+          '@type': 'PropertyValue',
+          name: '信太山ガールズ',
+          value: 'SHINODAYAMA-DIRECT-01',
+        },
+        title: '信太山新地 コンパニオン・接客スタッフ（未経験歓迎・顔出しなし・日払いバイト可）',
         description:
           '大阪府和泉市・信太山新地（JR阪和線「信太山駅」徒歩約5分）の老舗旅館直営店による女性直接募集求人です。店先での顔出しなし・待機所（スタンドまたは旅館）待機で、15分3,800円〜／30分7,600円〜／60分15,200円〜を退勤時に即日全額現金日払い（紹介料・雑費天引き0円）。完全自由出勤制（10:00〜24:00・週1日〜・短時間相談可／毎月20日一斉定休日）、未経験歓迎、履歴書不要、JR信太山駅周辺個室寮・送迎・交通費規定支給相談可。',
         datePosted: '2026-10-01',
@@ -200,6 +205,10 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
             addressCountry: 'JP',
           },
         },
+        applicantLocationRequirements: {
+          '@type': 'Country',
+          name: 'JP',
+        },
         baseSalary: {
           '@type': 'MonetaryAmount',
           currency: 'JPY',
@@ -212,6 +221,9 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
         workHours: '10:00〜24:00（完全自由出勤制・週1日〜・1日3〜4時間の短時間相談可／毎月20日一斉定休日）',
         qualifications:
           '満20歳以上の女性（未経験・経験者歓迎、20代〜40代相談可 ※20歳未満および高校生不可・公的顔写真付き身分証明書1点必須）',
+        experienceRequirements: '未経験者歓迎（経験不問・ブランク可・事前説明と仲居スタッフによるサポートあり）',
+        responsibilities:
+          '店先顔出しなしの待機所（スタンドまたは旅館）での待機、仲居スタッフ案内による15分〜60分の短時間個室接客（お茶出し・飲酒・客室清掃・営業連絡なし、避妊具着用100%厳守）',
         jobBenefits:
           '店先顔出しなし・待機所待機、即日全額現金日払い、天引き0円、衣装無料貸出、JR信太山駅周辺個室寮相談可、往復交通費規定支給・送迎・専用駐車場、提携託児サポート相談可',
         directApply: true,

@@ -58,6 +58,8 @@ A. まったく浮きません。イヤホンをして読書やスマホで静�
 
 詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -70,4 +72,4 @@ A. まったく浮きません。イヤホンをして読書やスマホで静�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

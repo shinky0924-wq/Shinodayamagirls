@@ -31,6 +31,8 @@ A. 信太山新地内での店舗間移動で問題になりやすいルール�
 ### Q. 移籍先のお店に「前の店を辞めた理由」はどう伝えればいいですか？
 A. 前のお店の悪口を言うのではなく、「より自分に合ったシフトで働きたい」「長く続けられる環境を探している」など前向きな希望として伝えると好印象です。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[短期・期間指定勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)や[まずは条件を相談してみる](https://osaka-shinodayamashinchi-recruit.com/types/consultation)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -43,4 +45,4 @@ A. 前のお店の悪口を言うのではなく、「より自分に合った�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

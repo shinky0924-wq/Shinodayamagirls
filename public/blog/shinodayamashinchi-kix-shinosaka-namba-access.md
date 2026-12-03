@@ -39,6 +39,8 @@ A. 事前に到着時刻をお知らせいただければ、営業時間や面�
 
 関連する公式ガイドの詳細は、[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -51,4 +53,4 @@ A. 事前に到着時刻をお知らせいただければ、営業時間や面�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

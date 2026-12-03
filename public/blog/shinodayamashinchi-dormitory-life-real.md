@@ -36,6 +36,8 @@ A. お酒を飲む必要がなく、面倒な営業連絡やアフター・同�
 
 詳しい条件や全体のルールについては、公式の[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[短時間・短期バイトガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -48,4 +50,4 @@ A. お酒を飲む必要がなく、面倒な営業連絡やアフター・同�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

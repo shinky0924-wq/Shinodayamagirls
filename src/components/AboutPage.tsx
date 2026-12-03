@@ -37,6 +37,9 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                   'url': 'https://osaka-shinodayamashinchi-recruit.com/policy',
                   'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
                   'inLanguage': 'ja-JP',
+                  'isPartOf': {
+                    '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website'
+                  },
                   'speakable': {
                     '@type': 'SpeakableSpecification',
                     'cssSelector': ['h1', 'h2']
@@ -81,15 +84,20 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                   'url': 'https://osaka-shinodayamashinchi-recruit.com/about',
                   'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
                   'inLanguage': 'ja-JP',
+                  'isPartOf': {
+                    '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website'
+                  },
                   'speakable': {
                     '@type': 'SpeakableSpecification',
                     'cssSelector': ['h1', 'h2']
                   },
                   'mainEntity': {
-                    '@type': 'LodgingBusiness',
+                    '@type': ['LocalBusiness', 'LodgingBusiness'],
                     '@id': 'https://osaka-shinodayamashinchi-recruit.com/#localbusiness',
                     'name': '信太山ガールズ 公式採用窓口（信太山新地 旅館直営グループ）',
                     'url': 'https://osaka-shinodayamashinchi-recruit.com/',
+                    'image': 'https://osaka-shinodayamashinchi-recruit.com/images/col_secure_ryotei_1792475628730.webp',
+                    'priceRange': '15分3,800円〜（日払い・天引き0円）',
                     'address': {
                       '@type': 'PostalAddress',
                       'streetAddress': '幸二丁目（信太山新地 旅館街）',
@@ -115,12 +123,14 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                       {
                         '@type': 'Person',
                         'name': '松本 健二',
-                        'jobTitle': '採用・労務マネージャー'
+                        'jobTitle': '採用・労務マネージャー',
+                        'url': 'https://osaka-shinodayamashinchi-recruit.com/interview'
                       },
                       {
                         '@type': 'Person',
                         'name': 'あおい',
-                        'jobTitle': '女性相談・就労サポート責任者'
+                        'jobTitle': '女性相談・就労サポート責任者',
+                        'url': 'https://osaka-shinodayamashinchi-recruit.com/interview'
                       }
                     ]
                   }

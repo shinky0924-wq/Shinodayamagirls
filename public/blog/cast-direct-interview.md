@@ -59,6 +59,8 @@ A. はい、問題ありません。説明や見学の段階で一旦持ち帰�
 
 シフトの相談例や報酬の詳しい仕組みは、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -71,4 +73,4 @@ A. はい、問題ありません。説明や見学の段階で一旦持ち帰�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

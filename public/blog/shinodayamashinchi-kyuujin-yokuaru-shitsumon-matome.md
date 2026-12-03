@@ -34,6 +34,19 @@ A. 信太山ガールズではパネル写真・写メ日記・SNS掲載や店�
 
 さらに詳しい11カテゴリの疑問集は[よくある質問（FAQ）総合ページ](https://osaka-shinodayamashinchi-recruit.com/faq)や[未経験者の不安Q&A](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mikaiken-ooi-shitsumon-kaitou)もご覧ください。
 
+## 応募前に迷いやすい疑問を整理して安心に変えるコツ
+
+求人ページを読んで「ここはどうなんだろう？」と少しでも引っかかった点は、そのままにせず応募前のLINE相談で聞いてしまうのが一番確実です。質問への回答の丁寧さを見ることで、お店の誠実さも自然と確かめられます。
+
+- 年齢条件（満20歳以上・20代〜40代相談可／20歳未満および高校生不可）を満たしているか
+- 15分単位の報酬・即日全額現金日払い・天引き0円の条件を細部まで把握できたか
+- 店先顔出しなし・待機所待機のスタイルが自分の希望と合っているか
+
+### Q. 匿名やニックネームのままLINEで細かい条件を質問しても問題ありませんか？
+A. はい、応募を決める前の段階では匿名やニックネームのまま、気になる点だけを箇条書きなどで気軽にご質問いただけます。
+
+迷う点がある場合は、実際の環境や他との違いを確認できる[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)や[未経験向けタイプ別ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -46,4 +59,4 @@ A. 信太山ガールズではパネル写真・写メ日記・SNS掲載や店�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

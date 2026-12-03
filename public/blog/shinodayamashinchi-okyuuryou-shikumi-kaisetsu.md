@@ -45,6 +45,8 @@ A. はい、希望された場合の体験入店でも同じく15分3,800円〜�
 
 給料と手取りの詳しい比較や保証条件は、[給料・待遇ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)・[15分3,800円〜のリアル手取り](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-real-take-home-pay-expenses)・[保証制度の適用条件](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)もあわせてご覧ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -57,4 +59,4 @@ A. はい、希望された場合の体験入店でも同じく15分3,800円〜�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

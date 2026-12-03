@@ -2,7 +2,7 @@
   RewriteEngine On
   RewriteBase /
 
-  # 301 Permanent Redirects for legacy URLs (Soft 404 Resolution)
+  # 301 Permanent Redirects for legacy URLs (Soft 404 & Duplicate URL Normalization)
   RewriteRule ^blog/tobitashinchi-dormitory-lifestyle-support/?$ /blog/tobitashinchi-housing-support [R=301,L]
   RewriteRule ^blog/tobitashinchi-tax-declaration-guide/?$ /blog/tobitashinchi-tax-guide [R=301,L]
   RewriteRule ^blog/tobitashinchi-privacy-alibi-support/?$ /blog/tobitashinchi-identity-alibi-safety-measures [R=301,L]
@@ -14,7 +14,15 @@
   RewriteRule ^target-jobs/?$ /compare [R=301,L]
   RewriteRule ^categories/?$ /compare [R=301,L]
   RewriteRule ^company/?$ /about [R=301,L]
-RewriteRule ^consultation/?$ /#consultation [R=301,NE,L]
+  RewriteRule ^consultation/?$ /#consultation [R=301,NE,L]
+  RewriteRule ^benefits/?$ /salary [R=301,L]
+  RewriteRule ^types/double-work/?$ /types/privacy [R=301,L]
+  RewriteRule ^types/(?:age-20s|age-30s)/?$ /types/consultation [R=301,L]
+  RewriteRule ^compare/(inexperienced|high-income|weekly-1|privacy|short-term|female-staff|dormitory|consultation)/?$ /types/$1 [R=301,L]
+  RewriteRule ^compare/double-work/?$ /types/privacy [R=301,L]
+  RewriteRule ^compare/(?:age-20s|age-30s)/?$ /types/consultation [R=301,L]
+  RewriteRule ^benefits\.html$ /salary [R=301,L]
+  RewriteRule ^(job|salary|beginner|experienced|requirements|flow|workstyle|shops|dorm|safety|compare|types|faq|interview|about|policy|quick-guide|onayami-guide|blog)\.html$ /$1 [R=301,L]
 
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
@@ -22,3 +30,76 @@ RewriteRule ^consultation/?$ /#consultation [R=301,NE,L]
   RewriteCond %{REQUEST_URI} !^/api [NC]
   RewriteRule . /index.html [L]
 </IfModule>
+
+# ==============================================================
+# Synced with public/_headers: Compression, Caching, Security,
+# Markdown MIME & X-Robots-Tag directives
+# ==============================================================
+<IfModule mod_mime.c>
+  AddType text/markdown;charset=UTF-8 .md
+  AddType application/manifest+json;charset=UTF-8 .webmanifest
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/xml application/rss+xml text/markdown image/svg+xml application/manifest+json
+</IfModule>
+
+<IfModule mod_setenvif.c>
+  SetEnvIf Request_URI "^/assets/" CACHE_IMMUTABLE_ASSET
+  SetEnvIf Request_URI "^/images/" CACHE_IMAGE_ASSET
+  SetEnvIf Request_URI "^/(?:llms\.txt|llms-full\.txt|llms\.json|\.well-known/(?:llms\.txt|ai\.txt|tdmrep\.json))$" AI_DISCOVERY_PUBLIC
+  SetEnvIf Request_URI "\.md$" MARKDOWN_MIRROR
+  SetEnvIf Request_URI "^/admin(?:/|$)" ROBOTS_NOINDEX_NOFOLLOW
+  SetEnvIf Request_URI "^/articles/" ROBOTS_NOINDEX_FOLLOW
+  SetEnvIf Request_URI "^/benefits/?$" ROBOTS_NOINDEX_FOLLOW
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 1 hour"
+  ExpiresByType text/markdown "access plus 1 hour"
+  ExpiresByType text/plain "access plus 1 hour"
+  ExpiresByType application/json "access plus 1 hour"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType application/rss+xml "access plus 1 hour"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Global security & AI discovery headers
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "SAMEORIGIN"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  Header set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </llms-full.txt>; rel=\"alternate\"; type=\"text/plain\", </llms.json>; rel=\"alternate\"; type=\"application/json\", </.well-known/ai.txt>; rel=\"alternate\"; type=\"text/plain\""
+
+  # Immutable hashed bundles & long-lived images
+  Header set Cache-Control "public, max-age=31536000, immutable" env=CACHE_IMMUTABLE_ASSET
+  Header set Cache-Control "public, max-age=2592000" env=CACHE_IMAGE_ASSET
+
+  # Short-cached HTML / XML / RSS / TXT / JSON endpoints
+  <FilesMatch "\.(html|xml|rss|json|webmanifest|txt)$">
+    Header set Cache-Control "public, max-age=3600, stale-while-revalidate=86400"
+  </FilesMatch>
+
+  # Markdown mirrors & AI discovery endpoints
+  Header set Content-Type "text/markdown; charset=utf-8" env=MARKDOWN_MIRROR
+  Header set Cache-Control "public, max-age=3600, stale-while-revalidate=86400" env=MARKDOWN_MIRROR
+  Header set Access-Control-Allow-Origin "*" env=MARKDOWN_MIRROR
+  Header set X-Robots-Tag "all" env=MARKDOWN_MIRROR
+
+  Header set Cache-Control "public, max-age=3600, stale-while-revalidate=86400" env=AI_DISCOVERY_PUBLIC
+  Header set Access-Control-Allow-Origin "*" env=AI_DISCOVERY_PUBLIC
+  Header set X-Robots-Tag "all" env=AI_DISCOVERY_PUBLIC
+
+  # X-Robots-Tag normalization matching public/_headers
+  Header set X-Robots-Tag "noindex, nofollow" env=ROBOTS_NOINDEX_NOFOLLOW
+  Header set X-Robots-Tag "noindex, follow" env=ROBOTS_NOINDEX_FOLLOW
+  Header set Cache-Control "public, max-age=3600, stale-while-revalidate=86400" env=ROBOTS_NOINDEX_FOLLOW
+</IfModule>
+

@@ -47,6 +47,8 @@ A. もちろん大丈夫です。信太山新地には一度在籍すると半�
 
 人間関係や職場の確認方法は、[お店選びガイド](https://osaka-shinodayamashinchi-recruit.com/shops)・[見学だけして帰る確認ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-visit-only-consultation-guide)・[公式LINEご相談窓口](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -59,4 +61,4 @@ A. もちろん大丈夫です。信太山新地には一度在籍すると半�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

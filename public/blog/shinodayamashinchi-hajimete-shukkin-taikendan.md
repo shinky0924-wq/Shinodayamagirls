@@ -43,6 +43,8 @@ A. はい、初めて出勤される方はどなたも最初は慣れていな�
 ### Q. 初日から無理なく終えられるシフト時間はどれくらいですか？
 A. 最初は3〜5時間ほどの短時間シフトからスタートし、職場の空気や体力ペースをつかんでから時間を延ばす方が多いです。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -55,4 +57,4 @@ A. 最初は3〜5時間ほどの短時間シフトからスタートし、職場
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

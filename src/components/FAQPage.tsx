@@ -8,6 +8,7 @@ import LucideIcon from './LucideIcon';
 import { LINE_OFFICIAL_URL } from '../data';
 import TopicClusterBottomNav from './TopicClusterBottomNav';
 import { updatePageSeo, getIsoLastUpdated } from '../seo';
+import { trackFaqOpen } from '../analytics';
 import {
   FAQ_11_CATEGORIES,
   FAQ_66_QUESTIONS,
@@ -22,6 +23,8 @@ interface FAQPageProps {
   onNavigateTopic?: (topicId: string) => void;
   onCtaclick?: () => void;
   onNavigateBlog?: (slug?: string) => void;
+  onNavigateBlogCategory?: (catId: string) => void;
+  onNavigatePath?: (path: string) => void;
 }
 
 export default function FAQPage({
@@ -29,7 +32,9 @@ export default function FAQPage({
   onNavigateHome,
   onNavigateTopic,
   onCtaclick,
-  onNavigateBlog
+  onNavigateBlog,
+  onNavigateBlogCategory,
+  onNavigatePath
 }: FAQPageProps) {
   // Category state: 'all' or categoryId
   const [selectedCategory, setSelectedCategory] = useState<string>(() => {
@@ -65,6 +70,7 @@ export default function FAQPage({
           {
             '@type': 'WebPage',
             '@id': 'https://osaka-shinodayamashinchi-recruit.com/faq#webpage',
+            isPartOf: { '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website' },
             name: '信太山新地のよくある質問 FAQ（66問）｜未経験・給料・顔出しなし【公式】',
             description:
               '信太山新地求人・信太山求人のよくある質問全66問を11カテゴリーで分かりやすく整理。未経験の面接・顔出しなしの待機環境・日払い給料・個室寮・身バレ対策・週1日シフト・半年ルールなど働く前の疑問に公式がお答えします。',
@@ -124,6 +130,8 @@ export default function FAQPage({
         next.delete(id);
       } else {
         next.add(id);
+        const item = FAQ_66_QUESTIONS.find(q => q.id === id);
+        if (item) trackFaqOpen(item.q, 'faq_page');
       }
       return next;
     });
@@ -187,17 +195,8 @@ export default function FAQPage({
       {/* 1. Breadcrumbs */}
       <div className="max-w-[1140px] mx-auto px-4 sm:px-6 pt-4 pb-2">
         <nav aria-label="Breadcrumb">
-          <ol
-            className="flex items-center gap-1.5 text-xs text-zinc-500 overflow-x-auto whitespace-nowrap scrollbar-none py-1"
-            itemScope
-            itemType="https://schema.org/BreadcrumbList"
-          >
-            <li
-              className="flex items-center gap-1.5"
-              itemProp="itemListElement"
-              itemScope
-              itemType="https://schema.org/ListItem"
-            >
+          <ol className="flex items-center gap-1.5 text-xs text-zinc-500 overflow-x-auto whitespace-nowrap scrollbar-none py-1">
+            <li className="flex items-center gap-1.5">
               <a
                 href="/"
                 onClick={(e) => {
@@ -205,24 +204,15 @@ export default function FAQPage({
                   onNavigateHome();
                 }}
                 className="hover:text-rose-600 transition-colors flex items-center gap-1 cursor-pointer font-medium"
-                itemProp="item"
               >
                 <LucideIcon name="Home" size={12} className="text-zinc-400" />
-                <span itemProp="name">信太山新地 求人</span>
+                <span>信太山新地 求人</span>
               </a>
-              <meta itemProp="position" content="1" />
             </li>
-            <li className="text-zinc-300">/</li>
-            <li
-              className="flex items-center gap-1.5 text-rose-600 font-bold"
-              itemProp="itemListElement"
-              itemScope
-              itemType="https://schema.org/ListItem"
-            >
+            <li className="text-zinc-300" aria-hidden="true">/</li>
+            <li className="flex items-center gap-1.5 text-rose-600 font-bold" aria-current="page">
               <span>❓</span>
-              <span itemProp="name">よくある質問FAQ</span>
-              <meta itemProp="position" content="2" />
-              <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/faq" />
+              <span>よくある質問FAQ</span>
             </li>
           </ol>
         </nav>
@@ -673,7 +663,9 @@ export default function FAQPage({
             if (onNavigateTopic) onNavigateTopic(topicId);
           }}
           onNavigateBlog={onNavigateBlog}
+          onNavigateBlogCategory={onNavigateBlogCategory}
           onNavigateFaq={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+          onNavigatePath={onNavigatePath}
         />
 
       </div>

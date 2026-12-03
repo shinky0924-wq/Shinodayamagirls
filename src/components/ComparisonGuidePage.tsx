@@ -18,6 +18,7 @@ import { updatePageSeo, getIsoLastUpdated } from '../seo';
 interface ComparisonGuidePageProps {
   onNavigateHome: () => void;
   onNavigateWorkstyleGuide?: (categorySlug?: string) => void;
+  onNavigatePath?: (path: string) => void;
   onCtaclick: () => void;
   onInjectedScroll?: (message: string) => void;
 }
@@ -48,6 +49,7 @@ const COMPARISON_FAQS = [
 export default function ComparisonGuidePage({
   onNavigateHome,
   onNavigateWorkstyleGuide,
+  onNavigatePath,
   onCtaclick,
   onInjectedScroll
 }: ComparisonGuidePageProps) {
@@ -72,6 +74,7 @@ export default function ComparisonGuidePage({
           {
             '@type': 'WebPage',
             '@id': 'https://osaka-shinodayamashinchi-recruit.com/compare#webpage',
+            'isPartOf': { '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website' },
             'name': '信太山新地・他業種 徹底比較ガイド',
             'description': '信太山新地と飛田新地・メンズエステ・キャバクラ・ソープランド・スカウト経由との違いを11項目で比較解説。',
             'url': 'https://osaka-shinodayamashinchi-recruit.com/compare',
@@ -107,6 +110,30 @@ export default function ComparisonGuidePage({
                 'item': 'https://osaka-shinodayamashinchi-recruit.com/compare'
               }
             ]
+          },
+          {
+            '@type': 'ItemList',
+            '@id': 'https://osaka-shinodayamashinchi-recruit.com/compare#criteria',
+            'name': '信太山新地と他業種の11比較項目',
+            'numberOfItems': MAIN_11_COMPARISON_ITEMS.length,
+            'itemListElement': MAIN_11_COMPARISON_ITEMS.map((item, idx) => ({
+              '@type': 'ListItem',
+              'position': idx + 1,
+              'name': item.name,
+              'description': item.values?.shinodayama?.text || ''
+            }))
+          },
+          {
+            '@type': 'ItemList',
+            '@id': 'https://osaka-shinodayamashinchi-recruit.com/compare#rewards',
+            'name': '15分単位コース別手取り報酬・時給換算一覧',
+            'numberOfItems': COURSE_REWARD_SCHEDULE.length,
+            'itemListElement': COURSE_REWARD_SCHEDULE.map((row, idx) => ({
+              '@type': 'ListItem',
+              'position': idx + 1,
+              'name': `${row.courseTime}：手取り${Number(row.reward).toLocaleString()}円（時給換算約${Number(row.hourlyEquivalent).toLocaleString()}円）`,
+              'description': row.note
+            }))
           },
           {
             '@type': 'FAQPage',
@@ -992,6 +1019,44 @@ export default function ComparisonGuidePage({
                 <span>タイプ別働き方ガイドへ</span>
               </a>
             )}
+          </div>
+          <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1.5 text-xs font-bold text-rose-100">
+            <a
+              href="/onayami-guide"
+              onClick={(e) => {
+                if (onNavigatePath) {
+                  e.preventDefault();
+                  onNavigatePath('/onayami-guide');
+                }
+              }}
+              className="hover:text-white underline underline-offset-2"
+            >
+              働く前の不安・疑問ガイド
+            </a>
+            <a
+              href="/quick-guide"
+              onClick={(e) => {
+                if (onNavigatePath) {
+                  e.preventDefault();
+                  onNavigatePath('/quick-guide');
+                }
+              }}
+              className="hover:text-white underline underline-offset-2"
+            >
+              キーワード別要点まとめ
+            </a>
+            <a
+              href="/interview"
+              onClick={(e) => {
+                if (onNavigatePath) {
+                  e.preventDefault();
+                  onNavigatePath('/interview');
+                }
+              }}
+              className="hover:text-white underline underline-offset-2"
+            >
+              採用担当者インタビュー
+            </a>
           </div>
           <span className="text-[11px] text-rose-200 block mt-3 font-medium">
             ※完全匿名・秘密厳守・相談のみOK・しつこい営業一切なし

@@ -52,6 +52,8 @@ A. 公式窓口への相談・見学・応募は完全無料です。登録料�
 
 コースごとの報酬計算や条件別収入例、スカウトとの違いについては、[お給料・報酬・日払いページ](https://osaka-shinodayamashinchi-recruit.com/salary)や、[お店直接応募とスカウト経由の違い](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-direct-apply-vs-scout-guide)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[他業種との待遇・控除比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -64,4 +66,4 @@ A. 公式窓口への相談・見学・応募は完全無料です。登録料�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

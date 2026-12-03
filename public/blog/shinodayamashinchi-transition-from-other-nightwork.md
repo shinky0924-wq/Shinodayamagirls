@@ -58,6 +58,8 @@ A. はい、可能です。信太山新地以外の別エリア・別業種と�
 
 詳しい条件や全体のルールについては、公式の[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[高収入・報酬重視ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[採用担当スタッフの本音回答](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -70,4 +72,4 @@ A. はい、可能です。信太山新地以外の別エリア・別業種と�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

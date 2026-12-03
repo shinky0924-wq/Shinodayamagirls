@@ -96,34 +96,100 @@ async function startServer() {
     app.use(vite.middlewares);
   } else {
     const distDir = path.join(__dirname, 'dist');
+    const AI_DISCOVERY_PATHS = new Set([
+      '/llms.txt',
+      '/.well-known/llms.txt',
+      '/llms-full.txt',
+      '/.well-known/ai.txt',
+      '/llms.json',
+      '/.well-known/tdmrep.json'
+    ]);
+
+    const applyPublicHeaders = (reqPath: string, res: express.Response, isStaticHtmlOrExtensionless = false) => {
+      res.setHeader(
+        'Link',
+        '</llms.txt>; rel="alternate"; type="text/plain", </llms-full.txt>; rel="alternate"; type="text/plain", </llms.json>; rel="alternate"; type="application/json", </.well-known/ai.txt>; rel="alternate"; type="text/plain"'
+      );
+      res.setHeader('X-Content-Type-Options', 'nosniff');
+      res.setHeader('X-Frame-Options', 'SAMEORIGIN');
+      res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+      res.setHeader('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+
+      if (reqPath === '/admin' || reqPath.startsWith('/admin/')) {
+        res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+      } else if (reqPath === '/benefits' || reqPath === '/benefits/') {
+        res.setHeader('X-Robots-Tag', 'noindex, follow');
+      } else if (reqPath.startsWith('/articles/')) {
+        res.setHeader('Content-Type', 'application/json; charset=utf-8');
+        res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+        res.setHeader('X-Robots-Tag', 'noindex, follow');
+      } else if (reqPath.endsWith('.md')) {
+        res.setHeader('Content-Type', 'text/markdown; charset=utf-8');
+        res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+        res.setHeader('Access-Control-Allow-Origin', '*');
+        res.setHeader('X-Robots-Tag', 'all');
+      } else if (AI_DISCOVERY_PATHS.has(reqPath)) {
+        res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+        res.setHeader('Access-Control-Allow-Origin', '*');
+        res.setHeader('X-Robots-Tag', 'all');
+      } else if (reqPath.startsWith('/assets/')) {
+        res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+      } else if (reqPath.startsWith('/images/')) {
+        res.setHeader('Cache-Control', 'public, max-age=2592000');
+      } else if (reqPath === '/sitemap.xml' || reqPath === '/rss.xml' || reqPath === '/robots.txt') {
+        res.setHeader(
+          'Cache-Control',
+          reqPath === '/robots.txt' ? 'public, max-age=3600' : 'public, max-age=3600, stale-while-revalidate=86400'
+        );
+      } else if (isStaticHtmlOrExtensionless || reqPath === '/' || reqPath.endsWith('.html')) {
+        res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+      }
+    };
+
     app.use((req, res, next) => {
       if (req.method !== 'GET' && req.method !== 'HEAD') return next();
       const reqPath = req.path;
-      if (reqPath === '/' || reqPath.startsWith('/api/') || path.extname(reqPath)) {
+      if (reqPath.startsWith('/api/')) return next();
+      applyPublicHeaders(reqPath, res, false);
+      if (reqPath === '/' || path.extname(reqPath)) {
         return next();
       }
       const cleanRel = reqPath.replace(/^\/+|\/+$/g, '');
       if (!cleanRel || cleanRel.includes('..')) return next();
       const flatHtml = path.join(distDir, `${cleanRel}.html`);
       if (flatHtml.startsWith(distDir) && fs.existsSync(flatHtml) && fs.statSync(flatHtml).isFile()) {
-        return res.sendFile(flatHtml);
+        applyPublicHeaders(reqPath, res, true);
+        return res.sendFile(flatHtml, { cacheControl: false });
       }
       const dirHtml = path.join(distDir, cleanRel, 'index.html');
       if (dirHtml.startsWith(distDir) && fs.existsSync(dirHtml) && fs.statSync(dirHtml).isFile()) {
-        return res.sendFile(dirHtml);
+        applyPublicHeaders(reqPath, res, true);
+        return res.sendFile(dirHtml, { cacheControl: false });
       }
       return next();
     });
-    app.use(express.static(distDir, { extensions: ['html'] }));
+
+    app.use(
+      express.static(distDir, {
+        extensions: ['html'],
+        setHeaders: (res, filePath) => {
+          const relUrlPath = '/' + path.relative(distDir, filePath).replace(/\\/g, '/');
+          applyPublicHeaders(relUrlPath, res, relUrlPath.endsWith('.html'));
+        }
+      })
+    );
+
     app.get('*', (req, res) => {
       if (req.path.startsWith('/api/')) {
         return res.status(404).json({ error: 'Not Found' });
       }
+      applyPublicHeaders(req.path, res, false);
+      res.setHeader('Cache-Control', 'no-store');
       const notFoundPath = path.join(distDir, '404.html');
       if (fs.existsSync(notFoundPath)) {
-        return res.status(404).sendFile(notFoundPath);
+        return res.status(404).sendFile(notFoundPath, { cacheControl: false });
       }
-      return res.status(404).sendFile(path.join(distDir, 'index.html'));
+      return res.status(404).sendFile(path.join(distDir, 'index.html'), { cacheControl: false });
     });
   }
 

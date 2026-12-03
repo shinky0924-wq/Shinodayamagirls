@@ -31,6 +31,8 @@ A. いいえ、お客様のご希望は「綺麗系」だけでなく「親し�
 ### Q. 再来店のお客様に会うとき、指名料のように特別なルールはありますか？
 A. 報酬体系は15分3,800円〜・売上50%バック・天引き0円の基本計算がベースとなり、連絡先交換や店外営業の義務もありません。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[高収入・効率重視の働き方](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[女性スタッフ相談窓口](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -43,4 +45,4 @@ A. 報酬体系は15分3,800円〜・売上50%バック・天引き0円の基本
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

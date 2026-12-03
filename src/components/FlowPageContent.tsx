@@ -129,7 +129,9 @@ export default function FlowPageContent({
                 src="/images/col_interview_counseling_jp_1792475575633.webp"
                 alt="女性スタッフとの面接・相談風景"
                 className="w-full h-full object-cover object-center"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width={480}
                 height={360}
               />

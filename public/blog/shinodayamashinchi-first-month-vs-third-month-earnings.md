@@ -39,6 +39,8 @@ A. 短期集中でも週2〜3回ほど同じ曜日・時間帯に入るだけで
 
 詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[高収入・効率重視の働き方](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[女性スタッフ相談窓口](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -51,4 +53,4 @@ A. 短期集中でも週2〜3回ほど同じ曜日・時間帯に入るだけで
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

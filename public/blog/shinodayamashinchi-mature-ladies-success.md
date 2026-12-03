@@ -36,6 +36,8 @@ A. もちろんです！無理に出勤を強要することは原則として�
 
 詳しい条件や全体のルールについては、公式の[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[他業種・他エリア徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)や[高収入・報酬重視ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -48,4 +50,4 @@ A. もちろんです！無理に出勤を強要することは原則として�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

@@ -65,6 +65,8 @@ A. 事前の練習は不要です。お出迎え・おしぼりの渡し方・�
 
 面接・見学から実際の勤務スタートまでの詳しい比較や疑問は、[未経験ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[応募・相談窓口](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -77,4 +79,4 @@ A. 事前の練習は不要です。お出迎え・おしぼりの渡し方・�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

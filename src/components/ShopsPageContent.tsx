@@ -127,7 +127,9 @@ export default function ShopsPageContent({
                 src="/images/col_secure_ryotei_1792475628730.webp"
                 alt="上品で落ち着いた和風の旅館外観"
                 className="w-full h-full object-cover object-center"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width={480}
                 height={360}
               />

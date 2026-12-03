@@ -18,10 +18,11 @@ import {
   BLOG_CATEGORIES,
   BLOG_CATEGORY_MAP,
   BLOG_INDEX_SEO,
+  CATEGORY_PILLAR_ARTICLE_SLUGS,
   RECOMMENDED_ARTICLE_SLUGS,
 } from '../blogCategories';
 import { TOPIC_CLUSTERS } from '../topicClusterData';
-import { updatePageSeo, formatBlogSeoTitle, formatMetaDescription, getIsoLastUpdated } from '../seo';
+import { updatePageSeo, formatBlogSeoTitle, formatMetaDescription, getIsoLastUpdated, buildSchemaImageObject } from '../seo';
 
 interface BlogViewProps {
   selectedBlogSlug: string | null;
@@ -43,6 +44,49 @@ interface BlogViewProps {
 const PAGE_SIZE = 18;
 const QUICK_KEYWORDS = ['未経験', '給料', '面接', '身バレ', '寮', '接客'];
 
+function computeBlogWordCount(article: BlogArticle): number {
+  let text = `${article.title || ''} ${article.summary || ''}`;
+  const content = article.content;
+  if (Array.isArray(content)) {
+    for (const b of content) {
+      if (!b) continue;
+      if (b.text) text += ` ${b.text}`;
+      if (b.question) text += ` ${b.question}`;
+      if (b.answer) text += ` ${b.answer}`;
+      if (Array.isArray(b.items)) text += ` ${b.items.join(' ')}`;
+    }
+  } else if (content && typeof content === 'object') {
+    if (content.intro) text += ` ${content.intro}`;
+    if (Array.isArray(content.sections)) {
+      for (const sec of content.sections) {
+        if (sec.heading) text += ` ${sec.heading}`;
+        if (sec.body) text += ` ${sec.body}`;
+        if (Array.isArray(sec.points)) text += ` ${sec.points.join(' ')}`;
+        if (Array.isArray(sec.subsections)) {
+          for (const sub of sec.subsections) {
+            if (sub.subheading) text += ` ${sub.subheading}`;
+            if (sub.text) text += ` ${sub.text}`;
+          }
+        }
+      }
+    }
+    if (Array.isArray(content.faqs)) {
+      for (const f of content.faqs) {
+        text += ` ${f.question || ''} ${f.answer || ''}`;
+      }
+    }
+    if (content.conclusion) text += ` ${content.conclusion}`;
+  }
+  const clean = text.replace(/\[([^\]]+)\]\([^\)]+\)/g, '$1').replace(/\s+/g, '');
+  return Math.max(clean.length, 300);
+}
+
+const getUrlPage = () => {
+  if (typeof window === 'undefined') return 1;
+  const p = Number(new URLSearchParams(window.location.search).get('page'));
+  return Number.isFinite(p) && p >= 2 ? Math.floor(p) : 1;
+};
+
 export default function BlogView({
   selectedBlogSlug,
   categoryFilter,
@@ -60,13 +104,31 @@ export default function BlogView({
   onCtaclick,
 }: BlogViewProps) {
   const [loadedFullArticle, setLoadedFullArticle] = useState<BlogArticle | null>(null);
-  const [currentPage, setCurrentPage] = useState<number>(1);
+  const [currentPage, setCurrentPage] = useState<number>(getUrlPage);
   const [viewMode, setViewMode] = useState<'card' | 'list'>('card');
   const listTopRef = useRef<HTMLDivElement>(null);
+  const prevNavRef = useRef({ categoryFilter, searchQuery, selectedBlogSlug });
 
   useEffect(() => {
-    setCurrentPage(1);
+    const prev = prevNavRef.current;
+    if (
+      prev.categoryFilter !== categoryFilter ||
+      prev.searchQuery !== searchQuery ||
+      prev.selectedBlogSlug !== selectedBlogSlug
+    ) {
+      prevNavRef.current = { categoryFilter, searchQuery, selectedBlogSlug };
+      setCurrentPage(selectedBlogSlug ? 1 : getUrlPage());
+    }
   }, [categoryFilter, searchQuery, selectedBlogSlug]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const handlePopState = () => {
+      setCurrentPage(getUrlPage());
+    };
+    window.addEventListener('popstate', handlePopState);
+    return () => window.removeEventListener('popstate', handlePopState);
+  }, []);
 
   useEffect(() => {
     let active = true;
@@ -138,26 +200,63 @@ export default function BlogView({
     const affinitySet = new Set(
       BLOG_CATEGORY_MAP.get(currentArticle.category)?.relatedCategories || []
     );
+    const pillarSlug = CATEGORY_PILLAR_ARTICLE_SLUGS[currentArticle.category];
     const seedStr = String(currentArticle.id || currentArticle.slug || '');
     let seed = 0;
     for (let i = 0; i < seedStr.length; i++) {
       seed = (seed * 31 + seedStr.charCodeAt(i)) >>> 0;
     }
-    return indexableArticles
-      .filter((a) => a.id !== currentArticle.id)
-      .map((a, idx) => {
-        const sameCategory = a.category === currentArticle.category ? 12 : 0;
-        const relatedCategory = affinitySet.has(a.category) ? 6 : 0;
-        const sharedTags = (Array.isArray(a.tags) ? a.tags : []).filter((t) => currentTags.has(t)).length;
-        const rotationBonus = ((seed + idx * 7) % 11) * 0.1;
-        return {
-          article: a,
-          score: sameCategory + relatedCategory + sharedTags * 5 + rotationBonus,
-        };
-      })
-      .sort((x, y) => y.score - x.score)
-      .slice(0, 4)
-      .map((entry) => entry.article);
+
+    const bySlug = new Map(indexableArticles.map((a) => [a.slug, a]));
+    const picked: BlogArticle[] = [];
+    const pickedSlugs = new Set<string>([currentArticle.slug]);
+    const pushIfNew = (candidate?: BlogArticle) => {
+      if (!candidate || !candidate.slug || pickedSlugs.has(candidate.slug) || picked.length >= 4) {
+        return;
+      }
+      pickedSlugs.add(candidate.slug);
+      picked.push(candidate);
+    };
+
+    // 1. Category ring (adjacent newest-first + half-ring jump) guarantees zero orphan articles
+    const sameCatArticles = indexableArticles.filter((a) => a.category === currentArticle.category);
+    const currentIdx = sameCatArticles.findIndex((a) => a.slug === currentArticle.slug);
+    if (sameCatArticles.length > 1 && currentIdx !== -1) {
+      pushIfNew(sameCatArticles[(currentIdx + 1) % sameCatArticles.length]);
+      if (sameCatArticles.length >= 3) {
+        const jumpOffset = Math.max(2, Math.floor(sameCatArticles.length / 2));
+        pushIfNew(sameCatArticles[(currentIdx + jumpOffset) % sameCatArticles.length]);
+      }
+    }
+
+    // 2. Category pillar guide article
+    if (pillarSlug) {
+      pushIfNew(bySlug.get(pillarSlug));
+    }
+
+    // 3. Fill remaining slots up to 4 by category/affinity/tag relevance score
+    if (picked.length < 4) {
+      const scored = indexableArticles
+        .filter((a) => !pickedSlugs.has(a.slug))
+        .map((a, idx) => {
+          const sameCategory = a.category === currentArticle.category ? 12 : 0;
+          const relatedCategory = affinitySet.has(a.category) ? 6 : 0;
+          const sharedTags = (Array.isArray(a.tags) ? a.tags : []).filter((t) => currentTags.has(t)).length;
+          const rotationBonus = ((seed + idx * 7) % 11) * 0.1;
+          return {
+            article: a,
+            score: sameCategory + relatedCategory + sharedTags * 5 + rotationBonus,
+          };
+        })
+        .sort((x, y) => y.score - x.score);
+
+      for (const entry of scored) {
+        if (picked.length >= 4) break;
+        pushIfNew(entry.article);
+      }
+    }
+
+    return picked;
   }, [currentArticle, indexableArticles]);
 
   const filteredBlogArticles = useMemo(() => {
@@ -213,6 +312,17 @@ export default function BlogView({
     const next = Math.min(Math.max(1, page), totalPages);
     if (next === currentPage) return;
     setCurrentPage(next);
+    if (typeof window !== 'undefined') {
+      const basePath =
+        categoryFilter && categoryFilter !== 'all'
+          ? `/blog/category/${encodeURIComponent(categoryFilter)}`
+          : '/blog';
+      const params = new URLSearchParams();
+      if (searchQuery.trim()) params.set('q', searchQuery.trim());
+      if (next > 1) params.set('page', String(next));
+      const qs = params.toString();
+      window.history.pushState({}, '', `${basePath}${qs ? `?${qs}` : ''}`);
+    }
     if (listTopRef.current) {
       listTopRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
     } else if (typeof window !== 'undefined') {
@@ -274,6 +384,9 @@ export default function BlogView({
         }
       }
 
+      const resolvedEyeCatch = getValidArticleEyeCatch(currentArticle);
+      const wordCount = computeBlogWordCount(currentArticle);
+
       updatePageSeo({
         title: formatBlogSeoTitle(currentArticle.title),
         description: formatMetaDescription(
@@ -282,7 +395,7 @@ export default function BlogView({
         ),
         canonicalUrl: canonicalArticleUrl,
         robots: currentArticle.noindex ? 'noindex, follow' : undefined,
-        ogImage: currentArticle.eyeCatch || '/images/hub_beginner_cast_1792485407920.webp',
+        ogImage: resolvedEyeCatch,
         ogType: 'article',
         publishedTime: datePublished,
         modifiedTime: dateModified,
@@ -296,21 +409,19 @@ export default function BlogView({
               'description': currentArticle.summary,
               'articleSection': catLabel,
               'about': [
-                { '@type': 'Thing', 'name': '信太山新地 求人' },
-                { '@type': 'Thing', 'name': '信太山新地' },
+                { '@type': 'Thing', 'name': '信太山新地 求人', 'url': 'https://osaka-shinodayamashinchi-recruit.com/' },
+                { '@type': 'Thing', 'name': '信太山新地', 'url': 'https://osaka-shinodayamashinchi-recruit.com/job' },
+                ...(currentArticle.category
+                  ? [{ '@type': 'Thing', 'name': catLabel, 'url': `https://osaka-shinodayamashinchi-recruit.com/blog/category/${currentArticle.category}` }]
+                  : []),
               ],
-              'wordCount': (() => {
-                let chars = (currentArticle.summary || '').length;
-                if (Array.isArray(currentArticle.content)) {
-                  for (const b of currentArticle.content) {
-                    if (b.text) chars += b.text.length;
-                    if (b.question) chars += b.question.length;
-                    if (b.answer) chars += b.answer.length;
-                    if (Array.isArray(b.items)) chars += b.items.join('').length;
-                  }
-                }
-                return Math.max(chars, 300);
-              })(),
+              'mentions': [
+                { '@type': 'WebPage', 'name': '信太山新地 専門テーマガイド', 'url': `https://osaka-shinodayamashinchi-recruit.com/${relatedClusterTopic}` },
+                { '@type': 'WebPage', 'name': 'タイプ別働き方ガイド', 'url': `https://osaka-shinodayamashinchi-recruit.com/types/${relatedWorkstyleSlug}` },
+                { '@type': 'WebPage', 'name': '募集要項・応募資格', 'url': 'https://osaka-shinodayamashinchi-recruit.com/requirements' },
+                { '@type': 'WebPage', 'name': 'よくある質問 FAQ', 'url': 'https://osaka-shinodayamashinchi-recruit.com/faq' },
+              ],
+              'wordCount': wordCount,
               'datePublished': datePublished,
               'dateModified': dateModified,
               'inLanguage': 'ja-JP',
@@ -318,9 +429,7 @@ export default function BlogView({
               'keywords': Array.isArray(currentArticle.tags)
                 ? currentArticle.tags.join(', ')
                 : '信太山新地, 信太山ガールズ, 求人, 待機所, 即日全額日払い',
-              'image': currentArticle.eyeCatch
-                ? `https://osaka-shinodayamashinchi-recruit.com${currentArticle.eyeCatch}`
-                : undefined,
+              'image': buildSchemaImageObject(resolvedEyeCatch),
               'author': {
                 '@type': 'Organization',
                 'name': currentArticle.author?.name || '信太山ガールズ 編集部（女性採用サポート窓口）',
@@ -348,6 +457,9 @@ export default function BlogView({
               'mainEntityOfPage': {
                 '@type': 'WebPage',
                 '@id': canonicalArticleUrl,
+              },
+              'isPartOf': {
+                '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website',
               },
             },
             ...(qnaItems.length > 0
@@ -403,38 +515,59 @@ export default function BlogView({
       const catCount = activeCategoryDef ? categoryCounts[activeCategoryDef.id] || 0 : indexableArticles.length;
       const isEmptyCategory = Boolean(activeCategoryDef && catCount === 0);
       const catPath = activeCategoryDef ? `/blog/category/${activeCategoryDef.id}` : '/blog';
-      const catTitle = activeCategoryDef
-        ? `信太山新地「${activeCategoryDef.label}」のお仕事コラム｜仕事内容・給料・働き方を解説`
-        : BLOG_INDEX_SEO.title;
-      const catDescription = activeCategoryDef
-        ? formatMetaDescription(
-            `信太山新地求人「${activeCategoryDef.label}」カテゴリの解説記事一覧（全${catCount}件）。${activeCategoryDef.description}`
-          )
-        : BLOG_INDEX_SEO.description;
+      const baseAbsUrl = `https://osaka-shinodayamashinchi-recruit.com${catPath}`;
       const catList = activeCategoryDef
         ? indexableArticles.filter((a) => a.category === activeCategoryDef.id)
         : indexableArticles;
+      const safePage = hasSearchQuery ? 1 : Math.min(Math.max(1, currentPage), totalPages);
+      const isPaginated = !hasSearchQuery && safePage > 1;
+      const prevUrl = !hasSearchQuery && !isEmptyCategory && safePage > 1
+        ? (safePage === 2 ? baseAbsUrl : `${baseAbsUrl}?page=${safePage - 1}`)
+        : undefined;
+      const nextUrl = !hasSearchQuery && !isEmptyCategory && safePage < totalPages
+        ? `${baseAbsUrl}?page=${safePage + 1}`
+        : undefined;
+      const pageSuffix = isPaginated ? `（${safePage}ページ目）` : '';
+      const catTitle = activeCategoryDef
+        ? `信太山新地 求人「${activeCategoryDef.label}」コラム${pageSuffix}｜バイト・未経験・仕事内容`
+        : isPaginated
+          ? `${BLOG_INDEX_SEO.title}${pageSuffix}`
+          : BLOG_INDEX_SEO.title;
+      const catDescription = activeCategoryDef
+        ? formatMetaDescription(
+            `信太山新地求人「${activeCategoryDef.label}」カテゴリの解説記事一覧（全${catCount}件${isPaginated ? `・${safePage}ページ目` : ''}）。${activeCategoryDef.description}`
+          )
+        : BLOG_INDEX_SEO.description;
 
       updatePageSeo({
         title: catTitle,
         description: catDescription,
-        canonicalUrl: `https://osaka-shinodayamashinchi-recruit.com${catPath}`,
-        robots: hasSearchQuery || isEmptyCategory ? 'noindex, follow' : undefined,
+        canonicalUrl: isPaginated ? `${baseAbsUrl}?page=${safePage}` : baseAbsUrl,
+        prevUrl,
+        nextUrl,
+        robots: hasSearchQuery || isEmptyCategory || isPaginated ? 'noindex, follow' : undefined,
         ogImage: BLOG_INDEX_SEO.heroImage,
         ogType: 'website',
         modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
-        markdownUrl: hasSearchQuery || isEmptyCategory ? undefined : activeCategoryDef ? `/blog/category/${activeCategoryDef.id}.md` : '/blog.md',
+        markdownUrl: hasSearchQuery || isEmptyCategory || isPaginated
+          ? undefined
+          : activeCategoryDef
+            ? `/blog/category/${activeCategoryDef.id}.md`
+            : '/blog.md',
         jsonLd: {
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'CollectionPage',
-              '@id': `https://osaka-shinodayamashinchi-recruit.com${catPath}#collection`,
+              '@id': `${baseAbsUrl}#collection`,
               'name': activeCategoryDef ? `${activeCategoryDef.label}｜信太山新地のお仕事コラム` : '信太山新地のお仕事コラム',
               'description': catDescription,
-              'url': `https://osaka-shinodayamashinchi-recruit.com${catPath}`,
+              'url': isPaginated ? `${baseAbsUrl}?page=${safePage}` : baseAbsUrl,
               'dateModified': `${getIsoLastUpdated()}T00:00:00+09:00`,
               'inLanguage': 'ja-JP',
+              'isPartOf': {
+                '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website',
+              },
               'speakable': {
                 '@type': 'SpeakableSpecification',
                 'cssSelector': ['h1', 'h2'],
@@ -442,7 +575,7 @@ export default function BlogView({
               'mainEntity': {
                 '@type': 'ItemList',
                 'numberOfItems': catList.length,
-                'itemListElement': catList.slice(0, 30).map((a, idx) => ({
+                'itemListElement': (activeCategoryDef ? catList : catList.slice(0, 100)).map((a, idx) => ({
                   '@type': 'ListItem',
                   'position': idx + 1,
                   'name': a.title,
@@ -492,7 +625,7 @@ export default function BlogView({
         },
       });
     }
-  }, [currentArticle, activeCategoryDef, categoryCounts, indexableArticles, searchQuery]);
+  }, [currentArticle, activeCategoryDef, categoryCounts, indexableArticles, searchQuery, currentPage, totalPages]);
 
   let h2AnchorCounter = 0;
 
@@ -505,17 +638,8 @@ export default function BlogView({
           <div>
             {/* Article Breadcrumbs */}
             <nav aria-label="Breadcrumb" className="mb-5">
-              <ol
-                itemScope
-                itemType="https://schema.org/BreadcrumbList"
-                className="flex items-center gap-1.5 text-xs text-[#786B66] flex-wrap"
-              >
-                <li
-                  itemProp="itemListElement"
-                  itemScope
-                  itemType="https://schema.org/ListItem"
-                  className="flex items-center gap-1.5"
-                >
+              <ol className="flex items-center gap-1.5 text-xs text-[#786B66] flex-wrap">
+                <li className="flex items-center gap-1.5">
                   <a
                     href="/"
                     onClick={(e) => {
@@ -525,18 +649,11 @@ export default function BlogView({
                     className="hover:text-[#9E5465] transition-colors cursor-pointer flex items-center gap-1"
                   >
                     <LucideIcon name="Home" size={12} className="text-[#9E5465]" />
-                    <span itemProp="name">信太山新地 求人</span>
+                    <span>信太山新地 求人</span>
                   </a>
-                  <meta itemProp="position" content="1" />
-                  <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/" />
                   <span aria-hidden="true">/</span>
                 </li>
-                <li
-                  itemProp="itemListElement"
-                  itemScope
-                  itemType="https://schema.org/ListItem"
-                  className="flex items-center gap-1.5"
-                >
+                <li className="flex items-center gap-1.5">
                   <a
                     href="/blog"
                     onClick={(e) => {
@@ -545,18 +662,11 @@ export default function BlogView({
                     }}
                     className="hover:text-[#9E5465] transition-colors cursor-pointer"
                   >
-                    <span itemProp="name">お仕事コラム</span>
+                    <span>お仕事コラム</span>
                   </a>
-                  <meta itemProp="position" content="2" />
-                  <meta itemProp="item" content="https://osaka-shinodayamashinchi-recruit.com/blog" />
                   <span aria-hidden="true">/</span>
                 </li>
-                <li
-                  itemProp="itemListElement"
-                  itemScope
-                  itemType="https://schema.org/ListItem"
-                  className="flex items-center gap-1.5"
-                >
+                <li className="flex items-center gap-1.5">
                   <a
                     href={`/blog/category/${currentArticle.category}`}
                     onClick={(e) => {
@@ -565,23 +675,17 @@ export default function BlogView({
                     }}
                     className="hover:text-[#9E5465] transition-colors cursor-pointer text-[#884353] font-bold"
                   >
-                    <span itemProp="name">
+                    <span>
                       {BLOG_CATEGORY_MAP.get(currentArticle.category)?.label || currentArticle.categoryLabel}
                     </span>
                   </a>
-                  <meta itemProp="position" content="3" />
-                  <meta itemProp="item" content={`https://osaka-shinodayamashinchi-recruit.com/blog/category/${currentArticle.category}`} />
                   <span aria-hidden="true">/</span>
                 </li>
                 <li
-                  itemProp="itemListElement"
-                  itemScope
-                  itemType="https://schema.org/ListItem"
+                  aria-current="page"
                   className="text-[#3D3431] font-bold line-clamp-1 max-w-[260px] sm:max-w-md"
                 >
-                  <span itemProp="name">{currentArticle.title}</span>
-                  <meta itemProp="position" content="4" />
-                  <meta itemProp="item" content={`https://osaka-shinodayamashinchi-recruit.com/blog/${currentArticle.slug}`} />
+                  <span>{currentArticle.title}</span>
                 </li>
               </ol>
             </nav>
@@ -639,6 +743,7 @@ export default function BlogView({
                   slug={currentArticle.slug}
                   category={currentArticle.category}
                   categoryLabel={currentArticle.categoryLabel}
+                  priority
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -987,22 +1092,39 @@ export default function BlogView({
               {/* Related Articles (2-4 articles based on category & tags) */}
               {relatedArticles.length > 0 && (
                 <div className="mt-8">
-                  <div className="flex items-center justify-between mb-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
                     <h2 className="font-display font-bold text-base sm:text-lg text-[#3D3431] flex items-center gap-2">
                       <LucideIcon name="BookOpen" size={17} className="text-[#9E5465]" />
                       <span>関連するおすすめ記事</span>
                     </h2>
-                    <a
-                      href="/blog"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        onNavigateBlog();
-                      }}
-                      className="text-xs font-bold text-[#9E5465] hover:underline flex items-center gap-1 cursor-pointer"
-                    >
-                      <span>コラム一覧へ</span>
-                      <LucideIcon name="ArrowRight" size={13} />
-                    </a>
+                    <div className="flex items-center gap-3 text-xs font-bold">
+                      {currentArticle.category && (
+                        <a
+                          href={`/blog/category/${currentArticle.category}`}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            onNavigateBlogCategory(currentArticle.category);
+                          }}
+                          className="text-[#884353] hover:text-[#9E5465] hover:underline flex items-center gap-1 cursor-pointer"
+                        >
+                          <span>
+                            {BLOG_CATEGORY_MAP.get(currentArticle.category)?.label || currentArticle.categoryLabel}一覧
+                          </span>
+                          <LucideIcon name="ChevronRight" size={13} />
+                        </a>
+                      )}
+                      <a
+                        href="/blog"
+                        onClick={(e) => {
+                          e.preventDefault();
+                          onNavigateBlog();
+                        }}
+                        className="text-[#9E5465] hover:underline flex items-center gap-1 cursor-pointer"
+                      >
+                        <span>コラム一覧へ</span>
+                        <LucideIcon name="ArrowRight" size={13} />
+                      </a>
+                    </div>
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     {relatedArticles.map((rel) => (
@@ -1178,9 +1300,14 @@ export default function BlogView({
                 <div className="lg:col-span-5 bg-[#FDF1F5] min-h-[200px] sm:min-h-[240px] lg:min-h-full">
                   <img
                     src={BLOG_INDEX_SEO.heroImage}
+                    srcSet="/images/blog_column_hero_jp_480w.webp 480w, /images/blog_column_hero_jp.webp 960w"
+                    sizes="(max-width: 640px) 92vw, 960px"
                     alt="静かなカフェでノートを開き、信太山新地のお仕事について調べる女性"
                     width={960}
                     height={540}
+                    loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover aspect-[16/9] lg:aspect-auto"
                   />

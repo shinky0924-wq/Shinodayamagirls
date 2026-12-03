@@ -192,6 +192,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
                 className="w-full h-full object-cover"
                 width={36}
                 height={36}
+                loading="eager"
                 decoding="async"
                 referrerPolicy="no-referrer"
               />

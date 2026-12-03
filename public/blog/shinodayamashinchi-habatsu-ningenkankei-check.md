@@ -44,6 +44,8 @@ A. はい、女性サポート担当や店舗スタッフへ相談いただけ�
 
 待機環境や職場選びの詳細は、[待機所のリアル解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality)や[お店選びガイド](https://osaka-shinodayamashinchi-recruit.com/shops)・[公式LINEご相談窓口](https://osaka-shinodayamashinchi-recruit.com/#consultation)もご覧ください。
 
+ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -56,4 +58,4 @@ A. はい、女性サポート担当や店舗スタッフへ相談いただけ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

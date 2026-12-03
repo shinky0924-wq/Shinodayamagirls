@@ -71,6 +71,8 @@ A. 「もうすぐお時間ですね、今日はお話しできて嬉しかっ�
 
 詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[女性スタッフ相談窓口ガイド](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[採用担当者・女性スタッフ対談](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -83,4 +85,4 @@ A. 「もうすぐお時間ですね、今日はお話しできて嬉しかっ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

@@ -318,8 +318,8 @@ export default function App() {
   useEffect(() => {
     if (currentTab === 'recruit') {
       updatePageSeo({
-        title: '信太山新地 求人・バイト｜信太山ガールズ【お店直接募集】顔出しなし15分3,800円〜即日日払い',
-        description: '信太山ガールズ（大阪府和泉市・信太山新地）の公式直接募集サイトです。未経験からのバイトも安心の店先顔出しなし・15分3,800円〜の明確な報酬・即日全額現金日払い。仕事内容・給料・週1勤務・身バレ対策まで丁寧にご案内します。',
+        title: '信太山新地 求人・バイト・未経験｜信太山ガールズ【お店直接募集】15分3,800円〜日払い',
+        description: '大阪府和泉市・信太山新地の老舗旅館直営「信太山ガールズ」公式直接募集サイトです。未経験のバイトも安心の店先顔出しなし・待機所待機で15分3,800円〜即日全額現金日払い（天引き0円）。仕事内容・給料・週1勤務・個室寮・身バレ対策まで丁寧にご案内します。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/',
         ogImage: '/images/hero_woman_search_pc.jpg',
         ogType: 'website',
@@ -342,6 +342,7 @@ export default function App() {
             {
               '@type': 'WebPage',
               '@id': 'https://osaka-shinodayamashinchi-recruit.com/quick-guide#webpage',
+              'isPartOf': { '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website' },
               'name': '信太山新地 お仕事キーワード別｜公式要点まとめ',
               'description': '信太山新地の求人・給料・未経験・仕事内容・待機方法・働き方・寮出稼ぎ・他業種比較について公式結論をまとめたページ',
               'url': 'https://osaka-shinodayamashinchi-recruit.com/quick-guide',
@@ -350,6 +351,17 @@ export default function App() {
               'speakable': {
                 '@type': 'SpeakableSpecification',
                 'cssSelector': ['h1', 'h2', '.ai-direct-answer']
+              },
+              'mainEntity': {
+                '@type': 'ItemList',
+                'name': '信太山新地 キーワード別要点リスト',
+                'numberOfItems': QUERY_SUMMARY_CARDS.length,
+                'itemListElement': QUERY_SUMMARY_CARDS.map((card, idx) => ({
+                  '@type': 'ListItem',
+                  'position': idx + 1,
+                  'name': card.questionHeading,
+                  'url': `https://osaka-shinodayamashinchi-recruit.com${card.targetPath}`
+                }))
               }
             },
             {
@@ -399,6 +411,7 @@ export default function App() {
             {
               '@type': 'WebPage',
               '@id': `${ONAYAMI_PAGE_META.canonicalUrl}#webpage`,
+              'isPartOf': { '@id': 'https://osaka-shinodayamashinchi-recruit.com/#website' },
               'name': ONAYAMI_PAGE_META.pageTitle,
               'description': ONAYAMI_PAGE_META.metaDescription,
               'url': ONAYAMI_PAGE_META.canonicalUrl,
@@ -407,6 +420,17 @@ export default function App() {
               'speakable': {
                 '@type': 'SpeakableSpecification',
                 'cssSelector': ['h1', 'h2', '.ai-direct-answer']
+              },
+              'mainEntity': {
+                '@type': 'ItemList',
+                'name': '信太山新地で働く前の疑問・不安リスト',
+                'numberOfItems': ONAYAMI_QUESTIONS.length,
+                'itemListElement': ONAYAMI_QUESTIONS.map((q, idx) => ({
+                  '@type': 'ListItem',
+                  'position': idx + 1,
+                  'name': q.questionHeading.replace(/^\d+｜/, ''),
+                  'url': `${ONAYAMI_PAGE_META.canonicalUrl}#${q.id}`
+                }))
               }
             },
             {
@@ -600,6 +624,7 @@ export default function App() {
             <ComparisonGuidePage
               onNavigateHome={() => navigateTo('recruit', '/')}
               onNavigateWorkstyleGuide={(slug) => handleNavigateWorkstyles(slug)}
+              onNavigatePath={handleNavigatePath}
               onCtaclick={handleCtaclick}
               onInjectedScroll={handleInjectedScroll}
             />
@@ -619,6 +644,7 @@ export default function App() {
                 window.history.pushState({}, '', slug === 'all' ? '/types' : `/types/${slug}`);
               }}
               onNavigateComparisonGuide={() => handleNavigateCompare()}
+              onNavigatePath={handleNavigatePath}
             />
           )}
 
@@ -629,6 +655,8 @@ export default function App() {
               onNavigateTopic={handleNavigateTopic}
               onCtaclick={handleCtaclick}
               onNavigateBlog={handleNavigateBlog}
+              onNavigateBlogCategory={handleNavigateBlogCategory}
+              onNavigatePath={handleNavigatePath}
             />
           )}
 
@@ -638,7 +666,9 @@ export default function App() {
               onNavigateHome={() => navigateTo('recruit', '/')}
               onNavigateTopic={handleNavigateTopic}
               onNavigateBlog={handleNavigateBlog}
+              onNavigateBlogCategory={handleNavigateBlogCategory}
               onNavigateFaq={() => handleNavigateFaq()}
+              onNavigatePath={handleNavigatePath}
               onCtaclick={handleCtaclick}
               onInjectedScroll={handleInjectedScroll}
               onNavigateCompare={() => handleNavigateCompare()}

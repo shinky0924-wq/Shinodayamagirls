@@ -52,6 +52,8 @@ A. 厳格な年齢確認のため、原則として顔写真付きの公的身�
 
 応募資格や面接〜体験入店の流れをさらに詳しく知りたい方は、[応募条件・身分証ページ](https://osaka-shinodayamashinchi-recruit.com/requirements)や、[面接・体験入店の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
+迷う点がある場合は、実際の環境や他との違いを確認できる[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)をあわせてチェックしてみてください。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -64,4 +66,4 @@ A. 厳格な年齢確認のため、原則として顔写真付きの公的身�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03

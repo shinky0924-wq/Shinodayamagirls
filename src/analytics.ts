@@ -14,6 +14,8 @@ const GA_MEASUREMENT_ID = (import.meta.env.VITE_GA_MEASUREMENT_ID || '').trim();
 
 let initialized = false;
 let lastTrackedPath = '';
+const reachedDepths = new Set<number>();
+let scrollTicking = false;
 
 export function initAnalytics(): void {
   if (typeof window === 'undefined' || typeof document === 'undefined') return;
@@ -49,6 +51,41 @@ export function initAnalytics(): void {
     },
     { passive: true }
   );
+
+  // Passive scroll-depth milestones (50%, 90%) reset per route
+  window.addEventListener(
+    'scroll',
+    () => {
+      if (scrollTicking) return;
+      scrollTicking = true;
+      window.requestAnimationFrame(() => {
+        scrollTicking = false;
+        const doc = document.documentElement;
+        const maxScroll = doc.scrollHeight - window.innerHeight;
+        if (maxScroll <= 120) return;
+        const pct = Math.round((window.scrollY / maxScroll) * 100);
+        for (const threshold of [50, 90]) {
+          if (pct >= threshold && !reachedDepths.has(threshold)) {
+            reachedDepths.add(threshold);
+            trackEvent('scroll_depth', {
+              event_category: 'engagement',
+              percent_scrolled: threshold,
+              page_path: window.location.pathname
+            });
+          }
+        }
+      });
+    },
+    { passive: true }
+  );
+}
+
+export function trackEvent(
+  eventName: string,
+  params: Record<string, string | number | boolean> = {}
+): void {
+  if (typeof window === 'undefined' || !GA_MEASUREMENT_ID || !window.gtag) return;
+  window.gtag('event', eventName, params);
 }
 
 export function trackPageView(path: string, title?: string): void {
@@ -56,6 +93,7 @@ export function trackPageView(path: string, title?: string): void {
   const normalized = path || window.location.pathname;
   if (normalized === lastTrackedPath) return;
   lastTrackedPath = normalized;
+  reachedDepths.clear();
 
   window.gtag('event', 'page_view', {
     page_path: normalized,
@@ -65,10 +103,33 @@ export function trackPageView(path: string, title?: string): void {
 }
 
 export function trackLineCtaClick(source: string = 'cta'): void {
-  if (typeof window === 'undefined' || !GA_MEASUREMENT_ID || !window.gtag) return;
-  window.gtag('event', 'line_cta_click', {
+  trackEvent('line_cta_click', {
     event_category: 'conversion',
     event_label: source,
-    page_path: window.location.pathname
+    page_path: typeof window !== 'undefined' ? window.location.pathname : '/'
+  });
+}
+
+export function trackFaqOpen(
+  question: string,
+  location: 'top' | 'faq_page' | 'topic' = 'top'
+): void {
+  trackEvent('faq_expand', {
+    event_category: 'engagement',
+    event_label: question.slice(0, 80),
+    faq_location: location,
+    page_path: typeof window !== 'undefined' ? window.location.pathname : '/'
+  });
+}
+
+export function trackWorkstyleSelect(
+  slug: string,
+  source: 'home_finder' | 'types_page' = 'home_finder'
+): void {
+  trackEvent('workstyle_select', {
+    event_category: 'engagement',
+    workstyle_slug: slug,
+    selection_source: source,
+    page_path: typeof window !== 'undefined' ? window.location.pathname : '/'
   });
 }

@@ -179,7 +179,9 @@ export default function WorkstylePageContent({
                 src="/images/col_ryokan_manner_1792465891118.webp"
                 alt="落ち着いた和室で過ごす日本人女性"
                 className="w-full h-full object-cover object-center"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width={480}
                 height={360}
               />

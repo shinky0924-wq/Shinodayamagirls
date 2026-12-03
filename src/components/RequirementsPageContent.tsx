@@ -133,7 +133,9 @@ export default function RequirementsPageContent({
                 src="/images/col_ryokan_manner_1792465891118.webp"
                 alt="信太山新地 和風の落ち着いたイメージ"
                 className="w-full h-full object-cover object-center"
-                loading="lazy"
+                loading="eager"
+                decoding="async"
+                fetchPriority="high"
                 width={480}
                 height={360}
               />

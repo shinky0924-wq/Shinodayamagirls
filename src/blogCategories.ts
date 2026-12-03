@@ -204,9 +204,47 @@ export const RECOMMENDED_ARTICLE_SLUGS: string[] = [
   'shinodayamashinchi-pre-apply-anxiety-checklist',
 ];
 
+export const CATEGORY_PILLAR_ARTICLE_SLUGS: Record<string, string> = {
+  interview: 'shinodayamashinchi-trial-guide',
+  support: 'shinodayamashinchi-mental-support',
+  beginner: 'shinodayamashinchi-beginner-guide',
+  salary: 'shinodayamashinchi-salary-system',
+  privacy: 'shinodayamashinchi-privacy-guide',
+  hospitality: 'shinodayamashinchi-non-alcoholic',
+  safety: 'shinodayamashinchi-safety-and-security',
+  beauty: 'shinodayamashinchi-kimono-and-makeup',
+  workstyle: 'shinodayamashinchi-double-work-lifestyle',
+  faq: 'shinodayamashinchi-search-keywords',
+  workplace: 'shinodayamashinchi-standby-room-reality',
+  repeat: 'shinodayamashinchi-popular-cast-tips',
+  experienced: 'shinodayamashinchi-vs-other-night-jobs',
+  dorm: 'shinodayamashinchi-dormitory-life-real',
+  benefits: 'shinodayamashinchi-slow-hours-guarantee-truth',
+  commute: 'commute-access-tennoji-namba-guide',
+  job: 'shinodayamashinchi-work-flow-simulation',
+  shops: 'shinodayama-street-compare',
+  preparation: 'first-day-at-shinodayamashinchi-schedule-flow',
+  quit: 'shinodayamashinchi-half-year-rule-quit-guide',
+  testimonials: 'shinodayamashinchi-mikaiken-taikendan',
+};
+
+export const TOPIC_TO_BLOG_CATEGORY: Record<string, { categoryId: string; label: string }> = {
+  job: { categoryId: 'job', label: '仕事内容コラム一覧' },
+  salary: { categoryId: 'salary', label: '給料・報酬コラム一覧' },
+  benefits: { categoryId: 'benefits', label: '待遇・福利厚生コラム一覧' },
+  beginner: { categoryId: 'beginner', label: '未経験・初めてコラム一覧' },
+  experienced: { categoryId: 'experienced', label: '経験者・移籍コラム一覧' },
+  requirements: { categoryId: 'faq', label: 'よくある質問コラム一覧' },
+  flow: { categoryId: 'interview', label: '応募・面接コラム一覧' },
+  workstyle: { categoryId: 'workstyle', label: '勤務時間・シフトコラム一覧' },
+  shops: { categoryId: 'shops', label: 'お店選びコラム一覧' },
+  dorm: { categoryId: 'dorm', label: '寮・出稼ぎコラム一覧' },
+  safety: { categoryId: 'privacy', label: '身バレ・安全対策コラム一覧' },
+};
+
 export const BLOG_INDEX_SEO = {
-  title: '信太山新地のお仕事コラム｜仕事内容・給料・未経験・働き方を解説',
+  title: '信太山新地 求人・バイトのお仕事コラム｜未経験・給料・仕事内容',
   description:
-    '信太山新地で働くことを考えている女性向けのお仕事コラム。仕事内容、給料・報酬、未経験からの始め方、お店選び、勤務時間、身バレ対策、接客方法など、応募前に知っておきたい情報を分かりやすく紹介します。',
+    '信太山新地の求人やバイトを検討中の女性向け公式お仕事コラム一覧。仕事内容・日払い給料・未経験からの始め方・店先顔出しなしの待機環境・お店選び（半年ルール）・週1日シフト・身バレ対策まで、応募前に知っておきたい情報を分かりやすく詳しく解説します。',
   heroImage: '/images/blog_column_hero_jp.webp',
 };

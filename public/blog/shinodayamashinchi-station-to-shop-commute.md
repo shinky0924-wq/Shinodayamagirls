@@ -42,6 +42,8 @@ A. 駐輪スペースや近隣での停め方については店舗によって�
 
 駅周辺の環境や他路線からのアクセス詳細は、[街と駅周辺情報ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-izumi-area-safety-living-convenience)や[寮・アクセス公式ガイド](https://osaka-shinodayamashinchi-recruit.com/dorm)もあわせてご覧ください。
 
+条件の見比べや応募前の不安解消には、具体的なポイントを整理した[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)の案内ページも参考になります。
+
 ## 公式専門ガイド・関連ページ
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/)
 - [仕事内容と1日の流れ](https://osaka-shinodayamashinchi-recruit.com/job)
@@ -54,4 +56,4 @@ A. 駐輪スペースや近隣での停め方については店舗によって�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-02
+- 最終更新日: 2026-12-03
