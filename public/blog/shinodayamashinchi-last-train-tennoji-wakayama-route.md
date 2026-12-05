@@ -62,4 +62,4 @@ A. 遠方の方や遅番で帰宅手段が不安な方は、事前にLINEでお�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-03
+- 最終更新日: 2026-12-05

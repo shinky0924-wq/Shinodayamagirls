@@ -56,4 +56,4 @@ A. はい、集客力や保証制度の有無、待機室の過ごしやすさ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-03
+- 最終更新日: 2026-12-05

@@ -368,7 +368,7 @@ urls.push({
   changefreq: 'weekly',
   priority: '0.88',
   image: {
-    loc: `${BASE_URL}/images/col_ryokan_manner_1792465891118.webp`,
+    loc: `${BASE_URL}/images/env_02_guest_room.webp`,
     title: '信太山新地・他業種 徹底比較ガイド'
   }
 });
@@ -408,7 +408,7 @@ urls.push({
   changefreq: 'weekly',
   priority: '0.88',
   image: {
-    loc: `${BASE_URL}/images/col_interview_counseling_jp_1792475575633.webp`,
+    loc: `${BASE_URL}/images/support_consultation_new.webp`,
     title: '信太山新地求人 よくある質問 FAQ（66問）'
   }
 });
@@ -430,7 +430,7 @@ urls.push({
   changefreq: 'weekly',
   priority: '0.88',
   image: {
-    loc: `${BASE_URL}/images/col_search_phone_jp_1792475574840.webp`,
+    loc: `${BASE_URL}/images/hero_woman_search_pc.webp`,
     title: '信太山新地求人 気になるキーワード別 公式要点まとめ'
   }
 });
@@ -483,7 +483,7 @@ urls.push({
   changefreq: 'monthly',
   priority: '0.80',
   image: {
-    loc: `${BASE_URL}/images/col_secure_ryotei_1792475628730.webp`,
+    loc: `${BASE_URL}/images/env_01_exterior_street.webp`,
     title: '運営者情報・店舗概要｜信太山ガールズ'
   }
 });
@@ -494,7 +494,7 @@ urls.push({
   changefreq: 'monthly',
   priority: '0.75',
   image: {
-    loc: `${BASE_URL}/images/col_official_documents_1792465890547.webp`,
+    loc: `${BASE_URL}/images/job_flow_welcome_new.webp`,
     title: '求人情報掲載ポリシー・安全規約・個人情報保護'
   }
 });

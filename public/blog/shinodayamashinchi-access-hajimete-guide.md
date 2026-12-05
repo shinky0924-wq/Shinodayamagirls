@@ -60,4 +60,4 @@ A. 交通費支給や送迎には規定条件があるため、体験・勤務�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-03
+- 最終更新日: 2026-12-05

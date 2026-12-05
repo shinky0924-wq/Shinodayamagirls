@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import LucideIcon from './LucideIcon';
 
 export interface ArticleCardImageProps {
@@ -29,13 +29,6 @@ function getArticleHash(str: string): number {
   return Math.abs(hash);
 }
 
-const RESPONSIVE_BANNER_SRCSETS: Record<string, string> = {
-  '/images/shinodayama_hero_banner_1792225964954.webp':
-    '/images/shinodayama_hero_banner_640w.webp 640w, /images/shinodayama_hero_banner_960w.webp 960w, /images/shinodayama_hero_banner_1792225964954.webp 1200w',
-  '/images/hero_ryokan_exterior_new.webp':
-    '/images/hero_ryokan_exterior_new_640w.webp 640w, /images/hero_ryokan_exterior_new_960w.webp 960w, /images/hero_ryokan_exterior_new.webp 1200w',
-};
-
 export function ArticleCardImage({
   src,
   alt = '',
@@ -50,6 +43,10 @@ export function ArticleCardImage({
   priority = false,
 }: ArticleCardImageProps) {
   const [hasError, setHasError] = useState(false);
+  useEffect(() => {
+    setHasError(false);
+  }, [src]);
+
   const seedString = articleId || slug || title || alt || category;
   const hash = getArticleHash(seedString);
 
@@ -74,15 +71,11 @@ export function ArticleCardImage({
     );
   }
 
-  const responsiveSrcSet = RESPONSIVE_BANNER_SRCSETS[src];
-
   if (compact) {
     return (
       <div className={`w-full h-full relative overflow-hidden bg-[#FDF1F5] select-none ${className}`}>
         <img
           src={src}
-          srcSet={responsiveSrcSet}
-          sizes={responsiveSrcSet ? '(max-width: 640px) 160px, 240px' : undefined}
           alt={alt || title}
           width={800}
           height={600}
@@ -100,14 +93,6 @@ export function ArticleCardImage({
     <div className={`relative overflow-hidden bg-[#FDF1F5] select-none ${className}`}>
       <img
         src={src}
-        srcSet={responsiveSrcSet}
-        sizes={
-          responsiveSrcSet
-            ? priority
-              ? '(max-width: 768px) 94vw, 840px'
-              : '(max-width: 640px) 92vw, (max-width: 1024px) 46vw, 350px'
-            : undefined
-        }
         alt={alt || title}
         width={800}
         height={600}

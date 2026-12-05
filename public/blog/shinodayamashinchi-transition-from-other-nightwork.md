@@ -72,4 +72,4 @@ A. はい、可能です。信太山新地以外の別エリア・別業種と�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-03
+- 最終更新日: 2026-12-05

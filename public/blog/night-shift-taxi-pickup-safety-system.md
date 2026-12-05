@@ -63,4 +63,4 @@ A. はい、当店では衣装代・タオル代・雑費などの名目での�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-03
+- 最終更新日: 2026-12-05

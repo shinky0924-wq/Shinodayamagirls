@@ -6,7 +6,7 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/job</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -26,17 +26,17 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/salary</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_salary_yen_1792463652387.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/benefits_amenities_new.webp</image:loc>
       <image:title>信太山新地の給料・日払いシステム｜15分3,800円〜時給1万円保証【公式】</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/beginner</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/experienced</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -56,47 +56,47 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/requirements</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_official_documents_1792465890547.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/job_flow_welcome_new.webp</image:loc>
       <image:title>信太山新地の応募条件・募集要項｜20歳以上・短期バイト可【公式】</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/flow</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_trial_orient_jp_1792475594501.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/job_flow_welcome_new.webp</image:loc>
       <image:title>信太山新地の面接・体験入店の流れ｜履歴書不要・即日日払い【公式】</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/workstyle</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_double_work_jp_1792475554864.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/env_06_station_access.webp</image:loc>
       <image:title>信太山新地の働き方・自由シフト｜週1日・短期バイトOK【公式】</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/shops</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_secure_ryotei_1792475628730.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/env_01_exterior_street.webp</image:loc>
       <image:title>信太山新地のお店選び・半年ルール解説｜旅館直営の集客力【公式】</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/dorm</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -106,7 +106,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/safety</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -116,17 +116,17 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/compare</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_ryokan_manner_1792465891118.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/env_02_guest_room.webp</image:loc>
       <image:title>信太山新地・他業種 徹底比較ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -136,97 +136,97 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/inexperienced</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_trial_orient_jp_1792475594501.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/job_flow_welcome_new.webp</image:loc>
       <image:title>未経験から始めたい｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/high-income</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_salary_yen_1792463652387.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/benefits_amenities_new.webp</image:loc>
       <image:title>高収入を目指したい｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/weekly-1</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_workstyle_flex_planner_jp.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/workstyle_guide_hero_1794546577303.webp</image:loc>
       <image:title>週1日から働きたい｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/privacy</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_privacy_safe_1792463653857.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/privacy_phone_discreet_1794375281535.webp</image:loc>
       <image:title>顔出しなし・身バレ対策｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/short-term</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_workstyle_short_time_card_jp.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/onayami_guide_hero_1794905324227.webp</image:loc>
       <image:title>短時間・短期で働きたい｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/female-staff</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_female_staff_support_jp.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/support_consultation_new.webp</image:loc>
       <image:title>女性スタッフに相談したい｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/dormitory</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_dorm_ekasegi_room_jp.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/env_05_dorm_room.webp</image:loc>
       <image:title>出稼ぎ・寮付き希望｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/consultation</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_line_memo_cafe_jp.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/hero_woman_search_pc.webp</image:loc>
       <image:title>まずは話を聞きたい｜信太山新地 タイプ別働き方ガイド</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/faq</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_interview_counseling_jp_1792475575633.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/support_consultation_new.webp</image:loc>
       <image:title>信太山新地求人 よくある質問 FAQ（66問）</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/interview</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <image:image>
@@ -236,17 +236,17 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/quick-guide</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_search_phone_jp_1792475574840.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/hero_woman_search_pc.webp</image:loc>
       <image:title>信太山新地求人 気になるキーワード別 公式要点まとめ</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/onayami-guide</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -476,21 +476,21 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/about</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_secure_ryotei_1792475628730.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/env_01_exterior_street.webp</image:loc>
       <image:title>運営者情報・店舗概要｜信太山ガールズ</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/policy</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_official_documents_1792465890547.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/job_flow_welcome_new.webp</image:loc>
       <image:title>求人情報掲載ポリシー・安全規約・個人情報保護</image:title>
     </image:image>
   </url>
@@ -3890,7 +3890,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_advisor_sakura_1792225964799.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_direct_faq_card_jp.webp</image:loc>
       <image:title>【店舗直接募集窓口への一問一答】応募前に知っておきたい仕事内容・給料・面接のリアル</image:title>
     </image:image>
   </url>
@@ -3900,7 +3900,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_cast_mai_1792225964470.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_cast_workstyles_card_jp.webp</image:loc>
       <image:title>【信太山新地 働き方シミュレーション】フリーター・学生・昼職Wワーク別のシフトと確認点</image:title>
     </image:image>
   </url>
@@ -3920,7 +3920,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_future_dreams_jp_1792476794603.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/reason_06_privacy_care.webp</image:loc>
       <image:title>【信太山新地でWワーク】会社や彼氏にバレずに副業OL・学生が両立する鉄則</image:title>
     </image:image>
   </url>
@@ -3950,7 +3950,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_bonus_envelope_jp_1792476753315.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_taiken_prep_1792475646166.webp</image:loc>
       <image:title>【信太山新地 初出勤の持ち物】面接・体入の持ち物チェックリストと女子力アップの便利グッズ一覧</image:title>
     </image:image>
   </url>
@@ -3960,7 +3960,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/station_to_ryokan_access_1794816812051.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_interview_outfit_jp.webp</image:loc>
       <image:title>【信太山新地 面接の服装】どんな服装で行く？私服でOK？NGな服や靴・メイクの正解ルール</image:title>
     </image:image>
   </url>
@@ -3990,7 +3990,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_cast_ayaka_1792486845624.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_guest_types_card_jp.webp</image:loc>
       <image:title>信太山新地の客層は？年齢層・紳士度・泥酔客への対策まとめ</image:title>
     </image:image>
   </url>
@@ -4000,7 +4000,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/safety_female_consultation_1794375281375.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_area_safety_card_jp.webp</image:loc>
       <image:title>信太山新地って怖い？治安・ヤクザ・店内の安全対策を現場ルールに基づき事実ベースで解説</image:title>
     </image:image>
   </url>
@@ -4010,7 +4010,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/relocation_suitcase_travel_1794374512087.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_training_lecture_card_jp.webp</image:loc>
       <image:title>【研修の実態】信太山新地の新人講習は口頭のみ？実技や裸になる研修が一切ない安心の理由</image:title>
     </image:image>
   </url>
@@ -4020,7 +4020,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/privacy_ryokan_room_1794375281070.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_tax_ledger_desk_jp.webp</image:loc>
       <image:title>信太山新地の確定申告と税金マニュアル｜個人事業主の経費計上・住民税普通徴収で副業バレを防ぐ方法</image:title>
     </image:image>
   </url>
@@ -4030,7 +4030,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/cast_yuri_snap_1794475308769.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_scout_warning_card_jp.webp</image:loc>
       <image:title>【信太山新地】悪質スカウト・求人詐欺の見分け方！「横文字の偽店名」「高額保証」の罠と安全な直営店選び</image:title>
     </image:image>
   </url>
@@ -4040,7 +4040,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/cast_ayaka_snap_1794475329022.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_mental_stamina_card_jp.webp</image:loc>
       <image:title>【信太山新地 体力・メンタル管理と現実】日給10万円（15〜20人接客）を無理なく達成するセルフケア術</image:title>
     </image:image>
   </url>
@@ -4050,7 +4050,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/hub_beginner_cast_1792485407920.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_alibi_privacy_card_jp.webp</image:loc>
       <image:title>【信太山新地 身バレ・アリバイ対策】昼職用のアリバイ会社・源泉徴収票・在籍確認の仕組みと秘密保持</image:title>
     </image:image>
   </url>
@@ -4060,7 +4060,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/dorm_storage_desk_1794374512351.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_dorm_mansion_card_jp.webp</image:loc>
       <image:title>【信太山新地のマンション寮と生活支援】即日入居・家具家電付き・家賃相場と家族・ペット可の真実</image:title>
     </image:image>
   </url>
@@ -4070,7 +4070,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_official_documents_1792465890547.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_id_documents_desk_jp.webp</image:loc>
       <image:title>【信太山新地 面接・応募資格と必要書類】顔写真付き身分証で即日面接・体験入店OK！持ち物と採用基準</image:title>
     </image:image>
   </url>
@@ -4080,7 +4080,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/dorm_main_studio_1794374510330.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/about_ryokan_corridor_new.webp</image:loc>
       <image:title>【信太山新地 1日の仕事の流れ完全シミュレーション】待機所（スタンドまたは旅館）での待機・仲居案内から退勤まで</image:title>
     </image:image>
   </url>
@@ -4090,7 +4090,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_easy_yukata_jp_1792476829780.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_hygiene_tray_jp.webp</image:loc>
       <image:title>【信太山新地の就業ルール】キス禁止・ゴム着用必須・短時間受け身接客と衛生管理対策</image:title>
     </image:image>
   </url>
@@ -4100,7 +4100,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/dorm_bed_area_1794374510713.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/reason_04_transparent_pay.webp</image:loc>
       <image:title>【2026年最新】信太山新地の給与システムとコース別支給額｜時間別バック額と日給目安を徹底解説</image:title>
     </image:image>
   </url>
@@ -4110,7 +4110,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/cast_mai_snap_1794475286956.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_safety_faq_card_jp.webp</image:loc>
       <image:title>【安全管理とFAQ】信太山新地の衛生ルール・悪質スカウトの見分け方を徹底解説</image:title>
     </image:image>
   </url>
@@ -4130,7 +4130,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_taiken_prep_1792475646166.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/reason_01_hospitality.webp</image:loc>
       <image:title>【信太山新地 お酒不要！ノンアル接客】乾杯シーンでも可愛くスマートに魅せるコツ</image:title>
     </image:image>
   </url>
@@ -4140,7 +4140,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_secure_ryotei_1792475628730.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_ryokan_manner_card_jp.webp</image:loc>
       <image:title>【信太山新地 旅館文化の奥深さ】伝統と品格を感じる「和の所作・マナー」が自然と身につく理由</image:title>
     </image:image>
   </url>
@@ -4150,7 +4150,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_luxury_beauty_1792474257173.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_cash_bank_card_jp.webp</image:loc>
       <image:title>【信太山新地 日払い現金の管理】銀行口座・手渡し徹底比較！安全に保管・口座管理するコツ</image:title>
     </image:image>
   </url>
@@ -4170,7 +4170,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_kimono_fabrics_1792474118565.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/reason_05_flex_schedule.webp</image:loc>
       <image:title>【信太山新地 シフト管理アプリ＆スケジュール管理】学業・本業と両立する賢いスケジュール帳の作り方</image:title>
     </image:image>
   </url>
@@ -4180,7 +4180,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_friends_pair_jp_1792476736438.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_dekasegi_hotel_card_jp.webp</image:loc>
       <image:title>【信太山新地 地方出稼ぎ・短期集中】往復交通費全額支給＆快適ホテル・個室寮でサクッと稼ぐ出張スタイル</image:title>
     </image:image>
   </url>
@@ -4190,7 +4190,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/privacy_phone_discreet_1794375281535.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_sns_privacy_card_jp.webp</image:loc>
       <image:title>【信太山新地 SNS・身バレ対策完璧】Instagram・TikTokの鍵アカウント運用とお顔非公開徹底ルール</image:title>
     </image:image>
   </url>
@@ -4200,7 +4200,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_interview_hacks_jp_1792476795351.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_night_taxi_jp.webp</image:loc>
       <image:title>【信太山新地 深夜タクシー代支給・送りあり】終電後も安全帰宅！夜シフトの女の子を守る送迎システム</image:title>
     </image:image>
   </url>
@@ -4210,7 +4210,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_goal_roadmap_jp_1792476864281.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/station_to_ryokan_access_1794816812051.webp</image:loc>
       <image:title>【信太山新地のアクセス・通勤完全ガイド】JR信太山駅徒歩5分・天王寺快速20分・送迎＆駐車場案内</image:title>
     </image:image>
   </url>
@@ -4220,7 +4220,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_one_day_flow_1792474096539.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_kimono_fabrics_1792474118565.webp</image:loc>
       <image:title>【信太山新地 完全無料】手ぶらでOK！お店で借りられるメイク道具＆ドレス・和装の充実サポート</image:title>
     </image:image>
   </url>
@@ -4240,7 +4240,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_ageless_beauty_1792475612676.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/reason_02_harmony_lounge.webp</image:loc>
       <image:title>【信太山新地 女子大生・専門学生向け】親に内緒で卒業旅行＆奨学金返済！学業と両立するスマートな働き方</image:title>
     </image:image>
   </url>
@@ -4250,7 +4250,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_bath_detox_jp_1792476829424.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_friends_pair_jp_1792476736438.webp</image:loc>
       <image:title>【信太山新地 友達同士の応募もOK】1人じゃ不安なあなたへ！友達と一緒に相談・面接へ行くメリットと注意点</image:title>
     </image:image>
   </url>
@@ -4330,7 +4330,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/workstyle_guide_hero_1794546577303.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_nightwork_cmp_card_jp.webp</image:loc>
       <image:title>【キャバクラ・風俗との違い】夜職未経験者が「信太山新地が一番働きやすい」と口を揃える納得の理由</image:title>
     </image:image>
   </url>
@@ -4360,7 +4360,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_friendly_staff_jp_1792476884275.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/reason_03_female_support.webp</image:loc>
       <image:title>【信太山新地のスタッフって怖いの？】「信太山ガールズ」旅館直営のスタッフがとにかく優しくてアットホームな理由</image:title>
     </image:image>
   </url>
@@ -4370,7 +4370,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.80</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_hero_banner_1792225964954.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_beginner_guide_card_jp.webp</image:loc>
       <image:title>【未経験者必読】信太山新地のお仕事とは？基本がわかる初心者ガイド</image:title>
     </image:image>
   </url>
@@ -4410,7 +4410,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
-      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/shinodayama_cast_yuri_1792225965491.webp</image:loc>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/blog_pillar_age_looks_card_jp.webp</image:loc>
       <image:title>【年齢・容姿の不安】20代後半や30代・未経験からでも高収入！信太山新地で愛される女性の共通点</image:title>
     </image:image>
   </url>

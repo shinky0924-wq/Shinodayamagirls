@@ -64,7 +64,7 @@ export default function ComparisonGuidePage({
       title: '信太山新地・他業種 徹底比較｜飛田新地・メンエス・キャバクラとの違い',
       description: '信太山新地と飛田新地・メンズエステ・キャバクラ・ソープランド、スカウト経由との違いを全11項目で比較。仕事内容、待機環境、給料の仕組み、勤務時間、身バレ対策、仲介なし直営店の応募条件や未経験での働きやすさまで詳しく解説します。LINE相談歓迎。',
       canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/compare',
-      ogImage: '/images/col_ryokan_manner_1792465891118.webp',
+      ogImage: '/images/env_02_guest_room.webp',
       ogType: 'website',
       modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
       markdownUrl: '/compare.md',

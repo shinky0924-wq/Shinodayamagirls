@@ -578,19 +578,19 @@ export default function BeginnerPageContent({
               title: '仕事内容',
               desc: '接客の流れ・待機環境',
               topicId: 'job',
-              img: '/images/col_ryokan_manner_1792465891118.webp'
+              img: '/images/env_02_guest_room.webp'
             },
             {
               title: '給料・待遇',
               desc: 'コース別給料・シミュレーター',
               topicId: 'salary',
-              img: '/images/col_bonus_envelope_jp_1792476753315.webp'
+              img: '/images/benefits_amenities_new.webp'
             },
             {
               title: 'お仕事までの流れ',
               desc: '応募から開始までの5ステップ',
               topicId: 'flow',
-              img: '/images/col_taiken_prep_1792475646166.webp'
+              img: '/images/env_04_amenities_shower.webp'
             },
             {
               title: '女性インタビュー',

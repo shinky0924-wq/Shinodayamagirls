@@ -126,7 +126,7 @@ export default function FlowPageContent({
           <div className="w-full md:w-[42%] lg:w-[40%] shrink-0">
             <div className="relative rounded-[20px] overflow-hidden border border-[#F0DDE4] shadow-sm aspect-[4/3] bg-[#FFF1F5]">
               <img
-                src="/images/col_interview_counseling_jp_1792475575633.webp"
+                src="/images/support_consultation_new.webp"
                 alt="女性スタッフとの面接・相談風景"
                 className="w-full h-full object-cover object-center"
                 loading="eager"
@@ -241,7 +241,7 @@ export default function FlowPageContent({
             <div className="w-full md:w-[38%] shrink-0">
               <div className="rounded-[16px] overflow-hidden aspect-[4/3] border border-[#F0DDE4]">
                 <img
-                  src="/images/col_search_phone_jp_1792475574840.webp"
+                  src="/images/hero_woman_search_pc.webp"
                   alt="スマホでLINE相談する様子"
                   width={1200}
                   height={670}
@@ -281,7 +281,7 @@ export default function FlowPageContent({
             <div className="w-full md:w-[38%] shrink-0">
               <div className="rounded-[16px] overflow-hidden aspect-[4/3] border border-[#F0DDE4]">
                 <img
-                  src="/images/col_trial_orient_jp_1792475594501.webp"
+                  src="/images/job_flow_welcome_new.webp"
                   alt="落ち着いた雰囲気での相談風景"
                   width={1200}
                   height={670}
@@ -321,7 +321,7 @@ export default function FlowPageContent({
             <div className="w-full md:w-[38%] shrink-0">
               <div className="rounded-[16px] overflow-hidden aspect-[4/3] border border-[#F0DDE4]">
                 <img
-                  src="/images/col_interview_hacks_jp_1792476795351.webp"
+                  src="/images/env_03_waiting_space.webp"
                   alt="面接・条件説明をしている室内"
                   width={1200}
                   height={670}
@@ -361,7 +361,7 @@ export default function FlowPageContent({
             <div className="w-full md:w-[38%] shrink-0">
               <div className="rounded-[16px] overflow-hidden aspect-[4/3] border border-[#F0DDE4]">
                 <img
-                  src="/images/col_dorm_interior_1792463651469.webp"
+                  src="/images/dorm_main_studio_1794374510330.webp"
                   alt="清潔感のある待機スペース・旅館個室"
                   width={1200}
                   height={670}
@@ -401,7 +401,7 @@ export default function FlowPageContent({
             <div className="w-full md:w-[38%] shrink-0">
               <div className="rounded-[16px] overflow-hidden aspect-[4/3] border border-[#F0DDE4]">
                 <img
-                  src="/images/col_ryokan_manner_1792465891118.webp"
+                  src="/images/env_02_guest_room.webp"
                   alt="落ち着いた旅館の室内"
                   width={1200}
                   height={670}
@@ -529,7 +529,7 @@ export default function FlowPageContent({
           <div className="w-full lg:w-[42%] shrink-0">
             <div className="rounded-[16px] overflow-hidden aspect-[4/3] border border-[#F0DDE4]">
               <img
-                src="/images/col_taiken_prep_1792475646166.webp"
+                src="/images/env_04_amenities_shower.webp"
                 alt="体験入店・店舗待機環境"
                 width={1200}
                 height={670}
@@ -638,22 +638,22 @@ export default function FlowPageContent({
             {
               title: '募集要項',
               topicId: 'requirements',
-              img: '/images/col_official_documents_1792465890547.webp'
+              img: '/images/job_flow_welcome_new.webp'
             },
             {
               title: '仕事内容',
               topicId: 'job',
-              img: '/images/col_ryokan_manner_1792465891118.webp'
+              img: '/images/env_02_guest_room.webp'
             },
             {
               title: '給料・待遇',
               topicId: 'salary',
-              img: '/images/col_bonus_envelope_jp_1792476753315.webp'
+              img: '/images/benefits_amenities_new.webp'
             },
             {
               title: '未経験の方へ',
               topicId: 'beginner',
-              img: '/images/col_friendly_staff_jp_1792476884275.webp'
+              img: '/images/support_consultation_new.webp'
             },
             {
               title: '経験者の方へ',

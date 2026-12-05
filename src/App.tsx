@@ -332,7 +332,7 @@ export default function App() {
         title: '信太山新地 お仕事キーワード別要点まとめ｜バイト・未経験・給料【公式】',
         description: '信太山新地の求人・バイト・未経験・給料・日払い・仕事内容・顔出しなし身バレ対策・週1日・年齢（30代・40代）・怖いや危険の安全性・お店選び（半年ルール）・寮や出稼ぎまで、女性が検索しやすいキーワード別に公式結論をまとめました。LINE相談歓迎。',
         canonicalUrl: 'https://osaka-shinodayamashinchi-recruit.com/quick-guide',
-        ogImage: '/images/col_search_phone_jp_1792475574840.webp',
+        ogImage: '/images/hero_woman_search_pc.webp',
         ogType: 'website',
         modifiedTime: `${getIsoLastUpdated()}T00:00:00+09:00`,
         markdownUrl: '/quick-guide.md',

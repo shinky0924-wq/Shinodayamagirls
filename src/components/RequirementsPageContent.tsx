@@ -130,7 +130,7 @@ export default function RequirementsPageContent({
           <div className="w-full md:w-[42%] lg:w-[40%] shrink-0">
             <div className="relative rounded-[20px] overflow-hidden border border-[#F0DDE4] shadow-sm aspect-[4/3] bg-[#FFF1F5]">
               <img
-                src="/images/col_ryokan_manner_1792465891118.webp"
+                src="/images/env_02_guest_room.webp"
                 alt="信太山新地 和風の落ち着いたイメージ"
                 className="w-full h-full object-cover object-center"
                 loading="eager"
@@ -829,17 +829,17 @@ export default function RequirementsPageContent({
             {
               title: '仕事内容',
               topicId: 'job',
-              img: '/images/col_ryokan_manner_1792465891118.webp'
+              img: '/images/env_02_guest_room.webp'
             },
             {
               title: '給料・待遇',
               topicId: 'salary',
-              img: '/images/col_bonus_envelope_jp_1792476753315.webp'
+              img: '/images/benefits_amenities_new.webp'
             },
             {
               title: '未経験の方へ',
               topicId: 'beginner',
-              img: '/images/col_friendly_staff_jp_1792476884275.webp'
+              img: '/images/support_consultation_new.webp'
             },
             {
               title: '経験者の方へ',
@@ -854,7 +854,7 @@ export default function RequirementsPageContent({
             {
               title: 'お仕事までの流れ',
               topicId: 'flow',
-              img: '/images/col_taiken_prep_1792475646166.webp'
+              img: '/images/env_04_amenities_shower.webp'
             }
           ].map((item, idx) => (
             <a

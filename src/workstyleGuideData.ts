@@ -47,7 +47,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       '初めてのお仕事で不安がある方へ。当店の仕事内容や接客の流れ、応募から面接までの流れ、事前に確認したいことをご紹介します。',
     buttonLabel: '未経験向けの情報を見る',
     icon: 'Sparkles',
-    heroImage: '/images/col_trial_orient_jp_1792475594501.webp',
+    heroImage: '/images/job_flow_welcome_new.webp',
     lead: 'ナイトワークや接客のお仕事が初めての方でも手順や事前準備を把握したうえで検討できるよう、信太山新地・当店の基本的な流れとサポート体制をまとめました。',
     suitableFor: [
       '夜のお仕事や接客業が初めてで、何から始めればいいか知りたい方',
@@ -116,7 +116,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       '当店の報酬システムやコース料金、手取り額の仕組みについて知りたい方へ。控除0円・全額即日日払いの条件を解説します。',
     buttonLabel: '報酬・収入について見る',
     icon: 'Coins',
-    heroImage: '/images/col_salary_yen_1792463652387.webp',
+    heroImage: '/images/benefits_amenities_new.webp',
     lead: '収入を重視して働きたい方に向けて、当店（旅館直営・お店直接募集）におけるコース料金の仕組みと、控除なしの手取り100%制度を整理しました。',
     suitableFor: [
       '報酬がどのような計算で決まるのかを具体的に理解したい方',
@@ -180,7 +180,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       '毎日出勤するのは難しい方や、本業・学業と両立したい方へ。完全自由シフト・ノルマなしの勤務条件をご紹介します。',
     buttonLabel: '出勤・勤務日数について見る',
     icon: 'CalendarDays',
-    heroImage: '/images/blog_workstyle_flex_planner_jp.webp',
+    heroImage: '/images/workstyle_guide_hero_1794546577303.webp',
     lead: '本業・学業・家庭などの予定を優先しながら、自分のペースで無理なく働きたい方のために、当店の完全自由出勤ルールをまとめました。',
     suitableFor: [
       '本業（OL）や学業・家事と両立しながら、空いた曜日だけ働きたい方',
@@ -245,7 +245,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       '知人や家族・職場に知られたくない方へ。当店の待機所（スタンドまたは旅館）待機・写真非掲載・個人情報の厳格管理についてご紹介します。',
     buttonLabel: '身バレ対策について見る',
     icon: 'EyeOff',
-    heroImage: '/images/col_privacy_safe_1792463653857.webp',
+    heroImage: '/images/privacy_phone_discreet_1794375281535.webp',
     lead: '周囲に知られずに働くためには、待機スタイルだけでなく写真・個人情報・通勤手段まで含めた管理が重要です。当店で徹底している身バレ対策を整理しました。',
     suitableFor: [
       '通りから見える店頭（玄関先）に座る接客スタイルに抵抗がある方',
@@ -314,7 +314,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       '長時間の勤務が難しい方や、働ける期間が限られている方へ。お店直接ならではの柔軟な短時間・短期シフト相談をご案内します。',
     buttonLabel: '勤務時間・期間について見る',
     icon: 'Clock',
-    heroImage: '/images/blog_workstyle_short_time_card_jp.webp',
+    heroImage: '/images/onayami_guide_hero_1794905324227.webp',
     lead: '1日の勤務時間を短く抑えたい方や、連休・長期休暇など限られた期間のみ働きたい方のために、当店（お店直接採用）の勤務時間と短期対応についてまとめました。',
     suitableFor: [
       '1日3〜4時間など、体力や他の予定に合わせて短時間で働きたい方',
@@ -378,7 +378,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       '男性には相談しにくいことや、女性目線で聞いてみたいことがある方へ。当店の女性相談窓口・サポート体制をご案内します。',
     buttonLabel: '相談・サポートについて見る',
     icon: 'HeartHandshake',
-    heroImage: '/images/blog_female_staff_support_jp.webp',
+    heroImage: '/images/support_consultation_new.webp',
     lead: '体調との向き合い方、身バレ対策、ご家族への配慮、衛生面など、男性担当者には話しづらい疑問を安心してご相談いただける当店の女性スタッフ窓口をご案内します。',
     suitableFor: [
       '女性ならではの悩み（体調・生活環境・身だしなみ・生理中など）を相談したい方',
@@ -442,7 +442,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       '遠方から働くことを検討している方へ。当店直営の即入居ワンルーム個室寮・設備・往復交通費支給制度についてご紹介します。',
     buttonLabel: '出稼ぎ・寮について見る',
     icon: 'Home',
-    heroImage: '/images/blog_dorm_ekasegi_room_jp.webp',
+    heroImage: '/images/env_05_dorm_room.webp',
     lead: '大阪以外の地域から短期〜長期で滞在して働きたい方や、寮の利用を検討されている方のために、当店の個室寮設備と交通費補助制度をまとめました。',
     suitableFor: [
       '地方在住で、一定期間大阪に滞在しながら高収入を目指したい方（出稼ぎ）',
@@ -512,7 +512,7 @@ export const WORKSTYLE_8_TYPES: WorkstyleTypeItem[] = [
       'まだ応募するか決めていない方や、まずは情報収集から始めたい方へ。お店直接の公式窓口で気軽に質問・見学できる方法をご案内します。',
     buttonLabel: 'まずは相談してみる',
     icon: 'MessageCircle',
-    heroImage: '/images/blog_line_memo_cafe_jp.webp',
+    heroImage: '/images/hero_woman_search_pc.webp',
     lead: '「いきなり面接を予約するのは迷う」「まずは信太山新地の仕組みや当店の条件を知ってからゆっくり考えたい」という方のために、ご応募前の相談ステップをご案内します。',
     suitableFor: [
       '信太山新地で働くことを検討し始めたばかりで、まずは基本を知りたい方',

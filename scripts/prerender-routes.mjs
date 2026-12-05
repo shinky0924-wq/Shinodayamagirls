@@ -1251,7 +1251,7 @@ async function main() {
     description:
       '信太山新地と飛田新地・メンズエステ・キャバクラ・ソープランド、スカウト経由との違いを全11項目で比較。仕事内容、待機環境、給料の仕組み、勤務時間、身バレ対策、仲介なし直営店の応募条件や未経験での働きやすさまで詳しく解説します。LINE相談歓迎。',
     canonicalUrl: `${BASE_DOMAIN}/compare`,
-    imagePath: '/images/col_ryokan_manner_1792465891118.webp',
+    imagePath: '/images/env_02_guest_room.webp',
     heading: '信太山新地 徹底比較ガイド（6種類の違いを11項目で比較）',
     ssrBodyHtml: compareSsrParts.join(''),
     noscriptBodyHtml:
@@ -1581,7 +1581,7 @@ async function main() {
     description:
       '信太山新地求人のよくある質問全66問を11カテゴリーで分かりやすく整理。未経験の面接や体験入店・店先顔出しなしの待機環境・15分単位の日払い給料・個室寮・身バレ対策・週1日シフト・半年ルールまで働く前の疑問に公式がお答えします。LINE相談も歓迎。',
     canonicalUrl: `${BASE_DOMAIN}/faq`,
-    imagePath: '/images/col_interview_counseling_jp_1792475575633.webp',
+    imagePath: '/images/support_consultation_new.webp',
     preloadImage: '/images/safety_female_consultation_1794375281375.webp',
     heading: `信太山新地 よくある質問 FAQ（全${faqQuestions.length}問・${faqCategories.length}カテゴリー）`,
     ssrBodyHtml: faqSsrSections || '<p>全66問のQ&Aを掲載しています。</p>',
@@ -1816,7 +1816,7 @@ async function main() {
     description:
       '信太山新地の老舗旅館直営公式求人「信太山ガールズ」の運営者情報・店舗概要ページ。大阪府和泉市の勤務地アクセス、女性専任サポート体制、信太山新地旅館組合への加盟状況、コンプライアンス就労憲章、個人情報保護規程を詳しく明示しています。事前相談はお気軽にLINEへ。',
     canonicalUrl: `${BASE_DOMAIN}/about`,
-    imagePath: '/images/col_secure_ryotei_1792475628730.webp',
+    imagePath: '/images/env_01_exterior_street.webp',
     heading: '運営者情報・店舗概要（信太山ガールズ）',
     ssrBodyHtml: aboutSsrHtml,
     extraJsonLd: {
@@ -1838,7 +1838,7 @@ async function main() {
         '@id': `${BASE_DOMAIN}/#localbusiness`,
         name: '信太山ガールズ 公式採用窓口（信太山新地 旅館直営グループ）',
         url: `${BASE_DOMAIN}/`,
-        image: `${BASE_DOMAIN}/images/col_secure_ryotei_1792475628730.webp`,
+        image: `${BASE_DOMAIN}/images/env_01_exterior_street.webp`,
         priceRange: '15分 3,800円〜',
         address: {
           '@type': 'PostalAddress',
@@ -1886,7 +1886,7 @@ async function main() {
     description:
       '信太山新地の老舗旅館直営「信太山ガールズ」の求人情報掲載ポリシー、コンプライアンス＆就労安全憲章、身バレ防止・個人情報保護方針（プライバシーポリシー）をご案内。満20歳以上の厳格な本人確認や個人情報の秘密厳守、天引き0円規程を徹底しています。疑問はLINEへ。',
     canonicalUrl: `${BASE_DOMAIN}/policy`,
-    imagePath: '/images/col_official_documents_1792465890547.webp',
+    imagePath: '/images/job_flow_welcome_new.webp',
     heading: '求人情報掲載ポリシー・安全規約・個人情報保護方針',
     ssrBodyHtml: policySsrHtml,
     noscriptBodyHtml:
@@ -1923,7 +1923,7 @@ async function main() {
     description:
       '信太山新地の求人・バイト・未経験・給料・日払い・仕事内容・顔出しなし身バレ対策・週1日・年齢（30代・40代）・怖いや危険の安全性・お店選び（半年ルール）・寮や出稼ぎまで、女性が検索しやすいキーワード別に公式結論をまとめました。LINE相談歓迎。',
     canonicalUrl: `${BASE_DOMAIN}/quick-guide`,
-    imagePath: '/images/col_search_phone_jp_1792475574840.webp',
+    imagePath: '/images/hero_woman_search_pc.webp',
     heading: '信太山新地 お仕事キーワード別｜公式要点まとめ',
     hideLeadInSsr: true,
     ssrBodyHtml: quickGuideSsrHtml,

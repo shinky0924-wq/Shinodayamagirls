@@ -580,19 +580,19 @@ export default function ExperiencedPageContent({
               title: '仕事内容について',
               desc: '接客の流れ・旅館環境',
               topicId: 'job',
-              img: '/images/col_ryokan_manner_1792465891118.webp'
+              img: '/images/env_02_guest_room.webp'
             },
             {
               title: '給料・待遇について',
               desc: 'コース別給与・支払い',
               topicId: 'salary',
-              img: '/images/col_bonus_envelope_jp_1792476753315.webp'
+              img: '/images/benefits_amenities_new.webp'
             },
             {
               title: '信太山新地で働くメリット',
               desc: '他業種との違い・働きやすさ',
               slug: 'shinodayamashinchi-vs-other-night-jobs',
-              img: '/images/col_secure_ryotei_1792475628730.webp'
+              img: '/images/env_01_exterior_street.webp'
             },
             {
               title: '女性インタビュー',
@@ -604,7 +604,7 @@ export default function ExperiencedPageContent({
               title: 'お仕事までの流れ',
               desc: '相談から勤務開始まで',
               topicId: 'flow',
-              img: '/images/col_taiken_prep_1792475646166.webp'
+              img: '/images/env_04_amenities_shower.webp'
             }
           ].map((item, idx) => (
             <a

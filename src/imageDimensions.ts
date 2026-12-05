@@ -306,12 +306,12 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_beauty_checklist_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_beauty_hair_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_beginner_basics_jp.webp": {
     "width": 800,
@@ -322,12 +322,12 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_benefits_amenities_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_benefits_terms_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_benefits_wardrobe_jp.webp": {
     "width": 800,
@@ -370,124 +370,124 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_cat30_action_reuse_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_beauty_prep_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_cat30_career_review_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_chance_prep_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_comeback_mind_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_cozy_time_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_experienced_woman_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_cat30_first_guest_mind_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_good_flow_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_guest_comfort_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_cat30_high_goal_sort_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_income_goal_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_cat30_income_log_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_income_stable_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_new_env_mind_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_objective_check_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_observe_point_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_personal_aura_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_prework_mirror_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_cat30_quick_list_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_return_reason_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_seasonal_groom_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_shop_criteria_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_short_shift_prep_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_strategy_plan_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_cat30_type_variety_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_veteran_fresh_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_veteran_shine_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_whole_impression_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_cat30_workstyle_goal_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_choosing_nickname_desk_jp.webp": {
     "width": 800,
@@ -526,24 +526,24 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_dorm_distant_life_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_dorm_ekasegi_room_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_dorm_housing_check_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_dorm_meal_life_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_dorm_packing_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_dorm_studio_room_jp.webp": {
     "width": 800,
@@ -554,16 +554,16 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_faq_anxiety_clear_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_faq_beginner_qa_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_faq_summary_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_female_staff_support_jp.webp": {
     "width": 800,
@@ -606,20 +606,20 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 597
   },
   "/images/blog_hospitality_care_basics_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_hospitality_first_talk_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_hospitality_impression_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_hospitality_listen_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_interview_cafe_talk_jp.webp": {
     "width": 800,
@@ -634,8 +634,8 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_interview_id_prep_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_interview_mirror_jp.webp": {
     "width": 800,
@@ -650,12 +650,12 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 597
   },
   "/images/blog_interview_questions_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_interview_ten_qa_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_iseki_kakunin_jp.webp": {
     "width": 800,
@@ -757,37 +757,117 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 800,
     "height": 600
   },
+  "/images/blog_pillar_age_looks_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_alibi_privacy_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_area_safety_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_beginner_guide_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_cash_bank_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_cast_workstyles_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_dekasegi_hotel_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_direct_faq_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_dorm_mansion_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_guest_types_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_hygiene_rules_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_job_overview_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_mental_stamina_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_nightwork_cmp_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_ryokan_manner_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_safety_faq_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_scout_warning_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_sns_privacy_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_street_halfyear_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
+  "/images/blog_pillar_training_lecture_card_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
   "/images/blog_prep_bag_list_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_prep_day_flow_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_prep_goals_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_prep_precheck_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_privacy_discreet_care_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_privacy_document_safe_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_privacy_family_guard_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_privacy_sns_photo_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_private_mail_folder_jp.webp": {
     "width": 800,
@@ -798,28 +878,28 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 597
   },
   "/images/blog_quit_before_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_quit_final_pay_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_quit_freedom_jp.webp": {
     "width": 800,
     "height": 597
   },
   "/images/blog_quit_howto_talk_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_quit_next_step_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_quit_return_items_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_rainy_day_window_jp.webp": {
     "width": 800,
@@ -830,72 +910,72 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_repeat2_calm_safety_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_confidence_mirror_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat2_daily_grace_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_energy_reset_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_every_polite_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_expectation_balance_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_expression_poise_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_first_habit_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_five_reviews_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_fresh_mind_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_getting_used_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_growth_compare_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_healthy_boundary_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat2_learn_forward_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_natural_care_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_on_off_switch_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat2_periodic_check_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_pleasant_time_jp.webp": {
     "width": 800,
@@ -906,72 +986,72 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_repeat2_private_shield_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_recovery_care_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_refine_craft_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_review_timing_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_safe_decline_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_self_pace_mind_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_small_change_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_steady_goal_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_strength_use_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat2_true_stance_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_after_note_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_busy_day_poise_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_calm_shift_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_calm_silence_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_care_detail_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_charm_share_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat_daily_rhythm_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_daily_waves_jp.webp": {
     "width": 800,
@@ -982,52 +1062,52 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_repeat_five_charms_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_five_tips_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_growth_note_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_healthy_distance_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_hospitality_base_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat_listen_art_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_long_pace_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_long_trust_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat_matching_type_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_memory_point_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_morning_greet_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_motivation_reset_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_nakai_greet_jp.webp": {
     "width": 800,
@@ -1038,20 +1118,20 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_repeat_natural_strength_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_natural_style_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_no_compare_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_personal_style_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_popular_reason_jp.webp": {
     "width": 800,
@@ -1062,40 +1142,40 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_repeat_private_balance_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_reflection_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_reset_workstyle_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_reunion_care_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_reunion_guest_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat_review_check_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_shift_frequency_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_repeat_steady_check_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_trust_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_repeat_warm_chat_jp.webp": {
     "width": 800,
@@ -1130,12 +1210,12 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 597
   },
   "/images/blog_safety_helpline_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_safety_prevention_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_salary_no_regret_prep_jp.webp": {
     "width": 800,
@@ -1170,16 +1250,16 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 597
   },
   "/images/blog_shops_beyond_listing_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_shops_customer_flow_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_shops_fit_checklist_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_shops_select_checklist_jp.webp": {
     "width": 800,
@@ -1222,16 +1302,16 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 597
   },
   "/images/blog_support_beginner_care_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_support_ongoing_help_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_support_preconsult_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_takehome_pay_jp.webp": {
     "width": 800,
@@ -1286,20 +1366,20 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "height": 600
   },
   "/images/blog_workstyle_double_life_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_workstyle_flex_planner_jp.webp": {
     "width": 800,
     "height": 600
   },
   "/images/blog_workstyle_shift_consult_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/blog_workstyle_short_time_card_jp.webp": {
-    "width": 800,
-    "height": 600
+    "width": 960,
+    "height": 536
   },
   "/images/cash_daypay_envelope_1794827975388.webp": {
     "width": 960,
@@ -1317,23 +1397,11 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 760,
     "height": 568
   },
-  "/images/col_ageless_beauty_1792475612676.webp": {
-    "width": 1200,
-    "height": 670
-  },
   "/images/col_aroma_relax_1792474257103.webp": {
     "width": 1200,
     "height": 670
   },
-  "/images/col_bath_detox_jp_1792476829424.webp": {
-    "width": 1200,
-    "height": 670
-  },
   "/images/col_beauty_kimono_1792463653258.webp": {
-    "width": 1200,
-    "height": 670
-  },
-  "/images/col_bonus_envelope_jp_1792476753315.webp": {
     "width": 1200,
     "height": 670
   },
@@ -1357,39 +1425,27 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 760,
     "height": 424
   },
-  "/images/col_easy_yukata_jp_1792476829780.webp": {
-    "width": 760,
-    "height": 424
-  },
-  "/images/col_friendly_staff_jp_1792476884275.webp": {
-    "width": 1200,
-    "height": 670
-  },
   "/images/col_friends_pair_jp_1792476736438.webp": {
     "width": 1200,
     "height": 670
   },
-  "/images/col_future_dreams_jp_1792476794603.webp": {
-    "width": 1200,
-    "height": 670
+  "/images/col_hygiene_tray_jp.webp": {
+    "width": 960,
+    "height": 536
   },
-  "/images/col_goal_roadmap_jp_1792476864281.webp": {
-    "width": 1200,
-    "height": 670
+  "/images/col_id_documents_desk_jp.webp": {
+    "width": 960,
+    "height": 536
   },
   "/images/col_interview_counseling_jp_1792475575633.webp": {
     "width": 1200,
     "height": 670
   },
-  "/images/col_interview_hacks_jp_1792476795351.webp": {
-    "width": 1200,
-    "height": 670
+  "/images/col_interview_outfit_jp.webp": {
+    "width": 960,
+    "height": 536
   },
   "/images/col_kimono_fabrics_1792474118565.webp": {
-    "width": 1200,
-    "height": 670
-  },
-  "/images/col_luxury_beauty_1792474257173.webp": {
     "width": 1200,
     "height": 670
   },
@@ -1405,19 +1461,15 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 1200,
     "height": 670
   },
+  "/images/col_night_taxi_jp.webp": {
+    "width": 960,
+    "height": 536
+  },
   "/images/col_non_alcohol_1792473970240.webp": {
     "width": 1200,
     "height": 670
   },
   "/images/col_obachan_tea_1792474118271.webp": {
-    "width": 1200,
-    "height": 670
-  },
-  "/images/col_official_documents_1792465890547.webp": {
-    "width": 760,
-    "height": 424
-  },
-  "/images/col_one_day_flow_1792474096539.webp": {
     "width": 1200,
     "height": 670
   },
@@ -1461,14 +1513,6 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 760,
     "height": 424
   },
-  "/images/col_seasonal_flowers_1792465893097.webp": {
-    "width": 1200,
-    "height": 670
-  },
-  "/images/col_secure_ryotei_1792475628730.webp": {
-    "width": 760,
-    "height": 424
-  },
   "/images/col_short_term_1792473989733.webp": {
     "width": 1200,
     "height": 670
@@ -1484,6 +1528,10 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
   "/images/col_tax_calc_1792473971279.webp": {
     "width": 1200,
     "height": 670
+  },
+  "/images/col_tax_ledger_desk_jp.webp": {
+    "width": 960,
+    "height": 536
   },
   "/images/col_trial_orient_jp_1792475594501.webp": {
     "width": 760,
