@@ -59,4 +59,4 @@ A. 基本的には覚えてくれたお客様のためにも変えずに続け�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-05
+- 最終更新日: 2026-12-07

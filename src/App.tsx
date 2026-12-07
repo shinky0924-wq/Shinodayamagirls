@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { useState, useEffect, lazy, Suspense } from 'react';
+import { useState, useEffect, lazy, Suspense, Component, type ComponentType, type ErrorInfo, type ReactNode } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import NewYearBonusBanner from './components/NewYearBonusBanner';
@@ -27,15 +27,90 @@ import { ONAYAMI_PAGE_META, ONAYAMI_QUESTIONS } from './onayamiGuideData';
 import Footer from './components/Footer';
 import LucideIcon from './components/LucideIcon';
 
-const RecruiterInterviewPage = lazy(() => import('./components/RecruiterInterviewPage'));
-const AboutPage = lazy(() => import('./components/AboutPage'));
-const ComparisonPage = lazy(() => import('./components/ComparisonPage'));
-const ComparisonGuidePage = lazy(() => import('./components/ComparisonGuidePage'));
-const FAQPage = lazy(() => import('./components/FAQPage'));
-const TopicClusterPage = lazy(() => import('./components/TopicClusterPage'));
-const OnayamiGuidePage = lazy(() => import('./components/OnayamiGuidePage'));
-const AdminPanel = lazy(() => import('./components/AdminPanel'));
-const BlogView = lazy(() => import('./components/BlogView'));
+function lazyWithRetry<T extends ComponentType<any>>(
+  importer: () => Promise<{ default: T }>,
+  retries = 3
+) {
+  return lazy(async () => {
+    let lastError: unknown;
+    for (let attempt = 0; attempt <= retries; attempt++) {
+      try {
+        return await importer();
+      } catch (err) {
+        lastError = err;
+        if (attempt < retries) {
+          await new Promise((resolve) => setTimeout(resolve, 350 * (attempt + 1)));
+        }
+      }
+    }
+    throw lastError;
+  });
+}
+
+class RouteErrorBoundary extends Component<
+  { children: ReactNode; onBackHome: () => void },
+  { hasError: boolean }
+> {
+  constructor(props: { children: ReactNode; onBackHome: () => void }) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  componentDidCatch(_error: Error, _info: ErrorInfo) {
+    // Error boundary prevents uncaught blank-screen crashes on transient chunk fetch errors
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return (
+        <div className="min-h-[60vh] flex items-center justify-center px-4 py-16 bg-[#FCFBF8]">
+          <div className="max-w-md w-full bg-white rounded-3xl p-8 border border-[#EAE0D5] shadow-sm text-center">
+            <h2 className="font-display font-bold text-lg text-[#3D3431] mb-2">
+              ページの読み込みに失敗しました
+            </h2>
+            <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed mb-6">
+              通信環境をご確認のうえ、再読み込みするかトップページへお戻りください。
+            </p>
+            <div className="flex items-center justify-center gap-3">
+              <button
+                type="button"
+                onClick={() => window.location.reload()}
+                className="px-4 py-2.5 rounded-xl bg-[#9E5465] text-white text-xs font-bold hover:bg-[#884353] transition-colors cursor-pointer"
+              >
+                再読み込み
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  this.setState({ hasError: false });
+                  this.props.onBackHome();
+                }}
+                className="px-4 py-2.5 rounded-xl bg-[#F5EFE8] text-[#3D3431] text-xs font-bold hover:bg-[#EAE0D5] transition-colors cursor-pointer"
+              >
+                トップへ戻る
+              </button>
+            </div>
+          </div>
+        </div>
+      );
+    }
+    return this.props.children;
+  }
+}
+
+const RecruiterInterviewPage = lazyWithRetry(() => import('./components/RecruiterInterviewPage'));
+const AboutPage = lazyWithRetry(() => import('./components/AboutPage'));
+const ComparisonPage = lazyWithRetry(() => import('./components/ComparisonPage'));
+const ComparisonGuidePage = lazyWithRetry(() => import('./components/ComparisonGuidePage'));
+const FAQPage = lazyWithRetry(() => import('./components/FAQPage'));
+const TopicClusterPage = lazyWithRetry(() => import('./components/TopicClusterPage'));
+const OnayamiGuidePage = lazyWithRetry(() => import('./components/OnayamiGuidePage'));
+const AdminPanel = lazyWithRetry(() => import('./components/AdminPanel'));
+const BlogView = lazyWithRetry(() => import('./components/BlogView'));
 
 import { getStoredSiteContent, SiteContent } from './siteContent';
 import { LINE_OFFICIAL_URL } from './data';
@@ -604,6 +679,7 @@ export default function App() {
           />
         )}
 
+        <RouteErrorBoundary onBackHome={() => navigateTo('recruit', '/')}>
         <Suspense
           fallback={
             <div className="min-h-[60vh] flex items-center justify-center">
@@ -705,6 +781,7 @@ export default function App() {
             />
           )}
         </Suspense>
+        </RouteErrorBoundary>
 
         {/* 404 Not Found View */}
         {currentTab === 'notfound' && (
@@ -742,6 +819,7 @@ export default function App() {
 
         {/* Blog / Column View */}
         {currentTab === 'blog' && (
+          <RouteErrorBoundary onBackHome={() => navigateTo('recruit', '/')}>
           <Suspense
             fallback={
               <div className="min-h-[60vh] flex items-center justify-center">
@@ -772,6 +850,7 @@ export default function App() {
               onCtaclick={handleCtaclick}
             />
           </Suspense>
+          </RouteErrorBoundary>
         )}
       </main>
 

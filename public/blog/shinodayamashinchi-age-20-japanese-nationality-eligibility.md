@@ -63,4 +63,4 @@ A. 20代だけでなく30代・40代（45歳位まで）の落ち着いた大人
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-05
+- 最終更新日: 2026-12-07

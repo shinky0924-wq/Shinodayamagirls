@@ -61,4 +61,4 @@ A. 当日の確認のみで、本入店されない場合や退店後の個人�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-05
+- 最終更新日: 2026-12-07

@@ -68,4 +68,4 @@ A. いいえ、連絡先交換は基本的に不要です！勤務時間外の�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-05
+- 最終更新日: 2026-12-07

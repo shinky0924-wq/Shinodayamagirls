@@ -54,4 +54,4 @@ A. もちろん大歓迎です！円満退店された女の子の多くが、�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-05
+- 最終更新日: 2026-12-07

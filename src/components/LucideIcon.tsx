@@ -99,7 +99,20 @@ const HOME_ICON_MAP: Record<string, LucideIconComponent> = {
   X
 };
 
-const SubpageLucideIcon = lazy(() => import('./SubpageLucideIcon'));
+const SubpageLucideIcon = lazy(async () => {
+  let lastError: unknown;
+  for (let attempt = 0; attempt <= 2; attempt++) {
+    try {
+      return await import('./SubpageLucideIcon');
+    } catch (err) {
+      lastError = err;
+      if (attempt < 2) {
+        await new Promise((resolve) => setTimeout(resolve, 300 * (attempt + 1)));
+      }
+    }
+  }
+  throw lastError;
+});
 
 interface LucideIconProps extends React.SVGProps<SVGSVGElement> {
   name: string;
