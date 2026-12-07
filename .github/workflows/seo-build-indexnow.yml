@@ -1,0 +1,42 @@
+name: Build SEO/LLMO Assets, Deploy Pages & Submit IndexNow
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  seo-deploy-and-indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: TypeScript typecheck
+        run: npm run lint
+
+      - name: Build & prerender SEO/LLMO assets
+        run: npm run build
+
+      - name: Deploy dist to GitHub Pages (gh-pages)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./dist
+          keep_files: false
+
+      - name: Notify IndexNow (Bing / ChatGPT Search / Copilot)
+        run: node scripts/submit-indexnow.mjs || true
