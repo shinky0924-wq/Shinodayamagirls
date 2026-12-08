@@ -10,8 +10,6 @@
 /categories /compare 301
 /company /about 301
 /consultation /#consultation 301
-/benefits /salary 301
-/benefits/ /salary 301
 /types/double-work /types/privacy 301
 /types/age-20s /types/consultation 301
 /types/age-30s /types/consultation 301
@@ -28,7 +26,7 @@
 /compare/age-30s /types/consultation 301
 /job.html /job 301
 /salary.html /salary 301
-/benefits.html /salary 301
+/benefits.html /benefits 301
 /beginner.html /beginner 301
 /experienced.html /experienced 301
 /requirements.html /requirements 301

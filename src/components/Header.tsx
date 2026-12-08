@@ -42,7 +42,8 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
 
   const guideCategories = [
     { id: 'job', name: '仕事内容', icon: 'Coffee', desc: '待機所待機・短時間接客の基本的な流れ' },
-    { id: 'salary', name: '給料・待遇', icon: 'Coins', desc: '15分3,800円〜・即日全額日払い・保証条件' },
+    { id: 'salary', name: '給料・日払い', icon: 'Coins', desc: '15分3,800円〜・即日全額日払い・保証条件' },
+    { id: 'benefits', name: '待遇・福利厚生', icon: 'Gift', desc: '天引き0円・個室寮・送迎・託児所補助' },
     { id: 'beginner', name: '未経験', icon: 'Sparkles', desc: '初めての方の事前準備とサポート体制' },
     { id: 'experienced', name: '経験者', icon: 'Award', desc: '移籍前に確認したい待遇や環境の違い' },
     { id: 'requirements', name: '募集要項', icon: 'ClipboardList', desc: '応募資格・必要書類・勤務条件一覧' },
@@ -268,7 +269,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
                 >
                   <div className="flex items-center justify-between px-2 pb-2.5 mb-2.5 border-b border-[#F3ECE4]">
                     <span className="text-xs font-bold text-[#884353]">
-                      信太山新地求人｜総合ガイド（全12テーマ）
+                      信太山新地求人｜総合ガイド（全13テーマ）
                     </span>
                     <a
                       href="/#recruit-hub"

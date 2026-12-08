@@ -6,7 +6,7 @@
 
 ## 記事一覧
 1. [信太山新地に応募するときに必要なものは？事前準備を解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-oubo-hitsuyoumono-junbi)（2026-12-01）
-   信太山新地の求人に応募・面接に行く際に必要な書類・持ち物と事前確認事項をわかりやすく解説。満20歳以上・日本国籍確認用の公的顔写真付き身分証明書の具体例や、準備不要なもの（履歴書など）も整理しました。
+   信太山新地の求人に応募・面接に行く際に必要な書類・持ち物と事前確認事項をわかりやすく解説。満20歳以上・本人確認用の公的顔写真付き身分証明書の具体例や、準備不要なもの（履歴書など）も整理しました。
 2. [信太山新地の応募前に聞いておきたい質問10選](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-oubomai-shitsumon-jussen)（2026-12-01）
    信太山新地へ応募・面接する前にお店へ確認しておきたい重要な質問10個（お給料・天引き・仕事内容・衛生ルール・シフト・身バレ対策・退店条件など）をそのまま使えるリストにまとめました。
 3. [信太山新地の面接では何を聞かれる？初めての女性向けガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mensetsu-kikarerukoto-guide)（2026-12-01）
@@ -52,4 +52,4 @@
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

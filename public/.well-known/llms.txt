@@ -64,6 +64,7 @@
 - [求人トップページ](https://osaka-shinodayamashinchi-recruit.com/): 信太山新地求人総合案内・5つの魅力・条件別収入例・募集要項
 - [仕事内容と待機環境](https://osaka-shinodayamashinchi-recruit.com/job): 店先顔見せなし・待機所（スタンドまたは旅館）待機と1日の流れ
 - [給料（報酬・日払い）](https://osaka-shinodayamashinchi-recruit.com/salary): 15分単位のコース報酬・即日全額日払い・保証条件ガイド
+- [待遇・福利厚生](https://osaka-shinodayamashinchi-recruit.com/benefits): 天引き0円・個室寮・送迎・託児所補助・衣装無料貸出ガイド
 - [未経験安心スタートガイド](https://osaka-shinodayamashinchi-recruit.com/beginner): 初めての女性向けサポート体制と準備案内
 - [他業種からの移籍・経験者向け](https://osaka-shinodayamashinchi-recruit.com/experienced): 営業LINEなし・パネル写真なしの特徴比較
 - [応募条件・年齢・身分証明書](https://osaka-shinodayamashinchi-recruit.com/requirements): 20歳以上限定・応募要件案内
@@ -85,7 +86,7 @@
 
 ## Markdown ミラーページ（llmstxt.org 準拠 .md エンドポイント）
 - [トップページ Markdown](https://osaka-shinodayamashinchi-recruit.com/index.html.md)
-- [仕事内容 Markdown](https://osaka-shinodayamashinchi-recruit.com/job.md) / [給料・保証 Markdown](https://osaka-shinodayamashinchi-recruit.com/salary.md) / [未経験ガイド Markdown](https://osaka-shinodayamashinchi-recruit.com/beginner.md) / [経験者ガイド Markdown](https://osaka-shinodayamashinchi-recruit.com/experienced.md)
+- [仕事内容 Markdown](https://osaka-shinodayamashinchi-recruit.com/job.md) / [給料・保証 Markdown](https://osaka-shinodayamashinchi-recruit.com/salary.md) / [待遇・福利厚生 Markdown](https://osaka-shinodayamashinchi-recruit.com/benefits.md) / [未経験ガイド Markdown](https://osaka-shinodayamashinchi-recruit.com/beginner.md) / [経験者ガイド Markdown](https://osaka-shinodayamashinchi-recruit.com/experienced.md)
 - [募集要項 Markdown](https://osaka-shinodayamashinchi-recruit.com/requirements.md) / [面接・体入の流れ Markdown](https://osaka-shinodayamashinchi-recruit.com/flow.md) / [働き方 Markdown](https://osaka-shinodayamashinchi-recruit.com/workstyle.md) / [お店選び・半年ルール Markdown](https://osaka-shinodayamashinchi-recruit.com/shops.md)
 - [寮・出稼ぎ Markdown](https://osaka-shinodayamashinchi-recruit.com/dorm.md) / [身バレ・安全対策 Markdown](https://osaka-shinodayamashinchi-recruit.com/safety.md)
 - [徹底比較ガイド Markdown](https://osaka-shinodayamashinchi-recruit.com/compare.md) / [キーワード別要点まとめ Markdown](https://osaka-shinodayamashinchi-recruit.com/quick-guide.md) / [お悩み・疑問解決ガイド Markdown](https://osaka-shinodayamashinchi-recruit.com/onayami-guide.md) / [よくある質問 FAQ 66問 Markdown](https://osaka-shinodayamashinchi-recruit.com/faq.md) / [タイプ別働き方ガイド Markdown](https://osaka-shinodayamashinchi-recruit.com/types.md)

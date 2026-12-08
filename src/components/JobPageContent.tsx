@@ -10,6 +10,7 @@ import { LINE_OFFICIAL_URL } from '../data';
 
 interface JobPageContentProps {
   onCtaclick: () => void;
+  onNavigateTopic?: (topicId: string) => void;
   onNavigateBlog: (slug?: string) => void;
   onNavigateFaq: () => void;
   onInjectedScroll?: (msg: string) => void;
@@ -18,6 +19,7 @@ interface JobPageContentProps {
 
 export default function JobPageContent({
   onCtaclick,
+  onNavigateTopic,
   onNavigateBlog,
   onInjectedScroll,
 }: JobPageContentProps) {
@@ -206,7 +208,7 @@ export default function JobPageContent({
             <span>安心の環境づくり</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            働く女性が安心できる環境づくりを大切にしています。
+            信太山新地の職場環境は？働く女性が安心できる5つの配慮
           </h2>
         </div>
 
@@ -263,7 +265,7 @@ export default function JobPageContent({
             CHECK POINTS
           </span>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            お仕事を始める前に知っておきたい8つのポイント
+            信太山新地の仕事内容は？始める前に知っておきたい8つのポイント
           </h2>
         </div>
 
@@ -374,8 +376,8 @@ export default function JobPageContent({
               icon: 'Coins'
             },
             {
-              title: '⑤ 送迎・交通費支給',
-              desc: '主要駅からの無料送迎を完備。遠方・出稼ぎの方には規定により往復交通費を全額支給いたします。',
+              title: '⑤ 送迎・交通費支給（規定あり）',
+              desc: '主要駅からの無料送迎をご相談いただけます。遠方・出稼ぎの方には対象エリアや日数規定に基づき往復交通費を支給します（条件は事前案内）。',
               icon: 'Car'
             },
             {
@@ -411,7 +413,7 @@ export default function JobPageContent({
             DAILY SCHEDULE
           </span>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug mb-2 text-balance">
-            出勤から退勤までの1日の流れ
+            出勤から退勤までの1日の流れは？
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             初めての方でも働くイメージができるよう、基本的な1日の流れをご紹介します。出勤時間や勤務状況によって内容は異なります。
@@ -643,7 +645,7 @@ export default function JobPageContent({
                   <div className="relative aspect-[16/10] overflow-hidden bg-rose-50">
                     <img
                       src={art.eyeCatch || '/images/env_02_guest_room.webp'}
-                      alt={art.title}
+                      alt={`${art.title}の解説イメージ`}
                       width={1200}
                       height={670}
                       decoding="async"
@@ -733,6 +735,43 @@ export default function JobPageContent({
           })}
         </div>
       </section>
+
+      {/* 11.5 関連ページへの案内 */}
+      {onNavigateTopic && (
+        <section className="bg-white rounded-[22px] p-5 sm:p-7 border border-[#F0DDE4] shadow-2xs">
+          <div className="text-center mb-4">
+            <span className="text-[11px] font-bold text-[#D8175D] tracking-widest uppercase block mb-0.5">
+              RELATED GUIDES
+            </span>
+            <h2 className="font-display font-black text-base sm:text-lg text-[#1F2432]">
+              仕事内容とあわせて確認したい詳細ガイド
+            </h2>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+            {[
+              { topicId: 'salary', title: '給料・日払いシステム', sub: '15分3,800円〜・手取り100%' },
+              { topicId: 'benefits', title: '待遇・福利厚生', sub: '個室寮・送迎・託児所補助' },
+              { topicId: 'beginner', title: '未経験者向けガイド', sub: '初日サポート・体験談' },
+              { topicId: 'safety', title: '身バレ・安全対策', sub: '顔出しなし・個人情報保護' }
+            ].map((item) => (
+              <a
+                key={item.topicId}
+                href={`/${item.topicId}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigateTopic(item.topicId);
+                }}
+                className="bg-[#FFFAFC] hover:bg-[#FFF1F5] border border-[#F0DDE4] rounded-[14px] p-3.5 text-left transition-colors group"
+              >
+                <span className="font-bold text-xs sm:text-sm text-[#1F2432] group-hover:text-[#D8175D] block mb-0.5">
+                  {item.title}
+                </span>
+                <span className="text-[11px] text-[#777777] block">{item.sub}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* 12. 最後の応募エリア */}
       <section className="bg-white rounded-[22px] p-6 sm:p-9 border border-[#F0DDE4] shadow-[0_4px_25px_-5px_rgba(216,23,93,0.06)] text-center max-w-2xl mx-auto">

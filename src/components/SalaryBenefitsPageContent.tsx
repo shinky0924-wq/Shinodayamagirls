@@ -9,6 +9,7 @@ import { LINE_OFFICIAL_URL } from '../data';
 
 interface SalaryBenefitsPageContentProps {
   onCtaclick: () => void;
+  onNavigateTopic?: (topicId: string) => void;
   onNavigateBlog?: (slug?: string) => void;
   onNavigateFaq?: () => void;
   onInjectedScroll?: (msg: string) => void;
@@ -16,6 +17,7 @@ interface SalaryBenefitsPageContentProps {
 
 export default function SalaryBenefitsPageContent({
   onCtaclick,
+  onNavigateTopic,
   onInjectedScroll,
 }: SalaryBenefitsPageContentProps) {
   // 4. 収入シミュレーター State（15分コース 3,800円中心）
@@ -70,7 +72,7 @@ export default function SalaryBenefitsPageContent({
     },
     {
       q: '交通費や送迎の条件は？',
-      a: '信太山駅や主要駅・指定場所からの女性専用無料送迎車を常時運行しています。また、遠方や出稼ぎからお越しの方には、新幹線・飛行機などの往復交通費を全額支給（規定あり）いたします。'
+      a: '信太山駅や主要駅・指定場所からの無料送迎をご相談いただけます。また、遠方や出稼ぎでお越しの方には対象エリアや勤務日数条件に応じた往復交通費支給（規定あり）をご用意しています。支給条件・上限は事前にご案内します。'
     },
     {
       q: '出勤日数や勤務時間は相談できますか？',
@@ -103,7 +105,7 @@ export default function SalaryBenefitsPageContent({
               当店のコース別給与や支払い方法、勤務スタイルに合わせた収入例、働く女性をサポートする待遇をご紹介します。応募前に気になる条件を一つずつご確認ください。
             </p>
             <div className="flex flex-wrap gap-2">
-              {['即日全額日払い', '雑費天引きゼロ（手取り100%）', '時給1万円保証完備', '往復交通費全額支給'].map((tag) => (
+              {['即日全額日払い', '雑費天引きゼロ（手取り100%）', '最低時給保証制度（条件あり）', '往復交通費支給（規定あり）'].map((tag) => (
                 <span
                   key={tag}
                   className="inline-flex items-center gap-1 bg-[#FFF1F5] text-[#D8175D] text-xs font-bold px-3 py-1 rounded-full border border-[#F0DDE4]"
@@ -206,7 +208,7 @@ export default function SalaryBenefitsPageContent({
             <span>明朗会計・受取保証</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug mb-2 text-balance">
-            コース別・女性の受取給与一覧
+            信太山新地のコース別受取給与はいくら？女性の受取給与一覧
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             接客コースごとの女性の受取額を掲載しています。お客様の利用料金ではなく、女性に支払われる金額をご確認ください。
@@ -348,7 +350,7 @@ export default function SalaryBenefitsPageContent({
             SIMULATOR
           </span>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug mb-2 text-balance">
-            あなたの希望する働き方で収入をシミュレーション
+            週何日・何本働くとどのくらいの収入目安になる？収入シミュレーター
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             15分コース（受取額3,800円）が多めの実態に合わせて、1日の接客本数や週の出勤日数から収入の目安を確認できます。
@@ -444,7 +446,7 @@ export default function SalaryBenefitsPageContent({
             WORK STYLE EXAMPLES
           </span>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug mb-2 text-balance">
-            あなたに合った働き方を考えてみましょう。
+            勤務ペース別の収入目安は？あなたに合った働き方を比較
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             生活スタイルや目標金額に合わせて、実際に多くの女性が選んでいる3つの勤務スタイルをご紹介します。
@@ -462,92 +464,95 @@ export default function SalaryBenefitsPageContent({
                 ① 短時間勤務
               </h3>
               <p className="text-xs text-[#555555] leading-relaxed mb-4">
-                昼間の本業や学業、家庭を最優先にしながら、空いた時間で無理なく副収入を得たい女性向けです。
+                昼間の本業や学業、家庭を最優先にしながら、空いた時間で無理なく副収入を得たい女性向けの試算例です。
               </p>
               <div className="space-y-1.5 text-xs text-[#1F2432] bg-white p-3 rounded-[12px] border border-[#F0DDE4] mb-3">
                 <div className="flex justify-between">
                   <span className="text-[#777777]">出勤ペース:</span>
-                  <span className="font-bold">週1〜2日（1日3〜4時間）</span>
+                  <span className="font-bold">週2日（1日4時間目安）</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#777777]">1日の受取目安:</span>
-                  <span className="font-bold">約22,800円〜38,000円</span>
+                  <span className="font-bold">約15,200円〜22,800円</span>
                 </div>
               </div>
             </div>
             <div className="pt-3 border-t border-[#F0DDE4]">
-              <span className="text-[10px] text-[#777777] block">月間受取の目安</span>
+              <span className="text-[10px] text-[#777777] block">月間受取の目安（月8日稼働）</span>
               <span className="font-display font-black text-xl text-[#D8175D]">
-                約 12万〜25万円
+                約 12万〜18万円
               </span>
             </div>
           </div>
 
-          {/* ② 週2〜3日勤務 */}
+          {/* ② 週3日勤務 */}
           <div className="bg-[#FFFAFC] rounded-[18px] p-5 border-2 border-[#D8175D]/40 flex flex-col justify-between shadow-xs relative">
             <span className="absolute -top-2.5 right-4 bg-[#D8175D] text-white text-[10px] font-black px-2.5 py-0.5 rounded-full shadow-2xs">
-              一番人気
+              生活と両立
             </span>
             <div>
               <span className="inline-block text-[10px] font-bold text-[#D8175D] bg-[#FFF1F5] px-2.5 py-0.5 rounded-full border border-[#F0DDE4] mb-2">
-                生活と両立
+                一番人気ペース
               </span>
               <h3 className="font-bold text-base sm:text-lg text-[#1F2432] mb-2">
-                ② 週2〜3日勤務
+                ② 週3日勤務
               </h3>
               <p className="text-xs text-[#555555] leading-relaxed mb-4">
-                プライベートの時間も十分に確保しながら、毎月安定したまとまった高収入を得たい女性向けです。
+                プライベートの時間も十分に確保しながら、毎月安定した収入を目指したい女性向けの試算例です。
               </p>
               <div className="space-y-1.5 text-xs text-[#1F2432] bg-white p-3 rounded-[12px] border border-[#F0DDE4] mb-3">
                 <div className="flex justify-between">
                   <span className="text-[#777777]">出勤ペース:</span>
-                  <span className="font-bold">週2〜3日（1日5〜6時間）</span>
+                  <span className="font-bold">週3日（1日6時間目安）</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#777777]">1日の受取目安:</span>
-                  <span className="font-bold">約38,000円〜60,800円</span>
+                  <span className="font-bold">約26,600円〜38,000円</span>
                 </div>
               </div>
             </div>
             <div className="pt-3 border-t border-[#F0DDE4]">
-              <span className="text-[10px] text-[#777777] block">月間受取の目安</span>
+              <span className="text-[10px] text-[#777777] block">月間受取の目安（月12日稼働）</span>
               <span className="font-display font-black text-xl text-[#D8175D]">
-                約 30万〜55万円
+                約 31万〜45万円
               </span>
             </div>
           </div>
 
-          {/* ③ 週4〜5日勤務 */}
+          {/* ③ 週4日勤務 */}
           <div className="bg-[#FFFAFC] rounded-[18px] p-5 border border-[#F0DDE4] flex flex-col justify-between shadow-2xs hover:shadow-xs transition-shadow">
             <div>
               <span className="inline-block text-[10px] font-bold text-[#D8175D] bg-[#FFF1F5] px-2.5 py-0.5 rounded-full border border-[#F0DDE4] mb-2">
-                高収入・集中稼働
+                しっかり稼ぐ
               </span>
               <h3 className="font-bold text-base sm:text-lg text-[#1F2432] mb-2">
-                ③ 週4〜5日勤務
+                ③ 週4日勤務
               </h3>
               <p className="text-xs text-[#555555] leading-relaxed mb-4">
-                貯金目標の達成や出稼ぎ、短期集中でしっかり勤務して大きな収入を目指したい女性向けです。
+                貯金目標の達成や出稼ぎ、集中してまとまった収入を目指したい女性向けの試算例です。
               </p>
               <div className="space-y-1.5 text-xs text-[#1F2432] bg-white p-3 rounded-[12px] border border-[#F0DDE4] mb-3">
                 <div className="flex justify-between">
                   <span className="text-[#777777]">出勤ペース:</span>
-                  <span className="font-bold">週4〜5日（1日6〜7時間）</span>
+                  <span className="font-bold">週4日（1日8時間目安）</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-[#777777]">1日の受取目安:</span>
-                  <span className="font-bold">約60,800円〜98,800円</span>
+                  <span className="font-bold">約38,000円〜57,000円</span>
                 </div>
               </div>
             </div>
             <div className="pt-3 border-t border-[#F0DDE4]">
-              <span className="text-[10px] text-[#777777] block">月間受取の目安</span>
+              <span className="text-[10px] text-[#777777] block">月間受取の目安（月16日稼働）</span>
               <span className="font-display font-black text-xl text-[#D8175D]">
-                約 70万〜120万円以上
+                約 60万〜91万円
               </span>
             </div>
           </div>
         </div>
+        <p className="text-[11px] sm:text-xs text-[#777777] mt-4 text-center">
+          ※出勤時間・日数・ご来店状況により変動します。実際の収入を保証するものではありません。
+        </p>
       </section>
 
       {/* 6. 当店の待遇・福利厚生（8つの待遇カード） */}
@@ -558,7 +563,7 @@ export default function SalaryBenefitsPageContent({
             <span>充実の厚待遇</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            働きやすさを支える当店の待遇・サポート
+            日払いや送迎など待遇・サポートにはどんなものがある？
           </h2>
         </div>
 
@@ -580,8 +585,8 @@ export default function SalaryBenefitsPageContent({
               icon: 'Car'
             },
             {
-              title: '④ 交通費支給',
-              desc: '全国からの往復交通費を全額支給（新幹線・飛行機代含む／規定あり）。遠方からの出稼ぎも大歓迎。',
+              title: '④ 交通費支給（規定あり）',
+              desc: '遠方や出稼ぎでお越しの方には、対象エリアや勤務日数等の規定に基づき往復交通費を支給しています（条件は事前案内）。',
               icon: 'Train'
             },
             {
@@ -749,6 +754,43 @@ export default function SalaryBenefitsPageContent({
           })}
         </div>
       </section>
+
+      {/* 8.5 関連ページへの導線 */}
+      {onNavigateTopic && (
+        <section className="bg-white rounded-[22px] p-5 sm:p-7 border border-[#F0DDE4] shadow-2xs">
+          <div className="text-center mb-4">
+            <span className="text-[11px] font-bold text-[#D8175D] tracking-widest uppercase block mb-0.5">
+              RELATED GUIDES
+            </span>
+            <h2 className="font-display font-black text-base sm:text-lg text-[#1F2432]">
+              給料とあわせて確認したい関連ガイド
+            </h2>
+          </div>
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+            {[
+              { topicId: 'benefits', title: '待遇・福利厚生', sub: '個室寮・送迎・天引き0円' },
+              { topicId: 'workstyle', title: '働き方・自由シフト', sub: '週1日・昼間・短時間OK' },
+              { topicId: 'dorm', title: '個室寮・出稼ぎ', sub: '駅近寮・交通費規定支給' },
+              { topicId: 'requirements', title: '募集要項一覧', sub: '応募資格・勤務条件' }
+            ].map((item) => (
+              <a
+                key={item.topicId}
+                href={`/${item.topicId}`}
+                onClick={(e) => {
+                  e.preventDefault();
+                  onNavigateTopic(item.topicId);
+                }}
+                className="bg-[#FFFAFC] hover:bg-[#FFF1F5] border border-[#F0DDE4] rounded-[14px] p-3.5 text-left transition-colors group"
+              >
+                <span className="font-bold text-xs sm:text-sm text-[#1F2432] group-hover:text-[#D8175D] block mb-0.5">
+                  {item.title}
+                </span>
+                <span className="text-[11px] text-[#777777] block">{item.sub}</span>
+              </a>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* 9. 最後の応募・相談エリア */}
       <section className="bg-white rounded-[22px] p-6 sm:p-9 border border-[#F0DDE4] shadow-[0_4px_25px_-5px_rgba(216,23,93,0.06)] text-center max-w-2xl mx-auto">

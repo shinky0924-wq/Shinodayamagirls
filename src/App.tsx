@@ -207,7 +207,7 @@ export default function App() {
         const matchCluster = clusterTopics.find((t) => pathname === `/${t}` || pathname === `/${t}/`);
         if (matchCluster) {
           setCurrentTab('cluster');
-          setSelectedTopicId(matchCluster === 'benefits' ? 'salary' : matchCluster);
+          setSelectedTopicId(matchCluster);
         } else {
           setCurrentTab('notfound');
         }
@@ -266,8 +266,7 @@ export default function App() {
     } else if (tab === 'admin') {
       navigateTo('admin', '/admin');
     } else if (tab === 'cluster') {
-      const topic = selectedTopicId === 'benefits' ? 'salary' : selectedTopicId;
-      navigateTo('cluster', `/${topic}`);
+      navigateTo('cluster', `/${selectedTopicId}`);
     } else if (tab === 'notfound') {
       navigateTo('notfound', window.location.pathname);
     }
@@ -278,9 +277,8 @@ export default function App() {
       navigateTo('interview', '/interview');
       return;
     }
-    const targetTopic = topicId === 'benefits' ? 'salary' : topicId;
-    setSelectedTopicId(targetTopic);
-    navigateTo('cluster', `/${targetTopic}`);
+    setSelectedTopicId(topicId);
+    navigateTo('cluster', `/${topicId}`);
   };
 
   const handleNavigateCompare = () => {
@@ -607,7 +605,10 @@ export default function App() {
             />
 
             {/* 06. 待遇・福利厚生 */}
-            <BenefitsOverviewSection onCtaclick={handleCtaclick} />
+            <BenefitsOverviewSection
+              onCtaclick={handleCtaclick}
+              onNavigateBenefits={() => handleNavigateTopic('benefits')}
+            />
 
             {/* 07. タイプ別・働き方ガイド */}
             <WorkstyleFinderSection

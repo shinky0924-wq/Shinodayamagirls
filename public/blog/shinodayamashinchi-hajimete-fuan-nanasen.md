@@ -80,4 +80,4 @@ A. はい、満20歳以上の女性であれば20代〜40代までご相談可�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

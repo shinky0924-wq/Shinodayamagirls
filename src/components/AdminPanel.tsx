@@ -76,7 +76,7 @@ export default function AdminPanel({ onNavigateHome, onNavigateBlog }: AdminPane
             '最短15分〜短時間接客・お酒不要',
             '毎月20日エリア一斉定休日',
             '即日全額日払い（最低時給1万円保証・日給保証制度あり）',
-            '家具家電付き個室寮・新幹線交通費全額支給'
+            '家具家電付き個室寮・新幹線など往復交通費規定支給'
           ]
         })
       });

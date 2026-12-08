@@ -57,4 +57,4 @@ A. 冷暖房やWi-Fi完備の待機所で、読書や資格の勉強、動画視
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

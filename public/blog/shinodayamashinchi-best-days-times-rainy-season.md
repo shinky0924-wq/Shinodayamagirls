@@ -64,4 +64,4 @@ A. 迷ったら金曜の16時〜21時頃か、土曜の昼〜夕方あたりが�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

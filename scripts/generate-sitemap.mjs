@@ -291,8 +291,8 @@ const rawClusterKeys = Object.keys(topicClusters).length > 0
   ? Object.keys(topicClusters)
   : ['job', 'salary', 'beginner', 'experienced', 'requirements', 'flow', 'workstyle', 'shops', 'dorm', 'safety'];
 
-// /benefits redirects/canonicalizes to /salary in App.tsx, so exclude it from canonical sitemap.xml
-const clusterKeys = rawClusterKeys.filter((k) => k !== 'benefits');
+// Include all topic cluster pages including /benefits (dedicated 待遇ページ)
+const clusterKeys = rawClusterKeys;
 
 const workstyleModule = await loadTsModule('src/workstyleGuideData.ts');
 const workstyleTypes = Array.isArray(workstyleModule.WORKSTYLE_8_TYPES)
@@ -728,6 +728,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - [求人トップページ](${BASE_URL}/): 信太山新地求人総合案内・5つの魅力・条件別収入例・募集要項
 - [仕事内容と待機環境](${BASE_URL}/job): 店先顔見せなし・待機所（スタンドまたは旅館）待機と1日の流れ
 - [給料（報酬・日払い）](${BASE_URL}/salary): 15分単位のコース報酬・即日全額日払い・保証条件ガイド
+- [待遇・福利厚生](${BASE_URL}/benefits): 天引き0円・個室寮・送迎・託児所補助・衣装無料貸出ガイド
 - [未経験安心スタートガイド](${BASE_URL}/beginner): 初めての女性向けサポート体制と準備案内
 - [他業種からの移籍・経験者向け](${BASE_URL}/experienced): 営業LINEなし・パネル写真なしの特徴比較
 - [応募条件・年齢・身分証明書](${BASE_URL}/requirements): 20歳以上限定・応募要件案内
@@ -749,7 +750,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 
 ## Markdown ミラーページ（llmstxt.org 準拠 .md エンドポイント）
 - [トップページ Markdown](${BASE_URL}/index.html.md)
-- [仕事内容 Markdown](${BASE_URL}/job.md) / [給料・保証 Markdown](${BASE_URL}/salary.md) / [未経験ガイド Markdown](${BASE_URL}/beginner.md) / [経験者ガイド Markdown](${BASE_URL}/experienced.md)
+- [仕事内容 Markdown](${BASE_URL}/job.md) / [給料・保証 Markdown](${BASE_URL}/salary.md) / [待遇・福利厚生 Markdown](${BASE_URL}/benefits.md) / [未経験ガイド Markdown](${BASE_URL}/beginner.md) / [経験者ガイド Markdown](${BASE_URL}/experienced.md)
 - [募集要項 Markdown](${BASE_URL}/requirements.md) / [面接・体入の流れ Markdown](${BASE_URL}/flow.md) / [働き方 Markdown](${BASE_URL}/workstyle.md) / [お店選び・半年ルール Markdown](${BASE_URL}/shops.md)
 - [寮・出稼ぎ Markdown](${BASE_URL}/dorm.md) / [身バレ・安全対策 Markdown](${BASE_URL}/safety.md)
 - [徹底比較ガイド Markdown](${BASE_URL}/compare.md) / [キーワード別要点まとめ Markdown](${BASE_URL}/quick-guide.md) / [お悩み・疑問解決ガイド Markdown](${BASE_URL}/onayami-guide.md) / [よくある質問 FAQ 66問 Markdown](${BASE_URL}/faq.md) / [タイプ別働き方ガイド Markdown](${BASE_URL}/types.md)

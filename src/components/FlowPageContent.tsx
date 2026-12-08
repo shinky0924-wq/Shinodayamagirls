@@ -152,7 +152,7 @@ export default function FlowPageContent({
             <span>安心のお約束</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl leading-snug text-[#1F2432] text-balance">
-            応募前に知っておきたい4つのこと
+            応募・面接前に知っておきたい4つの安心ポイントとは？
           </h2>
         </div>
 
@@ -206,7 +206,7 @@ export default function FlowPageContent({
             HOW TO PROCEED
           </span>
           <h2 className="font-display font-black text-[21px] sm:text-3xl leading-snug text-[#1F2432] mb-2 text-balance">
-            応募から体験入店までの5ステップ
+            応募してから働き始めるまでの流れは？体験入店までの5ステップ
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             初めての方でも流れが分かるように、応募から当日までの手順をまとめました。
@@ -423,7 +423,7 @@ export default function FlowPageContent({
             <span>INTERVIEW CHECK</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl leading-snug text-[#1F2432] text-balance">
-            面接では、こんなことを確認できます。
+            面接当日は何をするの？確認できる6つの項目
           </h2>
         </div>
 
@@ -488,7 +488,7 @@ export default function FlowPageContent({
             <span>TRIAL GUIDE</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl leading-snug text-[#1F2432] mb-2 text-balance">
-            体験入店について
+            体験入店だけでも可能？体験前後の確認ポイント
           </h2>
           <p className="text-xs sm:text-sm font-bold text-[#D8175D] text-pretty">
             実際の環境や仕事内容を確認してから判断したい方へ。
@@ -638,32 +638,38 @@ export default function FlowPageContent({
             {
               title: '募集要項',
               topicId: 'requirements',
-              img: '/images/job_flow_welcome_new.webp'
+              img: '/images/job_flow_welcome_new.webp',
+              alt: '満20歳以上の女性向け募集要項・採用条件一覧'
             },
             {
               title: '仕事内容',
               topicId: 'job',
-              img: '/images/env_02_guest_room.webp'
+              img: '/images/env_02_guest_room.webp',
+              alt: '清潔な和風旅館個室での仕事内容と1日の流れガイド'
             },
             {
-              title: '給料・待遇',
+              title: '給料・日払い',
               topicId: 'salary',
-              img: '/images/benefits_amenities_new.webp'
+              img: '/images/benefits_amenities_new.webp',
+              alt: '15分3,800円〜の給与システム・即日全額日払いガイド'
+            },
+            {
+              title: '待遇・福利厚生',
+              topicId: 'benefits',
+              img: '/images/env_03_waiting_space.webp',
+              alt: '雑費天引き0円・個室寮・無料送迎など待遇と福利厚生の案内'
             },
             {
               title: '未経験の方へ',
               topicId: 'beginner',
-              img: '/images/support_consultation_new.webp'
+              img: '/images/support_consultation_new.webp',
+              alt: '女性スタッフの相談サポートによる未経験者向けガイド'
             },
             {
               title: '経験者の方へ',
               topicId: 'experienced',
-              img: '/images/hub_experienced_cast_1792485405837.webp'
-            },
-            {
-              title: '女性インタビュー',
-              topicId: 'interview',
-              img: '/images/cast_mai_snap_1794475286956.webp'
+              img: '/images/hub_experienced_cast_1792485405837.webp',
+              alt: '他店・他業種からの移籍を希望する経験者向けガイド'
             }
           ].map((item, idx) => (
             <a
@@ -679,7 +685,7 @@ export default function FlowPageContent({
                 <div className="relative aspect-[16/11] overflow-hidden bg-rose-50">
                   <img
                     src={item.img}
-                    alt={item.title}
+                    alt={item.alt}
                     width={1200}
                     height={670}
                     decoding="async"

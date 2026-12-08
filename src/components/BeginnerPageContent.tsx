@@ -145,7 +145,7 @@ export default function BeginnerPageContent({
             <span>安心サポート体制</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            初めての方をサポートする当店の取り組み
+            未経験でも安心して始められる？当店の4つの安心サポート
           </h2>
         </div>
 
@@ -271,7 +271,7 @@ export default function BeginnerPageContent({
             <span>疑問と不安にお答えします</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            初めてのお仕事で気になることにお答えします。
+            信太山新地は未経験でも働ける？初めての疑問と不安にお答えします
           </h2>
         </div>
 
@@ -335,7 +335,7 @@ export default function BeginnerPageContent({
             HOW TO START
           </span>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug mb-2 text-balance">
-            初めての方も安心。お仕事開始までの5ステップ
+            応募してからお仕事開始までの流れは？初めての方向け5ステップ
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             見学や条件確認を通して、自分が納得してから働くかどうかを決められます。
@@ -427,7 +427,7 @@ export default function BeginnerPageContent({
               <div className="flex items-center gap-3 mb-3 pb-3 border-b border-[#F0DDE4]">
                 <img
                   src="/images/shinodayama_cast_mai_1792225964470.webp"
-                  alt="まいさん"
+                  alt="夜職・接客未経験からスタートしたまいさん（21歳）のイメージ"
                   width={48}
                   height={48}
                   decoding="async"
@@ -458,7 +458,7 @@ export default function BeginnerPageContent({
               <div className="flex items-center gap-3 mb-3 pb-3 border-b border-[#F0DDE4]">
                 <img
                   src="/images/shinodayama_cast_ayaka_1792486845624.webp"
-                  alt="あやかさん"
+                  alt="昼職と両立しながら週1〜2日勤務しているあやかさん（27歳）のイメージ"
                   width={48}
                   height={48}
                   decoding="async"
@@ -578,25 +578,29 @@ export default function BeginnerPageContent({
               title: '仕事内容',
               desc: '接客の流れ・待機環境',
               topicId: 'job',
-              img: '/images/env_02_guest_room.webp'
+              img: '/images/env_02_guest_room.webp',
+              alt: '落ち着いた和風個室での仕事内容・待機環境ガイド'
             },
             {
-              title: '給料・待遇',
+              title: '給料・日払い',
               desc: 'コース別給料・シミュレーター',
               topicId: 'salary',
-              img: '/images/benefits_amenities_new.webp'
+              img: '/images/benefits_amenities_new.webp',
+              alt: '15分3,800円〜の給与・即日全額日払いガイド'
+            },
+            {
+              title: '待遇・福利厚生',
+              desc: '個室寮・送迎・天引き0円',
+              topicId: 'benefits',
+              img: '/images/env_03_waiting_space.webp',
+              alt: '天引き0円や無料送迎・個室寮など待遇・福利厚生の詳細'
             },
             {
               title: 'お仕事までの流れ',
               desc: '応募から開始までの5ステップ',
               topicId: 'flow',
-              img: '/images/env_04_amenities_shower.webp'
-            },
-            {
-              title: '女性インタビュー',
-              desc: '実際に働く女性のリアルな声',
-              topicId: 'interview',
-              img: '/images/cast_mai_snap_1794475286956.webp'
+              img: '/images/env_04_amenities_shower.webp',
+              alt: '応募・面接から体験入店までの流れガイド'
             }
           ].map((item, idx) => (
             <a
@@ -612,7 +616,7 @@ export default function BeginnerPageContent({
                 <div className="relative aspect-[16/10] overflow-hidden bg-rose-50">
                   <img
                     src={item.img}
-                    alt={item.title}
+                    alt={item.alt}
                     width={1200}
                     height={670}
                     decoding="async"

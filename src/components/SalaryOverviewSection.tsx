@@ -54,10 +54,10 @@ export default function SalaryOverviewSection({
             SALARY SYSTEM
           </p>
           <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
-            お給料・報酬システム
+            信太山新地の給料はいくら？日払い対応と計算システム
           </h2>
           <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
-            給与体系・計算方法・支払いタイミング・保証制度の対象条件・控除の有無まで、応募前に分かりやすく整理しました。
+            【結論】15分3,800円〜の明確なコース報酬で、退勤時に全額現金でお渡しする即日日払いに対応しています（天引き0円）。計算方法・支給タイミング・保証条件まで応募前に確認できます。
           </p>
         </div>
 

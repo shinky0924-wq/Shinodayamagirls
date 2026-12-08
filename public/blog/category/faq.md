@@ -12,11 +12,11 @@
 3. [信太山新地の求人でよくある質問まとめ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kyuujin-yokuaru-shitsumon-matome)（2026-12-01）
    信太山新地の求人に寄せられるよくある質問（仕事内容・給料と日払い・勤務シフト・年齢や見た目の条件・身バレ対策・安全ルール）を1記事にわかりやすくまとめました。
 4. [「なぜ18歳・19歳はNGで満20歳以上なの？」信太山新地の年齢確認がしっかりしている理由](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-verification-why-strict)（2026-11-25）
-   成人年齢が18歳に引き下げられて以降、「18歳・19歳なのにどうして応募できないの？」「他のお店は18歳からOKと書いてあるのに…」と疑問に思う方も多いはずです。信太山ガールズが満20歳以上・日本国籍・原本身分証の確認を徹底している理由と、安心へのつながりを解説します。
+   成人年齢が18歳に引き下げられて以降、「18歳・19歳なのにどうして応募できないの？」「他のお店は18歳からOKと書いてあるのに…」と疑問に思う方も多いはずです。信太山ガールズが満20歳以上・就労資格確認・原本身分証の確認を徹底している理由と、安心へのつながりを解説します。
 5. [「19歳・専門学生でも働ける？」信太山新地の満20歳以上ルールと誕生日を迎えてからの応募準備](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-rule-preparing-before-birthday)（2026-11-25）
    「18歳・19歳だけど他のお仕事と同じように働けないの？」「もうすぐ20歳になるから今のうちに予約できる？」というお問い合わせは意外と多いです。信太山新地でなぜ「満20歳以上」が厳格に守られているのか、そして誕生日を迎える前に整えておける現実的な準備をお伝えします。
-6. [信太山新地の応募資格「満20歳以上・日本国籍」の理由とは？必要書類と日本語コミュニケーション基準](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)（2026-11-18）
-   信太山ガールズ公式求人の募集要項にある「満20歳以上・日本国籍を有する女性」という応募資格について、法律や組合規約に基づく理由、面接当日に必要な顔写真付き公的身分証明書の原本1点の扱い、日本語での意思疎通基準を分かりやすく解説します。
+6. [信太山新地の応募資格「満20歳以上・就労資格確認」の理由とは？必要書類と日本語コミュニケーション基準](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)（2026-11-18）
+   信太山ガールズ公式求人の募集要項にある「満20歳以上・就労資格確認を有する女性」という応募資格について、法律や組合規約に基づく理由、面接当日に必要な顔写真付き公的身分証明書の原本1点の扱い、日本語での意思疎通基準を分かりやすく解説します。
 7. [胸が小さい（貧乳）・低身長・高身長でも信太山新地で働ける？客層の好みと衣装選び](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-bust-size-height-complex-guide)（2026-11-18）
    「胸が小さい（A〜Bカップ）けど大丈夫？」「身長148cmの低身長や168cm以上の高身長だと断られる？」という体型の悩みに正直に回答。小柄・スレンダー・高身長それぞれの客層ニーズと、コンプレックスを逆に魅力へ変える和装（浴衣・着物）・ランジェリー選びのコツを解説します。
 8. [信太山新地の顔面偏差値・容姿基準は？普通体型やぽっちゃりでも働ける？](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-looks-body-criteria-guide)（2026-11-18）
@@ -32,4 +32,4 @@
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

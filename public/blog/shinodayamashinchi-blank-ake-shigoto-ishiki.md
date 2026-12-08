@@ -26,7 +26,7 @@
 ブランク明けの不安は、応募前の相談や面接でスタッフに伝えておけば「まずは見学や体験感覚で少しだけ入ってみよう」と配慮してもらえます。詳しくは[ブランクからの復帰ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-comeback-after-blank-guide)や[半年ルールの正しい知識](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)もご確認ください。
 
 ### Q. ブランクが1年以上あっても採用してもらえますか？
-A. 20歳以上・日本国籍などの応募条件を満たしていれば、ブランクの長さに関わらず歓迎してもらえるお店がほとんどです。
+A. 20歳以上・就労資格確認などの応募条件を満たしていれば、ブランクの長さに関わらず歓迎してもらえるお店がほとんどです。
 
 ### Q. 年齢が少し上がったことで以前より選ばれにくくならないか心配です。
 A. 信太山新地は落ち着いた大人のお姉さん系や癒やし系を好むお客様も非常に多いため、年齢を重ねた落ち着きがそのまま武器になります。
@@ -56,4 +56,4 @@ A. はい、信太山新地独自の仲居さんの案内手順や15分コース
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

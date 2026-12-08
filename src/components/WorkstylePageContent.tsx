@@ -58,7 +58,7 @@ export default function WorkstylePageContent({
       days: '週2〜3日',
       desc: '夜は自宅でゆっくり過ごしたい、明るい時間帯を中心に働きたいという女性におすすめ。昼間の時間を活用して、自分の生活リズムに合わせた働き方を目指せます。',
       image: '/images/env_03_waiting_space.webp',
-      imageAlt: '自然光が入る部屋で過ごす日本人女性イメージ',
+      imageAlt: '明るい待機スペースで昼間シフトに合わせて過ごす環境イメージ',
       badge: 'お昼シフト人気',
     },
     {
@@ -69,7 +69,7 @@ export default function WorkstylePageContent({
       days: '週1〜2日',
       desc: '本業を続けながら、仕事終わりや休日の時間を活用したい女性におすすめ。今の仕事や生活を大切にしながら、副業として働くスタイルです。',
       image: '/images/env_06_station_access.webp',
-      imageAlt: '仕事帰りにカフェなどで過ごす日本人女性イメージ',
+      imageAlt: 'JR信太山駅周辺・仕事帰りにも通いやすいアクセスイメージ',
       badge: '副業・Wワーク',
     },
     {
@@ -80,7 +80,7 @@ export default function WorkstylePageContent({
       days: '週1〜2日',
       desc: '学校やプライベートの予定を優先したい女性におすすめ。試験期間や長期休暇などの予定も考慮しながら、出勤について相談できる働き方です。',
       image: '/images/hero_ryokan_exterior_new.webp',
-      imageAlt: 'ノートや勉強に取り組む日本人女性イメージ',
+      imageAlt: '落ち着いた和風旅館の外観・無理なく両立できる直営店イメージ',
       badge: '学業・予定優先',
     },
     {
@@ -91,7 +91,7 @@ export default function WorkstylePageContent({
       days: '週4〜5日',
       desc: 'ある程度まとまった日数で働きたい女性におすすめ。毎月の収入目標や生活リズムに合わせて、計画的に働きたい方に向いています。',
       image: '/images/env_02_guest_room.webp',
-      imageAlt: '落ち着いた和室で笑顔を見せる日本人女性イメージ',
+      imageAlt: '清潔感のある和風旅館の客室・安定した稼働環境イメージ',
       badge: 'レギュラー安定',
     },
     {
@@ -102,7 +102,7 @@ export default function WorkstylePageContent({
       days: '1週間〜2週間',
       desc: '引っ越し費用や旅行資金など、具体的な目標がある女性におすすめ。あらかじめ働く期間を決めて、短期間で集中して働くスタイルです。',
       image: '/images/env_05_dorm_room.webp',
-      imageAlt: '旅行バッグや個室寮のある上品な部屋で過ごす日本人女性イメージ',
+      imageAlt: '家具家電付きで短期滞在にも利用できる個室寮ルームイメージ',
       badge: '短期集中・個室寮',
     },
   ];
@@ -177,7 +177,7 @@ export default function WorkstylePageContent({
             <div className="relative rounded-[20px] overflow-hidden border border-[#F0DDE4] shadow-sm aspect-[4/3] bg-[#FFF1F5]">
               <img
                 src="/images/env_02_guest_room.webp"
-                alt="落ち着いた和室で過ごす日本人女性"
+                alt="清潔で落ち着いた和風旅館の客室イメージ"
                 className="w-full h-full object-cover object-center"
                 loading="eager"
                 decoding="async"
@@ -217,7 +217,7 @@ export default function WorkstylePageContent({
               <span>個別サポート体制</span>
             </div>
             <h2 className="font-display font-black text-lg sm:text-xl md:text-2xl text-[#1F2432] mb-3 leading-snug text-balance">
-              初めての方も安心。女性スタッフが働き方を一緒に考えます
+              初めてでも働き方を相談できる？女性スタッフが一緒に考えます
             </h2>
             <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-4">
               「どのくらい働けばいいのか分からない」「自分に合う勤務時間を相談したい」など、働く前の疑問や不安もお気軽にご相談ください。<br className="hidden sm:inline" />
@@ -246,7 +246,7 @@ export default function WorkstylePageContent({
             5 WORKSTYLES
           </span>
           <h2 className="font-display font-black text-[21px] sm:text-3xl text-[#1F2432] leading-snug mb-3 text-balance">
-            あなたに合った働き方を見つけよう
+            信太山新地は週1日や短時間でも働ける？希望に合わせた5つの働き方
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             働く理由も、希望する生活スタイルも人それぞれ。自分に合った働き方を見つけてみてください。
@@ -423,7 +423,7 @@ export default function WorkstylePageContent({
             <span>昼間勤務のメリット</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            お昼のシフト（10:00〜18:00）が選ばれる理由
+            昼間だけのシフト（10:00〜18:00）でも働ける？選ばれる3つの理由
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mt-1">
             近年、夜だけでなくお昼の時間帯に稼ぐ女性が急増しています。
@@ -542,27 +542,31 @@ export default function WorkstylePageContent({
           {[
             {
               title: 'お仕事内容',
-              desc: '接客の流れ・旅館環境',
+              desc: '接客の流れ・待機環境',
               topicId: 'job',
-              img: '/images/env_02_guest_room.webp'
+              img: '/images/env_02_guest_room.webp',
+              alt: '清潔な和風個室での仕事内容・待機環境ガイド'
             },
             {
-              title: '給料・待遇',
+              title: '給料・日払い',
               desc: 'コース別給料・即日日払い',
               topicId: 'salary',
-              img: '/images/benefits_amenities_new.webp'
+              img: '/images/benefits_amenities_new.webp',
+              alt: '15分3,800円〜の給与システム・即日全額日払いガイド'
+            },
+            {
+              title: '待遇・福利厚生',
+              desc: '個室寮・送迎・託児所補助',
+              topicId: 'benefits',
+              img: '/images/env_03_waiting_space.webp',
+              alt: '天引き0円・個室寮・送迎など待遇と福利厚生の案内'
             },
             {
               title: '募集要項',
               desc: '応募資格・採用基準一覧',
               topicId: 'requirements',
-              img: '/images/job_flow_welcome_new.webp'
-            },
-            {
-              title: 'お仕事までの流れ',
-              desc: '面接・見学・体験入店',
-              topicId: 'flow',
-              img: '/images/env_04_amenities_shower.webp'
+              img: '/images/job_flow_welcome_new.webp',
+              alt: '満20歳以上の女性向け募集要項・採用条件一覧'
             }
           ].map((item, idx) => (
             <a
@@ -578,7 +582,7 @@ export default function WorkstylePageContent({
                 <div className="relative aspect-[16/10] overflow-hidden bg-rose-50">
                   <img
                     src={item.img}
-                    alt={item.title}
+                    alt={item.alt}
                     width={1200}
                     height={670}
                     decoding="async"

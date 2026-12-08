@@ -892,10 +892,10 @@ export default function ComparisonGuidePage({
                   05
                 </div>
                 <h3 className="font-bold text-base text-zinc-900 mb-2">
-                  家具家電付き個室寮・交通費全額支給
+                  家具家電付き個室寮・往復交通費支給（規定あり）
                 </h3>
                 <p className="text-xs sm:text-sm text-zinc-600 leading-relaxed">
-                  近隣の賃貸マンション個室寮を完備（即日入居OK）。遠方からの短期出稼ぎの方には新幹線・飛行機などの往復交通費を全額支給します。
+                  近隣の賃貸マンション個室寮を完備（即入居相談OK）。遠方からの短期出稼ぎの方には新幹線・飛行機などの往復交通費を規定に基づき支給します（支給条件・上限は事前にご案内）。
                 </p>
               </div>
               <div className="mt-4 pt-3 border-t border-rose-100/80 text-[11px] font-bold text-[#E5004F]">

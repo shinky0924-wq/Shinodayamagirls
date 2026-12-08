@@ -43,10 +43,10 @@ export default function AboutStoreSection({ onCtaclick }: AboutStoreSectionProps
             ABOUT US
           </p>
           <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
-            信太山ガールズとは？
+            お店が直接募集している「信太山ガールズ」とは？
           </h2>
           <p className="font-display font-bold text-base sm:text-lg text-[#94435C] leading-snug mb-5 text-balance">
-            女性一人ひとりと向き合い、正直で誠実な対応を大切にしています。
+            【結論】仲介を通さない直営求人として、仕事内容・給与・条件を応募前から正直に公開しています。
           </p>
 
           <div className="space-y-3.5 text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-left sm:text-center bg-white rounded-3xl border border-[#EFE0E6] p-6 sm:p-8 shadow-[0_6px_22px_rgba(180,90,118,0.05)]">

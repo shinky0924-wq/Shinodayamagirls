@@ -6,7 +6,7 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -16,7 +16,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/job</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/salary</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -35,8 +35,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://osaka-shinodayamashinchi-recruit.com/benefits</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/env_02_guest_room.webp</image:loc>
+      <image:title>信太山新地の待遇・福利厚生｜個室寮・送迎・天引き0円【公式】</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/beginner</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -46,7 +56,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/experienced</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -56,7 +66,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/requirements</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -66,7 +76,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/flow</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -76,7 +86,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/workstyle</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -86,7 +96,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/shops</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -96,7 +106,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/dorm</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -106,7 +116,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/safety</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -116,7 +126,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/compare</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -126,7 +136,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -136,7 +146,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/inexperienced</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -146,7 +156,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/high-income</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -156,7 +166,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/weekly-1</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -166,7 +176,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/privacy</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -176,7 +186,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/short-term</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -186,7 +196,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/female-staff</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -196,7 +206,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/dormitory</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -206,7 +216,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/types/consultation</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
     <image:image>
@@ -216,7 +226,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/faq</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -226,7 +236,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/interview</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.86</priority>
     <image:image>
@@ -236,7 +246,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/quick-guide</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.88</priority>
     <image:image>
@@ -246,7 +256,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/onayami-guide</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
     <image:image>
@@ -476,7 +486,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/about</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
     <image:image>
@@ -486,7 +496,7 @@
   </url>
   <url>
     <loc>https://osaka-shinodayamashinchi-recruit.com/policy</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <image:image>
@@ -3021,7 +3031,7 @@
     <priority>0.75</priority>
     <image:image>
       <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/eligibility_id_jp_1795022677719.webp</image:loc>
-      <image:title>信太山新地の応募資格「満20歳以上・日本国籍」の理由とは？必要書類と日本語コミュニケーション基準</image:title>
+      <image:title>信太山新地の応募資格「満20歳以上・就労資格確認」の理由とは？必要書類と日本語コミュニケーション基準</image:title>
     </image:image>
   </url>
   <url>
@@ -4181,7 +4191,7 @@
     <priority>0.75</priority>
     <image:image>
       <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/travel_hotel_suitcase_jp.webp</image:loc>
-      <image:title>【信太山新地 地方出稼ぎ・短期集中】往復交通費全額支給＆快適ホテル・個室寮でサクッと稼ぐ出張スタイル</image:title>
+      <image:title>【信太山新地 地方出稼ぎ・短期集中】往復交通費支給（規定あり）＆快適ホテル・個室寮でサクッと稼ぐ出張スタイル</image:title>
     </image:image>
   </url>
   <url>
@@ -4381,7 +4391,7 @@
     <priority>0.80</priority>
     <image:image>
       <image:loc>https://osaka-shinodayamashinchi-recruit.com/images/col_salary_yen_1792463652387.webp</image:loc>
-      <image:title>【給料システム公開】信太山新地って本当に稼げる？日給10万円超えの仕組みとコース別支給額</image:title>
+      <image:title>【給料システム公開】信太山新地って本当に稼げる？給料の計算方法とコース別支給額</image:title>
     </image:image>
   </url>
   <url>

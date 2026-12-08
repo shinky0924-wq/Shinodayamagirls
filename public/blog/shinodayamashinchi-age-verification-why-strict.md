@@ -1,6 +1,6 @@
 # 「なぜ18歳・19歳はNGで満20歳以上なの？」信太山新地の年齢確認がしっかりしている理由
 
-> 成人年齢が18歳に引き下げられて以降、「18歳・19歳なのにどうして応募できないの？」「他のお店は18歳からOKと書いてあるのに…」と疑問に思う方も多いはずです。信太山ガールズが満20歳以上・日本国籍・原本身分証の確認を徹底している理由と、安心へのつながりを解説します。
+> 成人年齢が18歳に引き下げられて以降、「18歳・19歳なのにどうして応募できないの？」「他のお店は18歳からOKと書いてあるのに…」と疑問に思う方も多いはずです。信太山ガールズが満20歳以上・就労資格確認・原本身分証の確認を徹底している理由と、安心へのつながりを解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-verification-why-strict
 - カテゴリー: よくある質問
@@ -29,9 +29,9 @@
 A. 申し訳ありませんが、面接・見学ともに満20歳のお誕生日を迎えた当日からが対象となります。
 
 ### Q. 20歳を過ぎていれば、大学2年生や3年生・フリーターでも応募できますか？
-A. はい、満20歳以上・日本国籍で公的顔写真付き身分証の原本をお持ちであれば、大学生・専門学生・フリーター・主婦の方どなたでもご相談いただけます。
+A. はい、満20歳以上・就労資格確認で公的顔写真付き身分証の原本をお持ちであれば、大学生・専門学生・フリーター・主婦の方どなたでもご相談いただけます。
 
-19歳からの準備ステップや必要書類については、[19歳・20歳前の応募準備ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-rule-preparing-before-birthday)や[応募資格・満20歳と日本国籍の基準](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)もあわせてご参照ください。
+19歳からの準備ステップや必要書類については、[19歳・20歳前の応募準備ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-rule-preparing-before-birthday)や[応募資格・満20歳と公的身分証・就労資格確認の基準](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)もあわせてご参照ください。
 
 ## まとめ：「なぜ18歳・19歳はNGで満20歳以上なのの事前確認ポイント
 
@@ -57,4 +57,4 @@ A. はい、満20歳以上・日本国籍で公的顔写真付き身分証の原
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

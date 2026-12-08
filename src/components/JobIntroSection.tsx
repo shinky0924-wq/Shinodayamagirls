@@ -66,10 +66,10 @@ export default function JobIntroSection({
             JOB &amp; DAILY FLOW
           </p>
           <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
-            仕事内容とお仕事の流れ
+            信太山新地の仕事内容とお仕事の流れは？
           </h2>
           <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
-            何をするお仕事なのか、出勤から退勤までどう進むのかを順番にご説明します。初めての方でも分かりやすいよう、仕事前に確認できる内容も明記しています。
+            【結論】通りで顔を見せる待機はなく、待機所での待機と仲居スタッフの案内による15分〜60分の短時間・1対1の接客です。出勤から退勤までの流れと事前に確認できるルールをご案内します。
           </p>
         </div>
 

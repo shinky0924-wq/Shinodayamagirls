@@ -53,4 +53,4 @@ A. 短期集中でも週2〜3回ほど同じ曜日・時間帯に入るだけで
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-07
+- 最終更新日: 2026-12-08

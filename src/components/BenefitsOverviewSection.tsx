@@ -7,9 +7,13 @@ import LucideIcon from './LucideIcon';
 
 interface BenefitsOverviewSectionProps {
   onCtaclick: () => void;
+  onNavigateBenefits?: () => void;
 }
 
-export default function BenefitsOverviewSection({ onCtaclick }: BenefitsOverviewSectionProps) {
+export default function BenefitsOverviewSection({
+  onCtaclick,
+  onNavigateBenefits,
+}: BenefitsOverviewSectionProps) {
   const benefitItems = [
     {
       number: '01',
@@ -61,10 +65,10 @@ export default function BenefitsOverviewSection({ onCtaclick }: BenefitsOverview
             BENEFITS &amp; WELFARE
           </p>
           <h2 className="font-display font-bold text-[24px] sm:text-3xl text-[#3D3431] leading-snug mb-3 text-balance">
-            待遇・福利厚生
+            信太山新地は週1日・顔出しなしで働ける？待遇・寮・サポート
           </h2>
           <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
-            女性が無理なく通いやすく、落ち着いて仕事に取り組めるようご用意している待遇とサポート内容です。
+            【結論】週1日や短時間から相談でき、店先での顔見せやWeb写真掲載はありません。個室寮・送迎・無料貸出衣装・仲居サポートなど、働きやすさを支える待遇をご案内しています。
           </p>
         </div>
 
@@ -125,8 +129,22 @@ export default function BenefitsOverviewSection({ onCtaclick }: BenefitsOverview
           ))}
         </div>
 
-        {/* Consultation CTA */}
-        <div className="text-center">
+        {/* Consultation CTA & Detail Link */}
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+          {onNavigateBenefits && (
+            <a
+              href="/benefits"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigateBenefits();
+              }}
+              id="benefits-overview-detail-btn"
+              className="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#9E5465] hover:bg-[#884353] text-white font-bold text-sm transition-colors flex items-center justify-center gap-2"
+            >
+              <span>待遇・福利厚生の詳しいページを見る</span>
+              <LucideIcon name="ArrowRight" size={16} />
+            </a>
+          )}
           <button
             type="button"
             onClick={onCtaclick}

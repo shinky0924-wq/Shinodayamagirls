@@ -8,11 +8,13 @@ import LucideIcon from './LucideIcon';
 interface BenefitsPageContentProps {
   onCtaclickWithData: (data: string) => void;
   onNavigateCompare?: () => void;
+  onNavigateTopic?: (topicId: string) => void;
 }
 
 export default function BenefitsPageContent({
   onCtaclickWithData,
-  onNavigateCompare
+  onNavigateCompare,
+  onNavigateTopic
 }: BenefitsPageContentProps) {
   return (
     <div className="space-y-8">
@@ -22,7 +24,7 @@ export default function BenefitsPageContent({
           <div className="flex items-center gap-2">
             <span className="w-2.5 h-6 bg-rose-500 rounded-full inline-block" />
             <h2 className="font-display font-black text-[17px] sm:text-xl text-zinc-900 leading-snug text-balance">
-              信太山新地 当店（老舗旅館直営）の9大安心待遇
+              信太山新地の待遇・福利厚生は？当店（老舗旅館直営）の9大安心サポート
             </h2>
           </div>
           <span className="text-xs font-bold text-rose-700 bg-rose-50 px-2.5 py-1 rounded-full border border-rose-200">
@@ -31,7 +33,7 @@ export default function BenefitsPageContent({
         </div>
 
         <p className="text-xs sm:text-sm text-zinc-600 mb-6 leading-relaxed">
-          信太山新地の当店は料亭ではなく、安心の老舗旅館直営店です。外部のスカウトや仲介業者を挟まない公式直営店だからこそ、理不尽な天引きや紹介料は一切なく、手取り100%支給と女性目線の最高水準の待遇を完備。安心してお仕事ができる信太山新地の当店へぜひご応募ください。
+          信太山新地の当店は料亭ではなく、安心の老舗旅館直営店です。外部のスカウトや仲介業者を挟まない公式直営店だからこそ、理不尽な天引きや紹介料は一切なく、手取り100%支給と女性目線の安心待遇を完備。実際にご用意しているサポート内容を応募前にオープンにお伝えしています。
         </p>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
@@ -67,10 +69,10 @@ export default function BenefitsPageContent({
               <LucideIcon name="Train" size={18} />
             </div>
             <h3 className="font-bold text-sm sm:text-base text-zinc-900 mb-1.5">
-              往復交通費を全額支給
+              往復交通費支給（規定あり）
             </h3>
             <p className="text-xs text-zinc-600 leading-relaxed">
-              全国（北海道〜沖縄）からの新幹線・飛行機・特急代などの往復交通費を全額支給。領収書持参で面接時に即日現金支給。
+              遠方からの新幹線・飛行機・特急などの往復交通費支給制度あり。上限額・必要日数・領収書原本確認などの規定条件は出発前にご案内します。
             </p>
           </div>
 
@@ -153,15 +155,40 @@ export default function BenefitsPageContent({
           </div>
         </div>
 
-        <div className="pt-2">
+        <div className="pt-2 flex flex-wrap items-center gap-3">
           <button
             type="button"
             onClick={() => onCtaclickWithData('【信太山新地の当店へ応募】寮や交通費、身バレ防止などの待遇について詳しく相談したいです')}
             className="w-full sm:w-auto bg-[#06c755] hover:bg-[#05b34c] text-white font-bold text-xs sm:text-sm py-3 px-6 rounded-xl shadow-xs hover:shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
           >
             <LucideIcon name="MessageCircle" size={16} className="fill-white" />
-            <span>信太山新地の当店へ応募！待遇・個室寮・交通費をLINEで相談する</span>
+            <span>待遇・個室寮・交通費をLINEで相談する</span>
           </button>
+          {onNavigateTopic && (
+            <div className="flex flex-wrap items-center gap-2 text-xs font-bold">
+              <a
+                href="/salary"
+                onClick={(e) => { e.preventDefault(); onNavigateTopic('salary'); }}
+                className="px-3.5 py-2.5 rounded-xl bg-[#FFFAFC] text-[#884353] border border-[#F0DDE4] hover:bg-[#FFF1F5] transition-colors"
+              >
+                給料・日払いの詳細へ →
+              </a>
+              <a
+                href="/dorm"
+                onClick={(e) => { e.preventDefault(); onNavigateTopic('dorm'); }}
+                className="px-3.5 py-2.5 rounded-xl bg-[#FFFAFC] text-[#884353] border border-[#F0DDE4] hover:bg-[#FFF1F5] transition-colors"
+              >
+                寮・出稼ぎの詳細へ →
+              </a>
+              <a
+                href="/safety"
+                onClick={(e) => { e.preventDefault(); onNavigateTopic('safety'); }}
+                className="px-3.5 py-2.5 rounded-xl bg-[#FFFAFC] text-[#884353] border border-[#F0DDE4] hover:bg-[#FFF1F5] transition-colors"
+              >
+                身バレ・安全対策を見る →
+              </a>
+            </div>
+          )}
         </div>
       </div>
 
@@ -186,7 +213,7 @@ export default function BenefitsPageContent({
               }}
               className="self-start sm:self-auto text-xs font-bold text-rose-600 hover:text-rose-700 bg-white hover:bg-rose-50 border border-rose-200 px-3.5 py-1.5 rounded-xl transition-all flex items-center gap-1 cursor-pointer shadow-2xs"
             >
-              <span>全10項目の詳細比較表を見る</span>
+              <span>全11項目の詳細比較表を見る</span>
               <LucideIcon name="ChevronRight" size={13} />
             </a>
           )}
@@ -223,16 +250,16 @@ export default function BenefitsPageContent({
               <tr className="hover:bg-rose-50/30">
                 <th scope="row" className="py-2.5 px-3.5 font-bold text-zinc-900 text-left">1コース時間</th>
                 <td className="py-2.5 px-3.5 font-bold text-rose-700 bg-rose-50/20">
-                  ◎ 最短15分〜（時給1万円保証）
+                  ◎ 最短15分〜（時給1万円保証制度あり・規定条件）
                 </td>
                 <td className="py-2.5 px-3.5 text-zinc-600">◯ 最短15分〜20分</td>
                 <td className="py-2.5 px-3.5 text-zinc-600">◯ 最短20分〜30分</td>
                 <td className="py-2.5 px-3.5 text-zinc-600">△ 60分〜120分の拘束</td>
               </tr>
               <tr className="hover:bg-rose-50/30">
-                <th scope="row" className="py-2.5 px-3.5 font-bold text-zinc-900 text-left">想定日給</th>
+                <th scope="row" className="py-2.5 px-3.5 font-bold text-zinc-900 text-left">想定日給目安</th>
                 <td className="py-2.5 px-3.5 font-bold text-rose-700 bg-rose-50/20">
-                  ◎ 日給5万〜12万円超（全額即日手渡し）
+                  ◎ 日給目安 約15,200〜57,000円（条件により異なる・即日手渡し）
                 </td>
                 <td className="py-2.5 px-3.5 text-zinc-600">◯ 日給4万〜10万円</td>
                 <td className="py-2.5 px-3.5 text-zinc-600">◯ 日給3万〜8万円</td>

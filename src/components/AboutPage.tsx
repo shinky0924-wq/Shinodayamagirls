@@ -334,7 +334,7 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                     応募資格・採用基準
                   </th>
                   <td className="py-3.5 px-4 text-zinc-800 leading-relaxed">
-                    <p className="font-bold text-zinc-900">満20歳以上の日本国籍を有する女性（20代〜40代まで幅広く歓迎）</p>
+                    <p className="font-bold text-zinc-900">満20歳以上の女性（法令・組合規約に基づく年齢確認および公的顔写真付き身分証・就労資格確認あり／20代〜40代相談可）</p>
                     <p className="text-[11px] text-zinc-600 mt-1">
                       ※信太山新地旅館組合規約および法令コンプライアンス遵守のため、18歳・19歳を含む20歳未満は一切就業できません。<br />
                       ※年齢・身元確認のため、面接時に顔写真付き公的身分証明書（運転免許証・マイナンバーカード・パスポート等）の原本確認を行っております（住民票は必須ではありません）。手ぶらでお気軽にお越しいただけます。
@@ -627,12 +627,12 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
             <div className="p-4 bg-zinc-50 rounded-2xl border border-zinc-200/60">
               <div className="font-bold text-zinc-900 mb-1 flex items-center gap-1.5">
                 <LucideIcon name="Plane" size={16} className="text-rose-600" />
-                <span>全国往復交通費支給</span>
+                <span>往復交通費支給（規定あり）</span>
               </div>
               <ul className="text-zinc-600 space-y-1 text-xs">
-                <li>・新幹線・飛行機・高速バス等の往復交通費を全額支給</li>
-                <li>・関西空港・新大阪駅等へのお迎えサービスあり</li>
-                <li>・領収書原本をご持参いただければ初日に即日精算</li>
+                <li>・新幹線・飛行機・高速バス等の往復交通費を規定に基づき支給（対象条件・上限は事前説明）</li>
+                <li>・関西空港・新大阪駅等へのお迎えサービス相談可</li>
+                <li>・領収書原本をご持参いただき、規定条件に沿って精算</li>
               </ul>
             </div>
           </div>

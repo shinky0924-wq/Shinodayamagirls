@@ -69,7 +69,7 @@ export const REASONS: ReasonItem[] = [
     number: '03',
     iconName: 'Coins',
     title: '高水準の給与体系',
-    description: '15分3,800円（30分7,600円・60分15,200円）。他店にはない当店独自の時給1万円保証や、日給5万〜10万円以上・月給100万円超えも可能です。'
+    description: '15分3,800円〜（30分7,600円〜・60分15,200円〜）。即日全額現金日払いで天引き0円。条件に応じた保証制度も面接時に事前説明しています。'
   },
   {
     number: '04',
@@ -100,7 +100,7 @@ export const FAQS: FAQItem[] = [
   {
     id: 'faq-2',
     question: 'Q. 年齢制限はありますか？何歳まで応募できますか？',
-    answer: '【結論：20代はもちろん、30代・40代（45歳位まで）もご相談可能です】20歳以上の日本国籍を有する女性であればご応募可能です。落ち着いた大人の女性を好まれるお客様も多く、幅広い年齢層の方にご相談いただいています。'
+    answer: '【結論：満20歳以上の女性であれば20代はもちろん30代・40代もご相談可能です】法令・組合規約に基づく年齢確認および公的顔写真付き身分証・就労資格確認があります。落ち着いた大人の女性を好まれるお客様も多く、幅広い年齢層の方にご相談いただいています。'
   },
   {
     id: 'faq-face',
@@ -120,7 +120,7 @@ export const FAQS: FAQItem[] = [
   {
     id: 'faq-travel',
     question: 'Q. 地方からの出稼ぎ希望ですが、交通費や寮はありますか？',
-    answer: '【結論：往復交通費を全額支給し、家具家電付きの即入居個室寮を完備しています】北海道から沖縄まで全国からの出稼ぎを大歓迎。電車・新幹線・飛行機代を全額支給（領収書必須）し、日額0〜2,000円と低額な完全個室マンション寮をご用意。初日は駅までのお迎えもございます。'
+    answer: '【結論：規定に基づく往復交通費支給と家具家電付きの個室寮をご用意しています】遠方・出稼ぎのご相談も歓迎しています。対象エリアや最低勤務日数などの支給規定を事前にご案内し、日額0〜2,000円目安の個室マンション寮や駅送迎もご相談いただけます。'
   },
   {
     id: 'faq-nakai',
@@ -157,12 +157,12 @@ export const TESTIMONIALS: TestimonialItem[] = [
     avatarUrl: castMai,
     signatureUrl: SIGNATURE_SVG_MAI,
     signatureName: 'Mai',
-    tag: '店先顔見せなし・未経験から月収100万超え',
+    tag: '店先顔見せなし・未経験から週4日勤務',
     age: '24歳',
     status: 'フリーター（元アパレル）',
-    quote: '「店先で座る顔出しがない」と聞いて信太山新地を選びました。個室でリラックスして待機でき、仲居さんが優しくサポートしてくれて初日から日給52,000円。半年で目標の貯金を達成できました！',
-    highlightEarnings: '初月 78万円 → 現在 月収110万〜125万円',
-    monthlyAverage: '月収 1,180,000円前後（週4日勤務）',
+    quote: '「店先で座る顔出しがない」と聞いて信太山新地を選びました。個室でリラックスして待機でき、仲居さんが優しくサポートしてくれて無理なくスタート。出勤した日に全額現金で受け取れるので貯金の計画が立てやすいです！',
+    highlightEarnings: '1日受取目安 約30,000円〜38,000円（試算例）',
+    monthlyAverage: '月収目安 約48万〜60万円前後（週4日・1日5〜6時間勤務）',
     profile: {
       ageGroup: '20代（24歳）',
       previousJob: 'アパレル店員＋カフェバイト掛け持ち（手取り月収18万円）',
@@ -206,7 +206,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     verification: {
       verifiedDate: '2026年4月08日',
       docType: '運転免許証原本（公的証明書）',
-      complianceCheck: '満20歳以上（2002年生まれ・満24歳）・日本国籍確認済',
+      complianceCheck: '満20歳以上（生年月日・公的顔写真付き身分証・就労資格確認済）',
       storeName: '信太山新地 旅館直営店',
       verificationId: 'STY-VERIFY-2026-0408M',
       signatureMatch: 'ご本人直筆サイン確認済み',
@@ -223,9 +223,9 @@ export const TESTIMONIALS: TestimonialItem[] = [
     tag: '30代・主婦Wワーク・託児支援',
     age: '33歳',
     status: '主婦・パート掛け持ち',
-    quote: '信太山新地は20代だけでなく30代・40代も温かく歓迎してくれます。託児費用補助と専用駐車場完備で車通勤でき、週2日でお昼にサクッと月収50万円稼げて家計が一気に楽になりました！',
-    highlightEarnings: '月8日勤務で 月収 46万〜58万円',
-    monthlyAverage: '月収 520,000円前後（週2日勤務）',
+    quote: '信太山新地は20代だけでなく30代・40代も相談できます。託児費用補助や駐車場の案内があり、週2日でお昼に働いて夕方には帰宅できるため、家庭と無理なく両立できています！',
+    highlightEarnings: '1日受取目安 約19,000円〜26,600円（試算例）',
+    monthlyAverage: '月収目安 約15万〜21万円前後（週2日・平日昼勤務）',
     profile: {
       ageGroup: '30代（33歳）',
       previousJob: 'パート事務（時給1,100円）',
@@ -263,7 +263,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     verification: {
       verifiedDate: '2026年3月12日',
       docType: 'パスポート原本（公的証明書）',
-      complianceCheck: '満20歳以上（1993年生まれ・満33歳）・日本国籍確認済',
+      complianceCheck: '満20歳以上（生年月日・公的顔写真付き身分証・就労資格確認済）',
       storeName: '信太山新地 旅館直営店',
       verificationId: 'STY-VERIFY-2026-0312Y',
       signatureMatch: 'ご本人直筆サイン確認済み',
@@ -277,12 +277,12 @@ export const TESTIMONIALS: TestimonialItem[] = [
     avatarUrl: castAyaka,
     signatureUrl: SIGNATURE_SVG_AYAKA,
     signatureName: 'Ayaka',
-    tag: '全国出稼ぎ・個室寮・往復交通費支給',
+    tag: '遠方出稼ぎ・個室寮・往復交通費規定支給',
     age: '28歳',
     status: '出稼ぎ（地方出身）',
-    quote: '新幹線の往復交通費を全額支給してもらい、カバン1つで来ました。家電完備の個室寮は1日格安で住め、当店独自の待機保証制度もあって安心。短期集中でまとまったお金が作れました！',
-    highlightEarnings: '2週間の短期出稼ぎで 手取り 95万円',
-    monthlyAverage: '月収 1,400,000円超（当店独自のフル待機保証活用）',
+    quote: '往復交通費の支給規定や寮の条件を事前にLINEで確認してから来ました。家電付きの個室寮は日額0〜2,000円目安で住め、待機保証の条件も面接時に丁寧な説明があって安心。短期集中で計画的に働けました！',
+    highlightEarnings: '1日受取目安 約45,000円〜60,000円（2週間集中例）',
+    monthlyAverage: '2週間集中目安 約30万〜40万円前後（※シフト・来店状況により変動）',
     profile: {
       ageGroup: '20代（28歳）',
       previousJob: '地方飲食業',
@@ -310,7 +310,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     story: {
       situationBefore: '地方での生活費と独立開業資金作りのため、短期集中で稼げる出稼ぎ先を探していました。',
       anxiety: '見知らぬ土地での住まいや治安、本当に交通費が出るかが心配でした。',
-      storeSelection: '往復交通費全額支給（飛行機・新幹線）、即入居個室寮完備の信太山新地直営旅館を選択。',
+      storeSelection: '往復交通費規定支給（飛行機・新幹線対応※条件あり）、即入居個室寮完備の信太山新地直営旅館を選択。',
       firstDayImpression: '駅までのお迎えから挨拶回りまで親切にアテンドしていただき、不安が一気に吹き飛びました。',
       workingHours: '2週間の滞在期間中、しっかり待機に入り効率よく短時間接客をこなしました。',
       actualEarnings: '2週間で手取り約95万円。毎日全額日払いで受け取りました。',
@@ -320,7 +320,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     verification: {
       verifiedDate: '2026年5月20日',
       docType: '運転免許証原本',
-      complianceCheck: '満20歳以上（1998年生まれ・満28歳）・日本国籍確認済',
+      complianceCheck: '満20歳以上（生年月日・公的顔写真付き身分証・就労資格確認済）',
       storeName: '信太山新地 旅館直営店',
       verificationId: 'STY-VERIFY-2026-0520A',
       signatureMatch: 'ご本人直筆サイン確認済み',
@@ -334,8 +334,8 @@ export const JOB_FACTS: JobFactItem[] = [
   {
     id: 'fact-1',
     iconName: 'Banknote',
-    title: '日給目安',
-    highlight: ['50,000円〜', '100,000円以上']
+    title: '報酬基準・日給目安',
+    highlight: ['15分 3,800円〜', '1日目安 約15,200円〜57,000円']
   },
   {
     id: 'fact-2',
@@ -358,8 +358,8 @@ export const JOB_FACTS: JobFactItem[] = [
   {
     id: 'fact-5',
     iconName: 'PiggyBank',
-    title: '月給目安',
-    highlight: ['600,000円〜', '1,500,000円以上']
+    title: '月間受取目安（試算例）',
+    highlight: ['週2日 約12万〜18万円', '週4日 約60万〜91万円']
   }
 ];
 

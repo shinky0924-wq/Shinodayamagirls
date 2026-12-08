@@ -75,17 +75,18 @@ export default function Footer({
 
   const comprehensiveGuideLinks = [
     { id: 'job', name: '01 仕事内容', path: '/job' },
-    { id: 'salary', name: '02 給料・待遇', path: '/salary' },
-    { id: 'beginner', name: '03 未経験ガイド', path: '/beginner' },
-    { id: 'experienced', name: '04 経験者ガイド', path: '/experienced' },
-    { id: 'requirements', name: '05 募集要項', path: '/requirements' },
-    { id: 'flow', name: '06 面接・体験入店の流れ', path: '/flow' },
-    { id: 'workstyle', name: '07 自由な働き方', path: '/workstyle' },
-    { id: 'shops', name: '08 お店選び', path: '/shops' },
-    { id: 'dorm', name: '09 寮・出稼ぎ', path: '/dorm' },
-    { id: 'safety', name: '10 身バレ・安全対策', path: '/safety' },
-    { id: 'faq', name: '11 よくある質問', path: '/faq' },
-    { id: 'blog', name: '12 お仕事コラム', path: '/blog' },
+    { id: 'salary', name: '02 給料・日払い', path: '/salary' },
+    { id: 'benefits', name: '03 待遇・福利厚生', path: '/benefits' },
+    { id: 'beginner', name: '04 未経験ガイド', path: '/beginner' },
+    { id: 'experienced', name: '05 経験者ガイド', path: '/experienced' },
+    { id: 'requirements', name: '06 募集要項', path: '/requirements' },
+    { id: 'flow', name: '07 面接・体験入店の流れ', path: '/flow' },
+    { id: 'workstyle', name: '08 自由な働き方', path: '/workstyle' },
+    { id: 'shops', name: '09 お店選び', path: '/shops' },
+    { id: 'dorm', name: '10 寮・出稼ぎ', path: '/dorm' },
+    { id: 'safety', name: '11 身バレ・安全対策', path: '/safety' },
+    { id: 'faq', name: '12 よくある質問', path: '/faq' },
+    { id: 'blog', name: '13 お仕事コラム', path: '/blog' },
   ];
 
   const handleSectionLink = (e: MouseEvent<HTMLAnchorElement>, target: string) => {
@@ -297,7 +298,7 @@ export default function Footer({
               信太山新地 求人募集｜テーマ別の詳細ガイド一覧
             </p>
             <p className="text-xs text-[#786B66] mt-0.5">
-              仕事内容・お給料・待遇・未経験向け・採用条件・働き方・寮情報など、12テーマの専門ページをご覧いただけます。
+              仕事内容・お給料・待遇・未経験向け・採用条件・働き方・寮情報など、テーマ別の専門ページをご覧いただけます。
             </p>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2 text-xs">

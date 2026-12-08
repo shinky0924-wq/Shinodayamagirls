@@ -149,7 +149,7 @@ export default function ShopsPageContent({
             6 CHECKPOINTS
           </span>
           <h2 className="font-display font-black text-[21px] sm:text-3xl leading-snug text-[#1F2432] mb-3 text-balance">
-            お店選びで失敗しないために確認したい6つのポイント
+            信太山新地でお店を選ぶポイントは？失敗しないための6項目
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             入店してから「思っていた条件と違った」とならないように、事前に確認しておきたいポイントをまとめました。
@@ -227,7 +227,7 @@ export default function ShopsPageContent({
             OUR ADVANTAGES
           </span>
           <h2 className="font-display font-black text-[21px] sm:text-3xl leading-snug text-[#1F2432] mb-3 text-balance">
-            当店で働く前に知ってほしいこと
+            お店が直接募集している当店を選ぶメリットは？入店前に知ってほしいこと
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             お店を選ぶときは、条件だけでなく、実際に働く環境やスタッフの対応も大切です。<br className="hidden sm:inline" />
@@ -298,7 +298,7 @@ export default function ShopsPageContent({
             <span>来客状況のチェック</span>
           </div>
           <h2 className="font-display font-black text-[21px] sm:text-3xl leading-snug text-[#1F2432] mb-3 text-balance">
-            お客様の入り方はお店選びの大切なポイント
+            集客力・お客様の入り方はどう確認する？お店選びの大切な視点
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             同じエリアにあるお店でも、お客様の来店状況や集客方法は異なります。<br className="hidden sm:inline" />
@@ -353,7 +353,7 @@ export default function ShopsPageContent({
           </div>
 
           <h2 className="font-display font-black text-[19px] sm:text-2xl leading-snug text-[#1F2432] mb-3 text-balance">
-            入店前に知っておくべき「半年ルール」と移籍条件
+            入店前に知っておくべき「半年ルール」と移籍条件とは？
           </h2>
 
           <div className="text-xs sm:text-sm text-[#444444] leading-relaxed mb-6 space-y-2">
@@ -543,25 +543,29 @@ export default function ShopsPageContent({
               title: '信太山新地でお店を選ぶときに確認したいポイント',
               desc: '後悔しないための環境・客層・サポート体制の見極め方',
               topicId: 'job',
-              img: '/images/env_02_guest_room.webp'
+              img: '/images/env_02_guest_room.webp',
+              alt: '清潔な和風個室での仕事内容・待機環境ガイド'
             },
             {
               title: 'お給料の仕組みと実際の受取金額について',
               desc: 'コース別報酬・日払い・天引きゼロの計算方法',
               topicId: 'salary',
-              img: '/images/benefits_amenities_new.webp'
+              img: '/images/benefits_amenities_new.webp',
+              alt: '15分3,800円〜の給与システムと即日全額日払いガイド'
             },
             {
               title: '半年ルールとは？入店前に確認したい移籍条件',
               desc: '組合規約の仕組みとトラブルを防ぐための事前確認',
               topicId: 'experienced',
-              img: '/images/job_flow_welcome_new.webp'
+              img: '/images/job_flow_welcome_new.webp',
+              alt: '経験者・他業種からの移籍向けルールと直営店ガイド'
             },
             {
               title: '初めてのお店選びで失敗しないためのチェックリスト',
               desc: '面接や見学で聞いておくべき必須の10項目まとめ',
               topicId: 'flow',
-              img: '/images/env_04_amenities_shower.webp'
+              img: '/images/env_04_amenities_shower.webp',
+              alt: '応募・見学・体験入店までの5ステップ流れガイド'
             }
           ].map((item, idx) => (
             <a
@@ -577,7 +581,7 @@ export default function ShopsPageContent({
                 <div className="relative aspect-[16/10] overflow-hidden bg-rose-50">
                   <img
                     src={item.img}
-                    alt={item.title}
+                    alt={item.alt}
                     width={1200}
                     height={670}
                     decoding="async"
@@ -600,6 +604,30 @@ export default function ShopsPageContent({
               </div>
             </a>
           ))}
+        </div>
+
+        <div className="mt-5 flex flex-wrap items-center justify-center gap-2.5 text-xs font-bold">
+          <a
+            href="/benefits"
+            onClick={(e) => { e.preventDefault(); onNavigateTopic('benefits'); }}
+            className="px-3.5 py-2 rounded-full bg-[#FFFAFC] text-[#884353] border border-[#F0DDE4] hover:bg-[#FFF1F5] transition-colors"
+          >
+            待遇・福利厚生を見る →
+          </a>
+          <a
+            href="/safety"
+            onClick={(e) => { e.preventDefault(); onNavigateTopic('safety'); }}
+            className="px-3.5 py-2 rounded-full bg-[#FFFAFC] text-[#884353] border border-[#F0DDE4] hover:bg-[#FFF1F5] transition-colors"
+          >
+            身バレ・安全対策を見る →
+          </a>
+          <a
+            href="/requirements"
+            onClick={(e) => { e.preventDefault(); onNavigateTopic('requirements'); }}
+            className="px-3.5 py-2 rounded-full bg-[#FFFAFC] text-[#884353] border border-[#F0DDE4] hover:bg-[#FFF1F5] transition-colors"
+          >
+            募集要項一覧を見る →
+          </a>
         </div>
       </section>
 

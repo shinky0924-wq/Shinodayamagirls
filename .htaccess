@@ -15,14 +15,12 @@
   RewriteRule ^categories/?$ /compare [R=301,L]
   RewriteRule ^company/?$ /about [R=301,L]
   RewriteRule ^consultation/?$ /#consultation [R=301,NE,L]
-  RewriteRule ^benefits/?$ /salary [R=301,L]
   RewriteRule ^types/double-work/?$ /types/privacy [R=301,L]
   RewriteRule ^types/(?:age-20s|age-30s)/?$ /types/consultation [R=301,L]
   RewriteRule ^compare/(inexperienced|high-income|weekly-1|privacy|short-term|female-staff|dormitory|consultation)/?$ /types/$1 [R=301,L]
   RewriteRule ^compare/double-work/?$ /types/privacy [R=301,L]
   RewriteRule ^compare/(?:age-20s|age-30s)/?$ /types/consultation [R=301,L]
-  RewriteRule ^benefits\.html$ /salary [R=301,L]
-  RewriteRule ^(job|salary|beginner|experienced|requirements|flow|workstyle|shops|dorm|safety|compare|types|faq|interview|about|policy|quick-guide|onayami-guide|blog)\.html$ /$1 [R=301,L]
+  RewriteRule ^(job|salary|benefits|beginner|experienced|requirements|flow|workstyle|shops|dorm|safety|compare|types|faq|interview|about|policy|quick-guide|onayami-guide|blog)\.html$ /$1 [R=301,L]
 
   RewriteRule ^index\.html$ - [L]
   RewriteCond %{REQUEST_FILENAME} !-f
@@ -51,7 +49,6 @@
   SetEnvIf Request_URI "\.md$" MARKDOWN_MIRROR
   SetEnvIf Request_URI "^/admin(?:/|$)" ROBOTS_NOINDEX_NOFOLLOW
   SetEnvIf Request_URI "^/articles/" ROBOTS_NOINDEX_FOLLOW
-  SetEnvIf Request_URI "^/benefits/?$" ROBOTS_NOINDEX_FOLLOW
 </IfModule>
 
 <IfModule mod_expires.c>

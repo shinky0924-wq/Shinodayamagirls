@@ -253,7 +253,7 @@ const CATEGORY_PILLAR_MAP = {
   commute: { topic: 'dorm', workstyle: 'dormitory', label: '通勤アクセス・寮ガイド' },
   job: { topic: 'job', workstyle: 'inexperienced', label: '仕事内容・1日の流れガイド' },
   salary: { topic: 'salary', workstyle: 'high-income', label: '給料・日払いシステム解説' },
-  benefits: { topic: 'salary', workstyle: 'dormitory', label: '待遇・福利厚生ガイド' },
+  benefits: { topic: 'benefits', workstyle: 'dormitory', label: '待遇・福利厚生ガイド' },
   workstyle: { topic: 'workstyle', workstyle: 'weekly-1', label: '働き方・週1日〜シフト解説' },
   privacy: { topic: 'safety', workstyle: 'privacy', label: '身バレ対策・プライバシーガイド' },
   safety: { topic: 'safety', workstyle: 'privacy', label: '安全・トラブル対策ガイド' },
@@ -591,7 +591,7 @@ function renderTopicClusterSsrHtml(data, allClusters, allArticles = []) {
       if (id === 'faq') {
         relatedLinks.push(`<a href="${BASE_DOMAIN}/faq" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs">よくある質問 FAQ</a>`);
       } else {
-        const target = allClusters[id === 'benefits' ? 'salary' : id];
+        const target = allClusters[id];
         if (target) {
           relatedLinks.push(`<a href="${BASE_DOMAIN}${target.path}" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs">${escapeHtml(target.title)}</a>`);
         }
@@ -655,7 +655,7 @@ function buildSsrRootShell(routeMeta) {
   const heading = escapeHtml(routeMeta.heading || routeMeta.title);
   const lead = escapeHtml(routeMeta.leadText || routeMeta.description || '');
   const body = routeMeta.ssrBodyHtml || routeMeta.noscriptBodyHtml || '';
-  return `<div id="root"><div class="min-h-screen bg-[#faf6f7] text-zinc-900 pt-20 pb-16 px-4 sm:px-6"><div class="max-w-4xl mx-auto"><header class="mb-6 pb-4 border-b border-rose-100 flex items-center justify-between flex-wrap gap-2"><a href="${BASE_DOMAIN}/" class="font-bold text-rose-600 text-base">信太山ガールズ｜信太山新地 求人 公式</a><nav aria-label="主要メニュー" class="flex flex-wrap gap-3 text-xs text-zinc-600"><a href="${BASE_DOMAIN}/job">仕事内容</a><a href="${BASE_DOMAIN}/salary">給料</a><a href="${BASE_DOMAIN}/beginner">未経験</a><a href="${BASE_DOMAIN}/experienced">経験者</a><a href="${BASE_DOMAIN}/requirements">募集要項</a><a href="${BASE_DOMAIN}/flow">面接・体入</a><a href="${BASE_DOMAIN}/workstyle">働き方</a><a href="${BASE_DOMAIN}/shops">お店選び</a><a href="${BASE_DOMAIN}/dorm">寮・出稼ぎ</a><a href="${BASE_DOMAIN}/safety">身バレ対策</a><a href="${BASE_DOMAIN}/compare">徹底比較</a><a href="${BASE_DOMAIN}/types">働き方ガイド</a><a href="${BASE_DOMAIN}/quick-guide">キーワード別まとめ</a><a href="${BASE_DOMAIN}/faq">FAQ</a><a href="${BASE_DOMAIN}/blog">コラム</a></nav></header><main><article class="bg-white rounded-3xl p-6 sm:p-10 border border-rose-100 shadow-xs"><h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 leading-snug mb-4">${heading}</h1>${routeMeta.hideLeadInSsr ? '' : `<p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">${lead}</p>`}${body}</article></main></div></div></div>`;
+  return `<div id="root"><div class="min-h-screen bg-[#faf6f7] text-zinc-900 pt-20 pb-16 px-4 sm:px-6"><div class="max-w-4xl mx-auto"><header class="mb-6 pb-4 border-b border-rose-100 flex items-center justify-between flex-wrap gap-2"><a href="${BASE_DOMAIN}/" class="font-bold text-rose-600 text-base">信太山ガールズ｜信太山新地 求人 公式</a><nav aria-label="主要メニュー" class="flex flex-wrap gap-3 text-xs text-zinc-600"><a href="${BASE_DOMAIN}/job">仕事内容</a><a href="${BASE_DOMAIN}/salary">給料</a><a href="${BASE_DOMAIN}/benefits">待遇</a><a href="${BASE_DOMAIN}/beginner">未経験</a><a href="${BASE_DOMAIN}/experienced">経験者</a><a href="${BASE_DOMAIN}/requirements">募集要項</a><a href="${BASE_DOMAIN}/flow">面接・体入</a><a href="${BASE_DOMAIN}/workstyle">働き方</a><a href="${BASE_DOMAIN}/shops">お店選び</a><a href="${BASE_DOMAIN}/dorm">寮・出稼ぎ</a><a href="${BASE_DOMAIN}/safety">身バレ対策</a><a href="${BASE_DOMAIN}/compare">徹底比較</a><a href="${BASE_DOMAIN}/types">働き方ガイド</a><a href="${BASE_DOMAIN}/quick-guide">キーワード別まとめ</a><a href="${BASE_DOMAIN}/faq">FAQ</a><a href="${BASE_DOMAIN}/blog">コラム</a></nav></header><main><article class="bg-white rounded-3xl p-6 sm:p-10 border border-rose-100 shadow-xs"><h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 leading-snug mb-4">${heading}</h1>${routeMeta.hideLeadInSsr ? '' : `<p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">${lead}</p>`}${body}</article></main></div></div></div>`;
 }
 
 function stripRootOnlyStructuredData(html) {
@@ -1742,7 +1742,7 @@ async function main() {
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">待機スタイル</th><td class="p-2.5 border border-rose-100">店先での顔見せ（顔出し・通り座り）一切なし／待機所（スタンドまたは旅館）待機</td></tr>
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">給与規定・日払い</th><td class="p-2.5 border border-rose-100">15分3,800円〜 / 30分7,600円〜 / 45分11,400円〜 / 60分15,200円〜（即日全額現金手渡し・天引き0円・条件に応じた最低時給10,000円保証・待機日給保証あり）</td></tr>
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">受付時間・定休日</th><td class="p-2.5 border border-rose-100">LINE相談24時間・365日受付中（店舗営業は毎月20日の信太山新地エリア一斉定休日に休業）</td></tr>
-              <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">応募資格・本人確認</th><td class="p-2.5 border border-rose-100">満20歳以上の日本国籍を有する女性（20歳未満は就業不可・顔写真付き公的身分証明書原本確認あり）</td></tr>
+              <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">応募資格・本人確認</th><td class="p-2.5 border border-rose-100">満20歳以上の女性（法令・組合規約に基づく年齢確認および公的顔写真付き身分証・就労資格確認あり）</td></tr>
             </tbody>
           </table>
         </div>
@@ -2110,9 +2110,8 @@ async function main() {
     : {};
   if (Object.keys(clusters).length > 0) {
     Object.entries(clusters).forEach(([key, data]) => {
-      const isBenefitsAlias = key === 'benefits';
-      const canonicalPath = isBenefitsAlias ? '/salary' : data.path || `/${key}`;
-      const howToNode = !isBenefitsAlias ? buildHowToNode(key) : null;
+      const canonicalPath = data.path || `/${key}`;
+      const howToNode = buildHowToNode(key);
 
       const graphNodes = [
         {
@@ -2182,15 +2181,14 @@ async function main() {
 
       routes.push({
         route: key,
-        mdPath: isBenefitsAlias ? undefined : `/${key}.md`,
+        mdPath: `/${key}.md`,
         modifiedTime: `${topicLastMod}T00:00:00+09:00`,
         title: data.seoTitle || `${data.title}｜信太山新地 公式ガイド`,
         description: data.metaDescription || data.overview || data.tagline || '',
         canonicalUrl: `${BASE_DOMAIN}${canonicalPath}`,
-        robots: isBenefitsAlias ? 'noindex, follow' : undefined,
         ogType: 'article',
         imagePath: data.heroImage,
-        preloadImage: isBenefitsAlias ? undefined : (data.heroImage || '/images/shinodayama_hero_banner_1792225964954.webp'),
+        preloadImage: data.heroImage || '/images/shinodayama_hero_banner_1792225964954.webp',
         heading: data.h1Title || data.title,
         breadcrumbName: data.title,
         ssrBodyHtml: renderTopicClusterSsrHtml(data, clusters, sortedArticles),
@@ -2669,6 +2667,7 @@ async function main() {
       <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs sm:text-sm font-bold mb-3">
         <a href="${BASE_DOMAIN}/job" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">仕事内容・1日の流れ</a>
         <a href="${BASE_DOMAIN}/salary" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">お給料・日払い条件</a>
+        <a href="${BASE_DOMAIN}/benefits" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">待遇・福利厚生</a>
         <a href="${BASE_DOMAIN}/beginner" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">未経験ガイド</a>
         <a href="${BASE_DOMAIN}/experienced" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">経験者優遇・移籍</a>
         <a href="${BASE_DOMAIN}/requirements" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">募集要項・応募条件</a>
@@ -2678,14 +2677,24 @@ async function main() {
         <a href="${BASE_DOMAIN}/dorm" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">個室寮・出稼ぎ</a>
         <a href="${BASE_DOMAIN}/safety" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">身バレ・安全対策</a>
         <a href="${BASE_DOMAIN}/faq" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">よくある質問一覧</a>
-        <a href="${BASE_DOMAIN}/blog" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">お仕事コラム一覧</a>
       </div>
-      <div class="flex flex-wrap gap-2.5 text-xs font-bold">
+      <div class="flex flex-wrap gap-2.5 text-xs font-bold mb-4">
         <a href="${BASE_DOMAIN}/types" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">タイプ別・働き方ガイド</a>
         <a href="${BASE_DOMAIN}/compare" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">他エリア・他業種との比較を見る</a>
         <a href="${BASE_DOMAIN}/interview" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">採用担当者・スタッフインタビュー</a>
         <a href="${BASE_DOMAIN}/quick-guide" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">キーワード別要点まとめ</a>
         <a href="${BASE_DOMAIN}/onayami-guide" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">働く前の不安・疑問ガイド</a>
+        <a href="${BASE_DOMAIN}/blog" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">お仕事コラム一覧</a>
+      </div>
+      <div class="p-4 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5]">
+        <h3 class="font-bold text-sm text-[#3D3431] mb-2">最新・おすすめお仕事コラム</h3>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+          ${['beginner', 'job', 'salary', 'workstyle', 'privacy', 'interview']
+            .map((cat) => indexableSortedArticles.find((a) => a.category === cat))
+            .filter(Boolean)
+            .map((a) => `<li><a href="${BASE_DOMAIN}/blog/${encodeURIComponent(a.slug)}" class="text-[#884353] underline font-bold">${escapeHtml(a.title)}</a></li>`)
+            .join('\n          ')}
+        </ul>
       </div>
     </section>
   `;

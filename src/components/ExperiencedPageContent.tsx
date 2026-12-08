@@ -168,7 +168,7 @@ export default function ExperiencedPageContent({
             <span>事前確認で安心</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            経験者の方に確認してほしい当店の4つのポイント
+            他店・他業種からの移籍メリットは？経験者の方に確認してほしい4つのポイント
           </h2>
         </div>
 
@@ -222,7 +222,7 @@ export default function ExperiencedPageContent({
             6 TRANSFER MERITS
           </span>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug text-balance">
-            経験者だからこそ知ってほしい、当店の6つのメリット
+            信太山新地で経験者が働きやすい理由は？当店の6つのメリット
           </h2>
         </div>
 
@@ -344,7 +344,7 @@ export default function ExperiencedPageContent({
             <span>給与システム</span>
           </div>
           <h2 className="font-display font-black text-[19px] sm:text-2xl text-[#1F2432] leading-snug mb-2 text-balance">
-            経験者の方へ。給与・待遇を事前にご確認ください。
+            経験者向けの給料・日払い・待遇はどうなっている？
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             これまでの経験や希望する働き方を伺い、当店の給与体系や待遇について詳しくご説明します。
@@ -423,7 +423,7 @@ export default function ExperiencedPageContent({
           </div>
         </div>
 
-        <div className="mt-6 text-center">
+        <div className="mt-6 flex flex-wrap items-center justify-center gap-4">
           <a
             href="/salary"
             onClick={(e) => {
@@ -432,7 +432,18 @@ export default function ExperiencedPageContent({
             }}
             className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#D8175D] hover:underline cursor-pointer"
           >
-            <span>給料・待遇の詳細ページを見る</span>
+            <span>給料・日払いの詳細ページを見る</span>
+            <LucideIcon name="ChevronRight" size={14} />
+          </a>
+          <a
+            href="/benefits"
+            onClick={(e) => {
+              e.preventDefault();
+              onNavigateTopic('benefits');
+            }}
+            className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#D8175D] hover:underline cursor-pointer"
+          >
+            <span>待遇・福利厚生の詳細ページを見る</span>
             <LucideIcon name="ChevronRight" size={14} />
           </a>
         </div>
@@ -580,31 +591,36 @@ export default function ExperiencedPageContent({
               title: '仕事内容について',
               desc: '接客の流れ・旅館環境',
               topicId: 'job',
-              img: '/images/env_02_guest_room.webp'
+              img: '/images/env_02_guest_room.webp',
+              alt: '清潔な和風個室での仕事内容と1日の流れガイド'
             },
             {
-              title: '給料・待遇について',
-              desc: 'コース別給与・支払い',
+              title: '給料・日払いについて',
+              desc: 'コース別給与・即日手渡し',
               topicId: 'salary',
-              img: '/images/benefits_amenities_new.webp'
+              img: '/images/benefits_amenities_new.webp',
+              alt: '15分3,800円〜の給与システムと即日日払いガイド'
+            },
+            {
+              title: '待遇・福利厚生について',
+              desc: '天引き0円・個室寮・送迎',
+              topicId: 'benefits',
+              img: '/images/env_03_waiting_space.webp',
+              alt: '雑費天引き0円・個室寮・送迎など待遇と福利厚生の案内'
             },
             {
               title: '信太山新地で働くメリット',
               desc: '他業種との違い・働きやすさ',
               slug: 'shinodayamashinchi-vs-other-night-jobs',
-              img: '/images/env_01_exterior_street.webp'
-            },
-            {
-              title: '女性インタビュー',
-              desc: '実際に働く女性のリアルな声',
-              topicId: 'interview',
-              img: '/images/cast_mai_snap_1794475286956.webp'
+              img: '/images/env_01_exterior_street.webp',
+              alt: '信太山新地と他業種の違いを解説するコラム記事イメージ'
             },
             {
               title: 'お仕事までの流れ',
               desc: '相談から勤務開始まで',
               topicId: 'flow',
-              img: '/images/env_04_amenities_shower.webp'
+              img: '/images/env_04_amenities_shower.webp',
+              alt: '移籍相談から見学・勤務開始までの流れガイド'
             }
           ].map((item, idx) => (
             <a
@@ -624,7 +640,7 @@ export default function ExperiencedPageContent({
                 <div className="relative aspect-[16/10] overflow-hidden bg-rose-50">
                   <img
                     src={item.img}
-                    alt={item.title}
+                    alt={item.alt}
                     width={1200}
                     height={670}
                     decoding="async"

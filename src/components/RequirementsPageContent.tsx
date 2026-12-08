@@ -52,8 +52,8 @@ export default function RequirementsPageContent({
       a: 'はい、大歓迎です。他店や他業種（ソープ、ヘルス、キャバクラ等）からの移籍・副業も秘密厳守でサポートいたします。'
     },
     {
-      q: '日給30,000円〜150,000円の条件を教えてください。',
-      a: '出勤時間や接客本数・コース時間に応じた実績です。短時間・数本接客で約30,000円〜、専業フル勤務でロングコースや延長・本数が重なった場合に日給10万〜150,000円の実績となります。'
+      q: 'コース別の報酬基準と1日の収入目安を教えてください。',
+      a: '15分コース3,800円〜、30分コース7,600円〜（延長15分ごとに+3,800円加算・手取り100%）の明朗な歩合制です。1日の受取額は4時間〜8時間の勤務で4〜15本前後の場合、約15,200円〜57,000円が目安となり、勤務時間や当日のご来店状況によって変動します。'
     },
     {
       q: 'コース別の受取額を事前に確認できますか？',
@@ -155,7 +155,7 @@ export default function RequirementsPageContent({
             01｜応募資格
           </span>
           <h2 className="font-display font-black text-[21px] sm:text-3xl leading-snug text-[#1F2432] mb-2 text-balance">
-            20歳以上の女性を募集しています。
+            信太山新地の応募資格は？満20歳以上の女性を募集しています
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
             未経験の方・経験者の方ともにご応募いただけます。応募条件や仕事内容について、事前にご説明いたします。
@@ -232,7 +232,7 @@ export default function RequirementsPageContent({
             02｜給与・報酬
           </span>
           <h2 className="font-display font-black text-[21px] sm:text-3xl leading-snug text-[#1F2432] mb-2 text-balance">
-            頑張りに応じた給与体系をご案内します。
+            信太山新地の給料・報酬はいくら？頑張りに応じた給与体系をご案内します
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
             接客コースごとの女性の受取額や、日給の計算条件・日払い条件について具体的にご案内します。
@@ -243,10 +243,10 @@ export default function RequirementsPageContent({
         <div className="bg-[#FFFAFC] rounded-[20px] p-6 sm:p-7 border border-[#F0DDE4] mb-8">
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-4 border-b border-[#F0DDE4]">
             <div>
-              <span className="text-xs font-bold text-[#777777] block mb-1">日給目安</span>
+              <span className="text-xs font-bold text-[#777777] block mb-1">報酬基準・1日の試算目安</span>
               <div className="flex items-baseline gap-2">
                 <span className="font-display font-black text-2xl sm:text-4xl text-[#D8175D]">
-                  日給 30,000円 〜 150,000円
+                  15分 3,800円〜（1日目安 約15,200円〜57,000円）
                 </span>
               </div>
             </div>
@@ -258,7 +258,7 @@ export default function RequirementsPageContent({
             </div>
           </div>
           <p className="text-xs text-[#555555] leading-relaxed pt-3">
-            ※日給30,000円〜150,000円は、出勤時間・接客本数・コース時間に応じた実績目安です。短時間・数本接客で約30,000円〜、専業フル勤務でロングコースや延長・本数が重なった場合に10万〜150,000円となります。全ての女性が毎日一律で同額を受け取れるという意味ではありません。
+            ※上記の1日受取目安（約15,200円〜57,000円前後）は、4〜8時間勤務でコース本数を仮定した試算例です。実際の支給額は出勤時間・日数・当日のご来店状況により変動し、一律の収入を保証するものではありません。
           </p>
         </div>
 
@@ -336,63 +336,63 @@ export default function RequirementsPageContent({
             <div className="bg-[#FFFAFC] rounded-[18px] p-5 border border-[#F0DDE4] flex flex-col justify-between">
               <div>
                 <span className="inline-block text-[10px] font-bold bg-[#FFF1F5] text-[#D8175D] px-2.5 py-0.5 rounded-full border border-[#F0DDE4] mb-2">
-                  短時間・スキマ副業（約3〜4時間）
+                  短時間・Wワーク（約4時間目安）
                 </span>
                 <h4 className="font-bold text-base text-[#1F2432] mb-1">
-                  1日 8〜10本接客（15分メイン）
+                  例1｜15分×2〜30分×3本ペース
                 </h4>
                 <p className="text-xs text-[#555555] mb-3 leading-relaxed">
-                  昼職帰りや空いた時間だけでサクッと短時間勤務した場合の目安。
+                  昼職帰りや空いた時間だけでサクッと短時間勤務（週2日×4時間目安）した場合の試算例。
                 </p>
               </div>
               <div className="pt-3 border-t border-[#F0DDE4]">
-                <span className="text-[11px] text-[#777777] block">受取給与実績目安</span>
+                <span className="text-[11px] text-[#777777] block">1日の受取試算目安</span>
                 <span className="font-display font-black text-xl sm:text-2xl text-[#D8175D]">
-                  30,400円 〜 38,000円
+                  15,200円 〜 22,800円
                 </span>
-                <span className="text-[10px] text-[#777777] block mt-0.5">3,800円 × 8〜10本（即日手渡し）</span>
+                <span className="text-[10px] text-[#777777] block mt-0.5">月8日稼働目安：約12万〜18万円（変動あり）</span>
               </div>
             </div>
 
             <div className="bg-[#FFFAFC] rounded-[18px] p-5 border border-[#D8175D]/40 ring-1 ring-[#D8175D]/20 flex flex-col justify-between shadow-xs">
               <div>
                 <span className="inline-block text-[10px] font-bold bg-[#D8175D] text-white px-2.5 py-0.5 rounded-full mb-2">
-                  定番レギュラー勤務（約6〜8時間）★平均20本前後
+                  週3日シフト（約6時間目安）
                 </span>
                 <h4 className="font-bold text-base text-[#1F2432] mb-1">
-                  1日 18〜22本接客（15分メイン＋延長）
+                  例2｜15分×3＋30分×2〜30分×5本
                 </h4>
                 <p className="text-xs text-[#555555] mb-3 leading-relaxed">
-                  信太山新地の回転率を活かし、平均20本前後をテンポよく接客する中心スタイル。
+                  夕方〜夜にかけて週3日（1日6時間目安）で無理なく安定した収入を目指す試算例。
                 </p>
               </div>
               <div className="pt-3 border-t border-[#F0DDE4]">
-                <span className="text-[11px] text-[#777777] block">受取給与実績目安</span>
+                <span className="text-[11px] text-[#777777] block">1日の受取試算目安</span>
                 <span className="font-display font-black text-xl sm:text-2xl text-[#D8175D]">
-                  76,000円 〜 90,000円超
+                  26,600円 〜 38,000円
                 </span>
-                <span className="text-[10px] text-[#777777] block mt-0.5">3,800円 × 20本 ＝ 76,000円（＋延長・指名）</span>
+                <span className="text-[10px] text-[#777777] block mt-0.5">月12日稼働目安：約31万〜45万円（変動あり）</span>
               </div>
             </div>
 
             <div className="bg-[#FFFAFC] rounded-[18px] p-5 border border-[#F0DDE4] flex flex-col justify-between">
               <div>
                 <span className="inline-block text-[10px] font-bold bg-[#FFF1F5] text-[#D8175D] px-2.5 py-0.5 rounded-full border border-[#F0DDE4] mb-2">
-                  フル出勤・繁忙日（約8〜10時間）
+                  日中の長時間シフト（約8時間目安）
                 </span>
                 <h4 className="font-bold text-base text-[#1F2432] mb-1">
-                  1日 25〜35本以上＋延長・ロング
+                  例3｜30分×5〜30分×6＋45分×1本
                 </h4>
                 <p className="text-xs text-[#555555] mb-3 leading-relaxed">
-                  週末や給料日後など、客足の多い日に集中して高収入を狙う場合の最高水準。
+                  週4日・1日8時間目安でしっかり出勤してまとまった資金を目指す場合の試算例。
                 </p>
               </div>
               <div className="pt-3 border-t border-[#F0DDE4]">
-                <span className="text-[11px] text-[#777777] block">受取給与実績目安</span>
+                <span className="text-[11px] text-[#777777] block">1日の受取試算目安</span>
                 <span className="font-display font-black text-xl sm:text-2xl text-[#D8175D]">
-                  114,000円 〜 150,000円
+                  38,000円 〜 57,000円
                 </span>
-                <span className="text-[10px] text-[#777777] block mt-0.5">30本前後成立時＋延長手当多数</span>
+                <span className="text-[10px] text-[#777777] block mt-0.5">月16日稼働目安：約60万〜91万円（変動あり）</span>
               </div>
             </div>
           </div>
@@ -479,7 +479,7 @@ export default function RequirementsPageContent({
             04｜待遇・サポート
           </span>
           <h2 className="font-display font-black text-[21px] sm:text-3xl leading-snug text-[#1F2432] mb-2 text-balance">
-            働く女性を支える充実のサポート
+            働く女性を支える待遇・サポートは？充実の支援制度
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
             当店で実際に提供している待遇とサポート体制です。利用条件や具体的な内容をご確認ください。
@@ -582,7 +582,7 @@ export default function RequirementsPageContent({
                 { label: '募集職種', value: '接客スタッフ（短時間接客・待機所待機）' },
                 { label: '応募資格', value: '20歳以上の女性（未成年・高校生不可）' },
                 { label: '募集対象', value: '未経験者・経験者（Wワーク・学生・主婦の方も歓迎）' },
-                { label: '給与・報酬', value: '日給 30,000円 〜 150,000円（15分3,800円〜高額バック）' },
+                { label: '給与・報酬', value: '15分 3,800円〜 / 30分 7,600円〜（1日受取目安 約15,200円〜57,000円 ※時間・本数により変動）' },
                 { label: '給与支払い', value: '全額即日日払い対応（退勤時に現金手渡し・天引き0円）' },
                 { label: '勤務時間', value: '10:00 〜 24:00（1時間単位で希望相談可能）' },
                 { label: '出勤日数', value: '希望に応じて相談（週1日〜・短時間・月数回OK・ノルマなし）' },
@@ -612,7 +612,7 @@ export default function RequirementsPageContent({
             { label: '募集職種', value: '接客スタッフ（短時間接客・待機所待機）' },
             { label: '応募資格', value: '20歳以上の女性（未成年・高校生不可）' },
             { label: '募集対象', value: '未経験者・経験者（Wワーク・学生・主婦の方も歓迎）' },
-            { label: '給与・報酬', value: '日給 30,000円 〜 150,000円（15分3,800円〜高額バック）' },
+            { label: '給与・報酬', value: '15分 3,800円〜 / 30分 7,600円〜（1日受取目安 約15,200円〜57,000円 ※時間・本数により変動）' },
             { label: '給与支払い', value: '全額即日日払い対応（退勤時に現金手渡し・天引き0円）' },
             { label: '勤務時間', value: '10:00 〜 24:00（1時間単位で希望相談可能）' },
             { label: '出勤日数', value: '希望に応じて相談（週1日〜・短時間・月数回OK・ノルマなし）' },
@@ -829,32 +829,38 @@ export default function RequirementsPageContent({
             {
               title: '仕事内容',
               topicId: 'job',
-              img: '/images/env_02_guest_room.webp'
+              img: '/images/env_02_guest_room.webp',
+              alt: '清潔な和風旅館客室での仕事内容ガイド'
             },
             {
-              title: '給料・待遇',
+              title: '給料・日払い',
               topicId: 'salary',
-              img: '/images/benefits_amenities_new.webp'
+              img: '/images/benefits_amenities_new.webp',
+              alt: '15分3,800円〜の給与システム・即日全額日払いガイド'
+            },
+            {
+              title: '待遇・福利厚生',
+              topicId: 'benefits',
+              img: '/images/env_03_waiting_space.webp',
+              alt: '雑費天引き0円・個室寮・送迎など待遇と福利厚生の案内'
             },
             {
               title: '未経験の方へ',
               topicId: 'beginner',
-              img: '/images/support_consultation_new.webp'
+              img: '/images/support_consultation_new.webp',
+              alt: '女性スタッフの相談サポートによる未経験者向けガイド'
             },
             {
               title: '経験者の方へ',
               topicId: 'experienced',
-              img: '/images/hub_experienced_cast_1792485405837.webp'
-            },
-            {
-              title: '女性インタビュー',
-              topicId: 'interview',
-              img: '/images/cast_mai_snap_1794475286956.webp'
+              img: '/images/hub_experienced_cast_1792485405837.webp',
+              alt: '他店・他業種からの移籍を希望する経験者向けガイド'
             },
             {
               title: 'お仕事までの流れ',
               topicId: 'flow',
-              img: '/images/env_04_amenities_shower.webp'
+              img: '/images/env_04_amenities_shower.webp',
+              alt: '応募から面接・体験入店までの5ステップ流れガイド'
             }
           ].map((item, idx) => (
             <a
@@ -870,7 +876,7 @@ export default function RequirementsPageContent({
                 <div className="relative aspect-[16/11] overflow-hidden bg-rose-50">
                   <img
                     src={item.img}
-                    alt={item.title}
+                    alt={item.alt}
                     width={1200}
                     height={670}
                     decoding="async"

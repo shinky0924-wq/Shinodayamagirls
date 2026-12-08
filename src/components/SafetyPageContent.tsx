@@ -179,7 +179,7 @@ export default function SafetyPageContent({
             CONCERNS & CHECKPOINTS
           </span>
           <h2 className="font-display font-black text-[20px] sm:text-2xl md:text-[26px] leading-snug text-[#1F2432] mb-3 text-balance">
-            働く前に知っておきたい6つの身バレ・安全対策
+            信太山新地で身バレ・顔バレは防げる？事前に確認したい6つの対策
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             初めて働く方も、経験がある方も、気になることを事前に確認しておくことが大切です。
@@ -256,7 +256,7 @@ export default function SafetyPageContent({
             OUR PRIVACY MEASURES
           </span>
           <h2 className="font-display font-black text-[20px] sm:text-2xl md:text-[26px] leading-snug text-[#1F2432] mb-3 text-balance">
-            安心して働くために。プライバシーへの配慮について
+            お店のプライバシー保護はどうなっている？当店の6つの配慮
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             働くうえで、個人情報やプライベートを大切にしたいと考えるのは自然なことです。<br className="hidden sm:inline" />
@@ -336,7 +336,7 @@ export default function SafetyPageContent({
                 入店前に知っておきたい実践的知識
               </div>
               <h2 className="font-display font-black text-[19px] sm:text-2xl leading-snug text-[#1F2432] mb-3 text-balance">
-                こんな場面に注意。身バレにつながる可能性があること
+                どんな場面で身バレしやすい？気をつけたい5つの注意点
               </h2>
               <p className="text-xs sm:text-sm text-[#555555] leading-relaxed">
                 身バレは、お店の中だけでなく、通勤時やインターネット上など、さまざまな場面で起こる可能性があります。<br />
@@ -420,7 +420,7 @@ export default function SafetyPageContent({
             SAFETY GUIDELINES
           </span>
           <h2 className="font-display font-black text-[20px] sm:text-2xl md:text-[26px] leading-snug text-[#1F2432] mb-3 text-balance">
-            入店前に確認したい安全面のポイント
+            安全に働くために確認したいルールやトラブル対応は？
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             安心して働くためには、お店の説明を聞くだけでなく、具体的なルールや対応方法を確認しておくことが大切です。
@@ -826,6 +826,41 @@ export default function SafetyPageContent({
               </div>
             );
           })}
+        </div>
+      </section>
+
+      {/* 10.5 関連ガイドへの導線 */}
+      <section className="bg-white rounded-[22px] p-5 sm:p-7 border border-[#F0DDE4] shadow-2xs">
+        <div className="text-center mb-4">
+          <span className="text-[11px] font-bold text-[#D8175D] tracking-widest uppercase block mb-0.5">
+            RELATED GUIDES
+          </span>
+          <h2 className="font-display font-black text-base sm:text-lg text-[#1F2432]">
+            身バレ対策とあわせて確認したいガイド
+          </h2>
+        </div>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+          {[
+            { topicId: 'benefits', title: '待遇・福利厚生', sub: '顔出しなし待機・無料送迎' },
+            { topicId: 'workstyle', title: '働き方・自由シフト', sub: '昼間のみ・週1日勤務OK' },
+            { topicId: 'dorm', title: '個室寮・出稼ぎ', sub: '生活圏と分けて働ける' },
+            { topicId: 'flow', title: '面接・応募の流れ', sub: '見学のみ・手ぶら面談OK' }
+          ].map((item) => (
+            <a
+              key={item.topicId}
+              href={`/${item.topicId}`}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigateTopic(item.topicId);
+              }}
+              className="bg-[#FFFAFC] hover:bg-[#FFF1F5] border border-[#F0DDE4] rounded-[14px] p-3.5 text-left transition-colors group"
+            >
+              <span className="font-bold text-xs sm:text-sm text-[#1F2432] group-hover:text-[#D8175D] block mb-0.5">
+                {item.title}
+              </span>
+              <span className="text-[11px] text-[#777777] block">{item.sub}</span>
+            </a>
+          ))}
         </div>
       </section>
 

@@ -343,11 +343,8 @@ export default function TopicClusterPage({
             }
           : null;
 
-    const canonicalPath = data.id === 'benefits' ? '/salary' : data.path;
+    const canonicalPath = data.path;
     const lastUpdatedIso = getIsoLastUpdated();
-    const isBenefitsAlias =
-      data.id === 'benefits' ||
-      (typeof window !== 'undefined' && window.location.pathname.replace(/\/+$/, '') === '/benefits');
 
     const jobPostingNode =
       data.id === 'requirements'
@@ -484,8 +481,7 @@ export default function TopicClusterPage({
       ogImage: data.heroImage || visualAsset.secondaryImage,
       ogType: 'article',
       modifiedTime: `${lastUpdatedIso}T00:00:00+09:00`,
-      markdownUrl: isBenefitsAlias ? undefined : `${canonicalPath}.md`,
-      robots: isBenefitsAlias ? 'noindex, follow' : undefined,
+      markdownUrl: `${canonicalPath}.md`,
       jsonLd: schemaData
     });
   }, [data, visualAsset]);
@@ -557,6 +553,7 @@ export default function TopicClusterPage({
         <div className="pb-8">
           <JobPageContent
             onCtaclick={onCtaclick}
+            onNavigateTopic={onNavigateTopic}
             onNavigateBlog={onNavigateBlog}
             onNavigateFaq={onNavigateFaq}
             onInjectedScroll={onInjectedScroll}
@@ -574,10 +571,11 @@ export default function TopicClusterPage({
             />
           </div>
         </div>
-      ) : topicId === 'salary' || topicId === 'benefits' ? (
+      ) : topicId === 'salary' ? (
         <div className="pb-8">
           <SalaryBenefitsPageContent
             onCtaclick={onCtaclick}
+            onNavigateTopic={onNavigateTopic}
             onNavigateBlog={onNavigateBlog}
             onNavigateFaq={onNavigateFaq}
             onInjectedScroll={onInjectedScroll}
@@ -593,6 +591,113 @@ export default function TopicClusterPage({
               onNavigatePath={onNavigatePath}
             />
           </div>
+        </div>
+      ) : topicId === 'benefits' ? (
+        <div className="max-w-[1140px] mx-auto px-4 sm:px-6 space-y-10 sm:space-y-12 pb-8">
+          <section className="bg-white rounded-[24px] p-6 sm:p-10 border border-[#F0DDE4] shadow-[0_4px_25px_-5px_rgba(216,23,93,0.04)]">
+            <div className="flex flex-col md:flex-row items-center gap-6 md:gap-10">
+              <div className="flex-1 min-w-0">
+                <span className="inline-block text-[11px] sm:text-xs font-bold tracking-widest text-[#D8175D] uppercase mb-2">
+                  BENEFITS &amp; SUPPORT
+                </span>
+                <h1 className="font-display font-black text-[22px] sm:text-3xl md:text-4xl text-[#1F2432] leading-snug mb-2 tracking-tight text-balance">
+                  {data.h1Title || '信太山新地の待遇・福利厚生｜個室寮・送迎・天引き0円'}
+                </h1>
+                <p className="text-sm sm:text-base font-bold text-[#D8175D] mb-4">
+                  {data.tagline || '雑費天引き0円・店先顔出しなし・個室寮や送迎の相談も対応'}
+                </p>
+                <p id="llm-direct-answer-text" className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-5">
+                  {data.llmDirectAnswer}
+                </p>
+                <div className="flex flex-wrap gap-2 mb-5">
+                  {['雑費天引き完全0円', '家具家電付き個室寮', '往復交通費規定支給', '提携託児所補助', '店先顔出しなし'].map((tag) => (
+                    <span
+                      key={tag}
+                      className="inline-flex items-center gap-1 bg-[#FFF1F5] text-[#D8175D] text-xs font-bold px-3 py-1 rounded-full border border-[#F0DDE4]"
+                    >
+                      <LucideIcon name="Check" size={13} />
+                      <span>{tag}</span>
+                    </span>
+                  ))}
+                </div>
+                <div className="flex flex-wrap gap-3">
+                  <button
+                    type="button"
+                    onClick={handleLineConsultation}
+                    className="inline-flex items-center justify-center gap-2 bg-[#06C755] hover:bg-[#05b34c] text-white font-extrabold text-sm py-3 px-6 rounded-full shadow-md shadow-[#06C755]/20 transition-all cursor-pointer"
+                  >
+                    <LucideIcon name="MessageCircle" size={17} className="fill-white" />
+                    <span>待遇・寮・交通費をLINEで相談する</span>
+                  </button>
+                  <a
+                    href="/salary"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateTopic('salary');
+                    }}
+                    className="inline-flex items-center justify-center gap-1.5 bg-[#FFFAFC] hover:bg-[#FFF1F5] text-[#884353] font-bold text-xs sm:text-sm py-3 px-5 rounded-full border border-[#F0DDE4] transition-colors"
+                  >
+                    <span>お給料・日払いシステムを見る</span>
+                    <LucideIcon name="ChevronRight" size={15} />
+                  </a>
+                </div>
+              </div>
+              <div className="w-full md:w-[42%] lg:w-[40%] shrink-0">
+                <div className="relative rounded-[20px] overflow-hidden border border-[#F0DDE4] shadow-sm aspect-[4/3] bg-[#FFF1F5]">
+                  <img
+                    src="/images/benefits_amenities_new.webp"
+                    alt="信太山新地 老舗旅館直営店の無料貸出衣装・アメニティ・待遇イメージ"
+                    className="w-full h-full object-cover object-center"
+                    loading="eager"
+                    decoding="async"
+                    fetchPriority="high"
+                    width={480}
+                    height={360}
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none" />
+                  <div className="absolute bottom-3 left-3 right-3 text-white text-xs font-bold bg-black/40 backdrop-blur-xs px-3 py-1.5 rounded-[10px] text-center border border-white/20">
+                    衣装・アメニティ無料貸出／天引き0円
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <BenefitsPageContent
+            onCtaclickWithData={(msg) => onInjectedScroll ? onInjectedScroll(msg) : onCtaclick()}
+            onNavigateCompare={onNavigateCompare}
+            onNavigateTopic={onNavigateTopic}
+          />
+
+          {Array.isArray(data.faqs) && data.faqs.length > 0 && (
+            <section className="bg-white rounded-3xl p-6 sm:p-8 border border-rose-100 shadow-sm">
+              <h2 className="font-display font-black text-[18px] sm:text-2xl text-zinc-900 leading-snug mb-4">
+                信太山新地の待遇に関するよくある質問
+              </h2>
+              <div className="space-y-3">
+                {data.faqs.map((faq, idx) => (
+                  <div key={idx} className="p-4 rounded-2xl bg-[#FFFAFC] border border-[#F0DDE4]">
+                    <h3 className="font-bold text-sm sm:text-base text-zinc-900 mb-1.5">
+                      Q. {faq.q}
+                    </h3>
+                    <p className="text-xs sm:text-sm text-zinc-700 leading-relaxed">
+                      A. {faq.a}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          <TopicClusterBottomNav
+            currentTopicId={topicId}
+            onNavigateHome={onNavigateHome}
+            onNavigateTopic={onNavigateTopic}
+            onNavigateBlog={onNavigateBlog}
+            onNavigateBlogCategory={onNavigateBlogCategory}
+            onNavigateFaq={onNavigateFaq}
+            onNavigatePath={onNavigatePath}
+          />
         </div>
       ) : topicId === 'beginner' ? (
         <div className="pb-8">
@@ -1187,7 +1292,7 @@ export default function TopicClusterPage({
                   </div>
                   <div className="bg-white/15 backdrop-blur-xs rounded-xl p-2.5 text-center border border-white/20">
                     <span className="block text-[10px] text-rose-100 font-bold">遠方サポート</span>
-                    <span className="font-black text-xs sm:text-sm text-white">交通費 全額支給</span>
+                    <span className="font-black text-xs sm:text-sm text-white">交通費 規定支給</span>
                   </div>
                   <div className="bg-white/15 backdrop-blur-xs rounded-xl p-2.5 text-center border border-white/20">
                     <span className="block text-[10px] text-rose-100 font-bold">公式定休日</span>

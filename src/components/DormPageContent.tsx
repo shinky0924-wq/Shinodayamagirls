@@ -228,7 +228,7 @@ export default function DormPageContent({
             LOCATION & DETAILS
           </span>
           <h2 className="font-display font-black text-[20px] sm:text-2xl md:text-[26px] leading-snug text-[#1F2432] mb-3 text-balance">
-            信太山駅近辺の寮について
+            信太山新地の寮はどこにある？信太山駅近辺の個室寮について
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             住み込みで働きたい女性に向けて、信太山駅近辺の寮をご案内しています。<br className="hidden sm:inline" />
@@ -294,7 +294,7 @@ export default function DormPageContent({
             ROOM ENVIRONMENT
           </span>
           <h2 className="font-display font-black text-[20px] sm:text-2xl md:text-[26px] leading-snug text-[#1F2432] mb-3 text-balance">
-            実際に生活するお部屋の環境
+            寮の設備や生活環境はどうなっている？実際のお部屋紹介
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             働く場所だけでなく、仕事以外の時間を過ごす住環境も大切です。<br className="hidden sm:inline" />
@@ -328,7 +328,7 @@ export default function DormPageContent({
               <div className="aspect-[4/3] w-full overflow-hidden relative bg-rose-50">
                 <img
                   src={room.img}
-                  alt={room.title}
+                  alt={`信太山駅近辺の個室寮イメージ（${room.title}）`}
                   width={1200}
                   height={896}
                   decoding="async"
@@ -444,7 +444,7 @@ export default function DormPageContent({
             TRANSPORTATION SUPPORT
           </span>
           <h2 className="font-display font-black text-[20px] sm:text-2xl md:text-[26px] leading-snug text-[#1F2432] mb-3 text-balance">
-            遠方からの移動費・交通費について
+            遠方からの出稼ぎで交通費・移動費は支給される？
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             遠方から応募する女性にとって、交通費や移動費も気になるポイントです。<br className="hidden sm:inline" />
@@ -598,7 +598,7 @@ export default function DormPageContent({
             STEP BY STEP
           </span>
           <h2 className="font-display font-black text-[20px] sm:text-2xl md:text-[26px] leading-snug text-[#1F2432] mb-3 text-balance">
-            お問い合わせから勤務開始までの簡単5ステップ
+            お問い合わせから入寮・勤務開始までの流れは？
           </h2>
           <p className="text-xs sm:text-sm text-[#555555] leading-relaxed text-pretty">
             遠方からの応募でも迷わないよう、お問い合わせから入寮・勤務スタートまでの流れを整理しました。
@@ -849,6 +849,41 @@ export default function DormPageContent({
               </div>
             );
           })}
+        </div>
+      </section>
+
+      {/* 11.5 関連ガイドへの導線 */}
+      <section className="bg-white rounded-[22px] p-5 sm:p-7 border border-[#F0DDE4] shadow-2xs">
+        <div className="text-center mb-4">
+          <span className="text-[11px] font-bold text-[#D8175D] tracking-widest uppercase block mb-0.5">
+            RELATED GUIDES
+          </span>
+          <h2 className="font-display font-black text-base sm:text-lg text-[#1F2432]">
+            寮・出稼ぎとあわせて確認したい情報
+          </h2>
+        </div>
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
+          {[
+            { topicId: 'benefits', title: '待遇・福利厚生', sub: '個室寮・送迎・天引き0円' },
+            { topicId: 'salary', title: '給料・日払いシステム', sub: '15分3,800円〜・即日手渡し' },
+            { topicId: 'workstyle', title: '働き方・短期集中', sub: '1週間〜・希望シフト制' },
+            { topicId: 'safety', title: '身バレ・安全対策', sub: '顔出しなし・個人情報保護' }
+          ].map((item) => (
+            <a
+              key={item.topicId}
+              href={`/${item.topicId}`}
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigateTopic(item.topicId);
+              }}
+              className="bg-[#FFFAFC] hover:bg-[#FFF1F5] border border-[#F0DDE4] rounded-[14px] p-3.5 text-left transition-colors group"
+            >
+              <span className="font-bold text-xs sm:text-sm text-[#1F2432] group-hover:text-[#D8175D] block mb-0.5">
+                {item.title}
+              </span>
+              <span className="text-[11px] text-[#777777] block">{item.sub}</span>
+            </a>
+          ))}
         </div>
       </section>
 
