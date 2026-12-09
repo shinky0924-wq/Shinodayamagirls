@@ -52,15 +52,11 @@ A. 無理を続ける必要はありません。仲居さんに事情を伝え�
 
 1日の具体的なスケジュールや仕事環境は、[仕事内容・待機環境ページ](https://osaka-shinodayamashinchi-recruit.com/job)や、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)、[他業種との徹底比較ガイド](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご参照ください。
 
-## まとめ：信太山新地の接客はどこまでの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地の接客はどこまでの確認ポイント
 
 - 基本のおもてなし内容：優しい挨拶と会話、ハグやスキンシップ、フェラ（ゴム着用可否も含め店舗基準を確認）、コンドーム着用100%厳守での本番行為
 - 内線呼び出し・お部屋へ入室：待機所から旅館の個室へ移動し、笑顔でお客様をお迎え
 - ステップ① 面接時・初日前にスタッフへ共有：自分のNG項目や不安な点を包み隠さず伝えておき、店舗の方針と合うか確認する
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタート安心ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)の案内ページも参考になります。
 
@@ -76,4 +72,4 @@ A. 無理を続ける必要はありません。仲居さんに事情を伝え�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

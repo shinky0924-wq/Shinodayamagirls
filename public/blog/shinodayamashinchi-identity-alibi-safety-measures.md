@@ -43,8 +43,6 @@ A. はい、関西圏外（関東、東海、九州、東北など）から新�
 
 徹底した顔出しなし環境と強力なアリバイ支援があるからこそ、昼職のOLさんや女子大生、主婦の方も秘密を守りながら安心して勤務されています。
 
-関連する公式ガイドの詳細は、[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
-
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
 ## 公式専門ガイド・関連ページ
@@ -59,4 +57,4 @@ A. はい、関西圏外（関東、東海、九州、東北など）から新�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -48,15 +48,11 @@ A. 交通費支給の対象は原則として「体験入店や本入店での�
 
 寮・出稼ぎ時の滞在条件や、身バレしない通勤方法については、[寮・出稼ぎ・交通費ガイド](https://osaka-shinodayamashinchi-recruit.com/dorm)や、[安心安全・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/safety)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：天王寺・難波・堺からのアクセスはの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：天王寺・難波・堺からのアクセスはの確認ポイント
 
 - 天王寺駅から：JR阪和線・関空快速／紀州路快速または区間快速に乗り、鳳駅または和泉府中駅で普通列車に乗り換えるとスムーズ
 - 徒歩ルートの目安：JR信太山駅から西側の池上・幸（さいわい）町方面へ徒歩約5〜8分。平地でアップダウンが少なく歩きやすい道です
-- 主要道路ルート：国道26号線沿いからすぐのエリア（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 主要道路ルート：国道26号線沿いからすぐのエリア
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)もあわせてご覧いただくと判断しやすくなります。
 
@@ -72,4 +68,4 @@ A. 交通費支給の対象は原則として「体験入店や本入店での�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

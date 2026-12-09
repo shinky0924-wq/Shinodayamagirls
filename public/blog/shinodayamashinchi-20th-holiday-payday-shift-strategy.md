@@ -37,8 +37,6 @@ A. 落ち着いてスタッフや仲居さんに質問しながらペースを�
 
 年間を通じた繁忙期・閑散期カレンダーは、[GW・お盆・年末年始・梅雨の繁忙期カレンダー](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-seasonal-busy-slow-calendar)や[20日定休日とシフト計画ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-shift-plan)もあわせてご参照ください。
 
-関連する公式ガイドの詳細は、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)からご確認いただけます。
-
 迷う点がある場合は、実際の環境や他との違いを確認できる[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
 
 ## 公式専門ガイド・関連ページ
@@ -53,4 +51,4 @@ A. 落ち着いてスタッフや仲居さんに質問しながらペースを�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

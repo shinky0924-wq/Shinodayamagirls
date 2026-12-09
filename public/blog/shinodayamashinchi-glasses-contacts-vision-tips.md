@@ -39,15 +39,11 @@ A. カラコンは必須ではありません。透明のコンタクトや自�
 
 ネイル・髪色・カラコン等の基準や、身バレしない通勤テクニックについては、[ネイル・髪色・カラコンルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nails-hair-scent-grooming)や、[身バレ完全ガード・通勤動線ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-side-job-family-privacy)、[安心安全ページ](https://osaka-shinodayamashinchi-recruit.com/safety)もあわせてご参照ください。
 
-## まとめ：普段メガネでも大丈夫の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 接触時のケガ・破損防止：お顔が近づいたときにフレームの角や鼻パッドが当たると痛かったり、高価なメガネが歪んでしまったりするトラブルを防げます
 - 1day（ワンデー）ソフトコンタクト＋ナチュラルブラウン系：出勤時だけワンデーを装着し、退勤時は外してメガネで帰れば目の負担を最小限にできます
-- 曇りやファンデ移りのストレスなし：マスクや湯気で曇ったり鼻あて部分の化粧がヨレたりしないため、清潔な表情をキープできます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 曇りやファンデ移りのストレスなし：マスクや湯気で曇ったり鼻あて部分の化粧がヨレたりしないため、清潔な表情をキープできます
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフへの相談案内](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
 
@@ -63,4 +59,4 @@ A. カラコンは必須ではありません。透明のコンタクトや自�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

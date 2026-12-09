@@ -38,15 +38,11 @@ A. 信太山駅周辺は住宅地が中心ですが、少し移動した天王�
 
 出稼ぎ・寮生活の持ち物リストや交通アクセスについては、[出稼ぎ・ワンルーム寮ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dormitory-dekasegi-packing)や[大阪・関西主要駅からのアクセス詳細](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-access-car-commute-guide)、[寮・出稼ぎページ](https://osaka-shinodayamashinchi-recruit.com/dorm)もあわせてご参照ください。
 
-## まとめ：JR信太山駅周辺のコンビニ・ドラッグストア・スーパー事情の事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - スギドラッグ 信太山店：医薬品や化粧品、生理用品・ケアグッズはもちろん、お水やお茶・日配食品まで揃う大型ドラッグストアで出稼ぎ中の強い味方です
 - スーパー玉出 信太山店 / フレッシュマートサンパール：駅から比較的利用しやすい距離にあり、お弁当・お惣菜・飲み物・フルーツなどを手軽に買えます
-- ファミリーマート 和泉伯太町店 / セブン-イレブン 和泉池上町店：駅周辺に大手24時間コンビニが複数あり、夜遅い退勤時や早朝のATM利用・宅配受取にも困りません（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- ファミリーマート 和泉伯太町店 / セブン-イレブン 和泉池上町店：駅周辺に大手24時間コンビニが複数あり、夜遅い退勤時や早朝のATM利用・宅配受取にも困りません
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)をあわせてチェックしてみてください。
 
@@ -62,4 +58,4 @@ A. 信太山駅周辺は住宅地が中心ですが、少し移動した天王�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

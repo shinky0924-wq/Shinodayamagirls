@@ -39,15 +39,11 @@ A. はい、きちんと連絡をして円満に卒業された方であれば�
 
 応募前のLINEの送り方は[LINE相談・リスケのマナー記事](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-line-inquiry-reschedule-template)もご参照ください。
 
-## まとめ：信太山新地は「辞めたい」と思ったらすぐ辞められるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 体験入店だけで帰宅しても本入店を見送っても、引き止めや違約金・ペナルティは一切なし
 - 「一度持ち帰って考えます」「雰囲気と合わなそうでした」とLINEや口頭でそのまま断ってOK
 - 半年ルールで移籍できないからこそ「納得してからの本入店」を店舗側も大切にしている実情
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[短期・期間指定勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)や[まずは条件を相談してみる](https://osaka-shinodayamashinchi-recruit.com/types/consultation)もあわせてご覧いただくと判断しやすくなります。
 
@@ -63,4 +59,4 @@ A. はい、きちんと連絡をして円満に卒業された方であれば�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -39,15 +39,11 @@ A. 20代だけでなく30代・40代（45歳位まで）の落ち着いた大人
 
 年齢上限の目安や使える身分証の詳しいバリエーションについては、[年齢制限・採用されやすい特徴](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-limit-hiring-criteria)や[使える身分証明書と個人情報の扱い](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-id-documents-privacy-handling)もあわせてご参照ください。
 
-## まとめ：信太山新地の応募資格「満20歳以上・就労資格確認」の理由とはの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 満20歳以上・公的顔写真付き身分証（就労資格確認）の確認は法律と組合規定に基づく厳格な必須ルール
 - 運転免許証・マイナンバーカード・パスポートなど有効期限内の原本確認が面接時に必要
 - 日本語で安全上のルール確認やお客様対応ができることがお互いを守る基準になっている理由を解説
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)や[未経験向けタイプ別ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)の案内ページも参考になります。
 
@@ -63,4 +59,4 @@ A. 20代だけでなく30代・40代（45歳位まで）の落ち着いた大人
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

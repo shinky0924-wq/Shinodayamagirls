@@ -33,7 +33,7 @@ LINEでは希望の曜日や時間帯（平日の昼〜夕方と土曜）を伝�
 - 待機所は冷暖房やWi-Fiがあって静かで、ギスギスした上下関係もなく、自分のスマホを見たりお茶を飲んだりして気持ちを落ち着けられた。
 - 退勤時にその場で当日分のお給料（天引きなしの現金日払い）を受け取ったとき、「あ、本当に引かれものがなくて明確なんだ」と実感が湧いた。
 
-未経験からの基礎知識や初日の段取りをより詳しく確認したい方は、[信太山新地は未経験でも働ける？初めて知っておきたいこと](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mikaiken-hajimete-basics)や[未経験ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)もあわせてご参照ください。
+未経験からの基礎知識や初日の段取りをより詳しく確認したい方は、[信太山新地は未経験でも働ける？初めて知っておきたいこと](https://osaka-shinodayamashinchi-recruit.com/beginner)や[未経験ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)もあわせてご参照ください。
 
 ### Q. 未経験の初日、やはり最初は緊張してうまく話せないものでしょうか？
 A. 最初はほとんどの方が緊張されますが、無理に面白い話を続ける必要はありません。笑顔での挨拶と丁寧な相づちができれば十分に好印象につながります。
@@ -55,4 +55,4 @@ A. はい、見学と条件説明を聞いた日にそのまま働かなくて�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

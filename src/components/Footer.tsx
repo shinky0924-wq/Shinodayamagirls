@@ -10,7 +10,7 @@ import { LINE_OFFICIAL_URL } from '../data';
 
 interface FooterProps {
   currentTab: string;
-  onChangeTab: (tab: 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide') => void;
+  onChangeTab: (tab: 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'basics') => void;
   onScrollToSection: (sectionId: string) => void;
   onOpenAdmin: () => void;
   onNavigateCompare?: (categorySlug?: string) => void;
@@ -211,6 +211,18 @@ export default function Footer({
               運営者情報・プライバシーポリシー
             </p>
             <ul className="space-y-2 text-xs sm:text-[13px]">
+              <li>
+                <a
+                  href="/basics"
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onChangeTab('basics');
+                  }}
+                  className="text-[#884353] hover:underline font-bold"
+                >
+                  働く前に知っておきたい基礎知識
+                </a>
+              </li>
               <li>
                 <a
                   href="/onayami-guide"

@@ -30,7 +30,7 @@ A. はい、コンドーム（避妊具）着用100%厳守など安全基準は�
 ### Q. 1日だけ体験入店してみて、合わないと思ったらお断りできますか？
 A. もちろんです。お試し勤務分の報酬も当日現金でお渡しし、入店を無理に強制することはありません。
 
-未経験スタートの全体像は[未経験者向けガイドページ](https://osaka-shinodayamashinchi-recruit.com/beginner)や[初めての女性が知るべき基本解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mikaiken-hajimete-basics)もあわせてお読みください。
+未経験スタートの全体像は[未経験者向けガイドページ](https://osaka-shinodayamashinchi-recruit.com/beginner)や[初めての女性が知るべき基本解説](https://osaka-shinodayamashinchi-recruit.com/beginner)もあわせてお読みください。
 
 ## 応募前に迷いやすい疑問を整理して安心に変えるコツ
 
@@ -57,4 +57,4 @@ A. はい、応募を決める前の段階では匿名やニックネームの�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

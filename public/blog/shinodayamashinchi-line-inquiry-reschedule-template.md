@@ -38,15 +38,11 @@ A. まったく嫌がられません。ご自身の希望条件や不安点を�
 
 面接当日の服装・質問内容・持ち物の確認は、[面接完全ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-pass-checklist)や[身分証の取り扱い方針](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-id-documents-privacy-handling)もご参照ください。
 
-## まとめ：応募LINEはどう送るの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募LINEはどう送るの確認ポイント
 
 - LINEは24時間いつでもお送りいただけます。
 - まったく嫌がられません。ご自身の希望条件や不安点を事前に解消した上でご判断いただくことが一番ですので、質問だけでも歓迎しています。
 - 「最初の応募LINEって何を書けばいいの？」「面接を予約したけど急用や体調不良で行けなくなった…」という女性向けのLINE問い合わせ＆連絡テンプレート集。
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)の案内ページも参考になります。
 
@@ -62,4 +58,4 @@ A. まったく嫌がられません。ご自身の希望条件や不安点を�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -34,7 +34,7 @@ Rさんは以前、お酒を飲む接客業と派遣系のナイトワークを�
 
 移籍後は11:00〜17:00の昼〜夕方シフトを中心に週2〜3日で勤務。お酒を抜いて規則正しく寝られるようになったことで体調が安定し、退勤後に営業LINEを気にするストレスからも解放されたと言います。「経験があっても店舗の仕組みが違うだけでこれほどラクになるとは思わなかった」と振り返っています。
 
-移籍前の具体的なチェック項目は、[他のお店から信太山新地へ移籍するときに確認したいこと](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-iseki-kakunin-point)や[経験者ガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)もあわせてご覧ください。
+移籍前の具体的なチェック項目は、[他のお店から信太山新地へ移籍するときに確認したいこと](https://osaka-shinodayamashinchi-recruit.com/experienced)や[経験者ガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)もあわせてご覧ください。
 
 ### Q. 他業種での接客経験は信太山新地でも活かせますか？
 A. はい、相手の話に寄り添う姿勢や落ち着いた会話のテンポなど、これまでの接客経験は15分〜60分の短時間接客でもしっかり強みになります。
@@ -56,4 +56,4 @@ A. 前職を円満に整理することと、移籍先が直接募集で天引�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

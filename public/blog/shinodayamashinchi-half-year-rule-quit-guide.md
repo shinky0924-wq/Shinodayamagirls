@@ -52,15 +52,11 @@ A. 体験入店のみで終了すること自体は本人の自由であり、�
 
 失敗しないお店選びのポイントは、[お店選び・半年ルール解説ページ](https://osaka-shinodayamashinchi-recruit.com/shops)や、[直接応募とスカウトの違い](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-direct-apply-vs-scout-guide)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：信太山新地の「半年ルール」と出戻り・掛け持ち・スムーズな辞め方の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 対象となる範囲：信太山新地エリア内にある別店舗・別スタンドへの移籍（直近の最終出勤日や退店から約6ヶ月間）
 - 同じお店への出戻り：円満に退店していれば期間に関わらず再入店を歓迎してくれるお店が多く、以前の勝手が分かっているためスムーズに復帰できます
-- 待機所と旅館の運営形態：自前で旅館を持つ直営店か、外部待機所からの案内か（回転率や待機環境の安定性に直結します）（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
+- 待機所と旅館の運営形態：自前で旅館を持つ直営店か、外部待機所からの案内か（回転率や待機環境の安定性に直結します）
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[短期・期間指定勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)や[まずは条件を相談してみる](https://osaka-shinodayamashinchi-recruit.com/types/consultation)をあわせてチェックしてみてください。
 
@@ -76,4 +72,4 @@ A. 体験入店のみで終了すること自体は本人の自由であり、�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

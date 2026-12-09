@@ -35,15 +35,11 @@ A. 信太山新地内の他店で働いていた経験がある場合、退店�
 
 まずは話だけ聞いてみたい方は[見学のみの応募・相談ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-visit-only-consultation-guide)や[転職の合間に1〜3ヶ月だけ働く現実プラン](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-between-jobs-short-term-plan)もあわせてご確認ください。
 
-## まとめ：「働き始めるのは1〜2ヶ月先だけど、今のうちに面接・見学だけ行っの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 実際の出勤が1〜2ヶ月先でも、事前にお店の見学や条件相談だけ済ませておく応募方法は全く問題ありません
 - 事前に建物の雰囲気や駅からの道を把握しておくと、初出勤当日の緊張と忘れ物リスクを大きく減らせます
 - ただし応募資格の「満20歳以上・公的顔写真付き身分証の原本」が揃ってから正式面接となる点は事前確認が必須です
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)の案内ページも参考になります。
 
@@ -59,4 +55,4 @@ A. 信太山新地内の他店で働いていた経験がある場合、退店�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

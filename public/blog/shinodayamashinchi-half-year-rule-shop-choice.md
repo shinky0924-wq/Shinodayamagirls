@@ -57,15 +57,11 @@ A. はい。誠実な老舗直営店であれば、登録・体入と本入店�
 
 安全な直営店の見分け方については、[お店選び完全ガイド](https://osaka-shinodayamashinchi-recruit.com/shops)や、[【信太山新地】悪質スカウト・求人詐欺の見分け方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-scout-fraud-avoidance-safe-recruitment)もあわせてご参照ください。
 
-## まとめ：「半年ルール」とはの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：半年ルールとはの確認ポイント
 
 - 施設見学やスタッフ面談だけの段階では当然ながら半年ルールは一切発生しません
 - 直営窓口であるか：中間マージンを抜く外部スカウトや、実在しない横文字の偽店名を出していないか
 - SNSのDM経由の「絶対日給10万円保証」を鵜呑みにしない：甘い言葉で誘い、実際には条件外として保証を出さないケースがあります
-
-詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[まずは相談・条件比較ガイド](https://osaka-shinodayamashinchi-recruit.com/types/consultation)や[飛田新地・他業種徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -81,4 +77,4 @@ A. はい。誠実な老舗直営店であれば、登録・体入と本入店�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

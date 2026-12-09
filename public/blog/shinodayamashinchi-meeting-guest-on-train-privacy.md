@@ -35,15 +35,11 @@ A. JR信太山駅以外の実際の乗り換え駅や自宅最寄り駅は絶対
 
 出待ち・ストーカー防止の取り組みや知り合いNG対策については、[出待ち・連絡先交換NGの安全対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-contact-stalker-security)や[知り合い・元彼との鉢合わせ防止策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-acquaintance-guest-ng-prevention)もあわせてお読みください。
 
-## まとめ：もし街や電車で「あれ、お客さんかもの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：もし街や電車であれ、お客さんかもの確認ポイント
 
 - お客様も「プライベートを知られたくない側」のため、街中では基本的に目を合わせず自然にスルーするのがマナー
 - 行き帰りは眼鏡・マスク・カジュアル私服など「仕事中の衣装・ヘアメイク」と大きく印象を変えておくのが効果的
-- 万が一視線が合っても自分から話しかけず車両や歩くペースをずらすだけでトラブルや気まずさを防げる（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 万が一視線が合っても自分から話しかけず車両や歩くペースをずらすだけでトラブルや気まずさを防げる
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -59,4 +55,4 @@ A. JR信太山駅以外の実際の乗り換え駅や自宅最寄り駅は絶対
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

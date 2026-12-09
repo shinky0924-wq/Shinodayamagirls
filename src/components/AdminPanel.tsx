@@ -7,7 +7,8 @@ import { useState, useEffect } from 'react';
 import LucideIcon from './LucideIcon';
 import { db, FIRESTORE_DATABASE_ID, testFirestoreConnection } from '../firebase';
 import { collection, getDocs, query, orderBy, limit } from 'firebase/firestore';
-import { BLOG_ARTICLES, BlogArticle } from '../blogData';
+import { BLOG_ARTICLES } from '../blogData';
+import { STORE_FACT_DB, getOfficialExternalProfiles } from '../storeFacts';
 
 // GitHub Sync configuration strictly isolated to the new Shinodayama Shinchi repository
 export const GITHUB_REPO_URL = 'https://github.com/shinky0924-wq/Shinodayamagirls.git';
@@ -22,7 +23,7 @@ export default function AdminPanel({ onNavigateHome, onNavigateBlog }: AdminPane
   const [dbStatus, setDbStatus] = useState<'checking' | 'connected' | 'disconnected'>('checking');
   const [consultations, setConsultations] = useState<any[]>([]);
   const [loadingConsultations, setLoadingConsultations] = useState(false);
-  const [activeSubTab, setActiveSubTab] = useState<'overview' | 'consultations' | 'articles' | 'ai-generator' | 'sync'>('overview');
+  const [activeSubTab, setActiveSubTab] = useState<'overview' | 'consultations' | 'articles' | 'ai-generator' | 'sync' | 'governance'>('overview');
 
   // AI Generator state for Shinodayama Shinchi columns
   const [generatorTopic, setGeneratorTopic] = useState('店先顔見せなしの安心システム');
@@ -75,7 +76,7 @@ export default function AdminPanel({ onNavigateHome, onNavigateBlog }: AdminPane
             '料亭ではなく旅館直営営業',
             '最短15分〜短時間接客・お酒不要',
             '毎月20日エリア一斉定休日',
-            '即日全額日払い（最低時給1万円保証・日給保証制度あり）',
+            '15分3,800円〜即日全額現金日払い（紹介料・雑費天引き0円）',
             '家具家電付き個室寮・新幹線など往復交通費規定支給'
           ]
         })
@@ -182,6 +183,15 @@ export default function AdminPanel({ onNavigateHome, onNavigateBlog }: AdminPane
           >
             <LucideIcon name="GitBranch" size={15} />
             <span>GitHub・リポジトリ同期</span>
+          </button>
+          <button
+            onClick={() => setActiveSubTab('governance')}
+            className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-all cursor-pointer ${
+              activeSubTab === 'governance' ? 'bg-secondary text-white shadow-xs' : 'text-zinc-600 hover:bg-rose-50/50'
+            }`}
+          >
+            <LucideIcon name="ClipboardCheck" size={15} />
+            <span>情報台帳・成果計測</span>
           </button>
         </div>
 
@@ -413,6 +423,139 @@ export default function AdminPanel({ onNavigateHome, onNavigateBlog }: AdminPane
                 {syncStatus}
               </div>
             )}
+          </div>
+        )}
+
+        {/* 6. Governance, Fact SSOT, Review Schedule & GA4 Attribution */}
+        {activeSubTab === 'governance' && (
+          <div className="space-y-6">
+            {/* Review Status Header */}
+            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-rose-100 shadow-sm">
+              <div className="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <h2 className="text-xl font-bold text-zinc-900 flex items-center gap-2">
+                  <LucideIcon name="Database" size={20} className="text-secondary" />
+                  <span>店舗独自情報データベース（SSOT）＆ 定期点検台帳</span>
+                </h2>
+                <span className="text-xs font-bold px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                  最終点検: {STORE_FACT_DB.lastReviewedAt} / 次回予定: {STORE_FACT_DB.nextReviewDue}
+                </span>
+              </div>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6 text-xs">
+                <div className="p-4 rounded-2xl bg-zinc-50 border border-zinc-200">
+                  <span className="font-bold text-zinc-400 block mb-1">点検頻度</span>
+                  <p className="font-bold text-zinc-800">{STORE_FACT_DB.reviewCadence}</p>
+                </div>
+                <div className="p-4 rounded-2xl bg-zinc-50 border border-zinc-200">
+                  <span className="font-bold text-zinc-400 block mb-1">確認・更新責任者</span>
+                  <p className="font-bold text-zinc-800">{STORE_FACT_DB.maintainerRole}</p>
+                </div>
+                <div className="p-4 rounded-2xl bg-zinc-50 border border-zinc-200">
+                  <span className="font-bold text-zinc-400 block mb-1">情報定義バージョン</span>
+                  <p className="font-mono font-bold text-zinc-800">{STORE_FACT_DB.schemaVersion}</p>
+                </div>
+              </div>
+
+              <h3 className="text-sm font-bold text-zinc-800 mb-3">1. 全ページ統一済み 店舗確定情報（{Object.keys(STORE_FACT_DB.verifiedFacts).length}項目）</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-6">
+                {Object.entries(STORE_FACT_DB.verifiedFacts).map(([key, item]) => (
+                  <div key={key} className="p-3.5 rounded-2xl border border-zinc-100 bg-rose-50/20 text-xs">
+                    <span className="font-bold text-secondary block mb-1">{item.label}</span>
+                    <p className="font-bold text-zinc-900 mb-1">{item.value}</p>
+                    <p className="text-zinc-500 leading-relaxed">{item.note}</p>
+                  </div>
+                ))}
+              </div>
+
+              <h3 className="text-sm font-bold text-zinc-800 mb-3">2. 応募前・面談時に個別確定させる項目（{STORE_FACT_DB.itemsToConfirmBeforeApplying.length}項目）</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3 mb-6">
+                {STORE_FACT_DB.itemsToConfirmBeforeApplying.map((item) => (
+                  <div key={item.id} className="p-3.5 rounded-2xl border border-amber-200 bg-amber-50/40 text-xs">
+                    <span className="font-bold text-amber-900 block mb-1">{item.title}</span>
+                    <p className="text-zinc-600 leading-relaxed">{item.detail}</p>
+                  </div>
+                ))}
+              </div>
+
+              <h3 className="text-sm font-bold text-zinc-800 mb-3">3. 情報定期点検ログ</h3>
+              <div className="divide-y divide-zinc-100 border border-zinc-100 rounded-2xl px-4">
+                {STORE_FACT_DB.reviewLog.map((log, i) => (
+                  <div key={i} className="py-3 text-xs">
+                    <div className="flex flex-wrap items-center gap-2 mb-1">
+                      <span className="font-mono font-bold text-secondary">{log.date}</span>
+                      <span className="font-bold text-zinc-800">{log.scope}</span>
+                      <span className="text-zinc-400">（担当: {log.reviewer}）</span>
+                    </div>
+                    <p className="text-zinc-600 leading-relaxed">{log.changes}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* External Consistency & GA4 Attribution */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-rose-100 shadow-sm text-xs">
+                <h3 className="text-base font-bold text-zinc-900 mb-3 flex items-center gap-2">
+                  <LucideIcon name="Globe" size={18} className="text-secondary" />
+                  <span>外部情報整合性・公式窓口チェックリスト</span>
+                </h3>
+                <div className="space-y-2 mb-4">
+                  {getOfficialExternalProfiles().map((prof) => (
+                    <div key={prof.label} className="p-3 rounded-xl bg-zinc-50 border border-zinc-200 flex items-center justify-between gap-2">
+                      <div>
+                        <span className="font-bold text-zinc-800 block">{prof.label}</span>
+                        <span className="text-zinc-500 font-mono text-[11px] break-all">{prof.url}</span>
+                      </div>
+                      <span className="px-2 py-0.5 rounded-full bg-emerald-50 text-emerald-700 font-bold whitespace-nowrap">{prof.status}</span>
+                    </div>
+                  ))}
+                </div>
+                <p className="font-bold text-zinc-700 mb-2">禁止事項（スパム・自作自演防止）</p>
+                <ul className="list-disc pl-4 space-y-1 text-zinc-600 mb-4">
+                  {STORE_FACT_DB.externalConsistency.prohibitedPractices.map((p, idx) => (
+                    <li key={idx}>{p}</li>
+                  ))}
+                </ul>
+                <p className="font-bold text-zinc-700 mb-2">NAP整合性・外部同期確認</p>
+                <ul className="list-disc pl-4 space-y-1 text-zinc-600">
+                  {STORE_FACT_DB.externalConsistency.syncChecklist.map((c, idx) => (
+                    <li key={idx}>{c}</li>
+                  ))}
+                </ul>
+              </div>
+
+              <div className="bg-white rounded-3xl p-6 sm:p-8 border border-rose-100 shadow-sm text-xs">
+                <h3 className="text-base font-bold text-zinc-900 mb-3 flex items-center gap-2">
+                  <LucideIcon name="BarChart3" size={18} className="text-secondary" />
+                  <span>GA4 応募成果・流入貢献計測（アトリビューション設計）</span>
+                </h3>
+                <div className="p-3.5 rounded-xl bg-zinc-50 border border-zinc-200 mb-4">
+                  <span className="font-bold text-zinc-500 block mb-1">現在の設定ステータス（VITE_GA_MEASUREMENT_ID）</span>
+                  <p className="font-mono font-bold text-zinc-900">
+                    {(import.meta.env.VITE_GA_MEASUREMENT_ID || '').trim()
+                      ? `有効: ${(import.meta.env.VITE_GA_MEASUREMENT_ID || '').trim()}`
+                      : '未設定（環境変数 VITE_GA_MEASUREMENT_ID を設定すると自動送信開始）'}
+                  </p>
+                </div>
+                <p className="font-bold text-zinc-800 mb-2">実装済みイベント ＆ アトリビューションパラメータ</p>
+                <ul className="space-y-2 text-zinc-600 mb-4">
+                  <li className="p-2.5 rounded-xl bg-rose-50/30 border border-rose-100">
+                    <span className="font-mono font-bold text-secondary">line_cta_click</span>（キーイベント推奨 / beacon送信）
+                    <p className="mt-1">計測項目: <code>landing_path</code>（最初に着地した流入ページ）、<code>previous_path</code>、<code>page_path</code>、<code>cta_position</code>（hero/header/sticky_mobile/consultation_card/article_inline等）、<code>route_group</code>、<code>pages_viewed_count</code></p>
+                  </li>
+                  <li className="p-2.5 rounded-xl bg-rose-50/30 border border-rose-100">
+                    <span className="font-mono font-bold text-secondary">consultation_template_copy</span>
+                    <p className="mt-1">LINE相談用メッセージのコピー完了を計測し、相談直前行動と流入ページを紐付けます。</p>
+                  </li>
+                  <li className="p-2.5 rounded-xl bg-rose-50/30 border border-rose-100">
+                    <span className="font-mono font-bold text-secondary">page_view / scroll_depth / faq_expand / workstyle_select</span>
+                    <p className="mt-1">どの記事・特集ページが50%・90%精読され、LINEクリックへ貢献したかをGA4探索レポート（<code>landing_path × line_cta_click</code>）で可視化できます。</p>
+                  </li>
+                </ul>
+                <p className="text-[11px] text-zinc-500 leading-relaxed">
+                  ※GA4管理画面で「<code>line_cta_click</code>」をキーイベントに設定し、カスタムディメンションに <code>landing_path</code> / <code>cta_position</code> / <code>route_group</code> を登録すると、検索キーワード別の相談貢献ページ分析が開始できます。
+                </p>
+              </div>
+            </div>
           </div>
         )}
 

@@ -109,6 +109,7 @@ const ComparisonGuidePage = lazyWithRetry(() => import('./components/ComparisonG
 const FAQPage = lazyWithRetry(() => import('./components/FAQPage'));
 const TopicClusterPage = lazyWithRetry(() => import('./components/TopicClusterPage'));
 const OnayamiGuidePage = lazyWithRetry(() => import('./components/OnayamiGuidePage'));
+const BasicsGuidePage = lazyWithRetry(() => import('./components/BasicsGuidePage'));
 const AdminPanel = lazyWithRetry(() => import('./components/AdminPanel'));
 const BlogView = lazyWithRetry(() => import('./components/BlogView'));
 
@@ -116,9 +117,9 @@ import { getStoredSiteContent, SiteContent } from './siteContent';
 import { LINE_OFFICIAL_URL } from './data';
 import { updatePageSeo, getIsoLastUpdated } from './seo';
 import { getRootStructuredData } from './rootStructuredData';
-import { initAnalytics, trackPageView, trackLineCtaClick } from './analytics';
+import { initAnalytics, trackPageView, trackLineCtaClick, getRouteGroup } from './analytics';
 
-type AppTab = 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'notfound';
+type AppTab = 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'basics' | 'notfound';
 
 export default function App() {
   const [siteContent] = useState<SiteContent>(getStoredSiteContent());
@@ -174,6 +175,8 @@ export default function App() {
         setCurrentTab('quick-guide');
       } else if (pathname === '/onayami-guide' || pathname === '/onayami-guide/') {
         setCurrentTab('onayami-guide');
+      } else if (pathname === '/basics' || pathname === '/basics/') {
+        setCurrentTab('basics');
       } else if (pathname.startsWith('/admin')) {
         setCurrentTab('admin');
       } else if (pathname.startsWith('/blog')) {
@@ -263,6 +266,8 @@ export default function App() {
       navigateTo('quick-guide', '/quick-guide');
     } else if (tab === 'onayami-guide') {
       navigateTo('onayami-guide', '/onayami-guide');
+    } else if (tab === 'basics') {
+      navigateTo('basics', '/basics');
     } else if (tab === 'admin') {
       navigateTo('admin', '/admin');
     } else if (tab === 'cluster') {
@@ -333,6 +338,8 @@ export default function App() {
       handleTabChange('quick-guide');
     } else if (clean === '/onayami-guide') {
       handleTabChange('onayami-guide');
+    } else if (clean === '/basics') {
+      handleTabChange('basics');
     } else if (clean === '/faq') {
       handleNavigateFaq();
     } else if (clean.startsWith('/types/')) {
@@ -371,7 +378,7 @@ export default function App() {
   };
 
   const handleCtaclick = () => {
-    trackLineCtaClick('cta_button');
+    trackLineCtaClick('cta_button', getRouteGroup(window.location.pathname || '/'));
     window.open(LINE_OFFICIAL_URL, '_blank', 'noopener,noreferrer');
   };
 
@@ -775,6 +782,14 @@ export default function App() {
             />
           )}
 
+          {currentTab === 'basics' && (
+            <BasicsGuidePage
+              onNavigateHome={() => navigateTo('recruit', '/')}
+              onNavigatePath={handleNavigatePath}
+              onCtaclick={handleCtaclick}
+            />
+          )}
+
           {currentTab === 'admin' && (
             <AdminPanel
               onNavigateHome={() => navigateTo('recruit', '/')}
@@ -800,10 +815,10 @@ export default function App() {
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs font-bold mb-6">
                 <a href="/" onClick={(e) => { e.preventDefault(); navigateTo('recruit', '/'); }} className="p-3 rounded-xl bg-[#F8EFF1] text-[#884353] hover:bg-[#EFE0E4] transition-colors">トップページ</a>
+                <a href="/basics" onClick={(e) => { e.preventDefault(); handleTabChange('basics'); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">基礎知識ガイド</a>
                 <a href="/job" onClick={(e) => { e.preventDefault(); handleNavigateTopic('job'); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">仕事内容</a>
                 <a href="/salary" onClick={(e) => { e.preventDefault(); handleNavigateTopic('salary'); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">給料・待遇</a>
                 <a href="/types" onClick={(e) => { e.preventDefault(); handleNavigateWorkstyles(); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">働き方ガイド</a>
-                <a href="/compare" onClick={(e) => { e.preventDefault(); handleNavigateCompare(); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">徹底比較ガイド</a>
                 <a href="/faq" onClick={(e) => { e.preventDefault(); handleNavigateFaq(); }} className="p-3 rounded-xl bg-[#F5EFE8] text-[#3D3431] hover:bg-[#F8EFF1] transition-colors">よくある質問</a>
               </div>
               <a

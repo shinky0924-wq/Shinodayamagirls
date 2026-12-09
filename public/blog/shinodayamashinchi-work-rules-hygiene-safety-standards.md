@@ -1,6 +1,6 @@
 # 【信太山新地の就業ルール】キス禁止・ゴム着用必須・短時間受け身接客と衛生管理対策
 
-> 信太山新地独自の安心ルール『キス禁止』『コンドーム着用絶対』『短時間受け身接客』と、清潔なお部屋・衛生管理の実態について詳しく解説します。
+> 信太山新地の直営旅館で徹底している避妊具（コンドーム）着用100%厳守・安全規約違反全面禁止、入店前の客層確認、清掃とリネン管理について、応募前に知っておきたい安全ルールを解説します。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-rules-hygiene-safety-standards
 - カテゴリー: 安全・トラブル対策
@@ -41,8 +41,6 @@ A. 各部屋に清潔なアメニティが完備されており、衛生管理�
 
 信太山新地が長年多くの女性に選ばれ続けている最大の理由は、この「安全ルールの徹底」にあります。衛生面や安全面のルールを確認したうえで働きたい方に選ばれています（※細かな規定は事前にお店へ確認が必要です）。
 
-関連する公式ガイドの詳細は、[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
-
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
 ## 公式専門ガイド・関連ページ
@@ -57,4 +55,4 @@ A. 各部屋に清潔なアメニティが完備されており、衛生管理�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -41,15 +41,11 @@ A. はい、もちろん問題ありません。見学と説明を聞いたう�
 
 面接時の必要書類や当日の服装・持ち物の詳細については、[面接完全ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-interview-pass-checklist)や[初出勤の持ち物リスト](https://osaka-shinodayamashinchi-recruit.com/blog/what-to-bring-first-day-belongings-checklist)もあわせてご参照ください。
 
-## まとめ：「今日応募して今日働けるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 00 公式LINEで問い合わせ：「本日、面接と2〜3時間の体験入店まで希望できますか？」と送信（年齢・希望時間帯を添えるとさらにスムーズ）
 - 顔写真付きの公的身分証明書の原本1点（運転免許証・マイナンバーカード・パスポートなど。コピーやスマホ画面・保険証のみは当日稼働不可となります）
 - 30 JR信太山駅周辺または店舗で集合・女性スタッフによるヒアリング＆条件説明（約20〜30分：雑費ゼロや当店独自の保証制度条件もここで確認）
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)をあわせてチェックしてみてください。
 
@@ -65,4 +61,4 @@ A. はい、もちろん問題ありません。見学と説明を聞いたう�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

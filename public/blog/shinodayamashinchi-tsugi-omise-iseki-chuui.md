@@ -23,7 +23,7 @@
 
 ## 3. 円満に今の職場を区切ってから次へ進む
 
-前のお店で無断退店などのトラブルを残してしまうと、次の職場でも不安材料になってしまいます。しっかり挨拶と返却物を終えて綺麗に退店し、すっきりした気持ちで次のお店をスタートさせましょう。詳しくは[信太山新地の半年ルールと退店解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)や[他店からの移籍確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-iseki-kakunin-point)もあわせてご参照ください。
+前のお店で無断退店などのトラブルを残してしまうと、次の職場でも不安材料になってしまいます。しっかり挨拶と返却物を終えて綺麗に退店し、すっきりした気持ちで次のお店をスタートさせましょう。詳しくは[信太山新地の半年ルールと退店解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)や[他店からの移籍確認ポイント](https://osaka-shinodayamashinchi-recruit.com/experienced)もあわせてご参照ください。
 
 ### Q. 他エリアの新地や他業種から信太山新地へ移籍する場合も半年ルールは関係ありますか？
 A. 信太山新地内での店舗間移動で問題になりやすいルールですので、他業種や他エリアからの移籍であれば多くの場合スムーズにご相談いただけます。念のため面接時に現在の状況をそのままお伝えください。
@@ -45,4 +45,4 @@ A. 前のお店の悪口を言うのではなく、「より自分に合った�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

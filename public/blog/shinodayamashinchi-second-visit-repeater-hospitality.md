@@ -33,15 +33,11 @@ A. はい、むしろ口数が少なくても最後まで笑顔で「ありが�
 
 お出迎えからお見送りまでの全体の所作や指名・リピートの仕組みについては、[お出迎え・お見送りの所作のコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-welcome-sendoff-hospitality)や[フリー来店とリピーターの仕組み解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nomination-free-repeater-system)もあわせてご参照ください。
 
-## まとめ：「またこの子に会いたい」と思われる女性が自然とやっている、帰り際の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 心理学でも人は最後の瞬間（ピーク・エンド）の印象を一番強く覚えているため、帰り際30秒の笑顔がとても大切です
 - お着替え中に洋服の襟や忘れ物がないか軽く目を配り、「今日はありがとうございました」と目を見てお見送りするだけで差がつきます
-- 大げさなセリフを言わなくても「気をつけてお帰りくださいね」という自然な優しさが次のご来店につながります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 大げさなセリフを言わなくても「気をつけてお帰りくださいね」という自然な優しさが次のご来店につながります
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[高収入・効率重視の働き方](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[女性スタッフ相談窓口](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)もあわせてご覧いただくと判断しやすくなります。
 
@@ -57,4 +53,4 @@ A. はい、むしろ口数が少なくても最後まで笑顔で「ありが�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

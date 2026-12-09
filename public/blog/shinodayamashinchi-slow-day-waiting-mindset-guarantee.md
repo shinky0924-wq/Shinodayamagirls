@@ -33,9 +33,7 @@ A. はい、その日の動きを見ながらスタッフと相談して早め�
 ### Q. 待機時間に他の女性と気まずくなりませんか？
 A. 待機所では各自スマホを見たり本を読んだりして自由に過ごしていますので、無理に会話に入り続ける必要もなく気楽です。
 
-保証制度の具体的なルールや稼ぎやすい曜日の傾向は、[時給1万円保証・日給保証の適用条件の真実](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)や[稼ぎやすい曜日と時間帯の傾向](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-best-days-times-rainy-season)もあわせてご参照ください。
-
-関連する公式ガイドの詳細は、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)からご確認いただけます。
+保証制度の具体的なルールや稼ぎやすい曜日の傾向は、[時給保証・日給保証の確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)や[稼ぎやすい曜日と時間帯の傾向](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-best-days-times-rainy-season)もあわせてご参照ください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
 
@@ -51,4 +49,4 @@ A. 待機所では各自スマホを見たり本を読んだりして自由に�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

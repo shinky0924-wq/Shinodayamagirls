@@ -39,15 +39,11 @@ A. コンドームは性感染症予防に非常に有効ですが、根元の�
 
 衛生管理や安全ルール全体の仕組みについては、[接客の衛生ルール解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-rules-hygiene-safety-standards)や[安全対策ガイド](https://osaka-shinodayamashinchi-recruit.com/safety)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご確認ください。
 
-## まとめ：信太山新地の性病検査・定期検診はどうなってるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地の性病検査・定期検診はどうなってるの確認ポイント
 
 - 基本ルールとして、信太山新地は接客時のコンドーム100%着用およびキス禁止・衛生ケアを徹底しています
 - クリニック受診：即日結果が出る検査項目もあり、万が一陽性だった場合にその場で治療薬を処方してもらえるのが最大のメリットです
-- ただし粘膜同士の接触や皮膚の擦れを伴う場面では、どの業種であっても感染リスクを完全にゼロにすることはできません（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- ただし粘膜同士の接触や皮膚の擦れを伴う場面では、どの業種であっても感染リスクを完全にゼロにすることはできません
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -63,4 +59,4 @@ A. コンドームは性感染症予防に非常に有効ですが、根元の�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

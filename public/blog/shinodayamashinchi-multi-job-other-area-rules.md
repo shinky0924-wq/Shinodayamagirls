@@ -35,15 +35,11 @@ A. 店先顔出しなし・写真掲載なしの信太山新地の強みを活�
 
 半年ルールの詳しい注意点やWワークとの両立術については、[半年ルールと出戻り・辞め方ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-reentry-half-year-rule-after-quitting)や[Wワークでバレずに稼ぐ鉄則](https://osaka-shinodayamashinchi-recruit.com/blog/can-i-do-double-work-without-getting-caught)もあわせてご参照ください。
 
-## まとめ：他エリアの夜職や昼職と信太山新地は掛け持ちできるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 昼の会社員（OL）・事務・飲食パート・学業との掛け持ち：まったく問題なく大歓迎です。実際、週1〜2回だけ働くWワークの女性が多数在籍しています
 - 同一エリア内での掛け持ちはルール違反となり、発覚した場合は双方の店舗で勤務継続が難しくなるリスクがあります
-- 他エリア・他業種との併用：同エリアの新地店舗同士でなければ、シフトがバッティングしない範囲で掛け持ちすること自体は原則認められています（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
+- 他エリア・他業種との併用：同エリアの新地店舗同士でなければ、シフトがバッティングしない範囲で掛け持ちすること自体は原則認められています
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[まずは相談・条件比較ガイド](https://osaka-shinodayamashinchi-recruit.com/types/consultation)や[飛田新地・他業種徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -59,4 +55,4 @@ A. 店先顔出しなし・写真掲載なしの信太山新地の強みを活�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

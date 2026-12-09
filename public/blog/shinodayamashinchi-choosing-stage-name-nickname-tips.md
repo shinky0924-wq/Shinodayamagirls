@@ -35,15 +35,11 @@ A. 基本的には覚えてくれたお客様のためにも変えずに続け�
 
 名前や写真のプライバシー管理、お客様からの質問をかわす会話術については、[宣材写真なし・パネル掲載ゼロのプライバシー保護](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-panel-photo-no-diary-privacy)や[プライベートな質問をかわす会話ガード](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard)もあわせてご参照ください。
 
-## まとめ：「源氏名（お仕事用の名前）はどう決めるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：源氏名（お仕事用の名前）はどう決めるの確認ポイント
 
 - 身バレを防ぐため、本名の一文字を取った名前や普段友達から呼ばれているあだ名は避け、完全に無関係な名前を選ぶのが鉄則です
 - 信太山新地ではキラキラネーム風の読めない漢字より、ひらがな2〜3文字（例：みお、あや、さくら、ほのか）が親しまれやすいです
-- 同じお店の先輩と丸かぶりするとお客様が混乱するため、面接時に候補を2〜3個持っていくとスムーズに決まります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 同じお店の先輩と丸かぶりするとお客様が混乱するため、面接時に候補を2〜3個持っていくとスムーズに決まります
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)の案内ページも参考になります。
 
@@ -59,4 +55,4 @@ A. 基本的には覚えてくれたお客様のためにも変えずに続け�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

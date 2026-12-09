@@ -39,15 +39,11 @@ A. いいえ、仕事用の衣装（浴衣やワンピースなど各サイズ�
 
 身分証の詳しい種類については[面接で使える身分証明書ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-id-documents-privacy-handling)もご確認ください。
 
-## まとめ：信太山新地の面接・見学に行くときの服装と持ち物はの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地の面接・見学に行くときの服装と持ち物はの確認ポイント
 
 - 見学・説明だけなら普段の清潔感のある私服（ニット＋スカートやワンピ等）＋スマホだけでOK
 - 当日体験まで進める場合は、満20歳以上を確認できる公的顔写真付き身分証（原本）が必須
 - 衣装・タオル・ドライヤーは店舗で無料貸出のため、メイク直し用ポーチと羽織りだけあれば十分
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -63,4 +59,4 @@ A. いいえ、仕事用の衣装（浴衣やワンピースなど各サイズ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

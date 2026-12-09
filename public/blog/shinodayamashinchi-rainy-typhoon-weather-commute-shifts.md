@@ -33,15 +33,11 @@ A. 交通機関の運休に伴う到着日時の変更は仕方ないことで�
 
 当日欠勤・遅刻連絡のマナーや終電の目安については、[当日欠勤・シフト変更のマナーと連絡方法](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-same-day-absence-shift-change-manner)や[JR信太山駅の終電と帰宅目安](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-last-train-tennoji-wakayama-route)もあわせて確認してみてください。
 
-## まとめ：「台風・大雨・大雪の日でも出勤しなきゃダメの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 台風や大雪で電車が止まりそうな日、安全が確保できない日は無理に出勤する必要はなく、事前にLINE連絡すれば罰金なしで調整できます
 - JR阪和線の遅延や運転見合わせが起きた場合も、慌てて無断にならず気づいた時点で到着見込みを送れば柔軟に対応してもらえます
-- 少し雨模様くらいの日であれば、近場のお客様や車で来られる方が動くため、安全に通える範囲なら狙い目になる日もあります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 少し雨模様くらいの日であれば、近場のお客様や車で来られる方が動くため、安全に通える範囲なら狙い目になる日もあります
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)の案内ページも参考になります。
 
@@ -57,4 +53,4 @@ A. 交通機関の運休に伴う到着日時の変更は仕方ないことで�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

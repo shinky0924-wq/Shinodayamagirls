@@ -35,15 +35,11 @@ A. いいえ、毎回美容室へ通う必要はありません（ヘアメ代�
 
 ヘアスタイルや美容面のルールについては、[ショートヘアやウィッグ・エクステ事情](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shorthair-wig-extension-guide)や[和室の間接照明に映えるメイクとヘアのコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-skin-whitening-makeup-lighting-tips)もあわせてご確認ください。
 
-## まとめ：「ハイトーン・派手髪・インナーカラーでも働けるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 信太山新地には「黒髪でなければダメ」という厳しい規定はなく、明るめカラーやインナーカラーでも勤務可能です
 - ただしパサつきやプリンの放置は疲れた印象に見えるため、まとめ髪やヘアオイルでツヤを整えることが大切です
-- ハイトーンの方は洋風ワンピース・落ち着いた髪色の方は浴衣など、衣装とのバランスで選ぶと魅力が引き立ちます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- ハイトーンの方は洋風ワンピース・落ち着いた髪色の方は浴衣など、衣装とのバランスで選ぶと魅力が引き立ちます
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフへの相談案内](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)もあわせてご覧いただくと判断しやすくなります。
 
@@ -59,4 +55,4 @@ A. いいえ、毎回美容室へ通う必要はありません（ヘアメ代�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

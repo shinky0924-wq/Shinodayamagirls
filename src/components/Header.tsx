@@ -7,8 +7,8 @@ import { useState, useEffect, useRef, MouseEvent } from 'react';
 import LucideIcon from './LucideIcon';
 
 interface HeaderProps {
-  currentTab: 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'notfound';
-  onChangeTab: (tab: 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'notfound') => void;
+  currentTab: 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'basics' | 'notfound';
+  onChangeTab: (tab: 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'basics' | 'notfound') => void;
   onCtaclick: () => void;
   onScrollToSection: (sectionId: string) => void;
   onNavigateTopic?: (topicId: string) => void;
@@ -41,6 +41,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
   ];
 
   const guideCategories = [
+    { id: 'basics', name: '基礎知識ガイド', icon: 'Compass', desc: '働く前に知っておきたい全体像・仕事・給料・お店選び' },
     { id: 'job', name: '仕事内容', icon: 'Coffee', desc: '待機所待機・短時間接客の基本的な流れ' },
     { id: 'salary', name: '給料・日払い', icon: 'Coins', desc: '15分3,800円〜・即日全額日払い・保証条件' },
     { id: 'benefits', name: '待遇・福利厚生', icon: 'Gift', desc: '天引き0円・個室寮・送迎・託児所補助' },
@@ -149,6 +150,11 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
   const handleGuideCategoryClick = (categoryId: string) => {
     setMobileMenuOpen(false);
     setGuideDropdownOpen(false);
+    if (categoryId === 'basics') {
+      onChangeTab('basics');
+      window.scrollTo(0, 0);
+      return;
+    }
     if (categoryId === 'faq') {
       onChangeTab('faq');
       window.scrollTo(0, 0);

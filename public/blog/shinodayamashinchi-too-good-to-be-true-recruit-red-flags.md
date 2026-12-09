@@ -39,8 +39,6 @@ A. 紹介所を通すとお店側が紹介料を支払う分、条件面の行�
 
 直営応募と紹介所の違いや質問テンプレートは、[直接応募 vs スカウト比較](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-direct-apply-vs-scout-guide)や[応募前LINEで聞くべき7つの質問](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-line-consult-questions-list)もあわせてお読みください。
 
-関連する公式ガイドの詳細は、[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
-
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
 ## 公式専門ガイド・関連ページ
@@ -55,4 +53,4 @@ A. 紹介所を通すとお店側が紹介料を支払う分、条件面の行�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

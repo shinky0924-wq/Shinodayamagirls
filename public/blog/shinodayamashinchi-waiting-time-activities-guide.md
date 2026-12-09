@@ -48,15 +48,11 @@ A. まったく浮きません。イヤホンをして読書やスマホで静�
 
 待機所の設備環境や待機が長引きにくい時間帯選びについては、[待機所の設備・持ち物ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality)や、[暇な時間帯と保証制度の仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-slow-hours-guarantee-truth)、[仕事内容ページ](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご参照ください。
 
-## まとめ：待機時間（お茶挽き中）は何してるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：待機時間（お茶挽き中）は何してるの確認ポイント
 
 - スマホタイム：Wi-Fiや充電環境が整っている待機所が多く、イヤホンをつけて好きな映画やYouTubeを観たり、ネットショッピングをしたりして過ごせます
 - 必要なのは気持ちの良い挨拶だけ：「おはようございます」「お疲れ様です」と基本の挨拶ができれば十分で、無理に輪に入って雑談し続ける必要はありません
-- 待機中の服装の工夫：着物や浴衣を着たままでもくつろげますが、シワになりやすい衣装はハンガーに掛けておき、呼ばれたらサッと羽織れるカーディガンやガウンを用意しておく方もいます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 待機中の服装の工夫：着物や浴衣を着たままでもくつろげますが、シワになりやすい衣装はハンガーに掛けておき、呼ばれたらサッと羽織れるカーディガンやガウンを用意しておく方もいます
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
 
@@ -72,4 +68,4 @@ A. まったく浮きません。イヤホンをして読書やスマホで静�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -52,15 +52,11 @@ A. 信太山新地周辺や堺・天王寺エリアの一般職・リラクゼ�
 
 昼シフトの稼ぎ方や税金・身バレ対策の詳細は、[住民税普通徴収・3重身バレ対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-side-job-family-privacy)や、[シングルマザー・子育て昼シフトガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-single-mother-dayshift-guide)、[安心安全・身バレ対策ページ](https://osaka-shinodayamashinchi-recruit.com/safety)もあわせてご参照ください。
 
-## まとめ：既婚者・パート主婦でも働けるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 昼間だけで完結するシフト：10:00〜営業しているため、「家族を送り出してから夕方買い物をして帰宅するまで」の明るい時間帯に働けます
 - 税法上の扶養の基準：信太山新地の報酬は雇用ではなく「個人事業主」扱いになるため、総収入ではなく「収入 − 必要経費 ＝ 所得」で判定されます
-- 確定申告書のチェック欄：住民税の徴収方法欄で必ず「自分で納付（普通徴収）」を選びます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 確定申告書のチェック欄：住民税の徴収方法欄で必ず「自分で納付（普通徴収）」を選びます
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)の案内ページも参考になります。
 
@@ -76,4 +72,4 @@ A. 信太山新地周辺や堺・天王寺エリアの一般職・リラクゼ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

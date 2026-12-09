@@ -36,15 +36,11 @@ A. 待機時間中は空調・Wi-Fi完備の待機所で自由にスマホをご
 
 同棲中や実家暮らしでのリアルな工夫は、[彼氏と同棲中の身バレ対策ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cohabiting-boyfriend-privacy-rules)や[宣材・写メ日記なし仕組みガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-panel-photo-no-diary-privacy)もあわせてご参照ください。
 
-## まとめ：スマホの位置情報共有・iPhone「探す」・PayPay履歴は大の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - iPhoneの「探す」・Life360・Googleマップのタイムライン共有をオフにしないと滞在地が伝わるリスクあり
 - 調べる時はシークレットブラウザを使い、モバイルICOCA連携やSNSの位置タグ・LINE通知表示も見直しを
-- 写メ日記・営業LINE不要の環境を活かし、スマホ内の設定10分点検で彼氏や家族へのデジタルバレを遮断（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 写メ日記・営業LINE不要の環境を活かし、スマホ内の設定10分点検で彼氏や家族へのデジタルバレを遮断
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -60,4 +56,4 @@ A. 待機時間中は空調・Wi-Fi完備の待機所で自由にスマホをご
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

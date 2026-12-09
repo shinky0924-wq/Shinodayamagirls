@@ -34,15 +34,11 @@ A. 適用条件を満たす場合はまずマンション寮を活用して生�
 
 審査や税金書類についてもう少し詳しく知りたい方は、[賃貸・クレジットカード審査のポイント解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-rental-credit-card-screening)や[確定申告・開業届のきほん](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kaigyo-invoice-tax-basics)もあわせてご参照ください。
 
-## まとめ：「現金手渡しだと賃貸契約やクレカの審査に通らないの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - お給料の受取が現金手渡しでも、銀行口座にまとまった貯蓄を残して確定申告を行えば公的な収入証明として活用できます
 - 一人暮らしの賃貸契約では「預金残高審査」や家賃数ヶ月〜1年分以上の残高提示でスムーズに通る物件も増えています
-- 不安な場合は無理のない範囲で昼間のアルバイトや現職と掛け持ちしている期間中に契約・カード発行を済ませておくのも賢い方法です（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
+- 不安な場合は無理のない範囲で昼間のアルバイトや現職と掛け持ちしている期間中に契約・カード発行を済ませておくのも賢い方法です
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -58,4 +54,4 @@ A. 適用条件を満たす場合はまずマンション寮を活用して生�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

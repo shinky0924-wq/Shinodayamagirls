@@ -38,15 +38,11 @@ A. 15分 3,800円〜をベースに時間に応じてしっかり積み上がり
 
 コースごとの具体的な給料試算や会話のコツについては、[初日・1ヶ月の給料シミュレーション](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-first-day-income-simulation)や[15分コースで困らない会話フレーズ集](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips)もご参照ください。
 
-## まとめ：15分コースと30分〜60分ロングコースはどちらが楽の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：15分コースと30分〜60分ロングコースはどちらが楽の確認ポイント
 
 - 会話の負担が少ない：「何を話そう…」と沈黙に悩む時間がほとんどなく、明るい挨拶と軽い世間話だけで時間になります
 - 気まずさを引きずりにくい：仮に相性が少し合わないと感じるお客様でも15分で終了するためメンタルの負担が軽く済みます
 - 注意点（体力・準備回数）：短い時間で連続回転する日は、着替えや手洗い・シャワーの回数が増えるためこまめな水分補給が大切です
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタート安心ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[他業種との仕事内容比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -62,4 +58,4 @@ A. 15分 3,800円〜をベースに時間に応じてしっかり積み上がり
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

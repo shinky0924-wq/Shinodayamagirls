@@ -28,7 +28,7 @@
 
 ## 3. 保証制度・お祝い金など「条件付き支給」の仕組み
 
-基本の出来高制とは別に、最低時給10,000円保証や待機日給保証、あるいは期間限定の一律10万円入店お祝い金キャンペーンなどが案内される場合があります。ここで大切なのは、「誰でも無条件でもらえるわけではない」という点です。
+基本の出来高制とは別に、時給保証・待機日給保証（実施有無・規定条件は要事前確認）、あるいは期間限定の一律10万円入店お祝い金キャンペーンなどが案内される場合があります。ここで大切なのは、「誰でも無条件でもらえるわけではない」という点です。
 
 - 対象となる期間や出勤日数（例：規定出勤日数の達成）、1日あたりの待機時間やシフト時間帯（昼帯／夜帯など）に所定の条件があります。
 - ご自身の希望する働き方（週1日や短時間など）で保証やお祝い金の対象になるかは、必ず応募前や面談時に書面と口頭で確認しておく必要があります。
@@ -43,7 +43,7 @@ A. いいえ、待機料や雑費として女性側からお金をいただく�
 ### Q. お試し勤務（体験入店）の報酬も同じ計算でもらえますか？
 A. はい、希望された場合の体験入店でも同じく15分3,800円〜・天引き0円で、当日退勤時に全額現金でお渡しします。
 
-給料と手取りの詳しい比較や保証条件は、[給料・待遇ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)・[15分3,800円〜のリアル手取り](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-real-take-home-pay-expenses)・[保証制度の適用条件](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)もあわせてご覧ください。
+給料と手取りの詳しい比較や保証条件は、[給料・待遇ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)・[15分3,800円〜のリアル手取り](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-real-take-home-pay-expenses)・[保証制度の確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)もあわせてご覧ください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -59,4 +59,4 @@ A. はい、希望された場合の体験入店でも同じく15分3,800円〜�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

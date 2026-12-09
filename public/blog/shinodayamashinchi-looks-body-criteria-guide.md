@@ -51,15 +51,11 @@ A. 一切ありません。信太山新地の標準コース報酬（15分 3,800
 
 未経験からのスタートに備えてさらに詳しく知りたい方は、[働く前の不安・疑問を解決｜信太山新地お仕事ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)や[未経験安心スタートガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)、[採用基準・年齢条件ガイド](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
-## まとめ：信太山新地の顔面偏差値・容姿基準はの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地の顔面偏差値・容姿基準はの確認ポイント
 
 - 仲居さんのマッチング力：「落ち着いたお姉さん系」「話しやすい癒やし系」「柔らかみのある普通・ぽっちゃり体型」など、お客様の好みに合わせて案内されるため系統が偏りません
 - 普通体型の方：もっとも客層からの需要が広く、和装（浴衣・着物）でも洋装（ワンピース）でもバランスよく映えます
-- 肌・髪・爪・口臭など基本的なエチケット：派手なブランド品は不要ですが、髪がボサボサでないか、手先・足先や香りのケアができているかが重視されます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 肌・髪・爪・口臭など基本的なエチケット：派手なブランド品は不要ですが、髪がボサボサでないか、手先・足先や香りのケアができているかが重視されます
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)や[未経験向けタイプ別ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)もあわせてご覧いただくと判断しやすくなります。
 
@@ -75,4 +71,4 @@ A. 一切ありません。信太山新地の標準コース報酬（15分 3,800
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

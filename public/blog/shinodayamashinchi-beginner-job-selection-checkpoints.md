@@ -34,9 +34,7 @@ A. 外部の仲介者を挟むと条件の伝達ミスやトラブルが起き�
 ### Q. 見学したあとに比較のため他のお店も検討したいと言っても平気ですか？
 A. 本入店を決める前の見学・相談段階であれば納得できるまで検討して問題ありません。ただし一度本入店すると半年ルールが働くため、慎重に比較してください。
 
-保証の詳しい見方や怪しい求人の見分け方は、[時給保証・日給保証の適用条件の真実](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)や[怪しい高収入求人の見極めポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-too-good-to-be-true-recruit-red-flags)もあわせてお読みください。
-
-関連する公式ガイドの詳細は、[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)からご確認いただけます。
+保証の詳しい見方や怪しい求人の見分け方は、[時給保証・日給保証の確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)や[怪しい高収入求人の見極めポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-too-good-to-be-true-recruit-red-flags)もあわせてお読みください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[まずは相談・条件比較ガイド](https://osaka-shinodayamashinchi-recruit.com/types/consultation)や[飛田新地・他業種徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -52,4 +50,4 @@ A. 本入店を決める前の見学・相談段階であれば納得できる�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

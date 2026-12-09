@@ -52,8 +52,6 @@ A. 無理な出勤は厳禁です。生理用タンポン等での無理な接�
 
 ※保証制度・お祝い金・交通費・寮などの利用条件や詳細は、出勤日数・時間帯・空き状況によって異なるため、応募前に必ずお店へ直接ご確認ください。
 
-関連する公式ガイドの詳細は、[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
-
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[他業種・他エリア徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)や[高収入・報酬重視ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)の案内ページも参考になります。
 
 ## 公式専門ガイド・関連ページ
@@ -68,4 +66,4 @@ A. 無理な出勤は厳禁です。生理用タンポン等での無理な接�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

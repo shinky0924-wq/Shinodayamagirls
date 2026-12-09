@@ -40,8 +40,6 @@ A. はい、満20歳以上で学校の休みの日や夕方以降などにご自
 
 応募資格や必要な身分証の詳しい種類については、[応募資格「満20歳以上・就労資格確認」と必要書類ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)もあわせてご確認ください。
 
-関連する公式ガイドの詳細は、[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)からご確認いただけます。
-
 迷う点がある場合は、実際の環境や他との違いを確認できる[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)や[未経験向けタイプ別ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)をあわせてチェックしてみてください。
 
 ## 公式専門ガイド・関連ページ
@@ -56,4 +54,4 @@ A. はい、満20歳以上で学校の休みの日や夕方以降などにご自
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

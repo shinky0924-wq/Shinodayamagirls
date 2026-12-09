@@ -51,15 +51,11 @@ A. 店舗基準や傷跡の濃さによります。お着物や長袖衣装、�
 
 面接時の持ち物や採用基準の全体像は、[応募資格・面接ガイド](https://osaka-shinodayamashinchi-recruit.com/requirements)や、[面接で採用されやすい人・断られるケース](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-limit-hiring-criteria)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：信太山新地はタトゥー・リスカ跡・傷跡があっても働けるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 和の雰囲気・安心感の維持：大きな刺青が見えると緊張してしまうお客様がいらっしゃるため、原則として見た目から落ち着いた印象を大切にしています
 - 相談しやすいケース①：コインサイズ〜名刺サイズ未満のワンポイントタトゥーで、浴衣や着物・ワンピースで隠れる場所、またはボディコンシーラーでしっかり消せる状態
-- ウォータープルーフのボディ用コンシーラー／カバーファンデ：肌の色味に合う濃いめのカバー用ファンデーションを薄く重ねてパウダーで押さえる（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- ウォータープルーフのボディ用コンシーラー／カバーファンデ：肌の色味に合う濃いめのカバー用ファンデーションを薄く重ねてパウダーで押さえる
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフへの相談案内](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)の案内ページも参考になります。
 
@@ -75,4 +71,4 @@ A. 店舗基準や傷跡の濃さによります。お着物や長袖衣装、�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

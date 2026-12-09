@@ -47,15 +47,11 @@ A. 完全自由出勤のため、あらかじめクリニックの予約日と�
 
 身だしなみ・衛生ケアの全体基準については、[ネイル・髪色・香水ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nails-hair-scent-grooming)や、[生理・体調不良時の衛生管理ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-period-hygiene-care-guide)、[仕事内容ページ](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご参照ください。
 
-## まとめ：医療脱毛・VIO処理はどうしてるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：医療脱毛・VIO処理はどうしてるの確認ポイント
 
 - ハイジニーナ（全処理）：衛生面で蒸れにくく、見た目もすっきり清潔感があるため人気が高いスタイルです
 - 照射当日〜2・3日間：摩擦や汗・温浴などで炎症や毛嚢炎（ブツブツ）が悪化しやすいため、完全自由出勤を活かしてお休みにするのが安心です
-- T字カミソリより「VIO・ボディ専用電気シェーバー」を使う：刃が直接皮膚を削らないため、赤み・切り傷・色素沈着を大幅に減らせます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- T字カミソリより「VIO・ボディ専用電気シェーバー」を使う：刃が直接皮膚を削らないため、赤み・切り傷・色素沈着を大幅に減らせます
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフへの相談案内](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
 
@@ -71,4 +67,4 @@ A. 完全自由出勤のため、あらかじめクリニックの予約日と�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

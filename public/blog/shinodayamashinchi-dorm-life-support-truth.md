@@ -49,8 +49,6 @@ A. はい、もちろん可能です。短期間の集中出稼ぎの方でも�
 
 ※保証制度・お祝い金・交通費・寮などの利用条件や詳細は、出勤日数・時間帯・空き状況によって異なるため、応募前に必ずお店へ直接ご確認ください。
 
-関連する公式ガイドの詳細は、[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
-
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[短時間・短期バイトガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
 ## 公式専門ガイド・関連ページ
@@ -65,4 +63,4 @@ A. はい、もちろん可能です。短期間の集中出稼ぎの方でも�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

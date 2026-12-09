@@ -48,7 +48,7 @@ export default function SalaryPageContent({
         </div>
 
         <p className="text-xs sm:text-sm text-zinc-600 mb-5 leading-relaxed">
-          信太山新地の当店では最短15分単位の明朗会計を徹底しています。短時間接客・高回転で効率よく稼ぐことができ、他店のような待機料や厚生費の引かれ物は一切ありません。日給5万〜12万円以上（全額即日日払い）を確実に目指せる当店の高待遇へぜひご応募ください。
+          信太山新地の当店では最短15分単位の明朗会計を徹底しています。短時間接客で予定に合わせて効率よく働きやすく、他店のような待機料や厚生費の引かれ物は一切ありません。シフト時間や接客本数に応じた1日の受取目安（全額即日日払い）を事前に確認しながら無理なくご相談いただけます。
         </p>
 
         <div className="overflow-x-auto scrollbar-thin mb-6">
@@ -91,25 +91,25 @@ export default function SalaryPageContent({
           </table>
         </div>
 
-        {/* 3大給与保証制度 */}
+        {/* 3大給与安心ポイント */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5 text-xs pt-4 border-t border-amber-100">
           <div className="p-4 bg-gradient-to-b from-amber-50 to-orange-50/40 rounded-2xl border border-amber-200/90 shadow-2xs">
             <div className="flex items-center gap-1.5 text-amber-800 font-bold mb-1">
               <LucideIcon name="ShieldCheck" size={16} className="text-amber-600" />
-              <span className="text-sm font-black">時給1万円保証制度</span>
+              <span className="text-sm font-black">天引き完全0円の明朗会計</span>
             </div>
             <p className="text-zinc-600 text-xs leading-relaxed">
-              客足に関係なく時給10,000円保証を完備。初心者の方でも「待機損」の心配なく安定した収入を得られます。
+              紹介料・衣装代・雑費の控除は一切なし。15分3,800円〜のコース基準報酬がそのまま手取りになります。
             </p>
           </div>
 
           <div className="p-4 bg-gradient-to-b from-amber-50 to-orange-50/40 rounded-2xl border border-amber-200/90 shadow-2xs">
             <div className="flex items-center gap-1.5 text-amber-800 font-bold mb-1">
               <LucideIcon name="Clock" size={16} className="text-amber-600" />
-              <span className="text-sm font-black">待機時間に応じた日給保証</span>
+              <span className="text-sm font-black">保証制度の有無は要事前確認</span>
             </div>
             <p className="text-zinc-600 text-xs leading-relaxed">
-              最低時給10,000円保証のほか待機時間に応じた日給保証制度もあり、適用条件は面接時に事前にご案内します。
+              時給保証・待機日給保証の有無や適用条件は時期・シフトにより異なり店舗確認中のため、応募前に最新条件をご案内します。
             </p>
           </div>
 
@@ -225,7 +225,7 @@ export default function SalaryPageContent({
               </div>
 
               <p className="text-[10px] text-amber-900/80 leading-normal bg-amber-50/50 p-2.5 rounded-xl border border-amber-100">
-                ※15分単位の短時間コース制（15分3,800円〜）と最低時給10,000円保証制度に基づく試算です。手取り100%支給で雑費天引きはありません。
+                ※15分単位の短時間コース制（15分3,800円〜）に基づく目安試算です。実際の収入は当日の来店状況・コース時間によって変動します。手取り100%支給で雑費天引きはありません。
               </p>
             </div>
 

@@ -50,8 +50,6 @@ A. 結論：履歴書は一切不要です。顔写真付き身分証のみご�
 
 顔写真付き身分証1点をお持ちいただければ、履歴書不要・私服手ぶらで即日面接＆体入が可能です。安心の老舗旅館直営・信太山新地の当店へぜひ公式LINEよりご応募ください。
 
-関連する公式ガイドの詳細は、[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)からご確認いただけます。
-
 迷う点がある場合は、実際の環境や他との違いを確認できる[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)をあわせてチェックしてみてください。
 
 ## 公式専門ガイド・関連ページ
@@ -66,4 +64,4 @@ A. 結論：履歴書は一切不要です。顔写真付き身分証のみご�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

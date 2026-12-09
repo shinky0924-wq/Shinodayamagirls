@@ -28,7 +28,12 @@ const DEFAULT_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large, 
 
 declare const __BUILD_DATE_ISO__: string | undefined;
 
-export function getIsoLastUpdated(fallback: string = '2026-11-15'): string {
+const OFFICIAL_X_URL = ((import.meta as ImportMeta & { env?: Record<string, string | undefined> }).env?.VITE_OFFICIAL_X_URL || '').trim();
+const ORGANIZATION_SAME_AS = OFFICIAL_X_URL
+  ? ['https://lin.ee/Z70RRKH', OFFICIAL_X_URL]
+  : ['https://lin.ee/Z70RRKH'];
+
+export function getIsoLastUpdated(fallback: string = '2026-12-08'): string {
   if (typeof __BUILD_DATE_ISO__ !== 'undefined' && __BUILD_DATE_ISO__) {
     return __BUILD_DATE_ISO__;
   }
@@ -309,7 +314,7 @@ export function updatePageSeo(config: SeoConfig) {
               url: 'https://lin.ee/Z70RRKH',
               availableLanguage: ['Japanese']
             },
-            sameAs: ['https://lin.ee/Z70RRKH']
+            sameAs: ORGANIZATION_SAME_AS
           }
         ]
       });

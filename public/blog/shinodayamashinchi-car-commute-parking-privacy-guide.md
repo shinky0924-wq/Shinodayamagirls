@@ -43,15 +43,11 @@ A. ご利用いただく場所や時間帯（昼部・夜部）によってご�
 
 ご家族やパートナーに知られずに働く細かい工夫は、[実家暮らし・同棲中の身バレ対策まとめ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-privacy-guide)でも詳しくご紹介しています。
 
-## まとめ：車通勤でナンバーや車種から身バレしないの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - マイカー通勤は可能で、通りから離れた案内駐車スペース利用により店先で人目につきにくい工夫あり
 - 身バレ防止にはカーナビ履歴・ETC明細・コインパーキング領収書・ドライブレコーダー設定の確認が重要
 - 終電後まで働きたい方は車通勤、共有車しかなく駅前リスクを避けたい方は電車と使い分けがおすすめ
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[週1日からの自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[顔出しなし・送迎対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)もあわせてご覧いただくと判断しやすくなります。
 
@@ -67,4 +63,4 @@ A. ご利用いただく場所や時間帯（昼部・夜部）によってご�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

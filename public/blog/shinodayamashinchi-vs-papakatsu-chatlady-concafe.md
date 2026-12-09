@@ -45,15 +45,11 @@ A. はい、他業種とのスケジュールが重ならなければ掛け持�
 
 さらに他業種との詳細な比較項目を確認したい方は、[6業種・11項目徹底比較ガイド](https://osaka-shinodayamashinchi-recruit.com/compare)や、[経験者からの乗り換え解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-transition-from-other-nightwork)、[安心安全ガイド](https://osaka-shinodayamashinchi-recruit.com/safety)もあわせてご参照ください。
 
-## まとめ：パパ活・チャットレディ・コンカフェと信太山新地を比較の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：パパ活・チャットレディ・コンカフェと信太山新地を比較の確認ポイント
 
 - ドタキャン・未払い・値切りリスク：パパ活では待ち合わせ直前のドタキャンや「あとで振り込む」といった未払い詐欺が起きても自己責任。
 - ネット上に映像が残らない安心感：チャットや配信はどうしてもカメラに姿が映り、悪質な視聴者に画面録画（スクショ）をネット拡散されるリスクをゼロにできません。
-- 時給と拘束時間：コンカフェの時給は概ね1,200円〜2,000円前後が多く、月30万円以上貯めるには週5〜6日の長時間立ち仕事が必要になります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 時給と拘束時間：コンカフェの時給は概ね1,200円〜2,000円前後が多く、月30万円以上貯めるには週5〜6日の長時間立ち仕事が必要になります
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[高収入・報酬重視ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[採用担当スタッフの本音回答](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
 
@@ -69,4 +65,4 @@ A. はい、他業種とのスケジュールが重ならなければ掛け持�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

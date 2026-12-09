@@ -38,15 +38,11 @@ A. はい、可能です！見学のみのご来訪でも、待機スペース�
 
 待機所内の持ち物や1日の具体的な流れについては、[待機所のリアルと持ち物ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality)や[1日の仕事の流れシミュレーション](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-flow-simulation)もあわせてご参照ください。
 
-## まとめ：信太山新地の「スタンド待機」と「旅館待機」は何が違うの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地のスタンド待機と旅館待機は何が違うの確認ポイント
 
 - 雰囲気と快適さ：ソファ・テーブル・メイク直しスペース・エアコン・Wi-Fiなどが整った綺麗な部屋で過ごせるため、オンとオフの気持ちを切り替えやすいのが特徴です
 - 移動が一切ゼロ：外に出る必要がないため、冬場の寒さや雨天の移動ストレスがなく、人目（通行人）を気にする瞬間もさらに減らせます
-- 回転の機会：待機拠点として複数の案内枠・グループ店舗と連携して順番が回る仕組みの場合、来客タイミングに合わせて安定した案内を受けやすいメリットがあります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 回転の機会：待機拠点として複数の案内枠・グループ店舗と連携して順番が回る仕組みの場合、来客タイミングに合わせて安定した案内を受けやすいメリットがあります
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)をあわせてチェックしてみてください。
 
@@ -62,4 +58,4 @@ A. はい、可能です！見学のみのご来訪でも、待機スペース�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

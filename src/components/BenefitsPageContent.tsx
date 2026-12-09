@@ -250,7 +250,7 @@ export default function BenefitsPageContent({
               <tr className="hover:bg-rose-50/30">
                 <th scope="row" className="py-2.5 px-3.5 font-bold text-zinc-900 text-left">1コース時間</th>
                 <td className="py-2.5 px-3.5 font-bold text-rose-700 bg-rose-50/20">
-                  ◎ 最短15分〜（時給1万円保証制度あり・規定条件）
+                  ◎ 最短15分〜（15分3,800円〜・即日全額日払い）
                 </td>
                 <td className="py-2.5 px-3.5 text-zinc-600">◯ 最短15分〜20分</td>
                 <td className="py-2.5 px-3.5 text-zinc-600">◯ 最短20分〜30分</td>

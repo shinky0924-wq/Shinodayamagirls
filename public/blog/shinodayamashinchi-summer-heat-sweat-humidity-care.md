@@ -36,15 +36,11 @@ A. シャワー設備や清潔なタオル・シート類が整っているほ�
 
 清潔感ケアや和装・衣装サイズの詳しい選び方は、[黒ずみ・汗・体臭の清潔感ケアガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-skin-tone-odor-hygiene-care)や[仕事衣装サイズ＆レンタルガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-costume-sizes-rental-guide)もあわせてご確認ください。
 
-## まとめ：夏の信太山新地は暑いの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：夏の信太山新地は暑いの確認ポイント
 
 - 外の通りで座って待たず冷房の効いた室内待機のため、真夏でも涼しく体力を温存できる
 - JR信太山駅徒歩約5分の移動後にさっと使える無香料ボディシートと替えインナーが必須アイテム
-- 浴衣・ワンピースの無料レンタルは清潔に洗濯管理されており汗ジミや洗濯の手間がかからない（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 浴衣・ワンピースの無料レンタルは清潔に洗濯管理されており汗ジミや洗濯の手間がかからない（※対象条件は要事前確認）
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフへの相談案内](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)の案内ページも参考になります。
 
@@ -60,4 +56,4 @@ A. シャワー設備や清潔なタオル・シート類が整っているほ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -39,15 +39,11 @@ A. はい！本名とは全く関係のないお好きな源氏名を自由に�
 ### Q. 通勤時に知人と会わないか心配な場合、どんな配慮がありますか？
 A. JR信太山駅周辺での送迎相談や専用駐車場のご利用など、人目を避けて安全に通勤できる方法も事前に個別でご案内できます。
 
-## まとめ：Instagram・TikTokの鍵アカウント運用とお顔非公開徹の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - Webサイト・SNS・店先への顔写真やプロフィール掲載は一切なくネット上に痕跡が残らない
 - Instagram・TikTok利用時の位置情報オフやサブ垢・鍵アカウント運用の注意点も解説
 - スマホの撮影・録音禁止ルールが徹底されているためお客様に無断で撮られる心配もなし
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -63,4 +59,4 @@ A. JR信太山駅周辺での送迎相談や専用駐車場のご利用など、
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

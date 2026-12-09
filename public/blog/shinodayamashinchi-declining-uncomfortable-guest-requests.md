@@ -38,15 +38,11 @@ A. はい。お帰りになったあとスタッフへ伝えていただけれ�
 
 衛生・安全基準やトラブル時の対応については、[衛生・ゴム着用・安全ルールの解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-rules-hygiene-safety-standards)や[緊急時の仲居サポート・NG客対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety)もあわせてご確認ください。
 
-## まとめ：「イヤなことや無理なお願いをされたらどうしよう…」お部屋で自分のの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - ゴムなしの強要やルール外の要求、痛みを伴う行為などはお店の規定として明確に禁止されており断って当然です
 - 「お店のルールで絶対にダメなんです」「お姉さんに怒られちゃうのでごめんなさい」とお店のせいにして断ると気まずくなりにくいです
-- 万が一しつこいお客様がいた場合は、すぐ仲居さんやスタッフへSOSを出せば即時フォローや以降の出禁・NG対応を行います（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 万が一しつこいお客様がいた場合は、すぐ仲居さんやスタッフへSOSを出せば即時フォローや以降の出禁・NG対応を行います
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -62,4 +58,4 @@ A. はい。お帰りになったあとスタッフへ伝えていただけれ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

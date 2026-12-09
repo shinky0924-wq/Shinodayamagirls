@@ -36,15 +36,11 @@ A. はい、最初は3〜4時間程度の短時間から始めて体力や空気
 
 初日の具体的なタイムスケジュールは、[初出勤1日全スケジュール](https://osaka-shinodayamashinchi-recruit.com/blog/first-day-at-shinodayamashinchi-schedule-flow)や[女性スタッフへの相談ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-staff-gender-support-environment)もあわせてご参照ください。
 
-## まとめ：初日は頑張れたけど「2回目・1週間目」が不安…仕事に慣れるまでのの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 1〜2回目（初日〜2日目）：場所と動線を覚える時期：JR信太山駅からの道のり、待機室・更衣室・お手洗いの位置、仲居さんへの挨拶がスムーズにできれば最初は十分です。
 - 暇な曜日でも凹まない：平日の昼間や雨の日は全体のお客様数が落ち着くこともあるため、「今日は本を読みながら当店独自の時給・最低保証条件や環境の確認をする日」と割り切る
 - 時間帯を少し変えてみる：昼が静かな日は次回少し遅めの夕方にシフトをずらしてみるなど、スタッフと相談しながら当たりやすい時間帯を探せます
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
 
@@ -60,4 +56,4 @@ A. はい、最初は3〜4時間程度の短時間から始めて体力や空気
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

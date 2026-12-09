@@ -17,9 +17,9 @@
 
 - 基本のコース単価とバック率：信太山ガールズでは15分3,800円〜・30分7,600円〜・45分11,400円〜・60分15,200円〜（売上50%バック）を基準に、退勤時に全額現金日払いでお渡ししています。
 - 天引き・引かれものの有無：外部スカウトを介さないお店直接募集のため紹介手数料の中抜きはなく、衣装レンタル代・雑費・待機料などの店舗側天引きは0円です。
-- 保証とお祝い金の詳細条件：最低時給10,000円保証や待機日給保証、期間限定の一律10万円入店お祝い金がある場合は、規定出勤日数・時間帯・対象期間など適用条件を事前に必ず書面またはLINEで確認してください。
+- 保証とお祝い金の詳細条件：時給保証・待機日給保証（実施有無・規定条件は要事前確認）、期間限定の一律10万円入店お祝い金がある場合は、規定出勤日数・時間帯・対象期間など適用条件を事前に必ず書面またはLINEで確認してください。
 
-保証制度や手取りの仕組みの詳細は、[保証制度の適用条件](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)と[給料・待遇ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)でも確認できます。
+保証制度や手取りの仕組みの詳細は、[保証制度の確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)と[給料・待遇ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)でも確認できます。
 
 ## 2. 集客の実態：新規客・リピーターと時間帯別の稼働バランス
 
@@ -72,4 +72,4 @@ A. いいえ、信太山ガールズはお店直接募集のため、スカウ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

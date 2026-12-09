@@ -39,15 +39,11 @@ A. はい、可能です！ご自身の都合に合わせて「15時〜20時」�
 
 昼シフトの詳しい特徴や深夜送りの体制については、[昼勤務が人気の理由](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-daytime-shift-advantage)や[深夜の帰宅・安全対策](https://osaka-shinodayamashinchi-recruit.com/blog/night-shift-taxi-pickup-safety-system)もあわせてあわせて確認しておくと判断しやすくなります。
 
-## まとめ：信太山新地の「昼の部」と「夜の部」徹底比較の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地の昼の部と夜の部徹底比較の確認ポイント
 
 - 主な客層：平日の休日利用の方、営業回りや自営業の方、年配・シニア層の常連客など。
 - 主な客層：仕事終わりのサラリーマンや会社員、20代〜40代の働き盛り層、週末に遊びに来るお客様など幅広い客層。特に19時〜22時台は街全体が活気づきます
-- 在籍女性と競合環境：主婦・ママさん・実家暮らし・夜更かしが苦手な女性が多く活躍（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 在籍女性と競合環境：主婦・ママさん・実家暮らし・夜更かしが苦手な女性が多く活躍
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -63,4 +59,4 @@ A. はい、可能です！ご自身の都合に合わせて「15時〜20時」�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

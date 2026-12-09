@@ -35,15 +35,11 @@ A. 交通費サポートは原則としてご本人の移動費（新幹線・�
 
 スーツケース1つに収める持ち物リストや出稼ぎ生活の詳細は、[新幹線・夜行バスで行く短期出稼ぎの持ち物](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shinkansen-nightbus-ekasegi-packing)や[出稼ぎ生活と持ち物のリアルガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dormitory-dekasegi-packing)もあわせてあわせて確認しておくと判断しやすくなります。
 
-## まとめ：「出稼ぎの荷物、事前に宅配便で寮や営業所へ送ってもいいの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 店舗に仕事着やタオルが揃っているため、実は1〜2週間の出稼ぎでも機内持ち込みサイズ（30〜40L）のスーツケース1つで足ります
 - どうしても荷物が多い冬場などは、近くの宅配便営業所止めやコンビニ受取を使うと新幹線・夜行バスの乗り換えが劇的にラクになります
-- 帰り道にお土産や買った服が増えた場合も、最終日にコンビニや営業所から自宅へ元払いで送れば身軽に帰宅できます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 帰り道にお土産や買った服が増えた場合も、最終日にコンビニや営業所から自宅へ元払いで送れば身軽に帰宅できます
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[短時間・短期バイトガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -59,4 +55,4 @@ A. 交通費サポートは原則としてご本人の移動費（新幹線・�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -41,7 +41,7 @@ export default function RequirementsPageContent({
   const requirementsFaqs = [
     {
       q: '応募資格は何歳からですか？',
-      a: '満20歳以上の女性です。法令および組合規約に基づき20歳未満（未成年・高校生）の方はご応募いただけません。20代・30代の方まで幅広くご活躍いただけます。'
+      a: '満20歳以上の女性です。法令および組合規約に基づき20歳未満（未成年・高校生）の方はご応募いただけません。20代・30代・40代の方まで幅広くご相談いただけます。'
     },
     {
       q: '未経験でも応募できますか？',
@@ -102,9 +102,8 @@ export default function RequirementsPageContent({
             <p className="text-sm sm:text-base md:text-lg font-bold text-[#D8175D] mb-4 leading-snug">
               応募前に、知りたい条件をすべて確認。
             </p>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              応募資格・お給料・勤務時間・待遇など、当店の募集条件を分かりやすくまとめています。<br className="hidden sm:inline" />
-              働き方や給与について分からないことがあれば、応募前にLINEからご確認いただけます。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】応募資格は満20歳以上の女性（20歳未満・高校生不可／20代〜40代相談可）で、未経験・短期バイト・Wワークも応募可能です。勤務地は大阪府和泉市（JR信太山駅徒歩約5分）、10:00〜24:00の自由出勤制（毎月20日一斉定休）、履歴書不要で顔写真付き公的身分証1点のみで面接できます。
             </p>
 
             {/* CTAボタン */}

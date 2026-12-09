@@ -39,15 +39,11 @@ A. お給料からの天引きはありませんので、ご自身にかかる�
 
 実際の雑費ゼロの内訳や、借金返済・卒業の現実プランについては、[「15分3,800円〜」の手取りとリアルなお金の話](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-real-take-home-pay-expenses)や[卒業プラン・資金管理ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-graduation-dayjob-exit-plan)もあわせてご確認ください。
 
-## まとめ：「半年で50万・100万円貯めたい」なら週何日・何時間の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：半年で50万・100万円貯めたいなら週何日・何時間の確認ポイント
 
 - 週1〜2回の昼・夜パートペースなら半年で50万円、週2〜3回や長期休み集中なら半年で100万円が現実圏
 - 天引きゼロ＆現金手渡しのため、目標額に合わせて昼職で生活費を賄いながら稼ぎを貯金へ回しやすい
-- 退勤即ATMで8〜9割を貯金口座へ移す「お財布に残さないルール」で、稼げたのに消える失敗を防ぐ（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
+- 退勤即ATMで8〜9割を貯金口座へ移す「お財布に残さないルール」で、稼げたのに消える失敗を防ぐ
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -63,4 +59,4 @@ A. お給料からの天引きはありませんので、ご自身にかかる�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -40,15 +40,11 @@ A. ありません。宣材写真の撮影やパネル掲載はなく、一般�
 
 待機所での待機方法やSNS運用ルールについては、[待機所のリアル解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality)や[SNS身バレ防止対策ルール](https://osaka-shinodayamashinchi-recruit.com/blog/sns-privacy-protection-rules)もあわせてご参照ください。
 
-## まとめ：宣材写真撮影・パネル掲載・写メ日記は一切なしの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 入店前の「宣材写真撮影（ヘアメイクしてスタジオ撮影）」は完全にゼロ
 - 検索エンジンで自分の源氏名や特徴を検索されても、過去の在籍ページや掲示板スレッドが紐づきにくい
-- お店の公式サイト・ポータルサイトに「在籍キャスト一覧」「身長・スリーサイズ・年齢」が載らない（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- お店の公式サイト・ポータルサイトに「在籍キャスト一覧」「身長・スリーサイズ・年齢」が載らない
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -64,4 +60,4 @@ A. ありません。宣材写真の撮影やパネル掲載はなく、一般�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

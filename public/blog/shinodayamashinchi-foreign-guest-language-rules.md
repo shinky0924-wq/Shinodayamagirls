@@ -47,15 +47,11 @@ A. はい、もちろんです。不安に感じる点や対応が難しい客�
 
 客層や安全警備体制・NG時のフォロー方法については、[信太山新地の客層と安全対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-customer-demographics-types)や、[接客範囲と仲居のフォロー体制](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-service-scope-rules-guide)、[安全対策ページ](https://osaka-shinodayamashinchi-recruit.com/safety)もあわせてご参照ください。
 
-## まとめ：信太山新地に外国人のお客様は来るの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地に外国人のお客様は来るの確認ポイント
 
 - 来客の大半が日本人の常連様・サラリーマン・紳士層：平日の昼間や夕方・週末ともに、地域のルールを熟知した日本のお客様が中心です
 - 日本語・ルール理解が不十分な場合：受付の仲居さん・店舗スタッフの判断で丁寧に（トラブル防止のため）ご案内をお断りする店舗が一般的です
-- 泥酔しているお客様や高圧的なお客様を受付段階で断っているか（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 泥酔しているお客様や高圧的なお客様を受付段階で断っているか
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -71,4 +67,4 @@ A. はい、もちろんです。不安に感じる点や対応が難しい客�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

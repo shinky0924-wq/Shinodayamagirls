@@ -51,15 +51,11 @@ A. 通路や出入り口など共有部分の安全管理体制を整えてい�
 
 安全体制や身バレ対策の全体像は、[安心安全・身バレ対策ページ](https://osaka-shinodayamashinchi-recruit.com/safety)や、[JR信太山駅・車通勤の安心動線ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-access-car-commute-guide)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：出待ち・連絡先交換・ストーカーが怖い…信太山新地のセキュリティとの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 外から顔と待機場所が見えない：待機所（スタンドまたは旅館）の中で待機するため、通るだけの通行人や冷やかしの人に顔・出勤タイミングを知られません
 - LINEや連絡先を聞かれたら：「ごめんなさい、お店全体で連絡先の交換は絶対禁止になっていて、バレると私がここで働けなくなっちゃうんです」と優しく伝える
-- 退勤時は私服に着替え、マスクや眼鏡・羽織りで印象を変える（仕事用衣装のまま外へ出ることはありません）（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 退勤時は私服に着替え、マスクや眼鏡・羽織りで印象を変える（仕事用衣装のまま外へ出ることはありません）
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -75,4 +71,4 @@ A. 通路や出入り口など共有部分の安全管理体制を整えてい�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -40,15 +40,11 @@ A. 慣れるまでは15分の方が気力も体力もペースを掴みやすい
 
 もっと詳しいNG基準や所作については、[接客NGラインと仲居サポート](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-service-scope-rules-guide)や[お出迎え・お見送りのコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-welcome-sendoff-hospitality)もあわせてご確認ください。
 
-## まとめ：入室から退室までの15分間、実際にお部屋の中で何をするのの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 入室〜挨拶〜衛生準備〜時間管理〜お見送りまで、15分間のお部屋での流れを時系列で具体的にイメージ化
 - 仲居スタッフが近くでタイマー管理と待機を行っており、ルール外の要求時はすぐ呼び出して交代可能
-- 長い雑談を頑張る必要はなく、最初の笑顔と清潔な所作ができれば未経験でも1〜2回で慣れやすい（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 長い雑談を頑張る必要はなく、最初の笑顔と清潔な所作ができれば未経験でも1〜2回で慣れやすい
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタート安心ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[他業種との仕事内容比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -64,4 +60,4 @@ A. 慣れるまでは15分の方が気力も体力もペースを掴みやすい
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

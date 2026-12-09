@@ -60,15 +60,11 @@ A. はい、過去の職場で無理な待機やノルマ・人間関係に悩�
 
 他業種との違いやお店選びの注意点は、[他業種との比較ガイド](https://osaka-shinodayamashinchi-recruit.com/compare)や、[【信太山新地の半年ルールと直営店選びのチェックリスト】](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-shop-choice)もあわせてご参照ください。
 
-## まとめ：信太山新地 vs 飛田新地・松島新地の事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：信太山新地 vs 飛田新地・松島新地の確認ポイント
 
 - 信太山新地：通りから外に座る顔出し待機なし。屋内の「待機所（スタンドまたは旅館）」でスマホ等を見ながら自分のペースで待機可能
 - 街の雰囲気：飛田・松島は観光客や冷やかし客の通り抜けも多い繁華街近接エリア。
-- 「通りに座って通行人に顔を見られるのはどうしても抵抗がある」という方（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
+- 「通りに座って通行人に顔を見られるのはどうしても抵抗がある」という方
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[まずは相談・条件比較ガイド](https://osaka-shinodayamashinchi-recruit.com/types/consultation)や[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)の案内ページも参考になります。
 
@@ -84,4 +80,4 @@ A. はい、過去の職場で無理な待機やノルマ・人間関係に悩�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

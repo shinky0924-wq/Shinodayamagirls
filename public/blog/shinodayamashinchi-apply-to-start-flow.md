@@ -37,15 +37,11 @@ A. 満20歳以上で顔写真付き身分証の原本をお持ちであれば、
 
 面接・見学のみのご相談や応募資格の詳細は、[見学だけの相談・応募ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-visit-only-consultation-guide)や[応募資格・必要書類ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-20-japanese-nationality-eligibility)もあわせてご参照ください。
 
-## まとめ：信太山新地で働くにはの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地で働くにはの確認ポイント
 
 - 応募から勤務開始までは「①LINE問い合わせ・質問 ②面接・見学予約 ③当日面談と条件確認 ④納得したうえで体験・勤務開始」の4段階です
 - 問い合わせや面接の時点では「話を聞くだけ」「見学して持ち帰って検討する」ことも自由で、その場での勤務強要はありません
 - 勤務を始める前にお給料率（50%バック）・天引きの有無・保証やお祝い金の適用条件・シフトルールをすべて確認しておけます
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)もあわせてご覧いただくと判断しやすくなります。
 
@@ -61,4 +57,4 @@ A. 満20歳以上で顔写真付き身分証の原本をお持ちであれば、
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

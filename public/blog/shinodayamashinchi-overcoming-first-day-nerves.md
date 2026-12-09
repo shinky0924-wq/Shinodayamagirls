@@ -33,15 +33,11 @@ A. 初めての方はまず雰囲気に慣れるためにも、短いコース�
 
 体験入店のみのお給料や面接・相談体制については、[体験入店だけの日払いルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-trial-shift-same-day-pay-rules)や[スタッフの男女比・サポート体制ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-staff-gender-support-environment)もあわせてお読みください。
 
-## まとめ：「初日のドアを開ける瞬間が一番怖い…」体験入店当日の緊張をやわらの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 一番緊張するのはお店に入るまでの移動中だけで、着替えて待機室に座ると「思ったより普通で静か」と落ち着く方が大半です
 - 初日は最初から何時間も頑張ろうとせず、まず「見学と説明＋1〜2名だけ様子を見る」つもりで来ると気がラクになります
-- 緊張で表情が硬くなりそうなときは「まだ今日が初めてで…」と素直に伝えるだけでお客様も優しく接してくれやすくなります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 緊張で表情が硬くなりそうなときは「まだ今日が初めてで…」と素直に伝えるだけでお客様も優しく接してくれやすくなります
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
 
@@ -57,4 +53,4 @@ A. 初めての方はまず雰囲気に慣れるためにも、短いコース�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

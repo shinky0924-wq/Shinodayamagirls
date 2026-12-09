@@ -42,15 +42,11 @@ A. 「組合とお店の決まりで、後ろ姿や声だけの録音も絶対�
 
 連絡先交換禁止やストーカー・出待ち対策、館内の安全ルールについては、[出待ち・ストーカー対策と防犯ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-contact-stalker-security)や、[旅館営業の仕組みと安全基準](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-legality-safety-compliance-guide)、[安心安全ページ](https://osaka-shinodayamashinchi-recruit.com/safety)もあわせてご参照ください。
 
-## まとめ：信太山新地の盗撮・隠しカメラ・録音対策はどうなってるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地の盗撮・隠しカメラ・録音対策はどうなってるの確認ポイント
 
 - お部屋は旅館側が管理：客室を常に店舗・仲居さんが管理しているため、入室前の備品配置や見慣れない不審物・充電器類がないか毎組の清掃時にチェックされます
 - お客様の手荷物・スマホの位置：お客様の上着やバッグが不自然にベッド側を向いて開いていないか、スマホ画面が点灯したまま立てかけられていないかをさりげなく確認する
 - 即時の接客中断・返金なし退店措置：ルール違反が判明した時点で即座にスタッフ・仲居さんが間に入り、データ消去の確認や出入り禁止措置を行います
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -66,4 +62,4 @@ A. 「組合とお店の決まりで、後ろ姿や声だけの録音も絶対�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

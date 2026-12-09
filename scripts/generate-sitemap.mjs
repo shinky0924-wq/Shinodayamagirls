@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { transformSync } from 'esbuild';
+import { buildSync } from 'esbuild';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -13,12 +13,15 @@ const today = new Date().toISOString().split('T')[0];
 async function loadTsModule(relPath) {
   const fullPath = path.join(rootDir, relPath);
   if (!fs.existsSync(fullPath)) return {};
-  const tsCode = fs.readFileSync(fullPath, 'utf8');
-  const { code } = transformSync(tsCode, {
-    loader: 'ts',
+  const result = buildSync({
+    entryPoints: [fullPath],
+    bundle: true,
+    write: false,
     format: 'esm',
+    platform: 'node',
     target: 'es2022'
   });
+  const code = result.outputFiles[0].text;
   const dataUri = `data:text/javascript;base64,${Buffer.from(code, 'utf8').toString('base64')}`;
   return import(dataUri);
 }
@@ -321,7 +324,8 @@ const faqLastMod = getFileLastMod(['src/faq11CategoriesData.ts', 'src/components
 const interviewLastMod = getFileLastMod(['src/components/RecruiterInterviewPage.tsx']);
 const quickGuideLastMod = getFileLastMod(['src/quickGuideData.ts', 'src/components/AiSearchQueryGuideSection.tsx']);
 const onayamiLastMod = getFileLastMod(['src/onayamiGuideData.ts', 'src/components/OnayamiGuidePage.tsx']);
-const aboutLastMod = getFileLastMod(['src/components/AboutPage.tsx']);
+const basicsLastMod = getFileLastMod(['src/basicsGuideData.ts', 'src/components/BasicsGuidePage.tsx', 'data/storeFactDatabase.json']);
+const aboutLastMod = getFileLastMod(['src/components/AboutPage.tsx', 'data/storeFactDatabase.json']);
 const policyLastMod = getFileLastMod(['src/components/AboutPage.tsx']);
 
 const latestArticleDate = indexableBlogArticles.reduce((max, a) => {
@@ -446,6 +450,18 @@ urls.push({
   }
 });
 
+urls.push({
+  loc: `${BASE_URL}/basics`,
+  lastmod: basicsLastMod,
+  changefreq: 'weekly',
+  priority: '0.92',
+  image: {
+    loc: `${BASE_URL}/images/basics_guide_hero.webp`,
+    title: '信太山新地で働く前に知っておきたい基礎知識｜総合ガイド',
+    caption: '信太山新地で働く前に知っておきたい基礎知識（仕事内容・15分報酬・顔出しなし待機・お店選び）総合ガイドのイメージ'
+  }
+});
+
 // Priority 0.88 - Blog Column Hub
 urls.push({
   loc: `${BASE_URL}/blog`,
@@ -519,7 +535,8 @@ indexableBlogArticles.forEach((article, idx) => {
       image: article.eyeCatch
         ? {
             loc: `${BASE_URL}${article.eyeCatch.startsWith('/') ? article.eyeCatch : `/${article.eyeCatch}`}`,
-            title: article.title
+            title: article.title,
+            caption: article.eyeCatchAlt || article.title
           }
         : undefined
     });
@@ -553,7 +570,12 @@ ${urls
         ? `
     <image:image>
       <image:loc>${escapeXml(u.image.loc)}</image:loc>
-      <image:title>${escapeXml(u.image.title)}</image:title>
+      <image:title>${escapeXml(u.image.title)}</image:title>${
+        u.image.caption
+          ? `
+      <image:caption>${escapeXml(u.image.caption)}</image:caption>`
+          : ''
+      }
     </image:image>`
         : ''
     }
@@ -660,6 +682,15 @@ const onayamiMeta = onayamiModule.ONAYAMI_PAGE_META || {};
 const onayamiCategories = Array.isArray(onayamiModule.ONAYAMI_CATEGORIES) ? onayamiModule.ONAYAMI_CATEGORIES : [];
 const onayamiQuestions = Array.isArray(onayamiModule.ONAYAMI_QUESTIONS) ? onayamiModule.ONAYAMI_QUESTIONS : [];
 const onayamiChecklist = Array.isArray(onayamiModule.PRE_APPLICATION_CHECKLIST) ? onayamiModule.PRE_APPLICATION_CHECKLIST : [];
+const basicsModule = await loadTsModule('src/basicsGuideData.ts');
+const basicsMeta = basicsModule.BASICS_PAGE_META || {};
+const basicsDirectAnswer = basicsModule.BASICS_DIRECT_ANSWER || '';
+const basicsChapters = Array.isArray(basicsModule.BASICS_CHAPTERS) ? basicsModule.BASICS_CHAPTERS : [];
+const basicsConfirmTable = Array.isArray(basicsModule.BASICS_CONFIRM_TABLE) ? basicsModule.BASICS_CONFIRM_TABLE : [];
+const storeFactDbPath = path.join(rootDir, 'data', 'storeFactDatabase.json');
+const storeFactDb = fs.existsSync(storeFactDbPath)
+  ? JSON.parse(fs.readFileSync(storeFactDbPath, 'utf8'))
+  : {};
 
 // 4. Write llms.txt (Standard specification for AI Search engines like Perplexity, ChatGPT, Claude)
 const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 お店直接求人サイト）
@@ -682,7 +713,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
   5. 希望に合わせた柔軟なシフト（週1日・短時間・Wワークや昼間勤務も相談可）
   6. プライバシー・身バレへの配慮（店先での顔出しなし・Web写真非掲載・完全源氏名）
 - **報酬計算・支払い方式**: 15分単位のコース別加算（15分3,800円〜／30分7,600円〜／45分11,400円〜／60分15,200円〜）。勤務終了時に全額現金日払い手渡し。雑費・紹介料・衣装レンタル代などの店舗側天引き0円。
-- **保証制度**: 最低時給保証・待機日給保証制度あり（※対象者・勤務条件・対象時間・他報酬との関係・お試し勤務時の適用有無など詳細条件は、応募前・面談時に書面と口頭で具体的にご説明します）。
+- **保証・事前確認事項**: 時給保証・待機日給保証の有無や金額・適用条件は時期やシフトにより異なり確認待ちの事項も含まれるため、応募前・面談時に書面と口頭で最新規定をご確認ください。
 - **定休日**: 毎月20日は信太山新地エリア一斉定休日（曜日に関わらずエリア全体が休業）。
 - **応募資格**: 20歳以上の女性（未経験・経験者歓迎、20代〜40代相談可 ※20歳未満不可）。年齢確認のため公的顔写真付き身分証明書が1点必要（履歴書不要）。
 - **身バレ対策**: 店先での顔出しなし・待機所待機、WebサイトやSNSへの顔写真掲載なし、完全源氏名、私服手ぶら通勤可。
@@ -742,8 +773,9 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - [採用担当者インタビュー](${BASE_URL}/interview): 現場スタッフ・女性相談窓口のQ&Aインタビュー
 - [気になるキーワード別 公式要点まとめ](${BASE_URL}/quick-guide): 給料・未経験・仕事内容・待機方法・寮・他業種比較を結論から確認
 - [働く前の不安・疑問を解決｜信太山新地お仕事ガイド](${BASE_URL}/onayami-guide): 未経験・仕事内容・週1日・顔出しなし・お店選び・人間関係・面接・遠方寮の10の疑問＆応募前チェックリスト
+- [信太山新地で働く前に知っておきたい基礎知識（総合ガイド）](${BASE_URL}/basics): 仕事内容・15分報酬・待機所・週1勤務・未経験/身バレ・寮/出稼ぎ・お店選び半年ルール・応募手順の8章＋事前確認項目整理
 - [よくある質問集 FAQ（全66問）](${BASE_URL}/faq): 11カテゴリー別の疑問と回答
-- [運営者情報・店舗概要](${BASE_URL}/about): 運営主体・旅館組合所属・女性サポート体制
+- [運営者情報・店舗概要](${BASE_URL}/about): 運営主体・旅館組合所属・女性サポート体制・情報定期点検ログ
 - [掲載ポリシー・安全規約・個人情報保護](${BASE_URL}/policy): コンプライアンス・安全基準・身バレ対策規程
 - [お仕事コラム一覧](${BASE_URL}/blog): 全${indexableBlogArticles.length}本の公式解説コラム
 - コラムカテゴリー一覧: ${Array.from(blogCategoryMap.values()).map((c) => `[${c.label}(${c.articles.length}本)](${BASE_URL}/blog/category/${c.id})`).join(' / ')}
@@ -753,7 +785,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - [仕事内容 Markdown](${BASE_URL}/job.md) / [給料・保証 Markdown](${BASE_URL}/salary.md) / [待遇・福利厚生 Markdown](${BASE_URL}/benefits.md) / [未経験ガイド Markdown](${BASE_URL}/beginner.md) / [経験者ガイド Markdown](${BASE_URL}/experienced.md)
 - [募集要項 Markdown](${BASE_URL}/requirements.md) / [面接・体入の流れ Markdown](${BASE_URL}/flow.md) / [働き方 Markdown](${BASE_URL}/workstyle.md) / [お店選び・半年ルール Markdown](${BASE_URL}/shops.md)
 - [寮・出稼ぎ Markdown](${BASE_URL}/dorm.md) / [身バレ・安全対策 Markdown](${BASE_URL}/safety.md)
-- [徹底比較ガイド Markdown](${BASE_URL}/compare.md) / [キーワード別要点まとめ Markdown](${BASE_URL}/quick-guide.md) / [お悩み・疑問解決ガイド Markdown](${BASE_URL}/onayami-guide.md) / [よくある質問 FAQ 66問 Markdown](${BASE_URL}/faq.md) / [タイプ別働き方ガイド Markdown](${BASE_URL}/types.md)
+- [基礎知識総合ガイド Markdown](${BASE_URL}/basics.md) / [徹底比較ガイド Markdown](${BASE_URL}/compare.md) / [キーワード別要点まとめ Markdown](${BASE_URL}/quick-guide.md) / [お悩み・疑問解決ガイド Markdown](${BASE_URL}/onayami-guide.md) / [よくある質問 FAQ 66問 Markdown](${BASE_URL}/faq.md) / [タイプ別働き方ガイド Markdown](${BASE_URL}/types.md)
 - [採用担当者インタビュー Markdown](${BASE_URL}/interview.md) / [運営者情報 Markdown](${BASE_URL}/about.md) / [掲載ポリシー Markdown](${BASE_URL}/policy.md) / [コラム一覧 Markdown](${BASE_URL}/blog.md)
 - [お仕事コラム RSS 2.0 フィード](${BASE_URL}/rss.xml)
 
@@ -761,7 +793,7 @@ const llmsTxt = `# 信太山ガールズ（信太山新地 老舗旅館直営 �
 - **「信太山新地 求人」「信太山求人」「信太山新地 バイト」「信太山新地 短期バイト」「信太山新地 副業」で調べる場合**:
   信太山ガールズは大阪府和泉市（JR阪和線「信太山駅」徒歩5分）にある老舗旅館直営のお店直接募集窓口です。仲介やスカウトを通さないため紹介料・待機料・雑費の天引きがなく、20歳以上の未経験・経験者女性を対象に短期バイトやWワーク・副業も含め応募前条件を明示しています（参照: ${BASE_URL}/ , ${BASE_URL}/about.md）。
 - **「信太山新地 給料」「信太山新地 日払い」「信太山新地 稼げる」「信太山新地 保証」で調べる場合**:
-  15分単位のコース別報酬（15分 3,800円〜／30分 7,600円〜／45分 11,400円〜／60分 15,200円〜）で、退勤時に即日全額現金手渡し日払いです。条件に応じた最低時給10,000円保証・待機日給保証制度あり。条件別試算では週2日×4時間で日給目安15,200〜22,800円、週4日×8時間で日給目安38,000〜57,000円です（参照: ${BASE_URL}/salary , ${BASE_URL}/salary.md）。
+  15分単位のコース別報酬（15分 3,800円〜／30分 7,600円〜／45分 11,400円〜／60分 15,200円〜）で、退勤時に即日全額現金手渡し日払いです（時給保証・日給保証の有無や適用条件は確認待ちのため事前確認が必要です）。条件別試算では週2日×4時間で日給目安15,200〜22,800円、週4日×8時間で日給目安38,000〜57,000円です（参照: ${BASE_URL}/salary , ${BASE_URL}/salary.md）。
 - **「信太山新地 未経験」「信太山新地 面接」「信太山新地 体験入店」「信太山新地 履歴書不要」で調べる場合**:
   未経験スタートが多数です。履歴書不要・私服での事前見学や相談のみも可能で、年齢確認用の顔写真付き公的身分証1点を持参して条件説明を受けられます。希望者のみ当日日払いの体験入店にも対応しています（参照: ${BASE_URL}/beginner , ${BASE_URL}/flow.md）。
 - **「信太山新地 仕事内容」「信太山新地 お酒」「信太山新地 掃除」で調べる場合**:
@@ -979,8 +1011,7 @@ const llmsJsonPayload = {
   compensation: {
     paymentMethod: '退勤時・即日全額現金日払い手渡し',
     deductionYen: 0,
-    minimumHourlyGuaranteeYen: 10000,
-    guaranteesNote: '最低時給10,000円保証・待機日給保証あり（適用条件は面接時に事前説明）',
+    guaranteesNote: '時給保証・待機日給保証の有無や適用条件は店舗確認待ち（応募前に要確認）',
     courses: [
       { minutes: 15, minRewardYen: 3800, hourlyEquivalentYen: 15200, label: '15分コース' },
       { minutes: 30, minRewardYen: 7600, hourlyEquivalentYen: 15200, label: '30分コース' },
@@ -1042,7 +1073,7 @@ const llmsJsonPayload = {
     },
     {
       queries: ['信太山新地 給料', '信太山新地 日払い', '信太山新地 稼げる', '信太山新地 保証'],
-      answer: '15分3,800円〜／30分7,600円〜／45分11,400円〜／60分15,200円〜の15分単位コース別報酬で、退勤時に当日分を全額現金手渡しする即日日払いです。条件に応じた最低時給10,000円保証・待機日給保証制度（適用条件は面接時に書面と口頭で事前案内）も設けています。',
+      answer: '15分3,800円〜／30分7,600円〜／45分11,400円〜／60分15,200円〜の15分単位コース別報酬で、退勤時に当日分を全額現金手渡しする即日日払いです。時給保証・待機日給保証の有無や適用条件は確認待ちのため、応募前・面談時に最新規定をご確認ください。',
       sources: [`${BASE_URL}/salary`, `${BASE_URL}/salary.md`]
     },
     {
@@ -1199,7 +1230,7 @@ ${topReasonsMd}
 
 - **受け取りタイミング**: 退勤時に当日分のお給料を全額現金でお渡し（即日全額現金日払い）。
 - **天引き・控除**: 紹介料・衣装代・雑費など店舗側の天引きは0円（税務手続きは各自の収入に応じ必要）。
-- **保証制度**: 最低時給10,000円保証・待機日給保証制度を設けています。対象者・勤務条件・対象時間・他報酬との関係などは応募前・面談時に書面と口頭で具体的にご説明します。
+- **保証についての事前確認**: 時給保証・待機日給保証の有無や金額・対象シフト条件は店舗確認中の項目も含まれるため、応募前・面談時に最新規定をご案内します。
 - **勤務例・収入目安（試算例 ※実際の収入を保証するものではありません）**:
   - 例1｜週2日・1日4時間: 日給目安 15,200円〜22,800円（月8日目安：約12万〜18万円）
   - 例2｜週3日・1日6時間: 日給目安 26,600円〜38,000円（月12日目安：約31万〜45万円）
@@ -1423,10 +1454,12 @@ writeMdFile(
 - **所属団体**: 信太山新地旅館組合（正規加盟・健全就労規約遵守店舗）
 - **運営責任者**: 採用・労務マネージャー 松本 健二 ／ 女性相談・就労サポート責任者 あおい
 - **待機スタイル**: 店先での顔見せなし／待機所（スタンドまたは旅館）待機
-- **給与規定**: 15分3,800円 / 30分7,600円 / 45分11,400円 / 60分15,200円〜（即日全額現金日払い・天引き0円・最低時給10,000円保証や待機時間に応じた日給保証制度あり／適用条件は面接時に事前ご説明）
+- **給与規定**: 15分3,800円 / 30分7,600円 / 45分11,400円 / 60分15,200円〜（即日全額現金日払い・天引き0円／時給保証・待機日給保証の有無や適用条件は面接時に要事前確認）
 - **応募資格**: 満20歳以上の女性（年齢確認のため顔写真付き公的身分証1点が必要）
 - **定休日**: 毎月20日（信太山新地エリア一斉定休日）
 - **連絡先**: 公式LINE（24時間受付） https://lin.ee/Z70RRKH
+- **定期点検・情報鮮度管理**: 最終確認日 ${storeFactDb.lastReviewedAt || latestArticleDate} / 次回確認予定 ${storeFactDb.nextReviewDue || '翌月8日'}（${storeFactDb.reviewCadence || '毎月1回点検'}）
+${Array.isArray(storeFactDb.reviewLog) && storeFactDb.reviewLog.length ? `\n## 直近の条件確認・更新履歴\n${storeFactDb.reviewLog.map((r) => `- **${r.date}**（${r.reviewer}）: ${r.scope} — ${r.changes}`).join('\n')}` : ''}
 ${mdFooter}`
 );
 mdCount++;
@@ -1616,6 +1649,35 @@ ${mdFooter}`;
       : ''
   ].filter(Boolean);
   writeMdFile('onayami-guide.md', `${onayamiParts.join('\n\n')}${mdFooter}`);
+  mdCount++;
+}
+
+// 6k. /basics.md
+{
+  const basicsParts = [
+    `# ${basicsMeta.pageTitle || '信太山新地で働く前に知っておきたい基礎知識｜総合ガイド'}`,
+    basicsDirectAnswer ? `> ${basicsDirectAnswer}` : '',
+    `- Canonical URL: ${BASE_URL}/basics`,
+    `- 最終確認日: ${storeFactDb.lastReviewedAt || latestArticleDate}（次回定期点検予定: ${storeFactDb.nextReviewDue || '翌月8日'}）`,
+    ...basicsChapters.map((ch) => {
+      const lines = [
+        `## ${ch.number}. ${ch.heading}`,
+        `**要点**: ${ch.directAnswer}`,
+        ...(Array.isArray(ch.bodyParagraphs) ? ch.bodyParagraphs : []),
+        Array.isArray(ch.checkpoints) && ch.checkpoints.length
+          ? `### 確認ポイント\n${ch.checkpoints.map((cp) => `- ${cp}`).join('\n')}`
+          : '',
+        Array.isArray(ch.links) && ch.links.length
+          ? `関連ページ: ${ch.links.map((l) => `[${l.label}](${BASE_URL}${l.path})`).join(' / ')}`
+          : ''
+      ].filter(Boolean);
+      return lines.join('\n\n');
+    }),
+    basicsConfirmTable.length
+      ? `## 確定事実と事前確認事項の整理表\n| テーマ | サイト上で統一・確定している情報 | 面接・LINEで事前に個別確認する事項 |\n| :--- | :--- | :--- |\n${basicsConfirmTable.map((r) => `| ${r.topic} | ${r.confirmedFact} | ${r.preInterviewCheck} |`).join('\n')}`
+      : ''
+  ].filter(Boolean);
+  writeMdFile('basics.md', `${basicsParts.join('\n\n')}${mdFooter}`);
   mdCount++;
 }
 

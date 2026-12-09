@@ -38,15 +38,11 @@ A. はい、可能です。「見学だけして話を聞いてから、体入�
 
 見学のみの詳しい流れや半年ルールの詳細は、[見学だけ・話を聞くだけのガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-visit-only-consultation-guide)や[半年ルールの事前確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-shop-choice)もあわせてお読みください。
 
-## まとめ：体験入店だけで帰っても大丈夫の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 体入当日の報酬はその日のうちに全額現金日払い（雑費や違約金の差し引きなし）
 - 「その場で入店契約書にハンコを押すまで帰さない」といった強引な勧誘は一切ありません
-- 一度自宅に帰って落ち着いて検討し、後日「今回は見送ります」とLINEで伝える形ももちろん可能です（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
+- 一度自宅に帰って落ち着いて検討し、後日「今回は見送ります」とLINEで伝える形ももちろん可能です
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[短期・期間指定勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)や[まずは条件を相談してみる](https://osaka-shinodayamashinchi-recruit.com/types/consultation)をあわせてチェックしてみてください。
 
@@ -62,4 +58,4 @@ A. はい、可能です。「見学だけして話を聞いてから、体入�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

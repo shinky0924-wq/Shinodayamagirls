@@ -47,15 +47,11 @@ A. 退店時に無断欠勤などのトラブルなくきちんと挨拶をし�
 
 円満な辞め方や貯蓄・税務手続きの詳細は、[半年ルールとスムーズな辞め方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)や、[確定申告・税金対策ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tax-return-sole-proprietor-expenses-guide)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：目標額を貯めた後の「卒業プラン」の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：目標額を貯めた後の卒業プランの確認ポイント
 
 - 基準① 明確な貯蓄ゴール額を決める：「留学資金200万円」「開業資金と半年分の運転資金300万円」「奨学金残債◯万円」など通帳の数字で設定する
 - 「開業準備・フリーランス・資格勉強期間」として計画的に過ごす：自分のスキルアップや家族のサポート・個人事業の準備期間として整理しておき、その成果を堂々とアピールする
-- ステップ① 稼働しながら夜間・休日に資格や技術を学ぶ（待機所のスキマ時間もテキスト復習に活用可能）（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- ステップ① 稼働しながら夜間・休日に資格や技術を学ぶ（待機所のスキマ時間もテキスト復習に活用可能）
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[短期・期間指定勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)や[まずは条件を相談してみる](https://osaka-shinodayamashinchi-recruit.com/types/consultation)もあわせてご覧いただくと判断しやすくなります。
 
@@ -71,4 +67,4 @@ A. 退店時に無断欠勤などのトラブルなくきちんと挨拶をし�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

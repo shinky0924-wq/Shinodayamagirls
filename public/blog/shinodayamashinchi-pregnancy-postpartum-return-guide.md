@@ -44,15 +44,11 @@ A. はい、問題ありません。信太山新地ではスリム系だけで�
 
 託児所の仕組みや子育てとの両立については、[シングルマザー・子育て中の働き方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-single-mother-dayshift-guide)や[体型・容姿のリアル基準](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-looks-body-criteria-guide)も参考になさってください。
 
-## まとめ：妊娠中はNGの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：妊娠中はNGの確認ポイント
 
 - 和装やワンピースなど体型・お腹まわりをふんわりカバーできる衣装を選ぶことで、ご本人のコンプレックスを隠しながら可愛く見せることが可能です
 - 帝王切開の傷がまだ赤みを帯びている時期は、下着のゴムが擦れないハイウエストタイプや医療用保護テープ（事前相談）を活用すると安心です
-- 不安が強い場合は、応募前のLINE相談で「産後〇〇ヶ月で傷跡が少しある」と素直に伝えていただければ、衣装選びや無理のないスタート方法を一緒に考えられます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 不安が強い場合は、応募前のLINE相談で「産後〇〇ヶ月で傷跡が少しある」と素直に伝えていただければ、衣装選びや無理のないスタート方法を一緒に考えられます
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
 
@@ -68,4 +64,4 @@ A. はい、問題ありません。信太山新地ではスリム系だけで�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

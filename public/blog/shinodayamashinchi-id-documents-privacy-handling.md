@@ -51,15 +51,11 @@ A. 問題ありません。店舗から実家住所へ書類を送ったり連�
 
 応募資格の詳細や当日の面接チェックポイントは、[応募条件・身分証明書ページ](https://osaka-shinodayamashinchi-recruit.com/requirements)や、[掲載ポリシー・個人情報保護規程](https://osaka-shinodayamashinchi-recruit.com/policy)、[面接で採用されやすい人・断られるケース](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-age-limit-hiring-criteria)もあわせてご参照ください。
 
-## まとめ：住民票や戸籍は提出するの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：住民票や戸籍は提出するの確認ポイント
 
 - 運転免許証（表面・裏面に変更がある場合は裏書も確認）
 - スマホで撮影した身分証の写真データ・画面スクショ・紙のコピー（原本が必須です）
 - LINE等で事前送信させない：応募前の相談段階で「免許証の写真を撮って送ってください」と求めることはありません。すべて面接当日の対面原本確認です
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -75,4 +71,4 @@ A. 問題ありません。店舗から実家住所へ書類を送ったり連�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

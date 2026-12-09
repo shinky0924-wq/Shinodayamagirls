@@ -35,15 +35,11 @@ A. 新しく変えて全く問題ありません。むしろ昔のお客様と�
 
 半年ルールの詳しい背景やブランク復帰のコツは、[半年ルールとスムーズな辞め方・出戻りガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)や[ブランク後の夜職復帰プラン](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-comeback-after-blank-guide)もあわせてご確認ください。
 
-## まとめ：「昔ちょっとだけ働いていたけど戻れるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 一度別のお店に本入店（在籍）した場合、退店日から丸6ヶ月経過すれば他店への応募相談が可能に
 - 「面接・見学のみ」や「1日体験だけで終了」と「本入店後の在籍」では扱いが異なる点に注意
 - 隠して応募すると当日案内できない場合があるため、過去の在籍時期は最初のLINEで正直に共有を
-
-詳しい条件や全体のルールについては、公式の[お店選び・比較ポイント](https://osaka-shinodayamashinchi-recruit.com/shops)・[サポート体制](https://osaka-shinodayamashinchi-recruit.com/safety)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[短期・期間指定勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)や[まずは条件を相談してみる](https://osaka-shinodayamashinchi-recruit.com/types/consultation)もあわせてご覧いただくと判断しやすくなります。
 
@@ -59,4 +55,4 @@ A. 新しく変えて全く問題ありません。むしろ昔のお客様と�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -28,15 +28,11 @@
 ### Q. 友達と一緒にカウンセリングを受けることはできますか？
 A. はい！大歓迎です。お一人だと不安な方は、ご友人やご家族と一緒にカフェでお話しすることも可能です。ぜひお気軽にご相談ください。
 
-## まとめ：対面・LINEでOKの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 「いきなり店舗へ行くのは緊張する」という方向けに、応募前のLINE個別相談やカフェ面談にも対応
 - 保証条件・待機スタイル・シフト融通など聞きにくい質問も面談前に納得いくまで確認可能
 - 話を聞いたうえで「今はタイミングではない」と感じたらそのまま見送っても引き止めなし
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[女性スタッフ相談窓口ガイド](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[採用担当者・女性スタッフ対談](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
 
@@ -52,4 +48,4 @@ A. はい！大歓迎です。お一人だと不安な方は、ご友人やご�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -36,15 +36,11 @@ A. 体験入店のみで終了する場合の扱いと本入店後の扱いは�
 
 給与のリアルな計算方法や半年ルール・退店の仕組みについては、[天引き0円・罰金なしの給与詳細](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-deductions-fines-truth)や[半年ルールと退店ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)もあわせてご参照ください。
 
-## まとめ：信太山新地で働く前に知っておきたいこと10選の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地で働く前に知っておきたいこと10選の確認ポイント
 
 - 入店前に「老舗旅館直営で店先顔出しなし・売上50%バック天引き0円・即日現金手渡し」の基本仕様を正しく押さえておくことが大切です
 - 保証・一律10万円お祝い金・寮制度・交通費などの特典には適用条件があるほか、毎月20日定休や退店後の半年ルールも知っておくべき重要事項です
 - 宣材写真なし・連絡先交換なし・仲居サポートありといった環境面の強みもあわせて把握すれば、自分に合う職場かどうか冷静に判断できます
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
 
@@ -60,4 +56,4 @@ A. 体験入店のみで終了する場合の扱いと本入店後の扱いは�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

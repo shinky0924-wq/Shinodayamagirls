@@ -39,15 +39,11 @@ A. 基本的にはドライでさっぱりした関係が多く、仕事終わ�
 
 待機所のリアルな雰囲気や人間関係については、[派閥・いじめの有無と待機所の過ごし方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cast-relationships-no-factions)や[仲居さんの本当の役割](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-obachan-role)もあわせてお読みください。
 
-## まとめ：「差し入れや挨拶の暗黙ルールはあるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - お菓子の差し入れや先輩への気遣いプレゼントは不要で、出勤・退勤時の丁寧な挨拶だけで十分
 - 待機所では派閥や厳しい上下関係がなく、スマホを見たり勉強したり静かに過ごす女性も多い
-- 遅刻・欠勤時の早めの連絡と共有スペース（更衣室・洗面台）を綺麗に使う基本が好印象のカギ（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 遅刻・欠勤時の早めの連絡と共有スペース（更衣室・洗面台）を綺麗に使う基本が好印象のカギ
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
 
@@ -63,4 +59,4 @@ A. 基本的にはドライでさっぱりした関係が多く、仕事終わ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

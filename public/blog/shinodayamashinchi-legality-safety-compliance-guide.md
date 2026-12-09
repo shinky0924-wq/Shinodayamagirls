@@ -49,15 +49,11 @@ A. 各個室に内線や呼び出しの仕組みがあり、近くで常に仲�
 
 お店の安全基準や運営方針をさらに確認したい方は、[安全・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/safety)や、[掲載ポリシー・安全規約](https://osaka-shinodayamashinchi-recruit.com/policy)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：信太山新地は違法の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地は違法の確認ポイント
 
 - 通りでの客引き・顔見せ行為がない：玄関先に女性が座って通行人に声をかけることはなく、待機所（スタンドまたは旅館）の中で静かに待機します
 - 基準① 満20歳以上の厳守：応募資格は満20歳以上に限定されており、面接・体験時に「公的顔写真付き身分証明書の原本1点」で年齢確認を徹底しています
 - 「身分証がなくても働ける」「18歳・19歳でもバレなければOK」と誘う窓口
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -73,4 +69,4 @@ A. 各個室に内線や呼び出しの仕組みがあり、近くで常に仲�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

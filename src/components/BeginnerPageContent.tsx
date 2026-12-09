@@ -98,9 +98,8 @@ export default function BeginnerPageContent({
             <p className="text-sm sm:text-base font-bold text-[#D8175D] mb-4">
               初めてのお仕事だからこそ、丁寧にサポートします。
             </p>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              信太山新地で働くのが初めての方へ。仕事内容やお給料、働き方、接客の流れまで、分からないことを事前に確認できるようにご案内します。<br className="hidden sm:inline" />
-              不安や疑問を残したまま働き始めることがないよう、一つずつ丁寧に説明します。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】満20歳以上であれば夜職・接客が完全未経験の方でも応募でき、初めてからのスタートが多数です。店先での顔出しや飲酒・営業連絡・清掃は一切なく、15分3,800円〜の明確なコース報酬（即日全額現金日払い・天引き0円）を女性専任スタッフが事前説明と見学から丁寧にご案内します。
             </p>
             <div className="flex flex-wrap gap-2">
               {['未経験スタート多数', '女性スタッフ常駐', '店先顔出しなし', '履歴書不要・手ぶらOK'].map((tag) => (

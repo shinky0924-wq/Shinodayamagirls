@@ -109,10 +109,8 @@ export default function OnayamiGuidePage({
           href={LINE_OFFICIAL_URL}
           target="_blank"
           rel="noopener noreferrer"
-          onClick={(e) => {
-            e.preventDefault();
-            onCtaclick();
-          }}
+          data-cta-position="onayami_guide"
+          id="onayami-line-cta"
           className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-[#06C755] hover:bg-[#05b34c] text-white font-bold text-sm sm:text-base transition-colors whitespace-nowrap shrink-0 shadow-[0_3px_12px_rgba(6,199,85,0.22)] cursor-pointer"
         >
           <LucideIcon name="MessageCircle" size={18} className="fill-white shrink-0" />

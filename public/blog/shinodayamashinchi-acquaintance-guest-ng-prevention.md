@@ -34,15 +34,11 @@ A. JR信太山駅周辺でスタッフと合流したり、私服のまま通勤
 
 会話中の個人情報ガードや安全対策の仕組みは、[会話で個人情報を見せないコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard)や[途中退室・出禁対応の仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety)もあわせてご参照ください。
 
-## まとめ：お客様が知り合い・元彼・同僚だったらどうするの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 接客開始前（顔合わせ・入室直後）に気づいた場合：「すみません、知人の可能性があるため代わってもらえますか」とすぐに廊下へ出て仲居さん（または帳場スタッフ）へ伝えてください。
 - 知人との鉢合わせ回避による交代やNG申告で罰金・ペナルティが発生することはありません。
-- JR信太山駅周辺でスタッフと合流したり、私服のまま通勤できたりするため周囲から「夜のお店に出勤している」と判別されにくい動線になっています（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- JR信太山駅周辺でスタッフと合流したり、私服のまま通勤できたりするため周囲から「夜のお店に出勤している」と判別されにくい動線になっています
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -58,4 +54,4 @@ A. JR信太山駅周辺でスタッフと合流したり、私服のまま通勤
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

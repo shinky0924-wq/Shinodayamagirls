@@ -36,15 +36,11 @@ A. 原則として信太山新地では個人情報・プライバシー保護�
 
 家族や恋人に金銭面の変化を聞かれたときの対処法や自宅での対策は、[家族・彼氏に「お金に余裕あるね？」と聞かれたときの返し方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-explaining-extra-income-to-family-boyfriend)や[実家暮らしの身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-living-with-parents-privacy-guide)もあわせてお読みください。
 
-## まとめ：「昼間や土日に何してるのの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 「細かい架空のバイト先名」を作ると話の辻褄合わせが苦しくなるため、ぼんやりした事実ベースの言い回しにしておくのが安全です
 - 「在宅やスキマ時間の事務手伝い・データ入力」「資格や語学の自習・通院」「親戚の手伝い」などは深掘りされにくく自然です
-- 普段のSNSに「今日暇だな〜」「急に予定空いた！」のような投稿をしないだけでも周囲の違和感はほぼ消えます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 普段のSNSに「今日暇だな〜」「急に予定空いた！」のような投稿をしないだけでも周囲の違和感はほぼ消えます
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -60,4 +56,4 @@ A. 原則として信太山新地では個人情報・プライバシー保護�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

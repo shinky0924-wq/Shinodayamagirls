@@ -46,15 +46,11 @@ A. 固定の曜日（例：毎週土曜の昼だけ等）や、丁寧な笑顔�
 
 週1日のシフト設計例やWワーク・扶養内の詳しい管理法については、[週1日自由出勤の真相](https://osaka-shinodayamashinchi-recruit.com/blog/can-i-work-once-a-week-freedom-shift-truth)や、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：「ガッツリ稼がなくていい」月10万〜20万円のお小遣いペースでゆの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - ※上記は案内本数と時間の組み合わせに基づく試算であり、その日の来客数により前後します
 - 営業LINE・指名ノルマがない：本数や売り上げで他キャストと競わせるランキング制度がないため、週1日の人でも気後れせず居場所を持てます
-- 会社員・OLの副業：副業での年間「所得（収入−経費）」が20万円を超えたら確定申告を行い、必ず「住民税・自分で納付（普通徴収）」を選ぶことで会社への通知を防ぎます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 会社員・OLの副業：副業での年間「所得（収入−経費）」が20万円を超えたら確定申告を行い、必ず「住民税・自分で納付（普通徴収）」を選ぶことで会社への通知を防ぎます
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -70,4 +66,4 @@ A. 固定の曜日（例：毎週土曜の昼だけ等）や、丁寧な笑顔�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

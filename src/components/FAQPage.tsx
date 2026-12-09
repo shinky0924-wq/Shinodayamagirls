@@ -641,7 +641,7 @@ export default function FAQPage({
               href={LINE_OFFICIAL_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={handleLineClick}
+              data-cta-position="faq_page"
               className="w-full sm:w-auto min-w-[280px] sm:min-w-[320px] bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white py-3.5 px-8 rounded-full font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-md shadow-[#06C755]/25 hover:shadow-lg transition-all cursor-pointer hover:scale-[1.01] active:scale-[0.98]"
               id="faq-page-final-line-btn"
             >

@@ -47,7 +47,7 @@ A. 混雑する時間帯もありますが、水分補給やお手洗い・食�
 ### Q. 退勤時間ちょうどに帰宅したい場合、延長などで遅くなりませんか？
 A. あらかじめ上がりたい時刻を出勤時に共有しておくことで、その時間に間に合わないロングコースの案内を控えるなど事前調整が可能です。
 
-初日のタイムラインや仲居システムの詳細は、[初めて働くときの1日の流れ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hajimete-ichinichi-schedule)・[仲居システムの解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakaishiki-system-guide)・[仕事内容ガイド](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご覧ください。
+初日のタイムラインや仲居システムの詳細は、[初めて働くときの1日の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[仲居システムの解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakaishiki-system-guide)・[仕事内容ガイド](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご覧ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[未経験スタート安心ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[他業種との仕事内容比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -63,4 +63,4 @@ A. あらかじめ上がりたい時刻を出勤時に共有しておくこと�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

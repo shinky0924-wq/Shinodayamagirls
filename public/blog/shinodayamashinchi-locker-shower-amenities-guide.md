@@ -51,15 +51,11 @@ A. 当店（直接募集）では衣装レンタル代やタオル・衛生ア�
 
 初出勤に必要なチェックリストや無料衣装の詳細は、[初出勤の持ち物チェックリスト](https://osaka-shinodayamashinchi-recruit.com/blog/what-to-bring-first-day-belongings-checklist)や、[無料衣装レンタル・手ぶらサポート](https://osaka-shinodayamashinchi-recruit.com/blog/free-makeup-costume-rental-support)、[仕事内容ページ](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご参照ください。
 
-## まとめ：更衣室・シャワー・ロッカーやアメニティはどこまであるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 無料レンタル衣装：和装（浴衣・着物・帯・履物等）や上品なワンピース・ルームウェアなど、その日の気分で選べる清潔な衣装
 - 待機合間・退勤前の利用：シャワールームを使って汗や汚れをリセットでき、清潔な状態で次の接客や帰宅の準備ができます
 - 見学時に確認すべきポイント：「メイクポーチと室内履き・ウィッグ程度なら置いて帰れますか？」「鍵はかかりますか？」と遠慮なく確認しておきましょう
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[他業種との待遇・控除比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -75,4 +71,4 @@ A. 当店（直接募集）では衣装レンタル代やタオル・衛生ア�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

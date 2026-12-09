@@ -48,15 +48,11 @@ A. 通常のコインパーキングや指定駐車場であれば問題あり�
 
 働き方の柔軟さや交通アクセスの詳細は、[働き方・自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)や、[天王寺・難波・堺からのアクセスガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-access-car-commute-guide)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：シングルマザー・子育て中でも働けるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - お迎え厳守の短時間勤務：例として「10:30〜15:30」「11:00〜16:30」など、お子さんの園・学校スケジュールに合わせた完全自由出勤が相談可能
 - パターン① 日中の認可・認可外保育園＋延長保育：すでに通園中の方は、開園時間帯に合わせて昼シフトを組むのが最も低コストで安心です
-- 急な体調不良でのお休み：事前連絡をすればペナルティなく休めるお店が基本です（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 急な体調不良でのお休み：事前連絡をすればペナルティなく休めるお店が基本です
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
 
@@ -72,4 +68,4 @@ A. 通常のコインパーキングや指定駐車場であれば問題あり�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

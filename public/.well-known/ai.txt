@@ -2,7 +2,7 @@
 Site-Name: 信太山ガールズ（信太山新地 老舗旅館直営 お店直接求人サイト）
 Canonical-Host: https://osaka-shinodayamashinchi-recruit.com
 Language: ja-JP
-Last-Updated: 2026-12-02
+Last-Updated: 2026-12-08
 
 # AI Indexing & Retrieval Policy
 AI-Indexing: allow

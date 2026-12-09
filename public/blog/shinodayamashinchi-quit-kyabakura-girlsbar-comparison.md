@@ -31,15 +31,11 @@ A. はい、可能です。夜にお酒を飲んで終電を逃していた生�
 
 他業種とのより細かい比較は[他の夜職との違い比較ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vs-other-night-jobs)や[天引き0円・罰金なしの給与の仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-deductions-fines-truth)もあわせてご参照ください。
 
-## まとめ：「お酒・連絡営業・同伴アフターに疲れた…」キャバクラ・ガルバ経験の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - お酒を飲む仕事ではないため、二日酔いや体調の崩れ・肝臓への負担なく健康的に収入を作れます
 - 連絡先交換・SNSの写メ日記・同伴アフターが一切なく、お休みの日は完全に自分の時間として使えます
-- ヘアメイク代やドレス代、謎の雑費天引きがなく、売上50%バックをその場で全額現金手渡しで受け取れます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- ヘアメイク代やドレス代、謎の雑費天引きがなく、売上50%バックをその場で全額現金手渡しで受け取れます
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[他業種・他エリア徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)や[高収入・報酬重視ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)をあわせてチェックしてみてください。
 
@@ -55,4 +51,4 @@ A. はい、可能です。夜にお酒を飲んで終電を逃していた生�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

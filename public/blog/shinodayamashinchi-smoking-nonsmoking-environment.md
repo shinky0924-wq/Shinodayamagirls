@@ -42,15 +42,11 @@ A. 店舗によって建物内の指定場所や屋外スペースでの喫煙�
 
 待機所の設備や清潔感、過ごし方については、[待機所のリアルと設備ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-standby-room-reality)や、[待機時間（お茶挽き中）は何してる？](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-waiting-time-activities-guide)、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
 
-## まとめ：タバコの匂いが苦手でも大丈夫の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - お酒の席ではない：お客様の滞在が15分〜30分中心で、お酒を飲みながら何本もチェーンスモークする空間ではありません
 - 非喫煙女性への配慮：待機スペースのすぐ隣で紙巻きタバコを吸われると衣類に匂いがつくため、多くの店舗で控え室を禁煙にするか空気清浄機・分煙スペースで切り分けています
-- 私服はロッカーやバッグにしまい、匂いのつかないレンタル衣装へ着替えて勤務する（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 私服はロッカーやバッグにしまい、匂いのつかないレンタル衣装へ着替えて勤務する（※対象条件は要事前確認）
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
 
@@ -66,4 +62,4 @@ A. 店舗によって建物内の指定場所や屋外スペースでの喫煙�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

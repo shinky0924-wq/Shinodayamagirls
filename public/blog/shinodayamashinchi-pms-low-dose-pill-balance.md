@@ -46,15 +46,11 @@ A. はい、まったく問題ありません。週1〜2日ペースや体調の
 
 生理中の休み方や衛生管理・性病予防のルールについては、[生理中や体調不良時の休み方・衛生管理](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-period-hygiene-care-guide)や、[安全対策ページ](https://osaka-shinodayamashinchi-recruit.com/safety)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：低用量ピルやPMS（生理前）とどう両立するの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：低用量ピルやPMS（生理前）とどう両立するの確認ポイント
 
 - 生理後〜排卵期（体調がもっとも安定しやすい「キラキラ期」）：気力も肌ツヤも良く動きやすいため、この2週間に少し集中して出勤日数を多めに設定する
 - 医師の診察・処方を必ず受ける：個人輸入などの出所不明な薬は避け、婦人科クリニックやオンライン診療で体質に合うピルを処方してもらう
-- 待機所の温かい飲み物・カイロでお腹を温める：体を冷やさないことで急な腹痛や緊張を和らげやすくなります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 待機所の温かい飲み物・カイロでお腹を温める：体を冷やさないことで急な腹痛や緊張を和らげやすくなります
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -70,4 +66,4 @@ A. はい、まったく問題ありません。週1〜2日ペースや体調の
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -101,8 +101,8 @@ export default function JobPageContent({
             <p className="text-sm sm:text-base font-bold text-[#D8175D] mb-4">
               初めての方にも分かりやすく、仕事内容をご紹介します。
             </p>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              信太山新地でのお仕事を検討している女性へ。接客の基本的な流れや勤務時間、お給料、待機中の過ごし方など、応募する前に知っておきたい情報をまとめました。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】待機所（スタンドまたは旅館）で待機し、仲居スタッフの案内で清潔な個室へ向かい、15分〜60分の短時間コース（軽い会話・スキンシップ・避妊具着用100%厳守）を担当します。店先での顔出し・飲酒・お茶出し・営業LINE・客室清掃は一切ありません。
             </p>
             <div className="flex flex-wrap gap-2">
               {['店先顔出しなし', '待機所待機（スタンド・旅館）', '15分〜短時間接客', '即日全額日払い'].map((tag) => (
@@ -163,10 +163,10 @@ export default function JobPageContent({
             </div>
             <span className="text-[11px] font-bold text-[#777777] block mb-0.5">② 給与体系</span>
             <span className="font-display font-black text-lg sm:text-xl text-[#D8175D] block mb-1">
-              歩合制＋保証
+              明朗歩合制
             </span>
             <p className="text-[11px] text-[#555555] leading-snug">
-              15分3,800円〜・時給1万保証・即日日払い。
+              15分3,800円〜・天引き0円・即日日払い。
             </p>
           </div>
 
@@ -286,7 +286,7 @@ export default function JobPageContent({
             {
               num: '③',
               title: 'お給料は？',
-              desc: '15分3,800円〜・30分7,600円〜の高額バック＋時給1万円保証や日給保証。退勤時にその場で全額現金手渡し（雑費天引き0円）です。',
+              desc: '15分3,800円〜・30分7,600円〜の明確なコース別報酬で、退勤時にその場で全額現金手渡し（雑費天引き0円）です（※保証制度の有無や条件は応募前に要確認）。',
               icon: 'Coins'
             },
             {
@@ -449,7 +449,7 @@ export default function JobPageContent({
             {
               step: 'STEP 05',
               title: 'お給料の確認・退勤',
-              desc: 'その日の売上や保証給を計算し、全額現金で手渡し受取。無料送迎車で安全に帰宅できます。',
+              desc: 'その日のご案内コース分の報酬を計算し、全額現金で手渡し受取。無料送迎車で安全に帰宅できます。',
               icon: 'Coins'
             }
           ].map((item, idx) => (

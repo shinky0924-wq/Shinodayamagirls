@@ -23,9 +23,9 @@
 求人サイトで高い金額を見ても、「雑費や紹介料を引かれて手取りが減るのでは」と心配になる方も多いです。ここは必ず「1本の単価・バック率・天引き項目・保証条件」の4つをセットで確認してください。
 
 - 確認ポイント：基本報酬は15分3,800円〜・30分7,600円〜（売上50%バック）で、紹介料・衣装代・雑費の店舗側天引きは0円か。
-- 注意点：最低時給10,000円保証や待機日給保証、一律10万円のお祝い金キャンペーンには、対象期間や規定出勤日数・時間帯などの適用条件があります。誰でも無条件でもらえるわけではないため、ご自身の希望シフトで対象になるか事前に必ず確認してください。
+- 注意点：時給保証・待機日給保証（実施有無・規定条件は要事前確認）、一律10万円のお祝い金キャンペーンには、対象期間や規定出勤日数・時間帯などの適用条件があります。誰でも無条件でもらえるわけではないため、ご自身の希望シフトで対象になるか事前に必ず確認してください。
 
-詳しくは[天引き0円・罰金なしの仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-deductions-fines-truth)と[保証制度の適用条件](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)でも解説しています。
+詳しくは[天引き0円・罰金なしの仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-deductions-fines-truth)と[保証制度の確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)でも解説しています。
 
 ## 不安③ 女性同士の人間関係・派閥やいじめはない？
 
@@ -80,4 +80,4 @@ A. はい、満20歳以上の女性であれば20代〜40代までご相談可�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

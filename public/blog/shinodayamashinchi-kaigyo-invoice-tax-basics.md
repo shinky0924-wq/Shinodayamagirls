@@ -46,15 +46,11 @@ A. 「現金だから周囲に知られにくい」というのは誤りです�
 
 確定申告での経費計上や主婦の扶養ラインについては、[確定申告・経費計上マニュアル](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tax-return-sole-proprietor-expenses-guide)や、[既婚者・パート主婦と扶養内の注意点](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-married-housewife-tax-dependent)、[お給料・待遇ページ](https://osaka-shinodayamashinchi-recruit.com/salary)もあわせてご参照ください。
 
-## まとめ：開業届やインボイス制度は必要の事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：開業届やインボイス制度は必要の確認ポイント
 
 - 様子見が多いケース：週1日のお小遣い稼ぎ・短期1〜2ヶ月だけの体験的稼働・会社員や学生の年間20万円〜少額副業など、一時的または副収入として扱う場合
 - 一般的なキャスト稼働において、応募時に最初からインボイス登録番号の提出を強制されるケースは通常ありません
-- 毎日の収入と経費メモを残す：日払いで手渡しされた日付と金額、仕事にかかった交通費・衣装やコスメ代・ケア用品等のレシートをノートかスマホメモに記録しておく（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
+- 毎日の収入と経費メモを残す：日払いで手渡しされた日付と金額、仕事にかかった交通費・衣装やコスメ代・ケア用品等のレシートをノートかスマホメモに記録しておく（※対象条件は要事前確認）
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -70,4 +66,4 @@ A. 「現金だから周囲に知られにくい」というのは誤りです�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

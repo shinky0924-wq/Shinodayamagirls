@@ -34,15 +34,11 @@ A. 「本当にお店のルールで絶対言えない決まりなんです〜�
 
 会話の苦手意識をなくすコツやNG客対応については、[人見知りでも困らない会話のコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shy-introvert-conversation-tips)や[本名・SNSを聞かれたときの会話術](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-privacy-conversation-guard)も参考にしてください。
 
-## まとめ：「普段なにしてるのの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 多くの質問は深い詮索ではなく会話のきっかけなので、明るくぼかして相手に質問を返すのがコツ
 - 「大阪市内の方」「普段はゆるくバイト」など、地元の特徴が出ない無難な設定を一つ決めておく
-- 連絡先・SNS・本名などルール違反のお願いは「お店の決まりで一律禁止なんです」と笑顔で伝えれば角が立たない（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 連絡先・SNS・本名などルール違反のお願いは「お店の決まりで一律禁止なんです」と笑顔で伝えれば角が立たない
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフに相談する](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)もあわせてご覧いただくと判断しやすくなります。
 
@@ -58,4 +54,4 @@ A. 「本当にお店のルールで絶対言えない決まりなんです〜�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

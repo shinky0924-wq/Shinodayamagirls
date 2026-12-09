@@ -37,15 +37,11 @@ A. はい。初日のオリエンテーション時に、待機場所から客�
 
 防犯や盗撮対策、出待ち防止の仕組みについては、[盗撮・隠しカメラ対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hidden-camera-recording-prevention)や[出待ち・ストーカー防止策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-no-contact-stalker-security)もあわせてお読みください。
 
-## まとめ：もし客室でルール違反をされそうになったらの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：もし客室でルール違反をされそうになったらの確認ポイント
 
 - タイマー終了の呼び出し：時間になっても出ないお客様には仲居さんがノックして声をかけるため、女性が一人でズルズルと延長に付き合わされる心配がありません
 - 仲居・スタッフの即介入：相談を受けたらすぐに仲居さんや男性スタッフ（帳場）が対応を引き継ぎ、女性がお客様と口論しなくて済むよう守ります
-- 異常時の即アピール：無理な要求・暴言・無断での撮影行為・コンドーム拒否などがあれば、その場でお断りしてすぐ廊下・帳場へ出るか、仲居さんに合図してください（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 異常時の即アピール：無理な要求・暴言・無断での撮影行為・コンドーム拒否などがあれば、その場でお断りしてすぐ廊下・帳場へ出るか、仲居さんに合図してください
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -61,4 +57,4 @@ A. はい。初日のオリエンテーション時に、待機場所から客�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

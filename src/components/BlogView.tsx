@@ -36,7 +36,7 @@ interface BlogViewProps {
   onNavigateWorkstyles: (categorySlug?: string) => void;
   onNavigateCompare: () => void;
   onNavigateFaq: () => void;
-  onNavigateTab: (tab: 'recruit' | 'about' | 'policy' | 'interview' | 'quick-guide' | 'onayami-guide') => void;
+  onNavigateTab: (tab: 'recruit' | 'about' | 'policy' | 'interview' | 'quick-guide' | 'onayami-guide' | 'basics') => void;
   onNavigateConsultation: () => void;
   onCtaclick: () => void;
 }
@@ -737,7 +737,7 @@ export default function BlogView({
               <div className="w-full aspect-[4/3] max-h-[420px] rounded-2xl overflow-hidden mb-8 bg-[#FDF1F5]">
                 <ArticleCardImage
                   src={getValidArticleEyeCatch(currentArticle)}
-                  alt={currentArticle.title}
+                  alt={currentArticle.eyeCatchAlt || currentArticle.title}
                   title={currentArticle.title}
                   articleId={currentArticle.id}
                   slug={currentArticle.slug}
@@ -856,6 +856,8 @@ export default function BlogView({
                                     onNavigateTab('quick-guide');
                                   } else if (linkHref === '/onayami-guide') {
                                     onNavigateTab('onayami-guide');
+                                  } else if (linkHref === '/basics') {
+                                    onNavigateTab('basics');
                                   } else if (linkHref === '/about') {
                                     onNavigateTab('about');
                                   } else if (linkHref === '/policy') {
@@ -1021,6 +1023,17 @@ export default function BlogView({
                 </p>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2.5 text-xs font-bold">
                   <a
+                    href="/"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateHome();
+                    }}
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                  >
+                    <span>信太山新地 求人トップを見る</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                  </a>
+                  <a
                     href="/requirements"
                     onClick={(e) => {
                       e.preventDefault();
@@ -1073,6 +1086,17 @@ export default function BlogView({
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
                     <span>他業種との違いを比較する</span>
+                    <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                  </a>
+                  <a
+                    href="/basics"
+                    onClick={(e) => {
+                      e.preventDefault();
+                      onNavigateTab('basics');
+                    }}
+                    className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                  >
+                    <span>働く前の基礎知識ガイド</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1140,7 +1164,7 @@ export default function BlogView({
                         <div className="aspect-[4/3] w-full overflow-hidden bg-[#FDF1F5]">
                           <ArticleCardImage
                             src={getValidArticleEyeCatch(rel)}
-                            alt={rel.title}
+                            alt={rel.eyeCatchAlt || rel.title}
                             title={rel.title}
                             articleId={rel.id}
                             slug={rel.slug}
@@ -1536,7 +1560,7 @@ export default function BlogView({
                         <div className="w-full aspect-[4/3] bg-[#FDF1F5] overflow-hidden">
                           <ArticleCardImage
                             src={getValidArticleEyeCatch(article)}
-                            alt={article.title}
+                            alt={article.eyeCatchAlt || article.title}
                             title={article.title}
                             articleId={article.id}
                             slug={article.slug}
@@ -1678,7 +1702,7 @@ export default function BlogView({
                               <div className="w-full aspect-[4/3] bg-[#FDF1F5] overflow-hidden">
                                 <ArticleCardImage
                                   src={getValidArticleEyeCatch(article)}
-                                  alt={article.title}
+                                  alt={article.eyeCatchAlt || article.title}
                                   title={article.title}
                                   articleId={article.id}
                                   slug={article.slug}

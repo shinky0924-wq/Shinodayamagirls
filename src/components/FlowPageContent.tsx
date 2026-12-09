@@ -89,9 +89,8 @@ export default function FlowPageContent({
             <p className="text-sm sm:text-base md:text-lg font-bold text-[#D8175D] mb-4 leading-snug">
               応募から見学・体験まで、初めての方にも分かりやすくご案内します。
             </p>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              「まずは話だけ聞いてみたい」「お店の雰囲気を見てから考えたい」という方も大歓迎です。<br className="hidden sm:inline" />
-              LINEでのご相談から、面接・条件確認・見学・体験入店まで、一つずつ丁寧にご案内します。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】公式LINEの匿名相談・事前質問からスタートでき、履歴書不要・私服手ぶらでの見学・面談のみも可能です。条件を確認して納得した方のみ希望日の体験入店（即日全額現金日払い）へ進めるため、無理な引き止めや勧誘はありません。
             </p>
 
             {/* ボタンエリア */}

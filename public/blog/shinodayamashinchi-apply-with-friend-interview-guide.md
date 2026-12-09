@@ -39,15 +39,11 @@ A. スケジュールに空きがあれば同日での体験入店も可能で�
 
 「まずは見学だけで判断したい」という方は、[見学のみ・体験後の断り方ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-trial-only-decline-guide)も事前に読んでおくとさらに安心です。
 
-## まとめ：「ひとりで応募は心細い…」友達と一緒に面接・見学しても大丈夫の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 1人での応募が心細い場合は、仲の良い友達と一緒に見学・説明を聞く予約相談も大歓迎
 - 付き添いの友達を無理に勧誘することはなく、話を聞いたうえで2人で相談して決めてOK
 - 働き始めた後は本人確認・シフト・お給料を個別に守り、お互いの数字を比べすぎない距離感がコツ
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)の案内ページも参考になります。
 
@@ -63,4 +59,4 @@ A. スケジュールに空きがあれば同日での体験入店も可能で�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

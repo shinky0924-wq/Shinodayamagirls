@@ -38,15 +38,11 @@ A. 帰る日時が決まった時点で担当スタッフへお知らせくだ�
 
 出稼ぎの持ち物や遠方からの新幹線・関空アクセスについては、[出稼ぎ・ワンルーム寮ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dormitory-dekasegi-packing)や[新大阪・関空・難波からのアクセスガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kix-shinosaka-namba-access)もご参照ください。
 
-## まとめ：信太山新地の出稼ぎは期間延長・途中帰宅できるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 空き状況の確認：滞在しているマンション寮やホテルの次の予約が入っている場合もあるため、延長したいと思ったら最低でも2〜3日前までに担当スタッフへ相談しましょう
 - すでに働いた分の報酬：途中帰宅であっても、それまでに出勤して接客した分の日給は即日全額お渡し済みのため返金を求められることはありません
 - 交通機関の予約変更：帰りの新幹線やLCC航空券を買い直す前に、まず延長可能日と寮の継続利用可否をスタッフと確定させるのがスムーズです
-
-詳しい条件や全体のルールについては、公式の[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[短時間・短期バイトガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -62,4 +58,4 @@ A. 帰る日時が決まった時点で担当スタッフへお知らせくだ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -7,6 +7,7 @@ import { useState, useRef, useEffect } from 'react';
 import { LINE_OFFICIAL_URL } from '../data';
 import LucideIcon from './LucideIcon';
 import { SiteContent } from '../siteContent';
+import { trackTemplateCopy } from '../analytics';
 
 interface ConsultationFormProps {
   content: SiteContent['consultation'];
@@ -37,6 +38,7 @@ export default function ConsultationForm({
   const handleCopy = () => {
     navigator.clipboard.writeText(defaultTemplate).then(() => {
       setCopied(true);
+      trackTemplateCopy('consultation_box');
       import('../firebase')
         .then(({ submitConsultation }) =>
           submitConsultation({

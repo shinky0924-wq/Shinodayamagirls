@@ -39,6 +39,7 @@ export interface BlogArticle {
   readTime?: string;
   summary: string;
   eyeCatch: string;
+  eyeCatchAlt?: string;
   author?: {
     name: string;
     role: string;
@@ -486,9 +487,13 @@ export const ARTICLE_EXCLUSIVE_IMAGES: Record<string, string> = {
   'shinodayamashinchi-seiketsukan-tamotsu-shuukan': '/images/blog_cat30_beauty_prep_jp.webp',
   'shinodayamashinchi-isogashii-hi-awatanai-junbi-list': '/images/work_bag_prep_jp.webp',
   'shinodayamashinchi-daiichiinshou-zentai-inshou-taisetsu': '/images/ryokan_welcome_poise_jp.webp',
+  'shinodayamashinchi-nakai-vs-companion-guide': '/images/article_nakai_vs_companion_jp.webp',
+  'shinodayamashinchi-visit-only-decline-guide': '/images/article_visit_only_etiquette_jp.webp',
+  'shinodayamashinchi-slow-hours-guarantee-guide': '/images/article_slow_hours_guarantee_jp.webp',
+  'shinodayamashinchi-interview-10-questions-checklist': '/images/article_interview_questions_10_jp.webp',
 };
 
-// All 405 verified exclusive blog image assets
+// All 409 verified exclusive blog image assets
 export const ALL_JAPANESE_PHOTO_ASSETS: string[] = [
   '/images/workstyle_trio_lifestyle_jp.webp',
   '/images/direct_recruiter_qa_jp.webp',
@@ -895,6 +900,10 @@ export const ALL_JAPANESE_PHOTO_ASSETS: string[] = [
   '/images/blog_cat30_beauty_prep_jp.webp',
   '/images/work_bag_prep_jp.webp',
   '/images/ryokan_welcome_poise_jp.webp',
+  '/images/article_nakai_vs_companion_jp.webp',
+  '/images/article_visit_only_etiquette_jp.webp',
+  '/images/article_slow_hours_guarantee_jp.webp',
+  '/images/article_interview_questions_10_jp.webp',
 ];
 
 export function getValidArticleEyeCatch(article?: BlogArticle | null): string {

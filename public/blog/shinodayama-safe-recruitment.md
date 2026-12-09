@@ -37,8 +37,6 @@ A. 結論：いいえ、絶対に直営サイトから応募してください�
 
 ※保証制度・お祝い金・交通費・寮などの利用条件や詳細は、出勤日数・時間帯・空き状況によって異なるため、応募前に必ずお店へ直接ご確認ください。
 
-関連する公式ガイドの詳細は、[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)からご確認いただけます。
-
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)や[未経験向けタイプ別ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)もあわせてご覧いただくと判断しやすくなります。
 
 ## 公式専門ガイド・関連ページ
@@ -53,4 +51,4 @@ A. 結論：いいえ、絶対に直営サイトから応募してください�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

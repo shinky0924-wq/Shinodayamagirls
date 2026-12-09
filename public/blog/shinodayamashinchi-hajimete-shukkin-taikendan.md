@@ -35,7 +35,7 @@ Mさんは働く前、「新地＝賑やかで慌ただしく、少し怖い雰�
 - 避妊具着用100%厳守やNGルールをスタッフ側も徹底してくれているので、変な要求に一人で困る心配がなかった。
 - 帰り際に当日の本数を一緒に確認し、15分3,800円〜（売上50%バック）から1円も引かれずその場で現金を受け取れた。
 
-1日のタイムスケジュール全体を把握しておきたい方は、[信太山新地で初めて働くときの1日の流れ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hajimete-ichinichi-schedule)や[仕事内容ガイド](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご覧ください。
+1日のタイムスケジュール全体を把握しておきたい方は、[信太山新地で初めて働くときの1日の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)や[仕事内容ガイド](https://osaka-shinodayamashinchi-recruit.com/job)もあわせてご覧ください。
 
 ### Q. 初日に衣装の着方や手順で戸惑っても注意されたりしませんか？
 A. はい、初めて出勤される方はどなたも最初は慣れていないのが当然ですので、スタッフや仲居が隣で丁寧にお手伝いします。
@@ -57,4 +57,4 @@ A. 最初は3〜5時間ほどの短時間シフトからスタートし、職場
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

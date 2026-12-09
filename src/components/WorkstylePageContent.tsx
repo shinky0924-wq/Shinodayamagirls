@@ -148,9 +148,8 @@ export default function WorkstylePageContent({
               昼間だけ・副業・週1日・レギュラー・短期集中。<br className="hidden sm:inline" />
               あなたの希望や生活リズムに合わせた働き方をご相談いただけます。
             </p>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              「毎日働かないといけない？」「昼間だけでも大丈夫？」「本業と掛け持ちできる？」そんな疑問もお気軽にご相談ください。<br className="hidden sm:inline" />
-              勤務時間や出勤日数など、一人ひとりの希望を確認しながら働き方をご案内します。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】10:00〜24:00の完全自由出勤制で、週1日・月数回・平日昼間のみ・1日3〜4時間の短時間勤務やWワークも相談可能です。出勤ノルマや罰金はなく、毎月20日は信太山新地エリア一斉定休日でお休みもしっかり確保できます。
             </p>
 
             {/* ボタンエリア */}

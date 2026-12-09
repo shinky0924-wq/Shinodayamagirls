@@ -57,7 +57,7 @@ export default function SalaryOverviewSection({
             信太山新地の給料はいくら？日払い対応と計算システム
           </h2>
           <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
-            【結論】15分3,800円〜の明確なコース報酬で、退勤時に全額現金でお渡しする即日日払いに対応しています（天引き0円）。計算方法・支給タイミング・保証条件まで応募前に確認できます。
+            【結論】15分3,800円〜の明確なコース報酬で、退勤時に全額現金でお渡しする即日日払いに対応しています（天引き0円）。計算方法・支給タイミング・事前確認事項まで応募前に確認できます。
           </p>
         </div>
 
@@ -149,26 +149,26 @@ export default function SalaryOverviewSection({
           </div>
         </div>
 
-        {/* Guarantee Content & Transparent Conditions */}
+        {/* Guarantee Confirmation & Pre-Application Verification */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
           <div className="rounded-2xl bg-[#F8EFF1]/55 border border-[#EAE0D5] p-5 sm:p-6">
             <div className="flex items-center gap-2.5 mb-3">
               <LucideIcon name="ShieldCheck" size={19} className="text-[#9E5465]" />
               <h3 className="font-display font-bold text-base sm:text-lg text-[#3D3431]">
-                保証制度の内容
+                報酬計算の基本と保証についての注意点
               </h3>
             </div>
             <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed mb-3">
-              通常のコース報酬に加え、状況に応じて安心して待機・勤務いただけるよう次の保証制度を設けています。
+              基本は15分3,800円〜の明確なコース別報酬（歩合制）です。時給保証や待機日給保証の制度有無・金額・適用可否については時期や勤務形態によって異なり、現在詳細確認中のため一律の断定表記は行っていません。
             </p>
             <ul className="space-y-2 text-xs sm:text-sm text-[#3D3431]">
               <li className="flex items-start gap-2">
                 <LucideIcon name="Check" size={15} className="text-[#9E5465] shrink-0 mt-0.5" />
-                <span><strong>最低時給保証制度</strong>（時給10,000円基準の保証制度）</span>
+                <span><strong>コース別歩合基準：</strong>15分3,800円〜・手取り100%（雑費・紹介料天引き0円）</span>
               </li>
               <li className="flex items-start gap-2">
                 <LucideIcon name="Check" size={15} className="text-[#9E5465] shrink-0 mt-0.5" />
-                <span><strong>待機日給保証制度</strong>（待機時間に応じた日給保証の仕組み）</span>
+                <span><strong>時給保証・日給保証の有無：</strong>実施状況や適用条件は事前確認事項（要LINE確認）</span>
               </li>
             </ul>
           </div>
@@ -177,17 +177,17 @@ export default function SalaryOverviewSection({
             <div className="flex items-center gap-2.5 mb-3">
               <LucideIcon name="ClipboardList" size={19} className="text-[#9E5465]" />
               <h3 className="font-display font-bold text-base sm:text-lg text-[#3D3431]">
-                保証制度の対象条件・事前確認事項
+                応募前・面談時の事前確認事項
               </h3>
             </div>
             <p className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed mb-3">
-              保証はすべての出勤に無条件適用されるものではなく、対象区分や待機時間などの条件を満たした場合に適用されます。応募前・面接時に次の項目を書面と口頭で必ず具体的にご説明します。
+              保証制度や特別手当はすべての出勤に無条件適用されるものではありません。応募前・面接時にご希望シフトで何が適用されるかを書面と口頭でご確認ください。
             </p>
             <ul className="space-y-1.5 text-xs text-[#5A4F4B]">
-              <li>・<strong>対象者：</strong>新規入店・レギュラー勤務・体験入店等の適用対象区分</li>
-              <li>・<strong>勤務条件：</strong>最低出勤日数・連続待機時間・遅刻や早退の有無等の要件</li>
-              <li>・<strong>対象時間：</strong>保証の対象となる出勤時間帯や曜日の規定</li>
-              <li>・<strong>報酬との関係：</strong>コース合計が保証額を超えた場合は歩合支給、下回った場合に保証適用となる精算方法</li>
+              <li>・<strong>保証制度の要否確認：</strong>現在の時給保証・待機日給保証の有無と対象区分</li>
+              <li>・<strong>勤務条件：</strong>対象となるシフト時間帯・連続待機時間・出勤日数の要件</li>
+              <li>・<strong>お祝い金条件：</strong>対象期間（2026/12/1〜2027/1/5）と規定出勤日数の確認</li>
+              <li>・<strong>精算方法：</strong>当日の日払い手渡し範囲と後日精算分の区別</li>
             </ul>
           </div>
         </div>

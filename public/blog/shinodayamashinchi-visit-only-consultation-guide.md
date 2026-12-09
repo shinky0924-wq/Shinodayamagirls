@@ -50,15 +50,11 @@ A. はい、お友達同士での見学・相談も歓迎しています。一�
 
 面接・体験入店の全体ステップや当日の服装・持ち物は、[面接・体験入店の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)や、[応募資格・身分証ガイド](https://osaka-shinodayamashinchi-recruit.com/requirements)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：「見学だけ」「話を聞くだけ」でも本当に大丈夫の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - ご予約・駅待ち合わせまたは現地合流（5分）：事前にLINE等で決めた時間にJR信太山駅周辺や店舗近くで女性スタッフ等と合流します
 - 履歴書・職務経歴書：完全に不要です（用意する必要はありません）
 - チェック① スタッフや案内担当の話し方：上から目線や威圧感がなく、デメリットや当店独自の保証条件の注意点も誠実に説明してくれるか
-
-詳しい条件や全体のルールについては、公式の[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[事前相談・お問い合わせ](https://osaka-shinodayamashinchi-recruit.com/#consultation)もあわせてご参照ください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)や[まずは話を聞いてみたい方へ](https://osaka-shinodayamashinchi-recruit.com/types/consultation)をあわせてチェックしてみてください。
 
@@ -74,4 +70,4 @@ A. はい、お友達同士での見学・相談も歓迎しています。一�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -98,10 +98,8 @@ export default function ExperiencedPageContent({
             <p className="text-sm sm:text-base md:text-lg font-bold text-[#D8175D] mb-4 leading-snug">
               今までの経験を、もっと自分に合った環境で活かしませんか？
             </p>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              これまで培ってきた接客経験やスキルを活かして、新しい環境で働きたい女性へ。<br className="hidden sm:inline" />
-              当店では、給与・待遇・働き方・待機環境などを事前にご説明しています。<br className="hidden sm:inline" />
-              現在のお店との違いや、移籍後の働き方についても、一つずつ確認していただけます。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】Webパネル写真掲載なし・店先顔出しなし・営業LINEや売上ノルマ一切なしで、15分3,800円〜の短時間コースを即日全額現金手渡し（天引き0円）で支給します。他業種での接客経験を活かし、お酒や肉体労働の負担を抑えて移籍・兼業しやすい環境です。
             </p>
 
             {/* 給与や待遇の重要情報の小さなカード */}

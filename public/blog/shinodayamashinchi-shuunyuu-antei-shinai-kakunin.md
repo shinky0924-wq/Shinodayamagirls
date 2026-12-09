@@ -24,7 +24,7 @@
 
 ## 3. 店舗の集客状況や保証についてもスタッフへ気軽に相談
 
-「この曜日とこの曜日ならどちらが動きやすいですか？」と店舗スタッフに尋ねれば、お店の実際の来客傾向をもとにアドバイスがもらえます。詳しくは[お給料について後悔しない確認事項](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-okyuuryou-koukaishinai-kakunin)や[保証制度の適用条件](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)もご覧ください。
+「この曜日とこの曜日ならどちらが動きやすいですか？」と店舗スタッフに尋ねれば、お店の実際の来客傾向をもとにアドバイスがもらえます。詳しくは[お給料について後悔しない確認事項](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-okyuuryou-koukaishinai-kakunin)や[保証制度の確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)もご覧ください。
 
 ### Q. 1日単位で収入を安定させることは可能ですか？
 A. 歩合のお仕事である以上1日単位ではどうしても波が出ますが、週単位・月単位のトータルで平均すれば安定した収入計画が立てられます。
@@ -57,4 +57,4 @@ A. はい、必要なときにすぐ使える安心感に加え、ご自身の�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

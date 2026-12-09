@@ -39,15 +39,11 @@ A. もちろんです！応募前の公式LINEで身長や普段の洋服サイ�
 
 体型・容姿のリアルな採用事情や更衣室・ロッカー環境については、[低身長・高身長・バスト悩みガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-bust-size-height-complex-guide)や[更衣室・ロッカー・アメニティ解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-locker-shower-amenities-guide)もあわせてご参照ください。
 
-## まとめ：信太山新地の仕事衣装（浴衣・ワンピ）のサイズ展開はの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：信太山新地の仕事衣装（浴衣・ワンピ）のサイズ展開はの確認ポイント
 
 - 浴衣・着物・ワンピースなどS〜大きめサイズ（LL・3L相当含む）まで店舗で無料レンタル完備
 - 二の腕・お腹周り・傷跡などを自然にカバーできる羽織りやAライン衣装もスタッフに相談OK
-- 衣装購入の初期費用0円で、着こなしに迷っても女性スタッフ・仲居さんが似合う一着を提案（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 衣装購入の初期費用0円で、着こなしに迷っても女性スタッフ・仲居さんが似合う一着を提案
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[他業種との待遇・控除比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -63,4 +59,4 @@ A. もちろんです！応募前の公式LINEで身長や普段の洋服サイ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

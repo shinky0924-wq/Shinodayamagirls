@@ -20,7 +20,7 @@
 - 昼帯シフト：昼職がお休みの日や、家事・保育園のお迎え前の時間帯（夕方まで）に動きやすい
 - 夕方〜夜帯シフト：学校や本業が終わったあと、JR阪和線の終電に間に合う時間まで勤務しやすい
 
-## 3. 短時間希望を伝えるときの事前確認ポイント
+## まとめ：応募前に押さえておきたい重要ポイント
 
 「13時〜17時まで」「19時〜23時まで」のように退勤しなければならない時間が決まっている場合は、応募前の段階で伝えておくとスムーズです。延長コースのご案内に備えて「ラスト退勤時間の少し前で受付を締め切る」といった配慮ができるかどうかも確認しておきましょう。関連して[短時間シフトと早上がり調整](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-shift-late-early-leave)や[昼帯・夜帯の比較ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dayshift-vs-nightshift-comparison)も参考になります。
 
@@ -55,4 +55,4 @@ A. はい、完全自由出勤制ですので、ご自身のスケジュール�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

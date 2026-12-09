@@ -40,15 +40,11 @@ A. お時間や店内の案内状況によって異なりますが、清潔を�
 
 ムダ毛処理や身だしなみの基準については、[VIO・ムダ毛処理と肌ケア](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-vio-hair-removal-skin-care)や[ネイル・髪色・香水ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nails-hair-scent-grooming)もあわせてご参照ください。
 
-## まとめ：デリケートゾーンの黒ずみ・汗・体臭が不安…信太山新地で採用されるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 面接で全身の肌色を細部までチェックして合否を決めるようなことは基本的にありません
 - 出勤前・待機中の汗ケア：ワキや首筋、胸元は汗をかいたら無香料またはほんのり石鹸系の汗拭きシートでこまめにリフレッシュする
-- 和室の照明は落ち着いており、過度に色味が強調される環境ではありません（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 和室の照明は落ち着いており、過度に色味が強調される環境ではありません
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフへの相談案内](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
 
@@ -64,4 +60,4 @@ A. お時間や店内の案内状況によって異なりますが、清潔を�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

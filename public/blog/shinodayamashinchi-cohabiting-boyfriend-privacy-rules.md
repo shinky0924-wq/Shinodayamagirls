@@ -37,15 +37,11 @@ A. はい、完全自由出勤制ですので「特定の週だけ週4日入る�
 
 Wワークとの時間管理や身バレ防止策は、[副業OL・彼氏バレ防止の鉄則](https://osaka-shinodayamashinchi-recruit.com/blog/can-i-do-double-work-without-getting-caught)や[身バレ完全ガードガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-identity-alibi-safety-measures)もあわせてご活用ください。
 
-## まとめ：彼氏と同棲中でもバレずに信太山新地で働けるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - お客様との連絡先交換・営業LINEが一切禁止：キャバクラやホスト系・個人営業ありの業種のように、帰宅後やデート中にお客様からLINEや電話が鳴る心配がありません
 - スマホ通知と位置情報の確認：お店の窓口LINEは通知内容非表示にし、トーク履歴の整理や非表示フォルダを徹底する。
 - 店先顔出し・ネット顔出し写真なし：SNSや街中の看板・ネットサイトのランキングに写真やプロフィールが載らないため、彼氏や彼氏の友人の目に触れるリスクを大幅に抑えられます
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -61,4 +57,4 @@ Wワークとの時間管理や身バレ防止策は、[副業OL・彼氏バレ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -173,6 +173,7 @@ export default function RecruitHub({
   };
 
   const relatedLinks = [
+    { path: '/basics', label: '働く前の基礎知識ガイド', icon: 'BookOpenCheck' },
     { path: '/compare', label: '他エリア・他業種との比較を見る', icon: 'Scale' },
     { path: '/interview', label: '採用担当者・スタッフインタビュー', icon: 'Users' },
     { path: '/quick-guide', label: 'キーワード別要点まとめ', icon: 'Compass' },
@@ -227,7 +228,7 @@ export default function RecruitHub({
         </div>
 
         {/* Related Subpage Directory Bar */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 mb-10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 mb-10">
           {relatedLinks.map((lnk) => (
             <a
               key={lnk.path}

@@ -46,8 +46,6 @@ A. はい、信太山新地は落ち着いた大人女性を求めるお客様�
 
 大人女性ならではの強みや半年ルールの詳細については、[30代・40代未経験・大人女性ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-30s-40s-beginner-guide)や、[半年ルールと出戻り・辞め方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-half-year-rule-quit-guide)、[経験者向け公式ページ](https://osaka-shinodayamashinchi-recruit.com/experienced)もあわせてご参照ください。
 
-関連する公式ガイドの詳細は、[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)からご確認いただけます。
-
 迷う点がある場合は、実際の環境や他との違いを確認できる[他業種・他エリア徹底比較](https://osaka-shinodayamashinchi-recruit.com/compare)や[高収入・報酬重視ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)をあわせてチェックしてみてください。
 
 ## 公式専門ガイド・関連ページ
@@ -62,4 +60,4 @@ A. はい、信太山新地は落ち着いた大人女性を求めるお客様�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

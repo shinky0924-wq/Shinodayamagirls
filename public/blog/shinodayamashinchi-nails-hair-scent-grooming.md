@@ -47,8 +47,6 @@ A. 基本的なお化粧直し用品やヘアアイロン等は待機所に備�
 
 面接時の服装や持ち物のチェックには、[面接の服装ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/what-to-wear-interview-trial-fashion-guide)や、[無料衣装レンタル・手ぶら出勤について](https://osaka-shinodayamashinchi-recruit.com/blog/free-makeup-costume-rental-support)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-関連する公式ガイドの詳細は、[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)からご確認いただけます。
-
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフへの相談案内](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
 
 ## 公式専門ガイド・関連ページ
@@ -63,4 +61,4 @@ A. 基本的なお化粧直し用品やヘアアイロン等は待機所に備�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

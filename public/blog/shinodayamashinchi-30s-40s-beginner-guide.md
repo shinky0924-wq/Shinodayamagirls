@@ -55,15 +55,11 @@ A. ありません。清楚で上品な装いを心がけていただければ�
 
 未経験スタートの全体サポートは、[未経験向け公式ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)や、[【信太山新地 20代後半からのリスタート】](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-mature-ladies-success)もあわせてご参照ください。
 
-## まとめ：落ち着いた大人の女性が強みにできる理由と働き方の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：落ち着いた大人の女性が強みにできる理由と働き方の確認ポイント
 
 - 安心感のある傾聴力：お客様の仕事の愚痴や日常の話を穏やかに「そうなんですね」と優しく受け止められる
 - 和装・衣装：派手すぎる原色よりも、淡いピンクや藤色、紺、黒系などのしっとり上品に見える着物・浴衣がよく似合います
-- 聞き上手に徹する：「お仕事大変ですね」「よく頑張られましたね」と優しい相槌を打つだけで、忙しい40〜60代のお客様は深く癒やされます（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 聞き上手に徹する：「お仕事大変ですね」「よく頑張られましたね」と優しい相槌を打つだけで、忙しい40〜60代のお客様は深く癒やされます
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)をあわせてチェックしてみてください。
 
@@ -79,4 +75,4 @@ A. ありません。清楚で上品な装いを心がけていただければ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

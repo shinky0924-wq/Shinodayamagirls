@@ -37,15 +37,11 @@ A. 年に一度の記念日程度なら自然ですが、急に毎週高い食�
 
 同棲中や実家暮らし向けの細かい生活動線対策については、[実家暮らしの身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-living-with-parents-privacy-guide)や[スマホ位置情報・デジタル痕跡対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-phone-gps-location-privacy-guide)もあわせてあわせて確認しておくと判断しやすくなります。
 
-## まとめ：「最近お金に余裕あるねの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：最近お金に余裕あるねの確認ポイント
 
 - 身近な人が違和感を覚える一番の原因は仕事帰りではなく「急に財布や買い物が高級になる変化」
 - 稼いだ現金はすぐ貯蓄用口座へ移し、普段の持ち歩き金額やランチ・ファッションの基準を急に変えない
-- 少しゆとりができた分は「以前からコツコツ貯めてた定期・フリマの売上」など穏やかな範囲に留めるのがコツ（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 少しゆとりができた分は「以前からコツコツ貯めてた定期・フリマの売上」など穏やかな範囲に留めるのがコツ
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・身バレ対策ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との身バレリスク比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -61,4 +57,4 @@ A. 年に一度の記念日程度なら自然ですが、急に毎週高い食�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

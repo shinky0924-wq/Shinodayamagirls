@@ -131,10 +131,8 @@ export default function DormPageContent({
               住まいの心配を減らして、信太山新地で新しい働き方を始めませんか？
             </p>
 
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              「遠方に住んでいるけれど働いてみたい」「通勤が難しいので近くに住みたい」「出稼ぎで短期間働きたい」<br className="hidden sm:inline" />
-              そんな女性に向けて、信太山駅近辺の寮や住まいについてご案内します。<br className="hidden sm:inline" />
-              寮の場所・設備・利用条件・費用など、気になることは入店前に確認できます。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】JR阪和線「信太山駅」周辺エリアに家具・家電付きの個室マンション寮（日額0〜2,000円目安）をご用意しており、遠方からの出稼ぎも相談可能です。往復交通費規定支給・無料送迎・専用駐車場についても応募前に確認できます。
             </p>
 
             <div className="flex flex-wrap gap-2 text-xs font-semibold text-[#1F2432]">

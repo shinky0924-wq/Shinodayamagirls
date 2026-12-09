@@ -33,15 +33,11 @@ A. 最初は誰でも緊張しますが、「こんにちは」「よろしく�
 
 ゆるめの月10万〜20万円ペースや、短時間出勤のリアルな相談例については、[お小遣いペースの働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-light-side-income-shift-guide)や[1日3時間短時間シフトの可否](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-shift-late-early-leave)もあわせてご確認ください。
 
-## まとめ：「人見知りで1日に何人も会うのがしんどくなりそう…」疲れにくい休の事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 「1日15〜20人」はフル稼働する一部キャストの例で、1日3〜5人ほどで切り上げる女性も多い
 - 連続で入って息切れしそうなときは仲居さん・スタッフへ伝えて休憩時間を挟む調整が可能
-- 自分の気力に合う「1日の上限時間・目標金額」を最初に決めておくと心がすり減りにくい（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 自分の気力に合う「1日の上限時間・目標金額」を最初に決めておくと心がすり減りにくい
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -57,4 +53,4 @@ A. 最初は誰でも緊張しますが、「こんにちは」「よろしく�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

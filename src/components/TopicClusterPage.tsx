@@ -56,7 +56,7 @@ const TOPIC_VISUAL_ASSETS: Record<string, {
   salary: {
     secondaryImage: '/images/benefits_amenities_new.webp',
     imageCaption: '全額即日現金手渡し・引かれ物一切ゼロ・安心の厚待遇',
-    reassuranceTags: ['15分3,800円〜高額支給', '退勤時全額現金手渡し', '天引き・雑費完全ゼロ', '最低保証制度あり（条件あり）', '個室マンション寮・交通費規定支給'],
+    reassuranceTags: ['15分3,800円〜高額支給', '退勤時全額現金手渡し', '天引き・雑費完全ゼロ', 'お店直接募集・中抜きなし', '個室マンション寮・交通費規定支給'],
     icon: 'Coins',
     accentBg: 'from-amber-50 via-white to-orange-50/30',
   },
@@ -131,7 +131,7 @@ const ADVISOR_TOPIC_INSIGHTS: Record<string, { advice: string; focus: string }> 
     focus: "顔見せなし・待機所（スタンド・旅館）待機"
   },
   salary: {
-    advice: "15分コース3,800円〜、30分7,600円〜と明確で、条件に応じた時給1万円保証や日給保証制度もご用意しています（適用条件は面接時に事前ご説明）。稼いだ報酬は退勤時に全額手渡し日払い。厚生費や衣装代の理不尽な天引きはありません。",
+    advice: "15分コース3,800円〜、30分7,600円〜と明確なコース別報酬で、稼いだ報酬は退勤時に全額手渡し日払いです。厚生費や衣装代の理不尽な天引きはありません（※時給保証・日給保証の有無や適用条件は事前確認事項となります）。",
     focus: "15分3,800円〜・全額日払い"
   },
   benefits: {
@@ -180,7 +180,7 @@ const COMPARISON_CARDS = [
   {
     icon: 'Coins',
     category: '給料・日払い',
-    shinodayama: '15分3,800円〜・30分7,600円〜（即日全額現金日払い・雑費天引き0円・条件に応じた時給1万円保証制度あり）',
+    shinodayama: '15分3,800円〜・30分7,600円〜（即日全額現金日払い・雑費天引き0円・保証条件は応募前確認）',
     other: '日給保証なし・売上未達ペナルティ・ヘアメイク代や厚生費などの天引き多数',
     badge: '手取り100%支給'
   },

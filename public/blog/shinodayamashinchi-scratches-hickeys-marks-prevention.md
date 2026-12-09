@@ -33,15 +33,11 @@ A. はい。「見える場所への接触は避けたい」などのご希望�
 
 パートナーがいる方向けの生活面の対策や、困ったときの安全対策は[同棲中の彼氏にバレない工夫まとめ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-cohabiting-boyfriend-privacy-rules)や[緊急時の仲居・NG客対応ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety)もあわせてご参照ください。
 
-## まとめ：「キスマークや跡がついたら困る…」プライベートの予定やパートナーの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 首元やデコルテなど見える場所に跡が残らないよう、入室後すぐ柔らかいトーンで「首まわりは控えめで」と伝えるのが有効です
 - 強く吸われそうな雰囲気を感じたら、笑って別の場所へ誘導するか手をそっと添えて距離を戻すだけで防げます
-- 爪の伸びやヒゲの擦れ対策に保湿クリームを持参し、気になる場合は遠慮なく仲居・スタッフへ共有すれば安心です（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[サポート体制・安全対策](https://osaka-shinodayamashinchi-recruit.com/safety)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 爪の伸びやヒゲの擦れ対策に保湿クリームを持参し、気になる場合は遠慮なく仲居・スタッフへ共有すれば安心です
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[顔出しなし・安全配慮ガイド](https://osaka-shinodayamashinchi-recruit.com/types/privacy)や[他業種との安全性比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -57,4 +53,4 @@ A. はい。「見える場所への接触は避けたい」などのご希望�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

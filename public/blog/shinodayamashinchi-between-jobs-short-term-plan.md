@@ -37,15 +37,11 @@ A. もちろんです。ご自身のペースで継続していただけます�
 
 社会保険の切り替え手続きや卒業時の資金計画については、[国民健康保険・年金の切り替えガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-fulltime-health-insurance-pension)や[卒業プラン・昼職復帰の準備](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-graduation-dayjob-exit-plan)もあわせてご確認ください。
 
-## まとめ：転職の合間・離職中の1〜3ヶ月だけ信太山新地で働く現実プランの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 前職の退職〜次の入社までの1〜3ヶ月限定でも契約縛りなしでスタート＆円満卒業できる
 - 日払い現金のため次の給料日を待たずに家賃・引っ越し費用・スーツ代をすぐ確保しやすい
-- 有給消化中・失業保険の受給手続き中は収入申告や二重在籍規定に気をつけて無理なく両立を（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 有給消化中・失業保険の受給手続き中は収入申告や二重在籍規定に気をつけて無理なく両立を
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -61,4 +57,4 @@ A. もちろんです。ご自身のペースで継続していただけます�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

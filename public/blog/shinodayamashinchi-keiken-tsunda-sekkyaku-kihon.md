@@ -23,7 +23,7 @@
 
 ## 3. 仲居さんとのコミュニケーションも初心の気持ちで
 
-「前の店ではこうだった」と比べず、まずは今の店舗の案内方法やスタッフのアドバイスに素直に耳を傾けることで、経験値とお店の強みがうまく噛み合います。詳しくは[経験者が新しいお店を選ぶポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-keikensha-omise-erabi-5points)や[他のお店からの移籍で確認したいこと](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-iseki-kakunin-point)もご覧ください。
+「前の店ではこうだった」と比べず、まずは今の店舗の案内方法やスタッフのアドバイスに素直に耳を傾けることで、経験値とお店の強みがうまく噛み合います。詳しくは[経験者が新しいお店を選ぶポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-keikensha-omise-erabi-5points)や[他のお店からの移籍で確認したいこと](https://osaka-shinodayamashinchi-recruit.com/experienced)もご覧ください。
 
 ### Q. キャバクラや他業種の接客経験しかないのですが、信太山新地でも活かせますか？
 A. はい！お客様の話を引き出す相槌や笑顔の作り方はそのまま活かせます。お酒や連絡営業がないぶん、1対1の落ち着いたおもてなしに集中しやすい環境です。
@@ -56,4 +56,4 @@ A. はい、信太山新地独自の仲居さんの案内手順や15分コース
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

@@ -47,15 +47,11 @@ A. もちろん大丈夫です。信太山新地はフリー来客の割合が�
 
 仲居さんの具体的な役割や、人気キャストになるための実践テクニックは、[仲居さん・旅館システムの徹底解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nakaishiki-system-guide)や、[仕事内容ガイド](https://osaka-shinodayamashinchi-recruit.com/job)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：信太山新地に本指名・写真指名はあるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - お客様が旅館（または受付）へ来店し、仲居さんと対面する
 - 源氏名と特徴を覚えて再来店：「この前◯時頃に入った、背が小さくて笑顔が優しかった『◯◯ちゃん』は今日いる？」と常連様が受付の仲居さんに尋ねてくださいます
-- 入室時とお見送りの丁寧な笑顔：最初と最後の数秒で「ありがとう、気をつけて帰ってね」と目を見て微笑むだけで記憶に強く残ります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 入室時とお見送りの丁寧な笑顔：最初と最後の数秒で「ありがとう、気をつけて帰ってね」と目を見て微笑むだけで記憶に強く残ります
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[高収入・効率重視の働き方](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[女性スタッフ相談窓口](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)の案内ページも参考になります。
 
@@ -71,4 +67,4 @@ A. もちろん大丈夫です。信太山新地はフリー来客の割合が�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

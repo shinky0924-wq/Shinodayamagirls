@@ -39,15 +39,11 @@ A. 基本は15分・30分が多いですが、タイミングによってご案�
 
 15分コースの具体的な進み方やロングとの体力比較は、[15分間の室内フロー完全解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-first-time-15min-room-flow)や[15分 vs ロングコース比較](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-15min-vs-long-course-comparison)もあわせてご参照ください。
 
-## まとめ：45分・60分コースが入ったらどう過ごすの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：45分・60分コースが入ったらどう過ごすの確認ポイント
 
 - 45分・60分を選ぶお客様は「慌ただしくなくゆっくり会話や雰囲気を楽しみたい」紳士層が多い
 - 1回で11,400円〜15,200円〜になるため、15分を何名も回転するより体力・気力が温存しやすい
-- 最初のお茶・雑談と途中の小休止をゆっくり挟むことで60分でも会話が途切れず自然に過ごせる（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 最初のお茶・雑談と途中の小休止をゆっくり挟むことで60分でも会話が途切れず自然に過ごせる
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフに相談する](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)をあわせてチェックしてみてください。
 
@@ -63,4 +59,4 @@ A. 基本は15分・30分が多いですが、タイミングによってご案�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

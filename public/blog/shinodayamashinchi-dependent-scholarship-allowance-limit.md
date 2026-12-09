@@ -35,15 +35,11 @@ A. 確定申告書に勤務先（お店）の屋号をそのまま書く必要�
 
 住民税やマイナンバーの実務手順については、[昼職にバレない確定申告・普通徴収の手順](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-my-number-tax-company-privacy)や[既婚者・主婦の扶養バランス解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-married-housewife-tax-dependent)もあわせてお読みください。
 
-## まとめ：学生の扶養（103万・130万の壁）や奨学金・児童扶養手当はどうの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 現金手渡しでも税金や健康保険の扶養ライン（所得基準・年収130万円の壁等）の意識が必須
 - 親の扶養を外れると親の税金が上がったり自分の国保・年金負担が発生したりする点に注意
 - 経費メモの保管と「扶養内に収める」か「超えて大きく稼ぐ」かの事前線引きで損を防ぐコツ
-
-詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -59,4 +55,4 @@ A. 確定申告書に勤務先（お店）の屋号をそのまま書く必要�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

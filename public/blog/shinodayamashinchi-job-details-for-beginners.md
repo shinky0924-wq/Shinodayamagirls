@@ -36,15 +36,11 @@ A. はい。初出勤の前に店舗スタッフや仲居さんから衛生ル�
 
 待機方法の違いや衛生ルールについては、[スタンド待機と旅館待機の違い比較](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-stand-vs-ryokan-waiting-comparison)や[衛生面・ゴム着用・安全基準ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-rules-hygiene-safety-standards)もあわせてご参照ください。
 
-## まとめ：信太山新地のお仕事って何をするのの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 信太山新地はいわゆる「料亭」ではなく老舗旅館直営の営業形態で、店先顔出しはなく待機所（スタンドまたは旅館）で待ちます
 - お仕事は「接客前の準備」「和室個室での15〜60分の接客」「退室後のリセットと休憩」に分かれ、常に時間管理が明確です
 - 建物内には店舗スタッフと仲居さんが常駐しており、案内・時間管理・衛生確認・困ったときのフォローまで一人で抱えずに済みます
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験スタート安心ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[他業種との仕事内容比較](https://osaka-shinodayamashinchi-recruit.com/compare)の案内ページも参考になります。
 
@@ -60,4 +56,4 @@ A. はい。初出勤の前に店舗スタッフや仲居さんから衛生ル�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

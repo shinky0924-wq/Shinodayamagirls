@@ -49,15 +49,11 @@ A. ご安心ください。当グループでは税金や申告方法に不安�
 
 マンション寮の費用や環境、税金・確定申告の基本手順については、[寮・出稼ぎ・生活支援ページ](https://osaka-shinodayamashinchi-recruit.com/dorm)や、[住民税普通徴収・税金対策ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tax-return-sole-proprietor-expenses-guide)、[お給料ガイド](https://osaka-shinodayamashinchi-recruit.com/salary)もあわせてご参照ください。
 
-## まとめ：引っ越し・賃貸契約やクレジットカード審査はどうなるの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 通帳にお金の流れが見えにくい：財布やタンスに現金で保管していると「継続的な収入実績」として書類提出しにくくなります
 - 昼職のパートや学生のうちに1枚作っておく：本業・バイト・学生の立場がある方は、退職する前に流通系・ネット系など日常使いのカードを用意しておくと手続きがスムーズです
 - 在籍確認のハードル：正規の会社員と異なり、職場への在籍確認の電話ができない契約では代替の収入証明が求められます
-
-詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)をあわせてチェックしてみてください。
 
@@ -73,4 +69,4 @@ A. ご安心ください。当グループでは税金や申告方法に不安�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

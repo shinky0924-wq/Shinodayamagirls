@@ -125,6 +125,10 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 960,
     "height": 536
   },
+  "/images/article_interview_questions_10_jp.webp": {
+    "width": 800,
+    "height": 600
+  },
   "/images/article_kaigyo_invoice_jp_1795001613056.webp": {
     "width": 960,
     "height": 536
@@ -176,6 +180,10 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
   "/images/article_nakai_safety_jp_1795002193973.webp": {
     "width": 960,
     "height": 536
+  },
+  "/images/article_nakai_vs_companion_jp.webp": {
+    "width": 800,
+    "height": 600
   },
   "/images/article_ng_guard_jp_1795007126762.webp": {
     "width": 960,
@@ -269,6 +277,10 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 960,
     "height": 536
   },
+  "/images/article_slow_hours_guarantee_jp.webp": {
+    "width": 800,
+    "height": 600
+  },
   "/images/article_stand_ryokan_jp_1795007127959.webp": {
     "width": 960,
     "height": 536
@@ -293,6 +305,10 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
     "width": 960,
     "height": 536
   },
+  "/images/article_visit_only_etiquette_jp.webp": {
+    "width": 800,
+    "height": 600
+  },
   "/images/article_zero_deduction_jp_1795000255282.webp": {
     "width": 960,
     "height": 536
@@ -312,6 +328,18 @@ export const IMAGE_DIMENSIONS: Record<string, { width: number; height: number }>
   "/images/authentic_personal_style_jp.webp": {
     "width": 960,
     "height": 536
+  },
+  "/images/basics_guide_hero.webp": {
+    "width": 1200,
+    "height": 675
+  },
+  "/images/basics_guide_hero_640w.webp": {
+    "width": 640,
+    "height": 360
+  },
+  "/images/basics_guide_hero_960w.webp": {
+    "width": 960,
+    "height": 540
   },
   "/images/beginner_friendly_support_jp.webp": {
     "width": 960,

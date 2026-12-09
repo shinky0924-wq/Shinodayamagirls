@@ -48,15 +48,11 @@ A. 天候や時間帯によって波はありますが、直営旅館は常連�
 
 毎月20日の定休日や時間帯別の傾向は、[20日定休日とシフト計画ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-shift-plan)や、[暇な時間帯と保証制度の仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-slow-hours-guarantee-truth)、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
 
-## まとめ：信太山新地の繁忙期・閑散期カレンダーの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：信太山新地の繁忙期・閑散期カレンダーの確認ポイント
 
 - 春（3月〜GW）：年度末・新生活の歓送迎やGW連休に向けて来客が動きやすい時期。ただしGW最終日〜連休明けの週前半は一息つきやすくなります
 - 毎月の25日〜月末・第1金曜：お給料日の直後は財布の紐が緩みやすく、リピーターのお客様の来店が重なりやすいタイミングです
-- 夏（7月〜9月）：駅徒歩5〜8分でも汗をかきやすいため、出勤後に体を拭き直せる無香料汗拭きシート・制汗ケア・薄手の替えインナーがあると快適です（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 夏（7月〜9月）：駅徒歩5〜8分でも汗をかきやすいため、出勤後に体を拭き直せる無香料汗拭きシート・制汗ケア・薄手の替えインナーがあると快適です
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -72,4 +68,4 @@ A. 天候や時間帯によって波はありますが、直営旅館は常連�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

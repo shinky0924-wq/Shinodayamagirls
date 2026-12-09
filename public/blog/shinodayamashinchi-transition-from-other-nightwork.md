@@ -48,15 +48,11 @@ A. はい、可能です。信太山新地以外の別エリア・別業種と�
 
 6業種の詳細マトリクス比較は、[徹底比較ガイド（6種類・11項目比較）](https://osaka-shinodayamashinchi-recruit.com/compare)や、[経験者向け公式ガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)、[半年ルールとお店選びページ](https://osaka-shinodayamashinchi-recruit.com/shops)もあわせてご参照ください。
 
-## まとめ：デリヘル・メンエス・キャバクラ経験者が信太山新地へ移籍するメリッの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 移動ロスがゼロ：待機所と旅館が近接（または直営館内）のため、車に乗って知らないホテルへ派遣される移動時間や交通のストレスがありません
 - キャバクラとの違い：お酒を飲む必要・同伴・アフター・厳しい売上ノルマ・退勤後の営業LINEが一切ありません。
-- 泡洗いやマット・入浴介助なし：お湯張り・浴槽清掃・全身洗いなどの重労働がなく、体への負担が格段に軽くなります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[経験者向けガイド](https://osaka-shinodayamashinchi-recruit.com/experienced)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 泡洗いやマット・入浴介助なし：お湯張り・浴槽清掃・全身洗いなどの重労働がなく、体への負担が格段に軽くなります
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[高収入・報酬重視ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[採用担当スタッフの本音回答](https://osaka-shinodayamashinchi-recruit.com/interview)もあわせてご覧いただくと判断しやすくなります。
 
@@ -72,4 +68,4 @@ A. はい、可能です。信太山新地以外の別エリア・別業種と�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

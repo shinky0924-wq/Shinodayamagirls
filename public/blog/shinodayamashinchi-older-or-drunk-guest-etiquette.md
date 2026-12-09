@@ -33,15 +33,11 @@ A. はい、退室後にスタッフへ伝えていただければ「次回以�
 
 困ったときの断り方や緊急対応の仕組みについては、[無理なお願いの断り方とサポート体制](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-declining-uncomfortable-guest-requests)や[緊急時の仲居サポート・NG客対策](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-emergency-nakai-blacklist-safety)もあわせてお読みください。
 
-## まとめ：「お酒に酔ったお客様や年配のお客様が来たらどう接するの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：お酒に酔ったお客様や年配のお客様が来たらどう接するの確認ポイント
 
 - 足元がふらつくほど泥酔している方や横柄な方は、ご案内前にお店や仲居さんの段階で丁寧にお断りするルールが徹底されています
 - 少しお酒が入って楽しそうな方とは、自分はお酒を飲まずに笑顔でお水を差し出したりゆっくり相槌を打ったりするだけで和みます
-- 40〜60代以上の年配のお客様には「丁寧な敬語＋少し甘えを混ぜた穏やかな笑顔」が一番喜ばれ、無理に話題を作る必要はありません（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- 40〜60代以上の年配のお客様には「丁寧な敬語＋少し甘えを混ぜた穏やかな笑顔」が一番喜ばれ、無理に話題を作る必要はありません
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフに相談する](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)もあわせてご覧いただくと判断しやすくなります。
 
@@ -57,4 +53,4 @@ A. はい、退室後にスタッフへ伝えていただければ「次回以�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

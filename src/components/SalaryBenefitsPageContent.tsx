@@ -63,12 +63,12 @@ export default function SalaryBenefitsPageContent({
       a: '15分3,800円、30分7,600円、45分11,400円、60分15,200円です。以降15分延長ごとに3,800円が加算されます。お客様料金ではなく、女性の手取り受取額です。'
     },
     {
-      q: '指名料やオプションの扱いは？',
-      a: '指名料や延長バックは女性へ全額還元されます。店舗による中間搾取や引かれ物は一切ありません。'
+      q: '延長や指名が入った場合の受取額はどうなりますか？',
+      a: '延長15分ごとに+3,800円が加算され、指名料や延長分の報酬も紹介料・雑費の天引きなしでそのままお支払いします。'
     },
     {
-      q: '待機中に給与は発生しますか？',
-      a: '当店では未経験の方向けに【時給1万円保証】や【待機日給保証】制度を設けています。客足が読めない日でも安心して勤務していただけます。'
+      q: '待機中に給与（時給保証や日給保証）は発生しますか？',
+      a: '基本は15分3,800円〜のコース歩合制です。時給保証や待機日給保証の有無・金額・適用条件は時期やシフト条件により異なり現在確認中の項目も含まれるため、ご自身の希望シフトで対象となるかは応募前に公式LINEでご確認ください。'
     },
     {
       q: '交通費や送迎の条件は？',
@@ -101,11 +101,11 @@ export default function SalaryBenefitsPageContent({
             <p className="text-sm sm:text-base font-bold text-[#D8175D] mb-4">
               頑張った分が分かりやすい給与体系。
             </p>
-            <p className="text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              当店のコース別給与や支払い方法、勤務スタイルに合わせた収入例、働く女性をサポートする待遇をご紹介します。応募前に気になる条件を一つずつご確認ください。
+            <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
+              【結論】15分3,800円〜（30分7,600円〜・45分11,400円〜・60分15,200円〜）の明確なコース報酬で、退勤時に即日全額現金日払いで手渡しします。直接募集のため紹介料や雑費等の店舗側天引きは0円です（※時給保証・日給保証の有無や適用条件は応募前に要確認）。
             </p>
             <div className="flex flex-wrap gap-2">
-              {['即日全額日払い', '雑費天引きゼロ（手取り100%）', '最低時給保証制度（条件あり）', '往復交通費支給（規定あり）'].map((tag) => (
+              {['即日全額日払い', '雑費天引きゼロ（手取り100%）', 'お店直接募集・中抜きなし', '往復交通費支給（規定あり）'].map((tag) => (
                 <span
                   key={tag}
                   className="inline-flex items-center gap-1 bg-[#FFF1F5] text-[#D8175D] text-xs font-bold px-3 py-1 rounded-full border border-[#F0DDE4]"
@@ -311,7 +311,7 @@ export default function SalaryBenefitsPageContent({
           </table>
         </div>
 
-        {/* 給与保証制度のハイライト */}
+        {/* 報酬支払い・事前確認ポイント */}
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
           <div className="p-4 bg-[#FFF5F8] rounded-[16px] border border-[#F0DDE4] flex items-start gap-3">
             <div className="w-8 h-8 rounded-full bg-white border border-[#F0DDE4] flex items-center justify-center text-[#D8175D] shrink-0 mt-0.5">
@@ -319,10 +319,10 @@ export default function SalaryBenefitsPageContent({
             </div>
             <div>
               <span className="font-bold text-sm text-[#1F2432] block mb-0.5">
-                時給1万円保証制度
+                紹介料・待機料・雑費の天引き0円
               </span>
               <p className="text-xs text-[#555555] leading-relaxed">
-                未経験の方でも安心してスタートできるよう、客足に関わらず時給1万円を保証する制度を完備しています。
+                お店直接募集のため仲介マージンや引かれ物はありません。15分3,800円〜のコース報酬がそのまま当日の手取りになります。
               </p>
             </div>
           </div>
@@ -333,10 +333,10 @@ export default function SalaryBenefitsPageContent({
             </div>
             <div>
               <span className="font-bold text-sm text-[#1F2432] block mb-0.5">
-                待機日給保証制度
+                時給保証・日給保証は要事前確認
               </span>
               <p className="text-xs text-[#555555] leading-relaxed">
-                お部屋に入れない時間があっても保証日給を支給。手ぶらで帰るようなことは絶対にありません。
+                時給保証や待機日給保証の有無・金額・対象シフト等の詳細は店舗確認中の項目も含まれるため、応募前LINEで最新状況をご案内します。
               </p>
             </div>
           </div>

@@ -63,15 +63,11 @@ A. はい。出稼ぎ入寮日のお荷物受取についても事前に女性�
 
 寮の詳細条件や他県からのアクセス相談は、[寮・生活支援ガイド](https://osaka-shinodayamashinchi-recruit.com/dorm)や[【信太山新地 地方出稼ぎ・短期集中スタイル】](https://osaka-shinodayamashinchi-recruit.com/blog/local-travel-work-hotel-support)もあわせてご参照ください。
 
-## まとめ：周辺環境・設備・交通費支給＆7日間の持ち物リストの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：周辺環境・設備・交通費支給＆7日間の持ち物リストの確認ポイント
 
 - 間取り・セキュリティ：1R〜1Kマンション個室。女性1人でも安心して帰宅できる生活導線
 - 領収書保管のお願い：交通費支給には乗車日・金額が明記された領収書や予約画面の提示が必要です
-- 絶対必須：顔写真付き公的身分証明書（免許証・マイナンバーカード・パスポート）、往復切符や交通系ICカード、常備薬（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[寮・出稼ぎサポート](https://osaka-shinodayamashinchi-recruit.com/dorm)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 絶対必須：顔写真付き公的身分証明書（免許証・マイナンバーカード・パスポート）、往復切符や交通系ICカード、常備薬
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[出稼ぎ・個室寮付きガイド](https://osaka-shinodayamashinchi-recruit.com/types/dormitory)や[短時間・短期バイトガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -87,4 +83,4 @@ A. はい。出稼ぎ入寮日のお荷物受取についても事前に女性�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

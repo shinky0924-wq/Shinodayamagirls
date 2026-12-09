@@ -47,15 +47,11 @@ A. 仲居さんがお客様の好みに合わせて案内しているためミ�
 
 容姿基準や普通体型・ぽっちゃり体型のニーズについては、[顔面偏差値・容姿基準・ぽっちゃりガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-looks-body-criteria-guide)や、[未経験安心ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：胸が小さい（貧乳）・低身長・高身長でも信太山新地で働けるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 胸が小さめ・スレンダーな女性：「細身で華奢なタイプが好き」「人工的でない自然な美しさが好き」「お着物がすっきり似合う」と好まれる層が確実に存在します
 - バストに自信がない方：実は着物は「胸が小さいほうが帯まわりが崩れず美しく着こなせる」という伝統的な強みがあります。
-- すべすべで潤いのあるお肌（入浴や保湿クリームでの丁寧なボディケア）（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- すべすべで潤いのあるお肌（入浴や保湿クリームでの丁寧なボディケア）
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[キーワード別要点まとめ](https://osaka-shinodayamashinchi-recruit.com/quick-guide)や[未経験向けタイプ別ガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)をあわせてチェックしてみてください。
 
@@ -71,4 +67,4 @@ A. 仲居さんがお客様の好みに合わせて案内しているためミ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

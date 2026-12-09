@@ -38,15 +38,11 @@ A. はい、完全自由シフト制ですので、肌のコンディション�
 
 肌の悩みや傷跡に関するケアについては、[タトゥー・傷跡の基準ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tattoo-scar-conceal-guide)や[持ち物と設備解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-locker-shower-amenities-guide)、[未経験者ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)もあわせてご確認ください。
 
-## まとめ：アトピー・敏感肌・ラテックスアレルギーでも信太山新地で働けるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 保湿と皮膚保護の事前ケア：出勤前と帰宅後に処方薬を丁寧に塗布し、肌のバリア機能を整えておく
 - 自己防衛のためにも我慢は禁物：アレルギー反応が出たまま無理に接客を続けると粘膜の炎症が悪化し、他のトラブルにもつながりやすいため、店舗スタッフに正直に伝えることが最優先です
-- 素材選びの相談：待機中や着替えでは化学繊維よりも肌当たりの優しい綿素材の浴衣・インナーや、自分の肌に合うボディソープ・洗顔料を持参する（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 素材選びの相談：待機中や着替えでは化学繊維よりも肌当たりの優しい綿素材の浴衣・インナーや、自分の肌に合うボディソープ・洗顔料を持参する
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[未経験向け働き方タイプ](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[採用担当者インタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
 
@@ -62,4 +58,4 @@ A. はい、完全自由シフト制ですので、肌のコンディション�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

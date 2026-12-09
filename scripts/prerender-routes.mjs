@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { transformSync } from 'esbuild';
+import { buildSync } from 'esbuild';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -11,6 +11,11 @@ const distDir = path.join(rootDir, 'dist');
 const BASE_DOMAIN = 'https://osaka-shinodayamashinchi-recruit.com';
 const DEFAULT_IMAGE = `${BASE_DOMAIN}/images/hero_woman_search_pc.jpg`;
 const DEFAULT_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1';
+const BING_VERIFICATION_CODE = (process.env.VITE_BING_VERIFICATION || '').trim();
+const OFFICIAL_X_URL = (process.env.VITE_OFFICIAL_X_URL || '').trim();
+const ORGANIZATION_SAME_AS = OFFICIAL_X_URL
+  ? ['https://lin.ee/Z70RRKH', OFFICIAL_X_URL]
+  : ['https://lin.ee/Z70RRKH'];
 
 function getFileLastMod(relPaths = [], fallback = '2026-11-15') {
   let latestMs = 0;
@@ -33,12 +38,15 @@ function getFileLastMod(relPaths = [], fallback = '2026-11-15') {
 async function loadTsModule(relPath) {
   const fullPath = path.join(rootDir, relPath);
   if (!fs.existsSync(fullPath)) return {};
-  const tsCode = fs.readFileSync(fullPath, 'utf8');
-  const { code } = transformSync(tsCode, {
-    loader: 'ts',
+  const result = buildSync({
+    entryPoints: [fullPath],
+    bundle: true,
+    write: false,
     format: 'esm',
+    platform: 'node',
     target: 'es2022'
   });
+  const code = result.outputFiles[0].text;
   const dataUri = `data:text/javascript;base64,${Buffer.from(code, 'utf8').toString('base64')}`;
   return import(dataUri);
 }
@@ -655,7 +663,7 @@ function buildSsrRootShell(routeMeta) {
   const heading = escapeHtml(routeMeta.heading || routeMeta.title);
   const lead = escapeHtml(routeMeta.leadText || routeMeta.description || '');
   const body = routeMeta.ssrBodyHtml || routeMeta.noscriptBodyHtml || '';
-  return `<div id="root"><div class="min-h-screen bg-[#faf6f7] text-zinc-900 pt-20 pb-16 px-4 sm:px-6"><div class="max-w-4xl mx-auto"><header class="mb-6 pb-4 border-b border-rose-100 flex items-center justify-between flex-wrap gap-2"><a href="${BASE_DOMAIN}/" class="font-bold text-rose-600 text-base">信太山ガールズ｜信太山新地 求人 公式</a><nav aria-label="主要メニュー" class="flex flex-wrap gap-3 text-xs text-zinc-600"><a href="${BASE_DOMAIN}/job">仕事内容</a><a href="${BASE_DOMAIN}/salary">給料</a><a href="${BASE_DOMAIN}/benefits">待遇</a><a href="${BASE_DOMAIN}/beginner">未経験</a><a href="${BASE_DOMAIN}/experienced">経験者</a><a href="${BASE_DOMAIN}/requirements">募集要項</a><a href="${BASE_DOMAIN}/flow">面接・体入</a><a href="${BASE_DOMAIN}/workstyle">働き方</a><a href="${BASE_DOMAIN}/shops">お店選び</a><a href="${BASE_DOMAIN}/dorm">寮・出稼ぎ</a><a href="${BASE_DOMAIN}/safety">身バレ対策</a><a href="${BASE_DOMAIN}/compare">徹底比較</a><a href="${BASE_DOMAIN}/types">働き方ガイド</a><a href="${BASE_DOMAIN}/quick-guide">キーワード別まとめ</a><a href="${BASE_DOMAIN}/faq">FAQ</a><a href="${BASE_DOMAIN}/blog">コラム</a></nav></header><main><article class="bg-white rounded-3xl p-6 sm:p-10 border border-rose-100 shadow-xs"><h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 leading-snug mb-4">${heading}</h1>${routeMeta.hideLeadInSsr ? '' : `<p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">${lead}</p>`}${body}</article></main></div></div></div>`;
+  return `<div id="root"><div class="min-h-screen bg-[#faf6f7] text-zinc-900 pt-20 pb-16 px-4 sm:px-6"><div class="max-w-4xl mx-auto"><header class="mb-6 pb-4 border-b border-rose-100 flex items-center justify-between flex-wrap gap-2"><a href="${BASE_DOMAIN}/" class="font-bold text-rose-600 text-base">信太山ガールズ｜信太山新地 求人 公式</a><nav aria-label="主要メニュー" class="flex flex-wrap gap-3 text-xs text-zinc-600"><a href="${BASE_DOMAIN}/basics">基礎知識</a><a href="${BASE_DOMAIN}/job">仕事内容</a><a href="${BASE_DOMAIN}/salary">給料</a><a href="${BASE_DOMAIN}/benefits">待遇</a><a href="${BASE_DOMAIN}/beginner">未経験</a><a href="${BASE_DOMAIN}/experienced">経験者</a><a href="${BASE_DOMAIN}/requirements">募集要項</a><a href="${BASE_DOMAIN}/flow">面接・体入</a><a href="${BASE_DOMAIN}/workstyle">働き方</a><a href="${BASE_DOMAIN}/shops">お店選び</a><a href="${BASE_DOMAIN}/dorm">寮・出稼ぎ</a><a href="${BASE_DOMAIN}/safety">身バレ対策</a><a href="${BASE_DOMAIN}/compare">徹底比較</a><a href="${BASE_DOMAIN}/types">働き方ガイド</a><a href="${BASE_DOMAIN}/quick-guide">キーワード別まとめ</a><a href="${BASE_DOMAIN}/faq">FAQ</a><a href="${BASE_DOMAIN}/blog">コラム</a></nav></header><main><article class="bg-white rounded-3xl p-6 sm:p-10 border border-rose-100 shadow-xs"><h1 class="text-2xl sm:text-3xl font-extrabold text-zinc-900 leading-snug mb-4">${heading}</h1>${routeMeta.hideLeadInSsr ? '' : `<p class="text-sm sm:text-base text-zinc-600 leading-relaxed mb-6">${lead}</p>`}${body}</article></main></div></div></div>`;
 }
 
 function stripRootOnlyStructuredData(html) {
@@ -701,7 +709,7 @@ function stripRootOnlyStructuredData(html) {
               url: 'https://lin.ee/Z70RRKH',
               availableLanguage: ['Japanese']
             },
-            sameAs: ['https://lin.ee/Z70RRKH']
+            sameAs: ORGANIZATION_SAME_AS
           }
         ]
       };
@@ -734,6 +742,11 @@ const HERO_RESPONSIVE_PRELOADS = {
     imagesrcset:
       '/images/hero_ryokan_exterior_new_640w.webp 640w, /images/hero_ryokan_exterior_new_960w.webp 960w, /images/hero_ryokan_exterior_new.webp 1200w',
     imagesizes: '(max-width: 1024px) 92vw, 460px'
+  },
+  '/images/basics_guide_hero.webp': {
+    imagesrcset:
+      '/images/basics_guide_hero_640w.webp 640w, /images/basics_guide_hero_960w.webp 960w, /images/basics_guide_hero.webp 1200w',
+    imagesizes: '(max-width: 640px) 92vw, 820px'
   }
 };
 
@@ -781,6 +794,9 @@ function buildRouteHtml(baseHtml, routeMeta) {
   html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`);
   html = upsertMeta(html, 'name', 'description', description);
   html = upsertMeta(html, 'name', 'robots', robotsDirective);
+  if (BING_VERIFICATION_CODE) {
+    html = upsertMeta(html, 'name', 'msvalidate.01', BING_VERIFICATION_CODE);
+  }
 
   if (canonicalUrl) {
     html = html.replace(
@@ -832,7 +848,7 @@ function buildRouteHtml(baseHtml, routeMeta) {
       .replace(/<meta\s+property="og:image:width"[^>]*\/?>\s*/i, '')
       .replace(/<meta\s+property="og:image:height"[^>]*\/?>\s*/i, '');
   }
-  html = upsertMeta(html, 'property', 'og:image:alt', title);
+  html = upsertMeta(html, 'property', 'og:image:alt', routeMeta.imageAlt || title);
   if (routeMeta.publishedTime && ogType === 'article') {
     html = upsertMeta(html, 'property', 'article:published_time', routeMeta.publishedTime);
   }
@@ -848,7 +864,7 @@ function buildRouteHtml(baseHtml, routeMeta) {
   html = upsertMeta(html, 'name', 'twitter:title', title);
   html = upsertMeta(html, 'name', 'twitter:description', description);
   html = upsertMeta(html, 'name', 'twitter:image', imageUrl);
-  html = upsertMeta(html, 'name', 'twitter:image:alt', title);
+  html = upsertMeta(html, 'name', 'twitter:image:alt', routeMeta.imageAlt || title);
 
   // Inject route-specific hero image preload + BreadcrumbList JSON-LD (unless disabled for 404/admin)
   let headScripts = '';
@@ -1097,6 +1113,7 @@ async function main() {
   const workstyleModule = await loadTsModule('src/workstyleGuideData.ts');
   const quickGuideModule = await loadTsModule('src/quickGuideData.ts');
   const onayamiModule = await loadTsModule('src/onayamiGuideData.ts');
+  const basicsModule = await loadTsModule('src/basicsGuideData.ts');
   const blogCatModule = await loadTsModule('src/blogCategories.ts');
 
   const mainTargets = Array.isArray(compareModule.MAIN_6_TARGETS) ? compareModule.MAIN_6_TARGETS : [];
@@ -1114,6 +1131,12 @@ async function main() {
   const onayamiCategories = Array.isArray(onayamiModule.ONAYAMI_CATEGORIES) ? onayamiModule.ONAYAMI_CATEGORIES : [];
   const onayamiQuestions = Array.isArray(onayamiModule.ONAYAMI_QUESTIONS) ? onayamiModule.ONAYAMI_QUESTIONS : [];
   const onayamiChecklist = Array.isArray(onayamiModule.PRE_APPLICATION_CHECKLIST) ? onayamiModule.PRE_APPLICATION_CHECKLIST : [];
+  const basicsMeta = basicsModule.BASICS_PAGE_META || {};
+  const basicsDirectAnswer = basicsModule.BASICS_DIRECT_ANSWER || '';
+  const basicsChapters = Array.isArray(basicsModule.BASICS_CHAPTERS) ? basicsModule.BASICS_CHAPTERS : [];
+  const basicsConfirmTable = Array.isArray(basicsModule.BASICS_CONFIRM_TABLE) ? basicsModule.BASICS_CONFIRM_TABLE : [];
+  const storeFactPath = path.join(rootDir, 'data', 'storeFactDatabase.json');
+  const storeFactDb = fs.existsSync(storeFactPath) ? JSON.parse(fs.readFileSync(storeFactPath, 'utf8')) : {};
 
   const canonicalBlogCategories = Array.isArray(blogCatModule.BLOG_CATEGORIES)
     ? blogCatModule.BLOG_CATEGORIES.filter((c) => c.id !== 'all')
@@ -1178,6 +1201,7 @@ async function main() {
   const policyLastMod = getFileLastMod(['src/components/AboutPage.tsx']);
   const quickGuideLastMod = getFileLastMod(['src/quickGuideData.ts', 'src/components/AiSearchQueryGuideSection.tsx']);
   const onayamiLastMod = getFileLastMod(['src/onayamiGuideData.ts', 'src/components/OnayamiGuidePage.tsx']);
+  const basicsLastMod = getFileLastMod(['src/basicsGuideData.ts', 'src/components/BasicsGuidePage.tsx', 'data/storeFactDatabase.json']);
   const topicLastMod = getFileLastMod(['data/topicClusters.json', 'src/components/TopicClusterPage.tsx']);
 
   const routes = [];
@@ -1190,11 +1214,11 @@ async function main() {
     },
     {
       q: 'スカウト業者や仲介サイトから応募するのと何が違いますか？',
-      a: '信太山ガールズは旅館直営の公式採用窓口です。スカウト業者や外部の仲介者を挟まないため、毎月の給料から紹介料（10〜30%）が天引きされることは絶対にありません。100%全額があなたの手取りになり、条件に応じた時給保証や日給保証、寮相談、往復交通費支給などの待遇がそのまま適用されます。'
+      a: '信太山ガールズは旅館直営の公式採用窓口です。スカウト業者や外部の仲介者を挟まないため、毎月の給料から紹介料（10〜30%）が天引きされることは絶対にありません。100%全額があなたの手取りになり、寮相談や往復交通費支給などの待遇や個別条件もお店と直接確認できます。'
     },
     {
       q: 'メンズエステやキャバクラ、ソープランドと比べて稼ぎやすさはどうですか？',
-      a: '信太山新地は15分単位（15分3,800円〜）の短時間コース設定のため、1回あたりの身体的負担が少なく効率よく回転してお給料を積み上げられます。また信太山新地独自の「時給10,000円保証」や待機時間に応じた「日給保証制度（適用条件は事前ご説明）」もあるため、待機損の心配を抑えて働けます。キャバクラのような売上ノルマ・営業連絡やお酒の強要も一切不要です。'
+      a: '信太山新地は15分単位（15分3,800円〜）の短時間コース設定のため、1回あたりの身体的負担が少なく効率よく回転してお給料を積み上げられます。キャバクラのような売上ノルマ・営業連絡やお酒の強要もなく、天引き0円で手元に残ります（※時給保証や待機日給保証の有無・適用条件は応募前に要確認）。'
     },
     {
       q: 'ネットやSNSに写真が載ることはありますか？',
@@ -1740,7 +1764,7 @@ async function main() {
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">運営所在地</th><td class="p-2.5 border border-rose-100">大阪府和泉市幸二丁目（JR阪和線「信太山駅」徒歩約5分／天王寺駅より快速約20分）</td></tr>
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">採用・運営統括責任者</th><td class="p-2.5 border border-rose-100">採用・労務マネージャー：松本 健二 ／ 女性相談・就労サポート責任者：あおい（元キャスト歴8年）</td></tr>
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">待機スタイル</th><td class="p-2.5 border border-rose-100">店先での顔見せ（顔出し・通り座り）一切なし／待機所（スタンドまたは旅館）待機</td></tr>
-              <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">給与規定・日払い</th><td class="p-2.5 border border-rose-100">15分3,800円〜 / 30分7,600円〜 / 45分11,400円〜 / 60分15,200円〜（即日全額現金手渡し・天引き0円・条件に応じた最低時給10,000円保証・待機日給保証あり）</td></tr>
+              <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">給与規定・日払い</th><td class="p-2.5 border border-rose-100">15分3,800円〜 / 30分7,600円〜 / 45分11,400円〜 / 60分15,200円〜（即日全額現金手渡し・天引き0円／時給保証・待機日給保証の有無は応募前要確認）</td></tr>
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">受付時間・定休日</th><td class="p-2.5 border border-rose-100">LINE相談24時間・365日受付中（店舗営業は毎月20日の信太山新地エリア一斉定休日に休業）</td></tr>
               <tr><th class="p-2.5 border border-rose-100 bg-rose-50/50 text-left">応募資格・本人確認</th><td class="p-2.5 border border-rose-100">満20歳以上の女性（法令・組合規約に基づく年齢確認および公的顔写真付き身分証・就労資格確認あり）</td></tr>
             </tbody>
@@ -2069,6 +2093,91 @@ async function main() {
             acceptedAnswer: {
               '@type': 'Answer',
               text: `${q.directAnswer} ${(Array.isArray(q.bodyParagraphs) ? q.bodyParagraphs : []).join(' ')}`
+            }
+          }))
+        }
+      ]
+    }
+  });
+
+  // Dedicated Basics Guide Pillar Route (/basics)
+  const basicsSsrHtml = `
+    <section class="mb-6 p-5 rounded-2xl bg-rose-50/70 border border-rose-200">
+      <p class="text-xs font-bold text-rose-700 mb-1">お店直接募集 公式総合ガイド｜最終確認日: ${escapeHtml(storeFactDb.lastReviewedAt || basicsLastMod)}</p>
+      <p class="ai-direct-answer text-sm font-bold text-zinc-900 leading-relaxed">${escapeHtml(basicsDirectAnswer)}</p>
+    </section>
+    <nav aria-label="基礎知識8章目次" class="mb-8 p-4 rounded-2xl bg-[#FCFBF8] border border-[#EAE0D5]">
+      <h2 class="text-sm font-bold text-zinc-900 mb-2">このページでわかる8つの基礎知識</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs font-bold">
+        ${basicsChapters.map((ch) => `<a href="#${escapeHtml(ch.id)}" class="p-2 rounded-lg bg-white border border-rose-100 text-rose-700 underline">${escapeHtml(ch.number)} ${escapeHtml(ch.label)}</a>`).join('')}
+      </div>
+    </nav>
+    ${basicsChapters
+      .map(
+        (ch) => `<section id="${escapeHtml(ch.id)}" class="mb-6 p-5 rounded-2xl bg-white border border-rose-100">
+      <p class="text-xs font-bold text-rose-700 mb-1">CHAPTER ${escapeHtml(ch.number)}｜${escapeHtml(ch.label)}</p>
+      <h2 class="text-lg sm:text-xl font-bold text-zinc-900 mb-2">${escapeHtml(ch.heading)}</h2>
+      <p class="ai-direct-answer text-sm font-bold text-zinc-900 bg-rose-50/60 p-3 rounded-xl border border-rose-100 mb-3">${escapeHtml(ch.directAnswer)}</p>
+      ${(Array.isArray(ch.bodyParagraphs) ? ch.bodyParagraphs : []).map((p) => `<p class="text-sm text-zinc-700 leading-relaxed mb-2.5">${escapeHtml(p)}</p>`).join('')}
+      ${Array.isArray(ch.checkpoints) && ch.checkpoints.length ? `<ul class="list-disc pl-5 space-y-1 text-xs sm:text-sm text-zinc-700 mb-3">${ch.checkpoints.map((cp) => `<li>${escapeHtml(cp)}</li>`).join('')}</ul>` : ''}
+      ${Array.isArray(ch.links) && ch.links.length ? `<p class="text-xs font-bold text-rose-700 flex flex-wrap gap-3">${ch.links.map((lnk) => `<a href="${BASE_DOMAIN}${escapeHtml(lnk.path)}" class="underline">${escapeHtml(lnk.label)}</a>`).join('')}</p>` : ''}
+    </section>`
+      )
+      .join('')}
+    ${basicsConfirmTable.length ? `<section class="mb-8"><h2 class="text-lg font-bold text-zinc-900 mb-3">確定している募集条件と面接前の確認事項</h2><div class="overflow-x-auto"><table class="w-full text-xs sm:text-sm border-collapse border border-rose-100"><thead><tr class="bg-rose-50"><th class="p-2 border border-rose-100 text-left">項目</th><th class="p-2 border border-rose-100 text-left">統一・確定している事実</th><th class="p-2 border border-rose-100 text-left">応募前に確認する事項</th></tr></thead><tbody>${basicsConfirmTable.map((row) => `<tr><th class="p-2 border border-rose-100 text-left font-bold bg-rose-50/30">${escapeHtml(row.topic)}</th><td class="p-2 border border-rose-100">${escapeHtml(row.confirmedFact)}</td><td class="p-2 border border-rose-100">${escapeHtml(row.preInterviewCheck)}</td></tr>`).join('')}</tbody></table></div></section>` : ''}
+  `;
+
+  routes.push({
+    route: 'basics',
+    mdPath: '/basics.md',
+    modifiedTime: `${basicsLastMod}T00:00:00+09:00`,
+    title: basicsMeta.seoTitle || '信太山新地で働く前に知っておきたい基礎知識｜仕事・給料・未経験・お店選び【公式】',
+    description: basicsMeta.metaDescription || '',
+    canonicalUrl: `${BASE_DOMAIN}/basics`,
+    ogType: 'article',
+    publishedTime: '2026-12-08T00:00:00+09:00',
+    imagePath: basicsMeta.heroImage || '/images/basics_guide_hero.webp',
+    imageAlt: basicsMeta.heroImageAlt,
+    preloadImage: '/images/basics_guide_hero.webp',
+    heading: basicsMeta.pageTitle || '信太山新地で働く前に知っておきたい基礎知識',
+    breadcrumbName: '信太山新地の基礎知識総合ガイド',
+    hideLeadInSsr: true,
+    ssrBodyHtml: basicsSsrHtml,
+    noscriptBodyHtml: `<p>${escapeHtml(basicsDirectAnswer)}</p>`,
+    extraJsonLd: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'Article',
+          '@id': `${BASE_DOMAIN}/basics#article`,
+          isPartOf: { '@id': `${BASE_DOMAIN}/#website` },
+          mainEntityOfPage: { '@type': 'WebPage', '@id': `${BASE_DOMAIN}/basics` },
+          headline: basicsMeta.pageTitle,
+          description: basicsMeta.metaDescription,
+          image: buildSchemaImageObject(basicsMeta.heroImage || '/images/basics_guide_hero.webp'),
+          datePublished: '2026-12-08T00:00:00+09:00',
+          dateModified: `${basicsLastMod}T00:00:00+09:00`,
+          inLanguage: 'ja-JP',
+          author: {
+            '@type': 'Organization',
+            name: '信太山ガールズ（信太山新地 旅館直営公式採用窓口）',
+            url: `${BASE_DOMAIN}/about`
+          },
+          publisher: { '@id': `${BASE_DOMAIN}/#organization` },
+          speakable: {
+            '@type': 'SpeakableSpecification',
+            cssSelector: ['h1', 'h2', '.ai-direct-answer']
+          }
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': `${BASE_DOMAIN}/basics#faq`,
+          mainEntity: basicsChapters.map((ch) => ({
+            '@type': 'Question',
+            name: ch.heading,
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: `${ch.directAnswer} ${(Array.isArray(ch.bodyParagraphs) ? ch.bodyParagraphs : []).join(' ')}`
             }
           }))
         }
@@ -2452,6 +2561,7 @@ async function main() {
       ogType: 'article',
       publishedTime: publishedDate,
       imagePath: article.eyeCatch,
+      imageAlt: article.eyeCatchAlt || article.title,
       preloadImage: article.noindex ? undefined : article.eyeCatch,
       heading: article.title,
       hideLeadInSsr: true,
@@ -2599,7 +2709,7 @@ async function main() {
           <tr><td class="p-2 border border-[#EAE0D5]">60分コース</td><td class="p-2 border border-[#EAE0D5]">15,200円〜</td><td class="p-2 border border-[#EAE0D5]">15分基準×4（以降15分毎加算）</td></tr>
         </tbody>
       </table>
-      <p class="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed mb-3">退勤時に当日分を全額現金でお渡しする即日全額現金日払いです。紹介料・衣装代・雑費の天引きは0円です。最低時給10,000円保証・待機日給保証の対象条件は応募前・面談時に具体的にご説明します。</p>
+      <p class="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed mb-3">退勤時に当日分を全額現金でお渡しする即日全額現金日払いです。紹介料・衣装代・雑費の天引きは0円です。時給保証・待機日給保証の有無や対象条件は確認待ちのため、応募前・面談時に最新規定をご確認ください。</p>
     </section>
     <section id="benefits" class="mb-8">
       <h2 class="text-xl font-bold text-[#3D3431] mb-3">待遇・福利厚生</h2>
@@ -2679,6 +2789,7 @@ async function main() {
         <a href="${BASE_DOMAIN}/faq" class="p-3 rounded-xl bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">よくある質問一覧</a>
       </div>
       <div class="flex flex-wrap gap-2.5 text-xs font-bold mb-4">
+        <a href="${BASE_DOMAIN}/basics" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">働く前の基礎知識総合ガイド</a>
         <a href="${BASE_DOMAIN}/types" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">タイプ別・働き方ガイド</a>
         <a href="${BASE_DOMAIN}/compare" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">他エリア・他業種との比較を見る</a>
         <a href="${BASE_DOMAIN}/interview" class="px-3 py-1.5 rounded-lg bg-[#FCFBF8] border border-[#EAE0D5] text-[#884353] underline">採用担当者・スタッフインタビュー</a>
@@ -2715,6 +2826,15 @@ async function main() {
       /<!--\s*BODY_NOSCRIPT_START\s*-->[\s\S]*?<!--\s*BODY_NOSCRIPT_END\s*-->/i,
       `<!-- BODY_NOSCRIPT_START -->\n    <noscript>\n      <p><a href="${BASE_DOMAIN}/">信太山新地 求人・バイト公式「信太山ガールズ」</a>｜ページ一覧は<a href="${BASE_DOMAIN}/sitemap.xml">サイトマップ</a>をご覧ください。</p>\n    </noscript>\n    <!-- BODY_NOSCRIPT_END -->`
     );
+  if (BING_VERIFICATION_CODE) {
+    updatedRootHtml = upsertMeta(updatedRootHtml, 'name', 'msvalidate.01', BING_VERIFICATION_CODE);
+  }
+  if (OFFICIAL_X_URL) {
+    updatedRootHtml = updatedRootHtml.replace(
+      /"sameAs":\s*\[\s*"https:\/\/lin\.ee\/Z70RRKH"\s*\]/g,
+      `"sameAs": ${JSON.stringify(ORGANIZATION_SAME_AS)}`
+    );
+  }
   fs.writeFileSync(indexPath, updatedRootHtml, 'utf8');
 
   // Render all routes

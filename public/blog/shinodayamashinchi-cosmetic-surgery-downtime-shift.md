@@ -47,15 +47,11 @@ A. 安全で健全な関係性を保つため、借金による拘束につな�
 
 自由出勤の柔軟さや長期休暇・短期集中の働き方については、[働き方・自由出勤ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)や、[短期集中で目標金額を貯める方法](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-term-work)、[働く前の不安・疑問を解決ガイド](https://osaka-shinodayamashinchi-recruit.com/onayami-guide)もあわせてご参照ください。
 
-## まとめ：プチ整形や美容施術のダウンタイム中でも働けるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 施術前の集中稼働もOK：日払い現金手渡しのため、「今月しっかり稼いで目標金額が貯まったら次の週に施術を受ける」という資金作りがしやすい
 - ヒアルロン酸・ボトックス・肌治療：赤みや針跡・内出血がメイクで自然に隠せるようになる数日〜1週間ほど様子を見て、患部を強く押されない範囲で再開する方が多いです
-- 感染・仕上がりへの悪影響：雑菌の侵入や血流の急変、無意識に患部に触れられることで腫れが悪化したりせっかくの仕上がりが崩れたりする恐れがあります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 感染・仕上がりへの悪影響：雑菌の侵入や血流の急変、無意識に患部に触れられることで腫れが悪化したりせっかくの仕上がりが崩れたりする恐れがあります
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)もあわせてご覧いただくと判断しやすくなります。
 
@@ -71,4 +67,4 @@ A. 安全で健全な関係性を保つため、借金による拘束につな�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

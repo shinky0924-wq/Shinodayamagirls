@@ -33,15 +33,11 @@ A. はい、もちろん大丈夫です。「目標の50万円が貯まったの
 
 目標額ごとのペース配分や税金手続きについては、[半年で50万・100万円貯める現実シミュレーション](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-target-savings-50man-100man-pace)や[昼職にバレない住民税・確定申告の進め方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-my-number-tax-company-privacy)もぜひ参考にしてください。
 
-## まとめ：日払い現金を「気づいたら使ってた…」にしないの事前確認ポイント
-
-応募を検討する際は、良い条件だけでなく「適用されるための条件」や「ご自身の希望シフトとの相性」まで事前に整理しておくことが大切です。特に保証・お祝い金・交通費・寮などの待遇は時期や出勤条件によって異なるため、応募前にお店への確認が必要です。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 日払いを受け取った日は「財布に入れる分」と「すぐ口座へ預ける貯金分」を物理的に分けるのが鉄則です
 - 一定の収入が見込める場合は、将来の住民税や確定申告に備えてあらかじめ売上の1〜2割を別枠にしておくと安心です
-- 毎回の収支をメモアプリや小さなノートに書き留めておくと、納税時の整理と貯金ペースの把握が一気にラクになります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)・[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
+- 毎回の収支をメモアプリや小さなノートに書き留めておくと、納税時の整理と貯金ペースの把握が一気にラクになります
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[高収入を目指す働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/types/high-income)や[他業種との給料・保証比較](https://osaka-shinodayamashinchi-recruit.com/compare)もあわせてご覧いただくと判断しやすくなります。
 
@@ -57,4 +53,4 @@ A. はい、もちろん大丈夫です。「目標の50万円が貯まったの
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

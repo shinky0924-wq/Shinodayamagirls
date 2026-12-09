@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import LucideIcon from './LucideIcon';
 import { getStoredSiteContent, getEffectiveLastUpdated } from '../siteContent';
 import { updatePageSeo, getIsoLastUpdated } from '../seo';
+import { STORE_FACT_DB, getOfficialExternalProfiles } from '../storeFacts';
 
 interface AboutPageProps {
   onNavigateHome: () => void;
@@ -350,8 +351,8 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                       15分3,800円 / 30分7,600円 / 45分11,400円 / 60分15,200円
                     </p>
                     <p className="text-[11px] text-zinc-600 mt-1">
-                      他店にはない当店独自の最低時給10,000円保証や待機時間に応じた日給保証制度あり（適用条件は面接時に事前ご説明）。<br />
-                      全額即日現金手渡し支給。衣装代・雑費・厚生費・講習費などの名目の天引きは一切ありません（天引き0円）。
+                      全額即日現金手渡し支給。衣装代・雑費・厚生費・講習費などの名目の天引きは一切ありません（天引き0円）。※時給保証・待機日給保証の有無や適用条件は現在確認中の事項も含まれるため、面接・事前相談時にご確認ください。<br />
+                      基本報酬基準は15分3,800円〜の明確なコース別歩合給です。
                     </p>
                   </td>
                 </tr>
@@ -634,6 +635,83 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                 <li>・関西空港・新大阪駅等へのお迎えサービス相談可</li>
                 <li>・領収書原本をご持参いただき、規定条件に沿って精算</li>
               </ul>
+            </div>
+          </div>
+        </div>
+
+        {/* 6. 情報公開基準・事前確認事項と定期点検記録 */}
+        <div className="bg-white rounded-3xl p-6 sm:p-8 border border-zinc-200/80 shadow-xs mb-8">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-5">
+            <div className="flex items-center gap-2">
+              <span className="p-2 rounded-xl bg-rose-100 text-rose-700">
+                <LucideIcon name="ClipboardCheck" size={20} />
+              </span>
+              <div>
+                <h2 className="text-[17px] sm:text-xl font-black text-zinc-900 leading-snug text-balance">
+                  情報公開基準・事前確認事項と定期点検記録
+                </h2>
+                <p className="text-xs text-zinc-500">
+                  掲載情報の定期確認体制と、面接・LINEでご確認いただく個別条件の切り分け
+                </p>
+              </div>
+            </div>
+            <div className="text-xs font-mono text-zinc-600 bg-zinc-50 border border-zinc-200 px-3 py-1.5 rounded-lg">
+              最終確認：{STORE_FACT_DB.lastReviewedAt} ｜ 次回点検予定：{STORE_FACT_DB.nextReviewDue}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
+            <div className="p-4 bg-zinc-50/80 rounded-2xl border border-zinc-200/70">
+              <h3 className="text-sm font-bold text-zinc-900 mb-2 flex items-center gap-1.5">
+                <LucideIcon name="FileCheck2" size={16} className="text-rose-600" />
+                <span>応募前・面談時に個別条件をご確認いただく項目</span>
+              </h3>
+              <p className="text-xs text-zinc-600 leading-relaxed mb-3">
+                時期やご希望シフトにより条件が異なる項目は、勝手な一律保証として記載せず、事前にご確認いただく事項として明示しています。
+              </p>
+              <ul className="space-y-2 text-xs text-zinc-700">
+                {STORE_FACT_DB.itemsToConfirmBeforeApplying.slice(0, 5).map((item) => (
+                  <li key={item.id} className="leading-relaxed">
+                    <span className="font-bold text-zinc-900">・{item.title}：</span>
+                    <span className="text-zinc-600">{item.detail}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="p-4 bg-zinc-50/80 rounded-2xl border border-zinc-200/70 flex flex-col justify-between gap-4">
+              <div>
+                <h3 className="text-sm font-bold text-zinc-900 mb-2 flex items-center gap-1.5">
+                  <LucideIcon name="RefreshCw" size={16} className="text-rose-600" />
+                  <span>定期確認スケジュール・更新担当</span>
+                </h3>
+                <p className="text-xs text-zinc-600 leading-relaxed mb-2">
+                  点検頻度：{STORE_FACT_DB.reviewCadence}
+                  <br />
+                  確認責任：{STORE_FACT_DB.maintainerRole}
+                </p>
+                <div className="space-y-2 mt-3">
+                  {STORE_FACT_DB.reviewLog.map((log) => (
+                    <div key={log.date} className="text-xs bg-white p-2.5 rounded-xl border border-zinc-200/70">
+                      <div className="font-bold text-zinc-900">
+                        {log.date}｜{log.scope}
+                      </div>
+                      <div className="text-[11px] text-zinc-500 mt-0.5">{log.changes}</div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              <div className="pt-3 border-t border-zinc-200/80">
+                <h4 className="text-xs font-bold text-zinc-900 mb-1.5">公式窓口・情報一元管理チャネル</h4>
+                <ul className="space-y-1 text-[11px] text-zinc-600">
+                  {getOfficialExternalProfiles().map((profile) => (
+                    <li key={profile.url}>
+                      ・<span className="font-bold text-zinc-800">{profile.label}</span>（{profile.status}）
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
           </div>
         </div>

@@ -85,15 +85,15 @@ const INTERVIEW_QUESTIONS: QuestionItem[] = [
   {
     id: 'salary-guarantee',
     category: 'salary',
-    question: 'Q. 報酬システムや保証制度について教えてください。雑費の天引きは？',
-    answer: '「信太山新地の基本報酬は15分3,800円〜、30分7,600円〜の完全歩合制が一般的ですが、当店（グループ直営採用）では他店にはない当店独自の【最低時給10,000円保証】や【待機時間に応じた日給保証制度】も設けています（適用条件は面接時に事前ご説明します）。\nまた、スカウト業者や仲介所を通さない【老舗旅館の直営採用】ですので、紹介料の天引きや衣装代・厚生費などの不明瞭な引かれ物は一切ありません。手取り100％を即日現金でお持ち帰りいただけます。」',
+    question: 'Q. 報酬システムや天引きの有無について教えてください。',
+    answer: '「信太山新地の基本報酬は15分3,800円〜、30分7,600円〜の明確なコース別歩合制です。スカウト業者や仲介所を通さない【老舗旅館の直営採用】ですので、紹介料の天引きや衣装代・厚生費などの不明瞭な引かれ物は一切ありません。手取り100％を即日現金でお持ち帰りいただけます。\nなお、時給保証や待機日給保証の有無・金額・対象シフト等の詳細は時期や勤務形態により異なる確認待ち事項も含まれますので、ご希望のシフトに対してどの制度が適用されるかは応募前・面談時に必ず最新規定をご案内いたします。」',
     respondent: {
       name: '松本',
       role: '採用マネージャー・給与担当',
       avatarEmoji: '👨‍💼',
       badge: '給与システム'
     },
-    highlight: '天引き0円（手取り100%支給）・当店独自の時給1万円＆日給保証'
+    highlight: '15分3,800円〜・天引き0円（手取り100%）・保証制度は要事前確認'
   },
   {
     id: 'trial-experience',
@@ -504,7 +504,7 @@ export default function RecruiterInterviewPage({
               href={LINE_OFFICIAL_URL}
               target="_blank"
               rel="noopener noreferrer"
-              onClick={handleLineClick}
+              data-cta-position="interview_page"
               className="w-full sm:w-auto min-w-[280px] sm:min-w-[320px] bg-[#06C755] hover:bg-[#05b34c] active:bg-[#049b42] text-white py-3.5 px-8 rounded-full font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-md shadow-[#06C755]/25 hover:shadow-lg transition-all cursor-pointer hover:scale-[1.01] active:scale-[0.98]"
               id="interview-line-cta-btn"
             >

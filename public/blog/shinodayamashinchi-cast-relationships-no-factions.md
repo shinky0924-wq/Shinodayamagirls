@@ -35,15 +35,11 @@ A. 20代前半から30代・40代まで幅広い世代が活躍しており、�
 
 待機室の過ごし方や仲居さんとの関係性については、[待機時間（お茶挽き中）の過ごし方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-waiting-time-activities-guide)や[仲居さんの本当の役割](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-obachan-role)もあわせてご参照ください。
 
-## まとめ：信太山新地に派閥やいじめ・厳しい上下関係はあるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 売上ランキングや指名ノルマ制度がない：誰かが稼いだら誰かの罰金が増えるといった仕組みではなく、それぞれが自分のペースで仲居さんの案内を受けて稼ぐスタイルです
 - プライバシー配慮から深入りしない文化：Wワークや身バレ厳禁の女性が多いため、お互いに本名・住まい・昼の職業を詮索しないのが暗黙のルールとして根付いています
-- 先輩への雑用押し付けなし：清掃や受付・お客様のご案内は仲居さん（おばちゃん）や店舗スタッフが担当しており、在籍女性が先輩の雑用をやらされるような上下関係はありません（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 先輩への雑用押し付けなし：清掃や受付・お客様のご案内は仲居さん（おばちゃん）や店舗スタッフが担当しており、在籍女性が先輩の雑用をやらされるような上下関係はありません
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[女性スタッフ相談・サポート](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[現場スタッフインタビュー](https://osaka-shinodayamashinchi-recruit.com/interview)をあわせてチェックしてみてください。
 
@@ -59,4 +55,4 @@ A. 20代前半から30代・40代まで幅広い世代が活躍しており、�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

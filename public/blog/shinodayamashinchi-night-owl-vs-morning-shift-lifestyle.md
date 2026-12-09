@@ -33,15 +33,11 @@ A. 事前にLINEなどでご連絡いただければ遅出・時間変更にも�
 
 時間帯ごとの雰囲気の違いや短時間勤務のルールは、[昼シフトと夜シフトの比較ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dayshift-vs-nightshift-comparison)や[1日3時間だけの短時間出勤・遅刻早退ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-short-shift-late-early-leave)も参考になります。
 
-## まとめ：「昼職と両立できるの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 信太山新地は朝・昼の時間帯からしっかり来客があるため、夜ふかしが苦手な朝型さんでも昼シフトだけで働けます
 - 昼職と掛け持ちする場合は「退勤後に深夜まで居残らず21時頃で上がる」と翌朝の寝坊や疲れを防げます
-- 自分の生活リズムに合う時間帯を選ぶことが、結果として笑顔の余裕と安定した稼ぎにつながります（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)・[給与・待遇](https://osaka-shinodayamashinchi-recruit.com/salary)・[応募の流れ](https://osaka-shinodayamashinchi-recruit.com/flow)もあわせてご参照ください。
+- 自分の生活リズムに合う時間帯を選ぶことが、結果として笑顔の余裕と安定した稼ぎにつながります
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
 
@@ -57,4 +53,4 @@ A. 事前にLINEなどでご連絡いただければ遅出・時間変更にも�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

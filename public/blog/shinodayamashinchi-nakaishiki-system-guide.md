@@ -61,15 +61,11 @@ A. 「もうすぐお時間ですね、今日はお話しできて嬉しかっ�
 
 お仕事内容の全体像は、[仕事内容ガイド](https://osaka-shinodayamashinchi-recruit.com/job)や[【信太山新地 1日の仕事の流れ完全シミュレーション】](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-work-flow-simulation)もあわせてご参照ください。
 
-## まとめ：案内・タイマー管理・清掃までお任せできる仕組みの事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：案内・タイマー管理・清掃までお任せできる仕組みの確認ポイント
 
 - お客様のお出迎えとチェック：泥酔・20歳未満・マナーの悪い方の入店は受付段階で丁寧にお断りします
 - Step1（0分）：仲居さんから「次〇〇分のお客さまお願いします」と待機所へ声がかかる
-- ドリンク作り・おしぼり管理がゼロ：キャバクラのようにグラスを下げたり灰皿を交換したり、お酒を作って酔う負担がありません（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[よくある質問（FAQ）](https://osaka-shinodayamashinchi-recruit.com/faq)もあわせてご参照ください。
+- ドリンク作り・おしぼり管理がゼロ：キャバクラのようにグラスを下げたり灰皿を交換したり、お酒を作って酔う負担がありません
 
 条件の見比べや応募前の不安解消には、具体的なポイントを整理した[女性スタッフ相談窓口ガイド](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)や[採用担当者・女性スタッフ対談](https://osaka-shinodayamashinchi-recruit.com/interview)の案内ページも参考になります。
 
@@ -85,4 +81,4 @@ A. 「もうすぐお時間ですね、今日はお話しできて嬉しかっ�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

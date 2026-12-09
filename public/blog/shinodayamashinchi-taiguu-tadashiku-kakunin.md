@@ -23,7 +23,7 @@
 
 ## 3. 説明内容と納得感の確認が重要
 
-信太山ガールズでも、期間限定のお祝い金（一律10万円）や最低時給保証などには適用期間や規定条件を設けており、対象になるかどうかは面接・事前相談でご本人のシフト希望を伺いながら正確にお伝えしています。条件面については[保証制度の適用条件と真実](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)や[応募資格・条件チェック](https://osaka-shinodayamashinchi-recruit.com/requirements)も参考にしてください。
+信太山ガールズでも、期間限定のお祝い金（一律10万円）や最低時給保証などには適用期間や規定条件を設けており、対象になるかどうかは面接・事前相談でご本人のシフト希望を伺いながら正確にお伝えしています。条件面については[保証制度の確認ポイント](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-hourly-guarantee-conditions-truth)や[応募資格・条件チェック](https://osaka-shinodayamashinchi-recruit.com/requirements)も参考にしてください。
 
 ### Q. 質問をたくさんすると「細かい人だ」と採用で不利になりませんか？
 A. まったく不利になりません。条件をしっかり確認して納得したうえで入店される方のほうが、結果として長く安心して働けるため、お店側も事前質問を歓迎しています。
@@ -56,4 +56,4 @@ A. はい、当店では衣装代・タオル代・雑費などの名目での�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09

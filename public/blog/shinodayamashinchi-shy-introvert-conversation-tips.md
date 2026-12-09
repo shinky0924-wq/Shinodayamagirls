@@ -49,15 +49,11 @@ A. 寄り添って微笑んだり、ゆっくり息を整えたりする穏や�
 
 15分〜60分コースのリアルなタイムスケジュールや接客の流れは、[接客時間と流れの解説](https://osaka-shinodayamashinchi-recruit.com/blog/service-time-minutes-table-turning-mechanism)や、[接客範囲とNG行為の伝え方](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-service-scope-rules-guide)、[未経験安心ガイド](https://osaka-shinodayamashinchi-recruit.com/beginner)もあわせてご参照ください。
 
-## まとめ：人見知り・口下手でも大丈夫の事前確認ポイント
-
-仕事内容や報酬・働き方の仕組みを事前に整理しておくことで、応募後に「思っていたのと違った」と感じるリスクを減らせます。気になる点や条件に当てはまるか迷う部分は、契約や本入店を決める前にお店へ直接確認しておきましょう。
+## まとめ：応募前に押さえておきたい重要ポイント
 
 - 基本は15分〜30分の短時間完結：お着替えや清拭・メインの接客の時間を除くと、純粋にお話しする時間は入室〜移動の数分間と終わりの数分間が中心です
 - 入室・お迎えのひと言：「はじめまして、◯◯（源氏名）です。今日は暑い（寒い）中ありがとうございます」
-- 目を見てゆっくりうなずく：相手が話している間はスマホを見たりキョロキョロせず、穏やかに微笑んでうなずく（※詳細条件は事前にお店への確認が必要です）
-
-詳しい条件や全体のルールについては、公式の[未経験者向け情報](https://osaka-shinodayamashinchi-recruit.com/beginner)・[仕事内容](https://osaka-shinodayamashinchi-recruit.com/job)・[募集要項](https://osaka-shinodayamashinchi-recruit.com/requirements)もあわせてご参照ください。
+- 目を見てゆっくりうなずく：相手が話している間はスマホを見たりキョロキョロせず、穏やかに微笑んでうなずく
 
 ご自身の希望に合う働き方や条件をさらに比較・整理したい方は、公式の[未経験スタートガイド](https://osaka-shinodayamashinchi-recruit.com/types/inexperienced)や[女性スタッフに相談する](https://osaka-shinodayamashinchi-recruit.com/types/female-staff)もあわせてご覧いただくと判断しやすくなります。
 
@@ -73,4 +69,4 @@ A. 寄り添って微笑んだり、ゆっくり息を整えたりする穏や�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-08
+- 最終更新日: 2026-12-09
