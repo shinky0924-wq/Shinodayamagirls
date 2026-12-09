@@ -66,7 +66,7 @@ export default function WorkFlowSection({
             応募してから働き始めるまでの流れは？
           </h2>
           <p className="text-sm sm:text-base text-[#5A4F4B] leading-relaxed text-pretty">
-            【結論】LINE相談・事前説明・見学や面談を経て、条件に納得したうえで希望の日時から勤務開始できます。無理な勧誘やその場での即決はありません。
+            LINEでの事前相談・条件のご説明・見学や面談を経て、ご納得いただいたうえで希望の日時からスタートできます。無理な勧誘やその場での即決はありません。
           </p>
         </div>
 

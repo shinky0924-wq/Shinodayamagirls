@@ -132,7 +132,7 @@ export default function DormPageContent({
             </p>
 
             <p id="llm-direct-answer-text" className="ai-direct-answer text-xs sm:text-sm text-[#555555] leading-relaxed mb-6">
-              【結論】JR阪和線「信太山駅」周辺エリアに家具・家電付きの個室マンション寮（日額0〜2,000円目安）をご用意しており、遠方からの出稼ぎも相談可能です。往復交通費規定支給・無料送迎・専用駐車場についても応募前に確認できます。
+              JR阪和線「信太山駅」周辺エリアに家具・家電付きの個室マンション寮（日額0〜2,000円目安）をご用意しており、遠方からの出稼ぎもご相談いただけます。往復交通費の規定支給や無料送迎・専用駐車場についても応募前に確認できます。
             </p>
 
             <div className="flex flex-wrap gap-2 text-xs font-semibold text-[#1F2432]">

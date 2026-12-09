@@ -26,7 +26,7 @@ export default function Header({ currentTab, onChangeTab, onCtaclick, onScrollTo
   // Top-page sections strictly in exact display order from top to bottom
   const sectionMenuLinks = [
     { id: 'campaign', desktopLabel: 'お祝い金', mobileLabel: '年末年始お祝い金（一律10万円）', href: '#campaign', action: 'section', target: '#campaign' },
-    { id: 'about-store', desktopLabel: 'お店とは', mobileLabel: '信太山ガールズとは？', href: '#about-store', action: 'section', target: '#about-store' },
+    { id: 'about-store', desktopLabel: '信太山ガールズとは？', mobileLabel: '信太山ガールズとは？', href: '#about-store', action: 'section', target: '#about-store' },
     { id: 'reasons', desktopLabel: '選ばれる理由', mobileLabel: '選ばれる6つの理由', href: '#reasons', action: 'section', target: '#reasons' },
     { id: 'job-intro', desktopLabel: '仕事内容', mobileLabel: '仕事内容とお仕事の流れ', href: '#job-intro', action: 'section', target: '#job-intro' },
     { id: 'salary-overview', desktopLabel: 'お給料', mobileLabel: 'お給料・報酬システム', href: '#salary-overview', action: 'section', target: '#salary-overview' },
