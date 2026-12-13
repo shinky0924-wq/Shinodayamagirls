@@ -10,5 +10,6 @@ coverage/
 public/*.zip
 bun.lock
 .aistudio/
+public/assets/aistudio/
 node-compile-cache/
 .*.hm

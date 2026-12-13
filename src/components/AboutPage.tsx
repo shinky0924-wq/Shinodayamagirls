@@ -93,12 +93,15 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                     'cssSelector': ['h1', 'h2']
                   },
                   'mainEntity': {
-                    '@type': ['LocalBusiness', 'LodgingBusiness'],
-                    '@id': 'https://osaka-shinodayamashinchi-recruit.com/#localbusiness',
-                    'name': '信太山ガールズ 公式採用窓口（信太山新地 旅館直営グループ）',
+                    '@type': 'Organization',
+                    '@id': 'https://osaka-shinodayamashinchi-recruit.com/#organization',
+                    'name': '信太山ガールズ 公式採用窓口（信太山新地 旅館直営・女性直接募集）',
                     'url': 'https://osaka-shinodayamashinchi-recruit.com/',
-                    'image': 'https://osaka-shinodayamashinchi-recruit.com/images/env_01_exterior_street.webp',
-                    'priceRange': '15分3,800円〜（日払い・天引き0円）',
+                    'logo': {
+                      '@type': 'ImageObject',
+                      'url': 'https://osaka-shinodayamashinchi-recruit.com/favicon.png'
+                    },
+                    'description': '信太山新地の老舗旅館直営「信太山ガールズ」女性向け公式直接求人・採用サポート窓口。未経験バイトの仕事内容・日払い給与・待遇・寮条件を正直に公開しています。',
                     'address': {
                       '@type': 'PostalAddress',
                       'streetAddress': '幸二丁目（信太山新地 旅館街）',
@@ -109,12 +112,12 @@ export default function AboutPage({ onNavigateHome, onNavigateBlog, onCtaclick, 
                     },
                     'contactPoint': {
                       '@type': 'ContactPoint',
-                      'contactType': 'customer support',
+                      'contactType': 'recruitment support',
                       'url': 'https://lin.ee/Z70RRKH',
                       'availableLanguage': ['Japanese']
                     },
                     'knowsAbout': [
-                      '信太山新地 旅館直営公式求人',
+                      '信太山新地 女性求人・バイト直接募集',
                       '待機所（スタンドまたは旅館）での待機',
                       '15分単位のコース別報酬制度',
                       '即日全額現金日払い',

@@ -118,6 +118,7 @@ import { LINE_OFFICIAL_URL } from './data';
 import { updatePageSeo, getIsoLastUpdated } from './seo';
 import { getRootStructuredData } from './rootStructuredData';
 import { initAnalytics, trackPageView, trackLineCtaClick, getRouteGroup } from './analytics';
+import { ensureBootConnectionCheck } from './firebase';
 
 type AppTab = 'recruit' | 'blog' | 'admin' | 'about' | 'policy' | 'compare' | 'workstyle' | 'faq' | 'cluster' | 'interview' | 'quick-guide' | 'onayami-guide' | 'basics' | 'notfound';
 
@@ -222,9 +223,11 @@ export default function App() {
     return () => window.removeEventListener('popstate', parseLocation);
   }, []);
 
-  // Initialize optional GA4 analytics when VITE_GA_MEASUREMENT_ID is configured
+  // Initialize analytics and verify Firestore connectivity on startup
   useEffect(() => {
+    ensureBootConnectionCheck();
     initAnalytics();
+    trackPageView(window.location.pathname, document.title);
   }, []);
 
   // Show scroll-to-top button on scroll
@@ -562,9 +565,12 @@ export default function App() {
     }
   }, [currentTab]);
 
-  // Track virtual SPA page_view transitions cleanly when VITE_GA_MEASUREMENT_ID is set
+  // Fallback virtual SPA page_view check after route SEO metadata finishes updating (deduplicated inside analytics.ts)
   useEffect(() => {
-    trackPageView(window.location.pathname, document.title);
+    const timer = window.setTimeout(() => {
+      trackPageView(window.location.pathname, document.title);
+    }, 250);
+    return () => window.clearTimeout(timer);
   }, [currentTab, selectedBlogSlug, blogCategoryFilter, selectedTopicId, selectedCategorySlug]);
 
   return (

@@ -20,9 +20,10 @@ interface TopicClusterBottomNavProps {
 }
 
 const FEATURED_HUB_LINKS = [
-  { path: '/onayami-guide', label: '働く前の不安・疑問ガイド' },
-  { path: '/quick-guide', label: 'キーワード別要点まとめ' },
-  { path: '/compare', label: '他業種・他エリア徹底比較' },
+  { path: '/basics', label: '信太山新地で働く前の基礎知識' },
+  { path: '/onayami-guide', label: '信太山新地 お悩みガイド' },
+  { path: '/quick-guide', label: '信太山新地 キーワード別まとめ' },
+  { path: '/compare', label: '信太山新地・他業種 徹底比較' },
   { path: '/types', label: 'タイプ別働き方ガイド 8選' },
   { path: '/interview', label: '採用担当者インタビュー' },
 ];
@@ -85,7 +86,7 @@ export default function TopicClusterBottomNav({
             className="text-xs font-bold text-[#555555] hover:text-[#D8175D] flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-[#FFF5F8] border border-[#F0DDE4] hover:bg-[#FFE8F0] transition-all cursor-pointer"
           >
             <LucideIcon name="Home" size={13} className="text-[#D8175D]" />
-            <span>求人トップへ戻る</span>
+            <span>信太山新地 求人トップ</span>
           </a>
         </div>
       </div>

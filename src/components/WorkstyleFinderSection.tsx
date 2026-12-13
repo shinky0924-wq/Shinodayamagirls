@@ -52,7 +52,7 @@ const WORKSTYLE_CARDS: WorkstyleCardItem[] = [
     number: '05',
     slug: 'short-term',
     title: '短時間・短期で働きたい',
-    description: '昼間のみや1日3〜4時間、長期休み中の短期勤務などのご相談ポイントはこちらです。',
+    description: '昼間のみや1日3〜4時間、長期休み中の短期勤務などスケジュール相談の目安をご案内します。',
     icon: 'Clock',
   },
   {
@@ -135,7 +135,7 @@ export default function WorkstyleFinderSection({
 
               <div className="mt-4 pt-3 border-t border-[#EFE7DE] flex items-center justify-end">
                 <span className="inline-flex items-center gap-1 text-xs font-bold text-[#9E5465] group-hover:text-[#884353] transition-colors">
-                  <span>詳しく見る</span>
+                  <span>働き方ガイドを見る</span>
                   <LucideIcon
                     name="ChevronRight"
                     size={14}

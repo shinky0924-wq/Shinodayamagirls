@@ -53,36 +53,45 @@ export function buildSchemaImageObject(imagePath?: string) {
 }
 
 /**
- * Formats blog article titles to stay concise for Google SERP rendering while ensuring target area/job keywords exist in every title.
+ * Formats blog article titles to stay concise for Google SERP rendering while ensuring target area & female recruitment keywords exist in every title.
  */
 export function formatBlogSeoTitle(articleTitle: string): string {
   const cleanTitle = (articleTitle || '').trim();
+  const hasFullArea = cleanTitle.includes('信太山新地');
   const hasArea = cleanTitle.includes('信太山');
-  const hasJobKw = /(求人|バイト|仕事|給料|日払い|未経験|寮|移籍)/.test(cleanTitle);
+  const hasRecruitKw = /(求人|バイト|募集)/.test(cleanTitle);
 
   if (hasArea) {
-    const baseSuffixes = hasJobKw
-      ? ['｜信太山ガールズ', '']
-      : ['｜信太山新地 求人・信太山ガールズ', '｜信太山ガールズ公式求人', '｜信太山ガールズ', ''];
+    const brandOnly = ['｜信太山ガールズ', ''];
+    const baseSuffixes = hasRecruitKw
+      ? brandOnly
+      : hasFullArea
+        ? ['｜求人・信太山ガールズ', '｜公式求人・信太山ガールズ', '｜信太山ガールズ', '']
+        : ['｜信太山新地 求人・信太山ガールズ', '｜信太山新地 求人', '｜信太山ガールズ', ''];
     const suffixes =
-      `${cleanTitle}｜信太山ガールズ`.length < 30
-        ? ['｜信太山ガールズ（公式直接募集）', '｜信太山ガールズ公式求人', ...baseSuffixes]
+      hasRecruitKw && `${cleanTitle}｜信太山ガールズ`.length < 30
+        ? ['｜信太山ガールズ（直接募集）', ...baseSuffixes]
         : baseSuffixes;
     for (const suf of suffixes) {
-      if (`${cleanTitle}${suf}`.length <= 60) {
+      if (`${cleanTitle}${suf}`.length <= 64) {
         return `${cleanTitle}${suf}`;
       }
     }
-    return `${cleanTitle.slice(0, 58)}…`;
+    const minSuffix = hasRecruitKw ? '' : (hasFullArea ? '｜求人' : '｜信太山新地 求人');
+    if (!minSuffix) return `${cleanTitle.slice(0, 63)}…`;
+    return `${cleanTitle.slice(0, 64 - minSuffix.length - 1)}…${minSuffix}`;
   }
 
-  for (const suf of ['｜信太山新地 求人・信太山ガールズ', '｜信太山新地 求人', '｜信太山新地']) {
-    if (`${cleanTitle}${suf}`.length <= 60) {
+  const nonAreaSuffixes = hasRecruitKw
+    ? ['｜信太山新地・信太山ガールズ', '｜信太山新地', '｜信太山ガールズ']
+    : ['｜信太山新地 求人・信太山ガールズ', '｜信太山新地 求人', '｜信太山ガールズ'];
+  for (const suf of nonAreaSuffixes) {
+    if (`${cleanTitle}${suf}`.length <= 64) {
       return `${cleanTitle}${suf}`;
     }
   }
-  const minSuffix = '｜信太山新地';
-  return `${cleanTitle.slice(0, 60 - minSuffix.length - 1)}…${minSuffix}`;
+  const minSuffix = hasRecruitKw ? '｜信太山新地' : '｜信太山新地 求人';
+  return `${cleanTitle.slice(0, 64 - minSuffix.length - 1)}…${minSuffix}`;
 }
 
 /**
@@ -117,6 +126,7 @@ export function updatePageSeo(config: SeoConfig) {
 
   // 1. Document Title
   document.title = config.title;
+  window.dispatchEvent(new CustomEvent('shino:seo-updated', { detail: { title: config.title } }));
 
   const setMeta = (attrName: string, attrVal: string, content: string) => {
     let el = document.querySelector(`meta[${attrName}="${attrVal}"]`);
@@ -299,7 +309,7 @@ export function updatePageSeo(config: SeoConfig) {
           {
             '@type': 'Organization',
             '@id': `${BASE_SITE_URL}/#organization`,
-            name: '信太山ガールズ（旅館直営求人・女性採用サポート）',
+            name: '信太山ガールズ（信太山新地 旅館直営・女性直接採用窓口）',
             url: `${BASE_SITE_URL}/`,
             logo: {
               '@type': 'ImageObject',
@@ -310,7 +320,7 @@ export function updatePageSeo(config: SeoConfig) {
             knowsLanguage: 'ja',
             contactPoint: {
               '@type': 'ContactPoint',
-              contactType: 'customer support',
+              contactType: 'recruitment support',
               url: 'https://lin.ee/Z70RRKH',
               availableLanguage: ['Japanese']
             },

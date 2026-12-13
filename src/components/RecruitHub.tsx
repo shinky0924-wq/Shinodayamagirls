@@ -137,7 +137,17 @@ export const HUB_TOPIC_ITEMS: HubTopicItem[] = [
   },
 ];
 
-const FEATURED_COLUMN_CATEGORIES = ['beginner', 'job', 'salary', 'workstyle', 'privacy', 'interview'];
+const FEATURED_COLUMN_SLUGS = [
+  'shinodayamashinchi-beginner-guide',
+  'shinodayamashinchi-work-flow-simulation',
+  'shinodayamashinchi-salary-system',
+  'shinodayamashinchi-double-work-lifestyle',
+  'shinodayamashinchi-privacy-guide',
+  'shinodayamashinchi-half-year-rule-shop-choice',
+  'shinodayamashinchi-cast-relationships-no-factions',
+  'shinodayamashinchi-quit-anytime-trial-decline',
+  'cast-direct-interview',
+];
 
 export default function RecruitHub({
   onScrollToSection,
@@ -147,8 +157,8 @@ export default function RecruitHub({
   onNavigateFaq,
   onNavigatePath,
 }: RecruitHubProps) {
-  const featuredArticles = FEATURED_COLUMN_CATEGORIES
-    .map((cat) => BLOG_ARTICLES.find((a) => !a.noindex && !a.canonicalSlug && a.category === cat))
+  const featuredArticles = FEATURED_COLUMN_SLUGS
+    .map((slug) => BLOG_ARTICLES.find((a) => !a.noindex && a.slug === slug))
     .filter((a): a is NonNullable<typeof a> => Boolean(a));
   const handleCardClick = (item: HubTopicItem) => {
     if (item.id === 'faq') {
@@ -257,7 +267,7 @@ export default function RecruitHub({
                   COLUMN &amp; GUIDE ARTICLES
                 </p>
                 <h3 className="font-display font-bold text-lg sm:text-xl text-[#3D3431]">
-                  最新・おすすめお仕事コラム
+                  未経験・働き方ガイド注目コラム
                 </h3>
               </div>
               <a

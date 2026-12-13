@@ -2,41 +2,263 @@
   "entities": {
     "Consultation": {
       "title": "Consultation",
-      "description": "Form submissions from applicants for consultations",
+      "description": "Applicant consultations and message template submissions with search/page attribution",
       "type": "object",
       "properties": {
         "name": {
           "type": "string",
-          "description": "Applicant nickname or name"
+          "maxLength": 80,
+          "description": "Applicant nickname or anonymized label"
         },
         "age": {
           "type": "string",
-          "description": "Applicant age"
+          "maxLength": 32,
+          "description": "Applicant age or unanswered marker"
         },
         "contact": {
           "type": "string",
-          "description": "Applicant contact information"
+          "maxLength": 120,
+          "description": "Applicant contact channel"
         },
         "message": {
           "type": "string",
-          "description": "Consultation message or inquiry"
+          "maxLength": 2000,
+          "description": "Consultation message or copied LINE template"
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "Submission UI source"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["unread", "contacted", "interview_booked", "hired", "archived"],
+          "description": "Recruitment pipeline status"
+        },
+        "refCode": {
+          "type": "string",
+          "maxLength": 24,
+          "pattern": "^SG-[A-Z0-9]{4,12}$",
+          "description": "Anonymized inquiry matching code included in LINE template"
+        },
+        "landingPath": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "First landing URL path in session"
+        },
+        "pagePath": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Page URL path where consultation occurred"
+        },
+        "previousPath": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Previous visited page path"
+        },
+        "routeGroup": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Normalized route group"
+        },
+        "intentSegment": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Female recruitment search intent segment"
+        },
+        "utmSource": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "UTM source parameter"
+        },
+        "utmMedium": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "UTM medium parameter"
+        },
+        "utmCampaign": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "UTM campaign parameter"
+        },
+        "staffNote": {
+          "type": "string",
+          "maxLength": 500,
+          "description": "Internal staff follow-up note"
         },
         "createdAt": {
           "type": "string",
           "format": "date-time",
-          "description": "Creation timestamp"
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
+        }
+      },
+      "required": [
+        "name",
+        "age",
+        "contact",
+        "message",
+        "source",
+        "status",
+        "refCode",
+        "landingPath",
+        "pagePath",
+        "previousPath",
+        "routeGroup",
+        "intentSegment",
+        "utmSource",
+        "utmMedium",
+        "utmCampaign",
+        "createdAt"
+      ]
+    },
+    "LineLead": {
+      "title": "LineLead",
+      "description": "Anonymized LINE CTA click and template copy attribution trail (zero PII)",
+      "type": "object",
+      "properties": {
+        "refCode": {
+          "type": "string",
+          "maxLength": 24,
+          "pattern": "^SG-[A-Z0-9]{4,12}$",
+          "description": "Session inquiry matching code"
+        },
+        "eventType": {
+          "type": "string",
+          "enum": ["line_click", "template_copy"],
+          "description": "Conversion trigger type"
+        },
+        "ctaPosition": {
+          "type": "string",
+          "maxLength": 48,
+          "description": "UI location of CTA"
+        },
+        "ctaLabel": {
+          "type": "string",
+          "maxLength": 80,
+          "description": "CTA button label or ID"
+        },
+        "landingPath": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Session landing URL path"
+        },
+        "pagePath": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Current page URL path"
+        },
+        "previousPath": {
+          "type": "string",
+          "maxLength": 200,
+          "description": "Previous page URL path"
+        },
+        "routeGroup": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Normalized route group"
+        },
+        "intentSegment": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Search intent segment"
+        },
+        "referrerHost": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Referrer host or direct/internal"
+        },
+        "utmSource": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "UTM source"
+        },
+        "utmMedium": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "UTM medium"
+        },
+        "utmCampaign": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "UTM campaign"
+        },
+        "pagesViewedCount": {
+          "type": "number",
+          "description": "Pages viewed in session before CTA"
+        },
+        "topicCategory": {
+          "type": "string",
+          "maxLength": 64,
+          "description": "Selected consultation topic if any"
         },
         "status": {
           "type": "string",
-          "enum": ["unread", "read", "contacted"],
-          "description": "Processing status"
+          "enum": ["clicked", "template_copied", "line_replied", "interview_booked", "hired", "archived"],
+          "description": "Conversion tracking status"
         },
-        "source": {
+        "staffNote": {
           "type": "string",
-          "description": "Submission source"
+          "maxLength": 500,
+          "description": "Internal staff conversion note"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server update timestamp"
         }
       },
-      "required": ["name", "contact", "createdAt", "status"]
+      "required": [
+        "refCode",
+        "eventType",
+        "ctaPosition",
+        "ctaLabel",
+        "landingPath",
+        "pagePath",
+        "previousPath",
+        "routeGroup",
+        "intentSegment",
+        "referrerHost",
+        "utmSource",
+        "utmMedium",
+        "utmCampaign",
+        "pagesViewedCount",
+        "topicCategory",
+        "status",
+        "createdAt"
+      ]
+    },
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized admin role registry",
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "maxLength": 120,
+          "description": "Verified admin email"
+        },
+        "role": {
+          "type": "string",
+          "enum": ["admin"],
+          "description": "Admin role marker"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server creation timestamp"
+        }
+      },
+      "required": ["email", "role", "createdAt"]
     },
     "CmsContent": {
       "title": "CmsContent",
@@ -57,11 +279,19 @@
   "firestore": {
     "/consultations/{consultationId}": {
       "schema": "Consultation",
-      "description": "Individual applicant consultations"
+      "description": "Applicant consultations and message template submissions (admin-only read/update/delete)"
+    },
+    "/line_leads/{leadId}": {
+      "schema": "LineLead",
+      "description": "Anonymized LINE CTA attribution events and conversion stage tracking"
+    },
+    "/admins/{adminUid}": {
+      "schema": "AdminUser",
+      "description": "Authorized admin UID registry"
     },
     "/cms/{docId}": {
       "schema": "CmsContent",
-      "description": "Site CMS settings and articles"
+      "description": "Site CMS settings and articles (admin-only)"
     }
   }
 }

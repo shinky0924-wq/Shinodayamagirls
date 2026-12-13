@@ -1,14 +1,194 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    match /consultations/{document} {
-      allow read, write: if true;
-    }
-    match /cms/{document} {
-      allow read, write: if true;
-    }
+
+    // Global Default-Deny Safety Net (FIRST block)
     match /{document=**} {
-      allow read, write: if true;
+      allow read, write: if false;
+    }
+
+    // --- Reusable Hardened Global Helpers ---
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedEmail() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isBootstrappedAdmin() {
+      return isVerifiedEmail() && request.auth.token.email == 'rgjaaj0924@gmail.com';
+    }
+
+    function isAdmin() {
+      return isBootstrappedAdmin()
+        || (isVerifiedEmail() && exists(/databases/$(database)/documents/admins/$(request.auth.uid)));
+    }
+
+    function isValidRefCode(code) {
+      return code is string && code.size() >= 7 && code.size() <= 24 && code.matches('^SG-[A-Z0-9]{4,12}$');
+    }
+
+    // --- Validation Blueprints (Strict Schema Lock) ---
+
+    function isValidConsultationCreate(data) {
+      return data.keys().hasAll([
+          'name', 'age', 'contact', 'message', 'source', 'status',
+          'refCode', 'landingPath', 'pagePath', 'previousPath',
+          'routeGroup', 'intentSegment', 'utmSource', 'utmMedium', 'utmCampaign', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'name', 'age', 'contact', 'message', 'source', 'status',
+          'refCode', 'landingPath', 'pagePath', 'previousPath',
+          'routeGroup', 'intentSegment', 'utmSource', 'utmMedium', 'utmCampaign', 'createdAt'
+        ])
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 80
+        && data.age is string && data.age.size() <= 32
+        && data.contact is string && data.contact.size() > 0 && data.contact.size() <= 120
+        && data.message is string && data.message.size() <= 2000
+        && data.source is string && data.source.size() > 0 && data.source.size() <= 64
+        && data.status == 'unread'
+        && isValidRefCode(data.refCode)
+        && data.landingPath is string && data.landingPath.size() <= 200
+        && data.pagePath is string && data.pagePath.size() <= 200
+        && data.previousPath is string && data.previousPath.size() <= 200
+        && data.routeGroup is string && data.routeGroup.size() <= 40
+        && data.intentSegment is string && data.intentSegment.size() <= 40
+        && data.utmSource is string && data.utmSource.size() <= 64
+        && data.utmMedium is string && data.utmMedium.size() <= 64
+        && data.utmCampaign is string && data.utmCampaign.size() <= 64
+        && data.createdAt == request.time;
+    }
+
+    function isValidConsultationUpdate(data) {
+      return data.keys().hasAll(['name', 'contact', 'status', 'createdAt'])
+        && data.keys().hasOnly([
+          'name', 'age', 'contact', 'message', 'source', 'status',
+          'refCode', 'landingPath', 'pagePath', 'previousPath',
+          'routeGroup', 'intentSegment', 'utmSource', 'utmMedium', 'utmCampaign',
+          'createdAt', 'staffNote', 'updatedAt'
+        ])
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 80
+        && data.contact is string && data.contact.size() > 0 && data.contact.size() <= 120
+        && data.status in ['unread', 'contacted', 'interview_booked', 'hired', 'archived']
+        && (!('staffNote' in data) || (data.staffNote is string && data.staffNote.size() <= 500))
+        && data.createdAt == existing().createdAt
+        && data.updatedAt == request.time;
+    }
+
+    function isValidLineLeadCreate(data) {
+      return data.keys().hasAll([
+          'refCode', 'eventType', 'ctaPosition', 'ctaLabel',
+          'landingPath', 'pagePath', 'previousPath', 'routeGroup', 'intentSegment',
+          'referrerHost', 'utmSource', 'utmMedium', 'utmCampaign',
+          'pagesViewedCount', 'topicCategory', 'status', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'refCode', 'eventType', 'ctaPosition', 'ctaLabel',
+          'landingPath', 'pagePath', 'previousPath', 'routeGroup', 'intentSegment',
+          'referrerHost', 'utmSource', 'utmMedium', 'utmCampaign',
+          'pagesViewedCount', 'topicCategory', 'status', 'createdAt'
+        ])
+        && isValidRefCode(data.refCode)
+        && data.eventType in ['line_click', 'template_copy']
+        && data.ctaPosition is string && data.ctaPosition.size() > 0 && data.ctaPosition.size() <= 48
+        && data.ctaLabel is string && data.ctaLabel.size() > 0 && data.ctaLabel.size() <= 80
+        && data.landingPath is string && data.landingPath.size() <= 200
+        && data.pagePath is string && data.pagePath.size() <= 200
+        && data.previousPath is string && data.previousPath.size() <= 200
+        && data.routeGroup is string && data.routeGroup.size() <= 40
+        && data.intentSegment is string && data.intentSegment.size() <= 40
+        && data.referrerHost is string && data.referrerHost.size() <= 120
+        && data.utmSource is string && data.utmSource.size() <= 64
+        && data.utmMedium is string && data.utmMedium.size() <= 64
+        && data.utmCampaign is string && data.utmCampaign.size() <= 64
+        && data.pagesViewedCount is number && data.pagesViewedCount >= 0 && data.pagesViewedCount <= 500
+        && data.topicCategory is string && data.topicCategory.size() <= 64
+        && data.status in ['clicked', 'template_copied']
+        && data.createdAt == request.time;
+    }
+
+    function isValidLineLeadUpdate(data) {
+      return data.keys().hasAll([
+          'refCode', 'eventType', 'ctaPosition', 'ctaLabel',
+          'landingPath', 'pagePath', 'previousPath', 'routeGroup', 'intentSegment',
+          'referrerHost', 'utmSource', 'utmMedium', 'utmCampaign',
+          'pagesViewedCount', 'topicCategory', 'status', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'refCode', 'eventType', 'ctaPosition', 'ctaLabel',
+          'landingPath', 'pagePath', 'previousPath', 'routeGroup', 'intentSegment',
+          'referrerHost', 'utmSource', 'utmMedium', 'utmCampaign',
+          'pagesViewedCount', 'topicCategory', 'status', 'createdAt', 'staffNote', 'updatedAt'
+        ])
+        && data.status in ['clicked', 'template_copied', 'line_replied', 'interview_booked', 'hired', 'archived']
+        && (!('staffNote' in data) || (data.staffNote is string && data.staffNote.size() <= 500))
+        && data.createdAt == existing().createdAt
+        && data.refCode == existing().refCode
+        && data.eventType == existing().eventType
+        && data.landingPath == existing().landingPath
+        && data.pagePath == existing().pagePath
+        && data.routeGroup == existing().routeGroup
+        && data.intentSegment == existing().intentSegment
+        && data.updatedAt == request.time;
+    }
+
+    function isValidAdminUser(data) {
+      return data.keys().hasAll(['email', 'role', 'createdAt'])
+        && data.keys().hasOnly(['email', 'role', 'createdAt'])
+        && data.email is string && data.email.size() > 3 && data.email.size() <= 120
+        && data.role == 'admin'
+        && data.createdAt == request.time;
+    }
+
+    // --- Collection Rules ---
+
+    match /consultations/{consultationId} {
+      allow get: if isValidId(consultationId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(consultationId) && isValidConsultationCreate(incoming());
+      allow update: if isValidId(consultationId)
+        && isAdmin()
+        && isValidConsultationUpdate(incoming())
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'staffNote', 'updatedAt']);
+      allow delete: if isValidId(consultationId) && isAdmin();
+    }
+
+    match /line_leads/{leadId} {
+      allow get: if isValidId(leadId) && isAdmin();
+      allow list: if isAdmin();
+      allow create: if isValidId(leadId) && isValidLineLeadCreate(incoming());
+      allow update: if isValidId(leadId)
+        && isAdmin()
+        && isValidLineLeadUpdate(incoming())
+        && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'staffNote', 'updatedAt']);
+      allow delete: if isValidId(leadId) && isAdmin();
+    }
+
+    match /admins/{adminUid} {
+      allow get: if isValidId(adminUid) && (isAdmin() || (isVerifiedEmail() && request.auth.uid == adminUid));
+      allow list: if isAdmin();
+      allow create, update: if isValidId(adminUid) && isBootstrappedAdmin() && isValidAdminUser(incoming());
+      allow delete: if isValidId(adminUid) && isBootstrappedAdmin();
+    }
+
+    match /cms/{docId} {
+      allow get: if isValidId(docId) && isAdmin();
+      allow list: if isAdmin();
+      allow create, update: if isValidId(docId) && isAdmin() && incoming().keys().hasOnly(['articles', 'content']);
+      allow delete: if isValidId(docId) && isAdmin();
     }
   }
 }

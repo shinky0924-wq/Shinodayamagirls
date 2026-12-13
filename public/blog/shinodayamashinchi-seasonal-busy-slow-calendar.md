@@ -44,7 +44,7 @@
 A. はい、毎月20日は祝祭日や曜日にかかわらず信太山新地エリア一斉定休日です。大晦日・元旦・お盆期間中の短縮営業や特別営業日程については毎年店舗ごとに案内が出ますので、年末前にお尋ねください。
 
 ### Q. 閑散期や雨の日に出勤しても、まったく1人も接客できないことはありますか？
-A. 天候や時間帯によって波はありますが、直営旅館は常連のお客様の来店基盤があるためゼロの日ばかりではありません。待機時間が心配な方は、当店独自の保証適用の勤務時間要件を事前に確認しておくと安心です。
+A. 天候や時間帯によって波はありますが、直営旅館は常連のお客様の来店基盤があるためゼロの日ばかりではありません。待機時間が心配な方は、保証制度の有無や適用要件を事前に確認しておくと安心です。
 
 毎月20日の定休日や時間帯別の傾向は、[20日定休日とシフト計画ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-shift-plan)や、[暇な時間帯と保証制度の仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-slow-hours-guarantee-truth)、[働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/workstyle)もあわせてご参照ください。
 
@@ -68,4 +68,4 @@ A. 天候や時間帯によって波はありますが、直営旅館は常連�
 
 - 公式ページ: https://osaka-shinodayamashinchi-recruit.com/
 - LINE事前相談窓口（24時間受付・質問のみ可）: https://lin.ee/Z70RRKH
-- 最終更新日: 2026-12-09
+- 最終更新日: 2026-12-13

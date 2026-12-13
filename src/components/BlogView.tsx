@@ -759,7 +759,7 @@ export default function BlogView({
                   className="bg-[#FDF8FA] border border-[#E7CFD7] p-5 sm:p-6 rounded-2xl mb-6"
                 >
                   <p className="text-[#884353] font-bold text-xs sm:text-sm mb-3 pb-2 border-b border-[#EFE0E5]">
-                    この記事のポイント（30秒でわかる要点）
+                    この記事のポイント（30秒でわかる要点｜お仕事をご検討中の女性向け）
                   </p>
                   <ul className="space-y-2 mb-4">
                     {getArticleKeyPoints(currentArticle).map((pt, idx) => (
@@ -823,73 +823,76 @@ export default function BlogView({
               {Array.isArray(currentArticle.content) && (
                 <div className="article-body-content space-y-2">
                   {currentArticle.content.map((block: any, idx: number) => {
+                    const renderInlineTextWithLinks = (raw: string) => {
+                      const parts = String(raw || '').split(/(\[[^\]]+\]\(\/[^\)]+\))/g);
+                      return parts.map((part, pIdx) => {
+                        const match = part.match(/^\[([^\]]+)\]\((\/[^\)]+)\)$/);
+                        if (!match) return <span key={pIdx}>{part}</span>;
+                        const [, linkLabel, linkHref] = match;
+                        return (
+                          <a
+                            key={pIdx}
+                            href={linkHref}
+                            onClick={(e) => {
+                              e.preventDefault();
+                              if (linkHref.startsWith('/blog/category/')) {
+                                onNavigateBlogCategory(linkHref.replace('/blog/category/', ''));
+                              } else if (linkHref.startsWith('/blog/')) {
+                                onNavigateBlog(linkHref.replace('/blog/', ''));
+                              } else if (linkHref === '/blog') {
+                                onNavigateBlog();
+                              } else if (linkHref.startsWith('/types')) {
+                                onNavigateWorkstyles(linkHref === '/types' ? undefined : linkHref.replace('/types/', ''));
+                              } else if (linkHref === '/compare') {
+                                onNavigateCompare();
+                              } else if (linkHref === '/faq') {
+                                onNavigateFaq();
+                              } else if (linkHref === '/interview') {
+                                onNavigateTab('interview');
+                              } else if (linkHref === '/quick-guide') {
+                                onNavigateTab('quick-guide');
+                              } else if (linkHref === '/onayami-guide') {
+                                onNavigateTab('onayami-guide');
+                              } else if (linkHref === '/basics') {
+                                onNavigateTab('basics');
+                              } else if (linkHref === '/about') {
+                                onNavigateTab('about');
+                              } else if (linkHref === '/policy') {
+                                onNavigateTab('policy');
+                              } else if (linkHref === '/consultation' || linkHref === '/#consultation' || linkHref === '/contact') {
+                                onNavigateConsultation();
+                              } else if (
+                                [
+                                  '/job',
+                                  '/salary',
+                                  '/benefits',
+                                  '/beginner',
+                                  '/experienced',
+                                  '/requirements',
+                                  '/flow',
+                                  '/workstyle',
+                                  '/shops',
+                                  '/dorm',
+                                  '/safety',
+                                ].includes(linkHref)
+                              ) {
+                                onNavigateTopic(linkHref.slice(1));
+                              } else {
+                                onNavigateHome();
+                              }
+                            }}
+                            className="text-[#9E5465] font-bold underline underline-offset-2 hover:text-[#884353] transition-colors"
+                          >
+                            {linkLabel}
+                          </a>
+                        );
+                      });
+                    };
+
                     if (block.type === 'p') {
-                      const rawText = String(block.text || '');
-                      const parts = rawText.split(/(\[[^\]]+\]\(\/[^\)]+\))/g);
                       return (
                         <p key={idx} className="text-sm sm:text-base text-[#3D3431] leading-[1.85] mb-5 font-normal whitespace-pre-line">
-                          {parts.map((part, pIdx) => {
-                            const match = part.match(/^\[([^\]]+)\]\((\/[^\)]+)\)$/);
-                            if (!match) return <span key={pIdx}>{part}</span>;
-                            const [, linkLabel, linkHref] = match;
-                            return (
-                              <a
-                                key={pIdx}
-                                href={linkHref}
-                                onClick={(e) => {
-                                  e.preventDefault();
-                                  if (linkHref.startsWith('/blog/category/')) {
-                                    onNavigateBlogCategory(linkHref.replace('/blog/category/', ''));
-                                  } else if (linkHref.startsWith('/blog/')) {
-                                    onNavigateBlog(linkHref.replace('/blog/', ''));
-                                  } else if (linkHref === '/blog') {
-                                    onNavigateBlog();
-                                  } else if (linkHref.startsWith('/types')) {
-                                    onNavigateWorkstyles(linkHref === '/types' ? undefined : linkHref.replace('/types/', ''));
-                                  } else if (linkHref === '/compare') {
-                                    onNavigateCompare();
-                                  } else if (linkHref === '/faq') {
-                                    onNavigateFaq();
-                                  } else if (linkHref === '/interview') {
-                                    onNavigateTab('interview');
-                                  } else if (linkHref === '/quick-guide') {
-                                    onNavigateTab('quick-guide');
-                                  } else if (linkHref === '/onayami-guide') {
-                                    onNavigateTab('onayami-guide');
-                                  } else if (linkHref === '/basics') {
-                                    onNavigateTab('basics');
-                                  } else if (linkHref === '/about') {
-                                    onNavigateTab('about');
-                                  } else if (linkHref === '/policy') {
-                                    onNavigateTab('policy');
-                                  } else if (linkHref === '/consultation' || linkHref === '/#consultation' || linkHref === '/contact') {
-                                    onNavigateConsultation();
-                                  } else if (
-                                    [
-                                      '/job',
-                                      '/salary',
-                                      '/benefits',
-                                      '/beginner',
-                                      '/experienced',
-                                      '/requirements',
-                                      '/flow',
-                                      '/workstyle',
-                                      '/shops',
-                                      '/dorm',
-                                      '/safety',
-                                    ].includes(linkHref)
-                                  ) {
-                                    onNavigateTopic(linkHref.slice(1));
-                                  } else {
-                                    onNavigateHome();
-                                  }
-                                }}
-                                className="text-[#9E5465] font-bold underline underline-offset-2 hover:text-[#884353] transition-colors"
-                              >
-                                {linkLabel}
-                              </a>
-                            );
-                          })}
+                          {renderInlineTextWithLinks(String(block.text || ''))}
                         </p>
                       );
                     }
@@ -920,7 +923,7 @@ export default function BlogView({
                             {block.items?.map((item: string, i: number) => (
                               <li key={i} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#3D3431] leading-relaxed">
                                 <LucideIcon name="Check" size={14} className="text-[#9E5465] shrink-0 mt-1" />
-                                <span>{item}</span>
+                                <span>{renderInlineTextWithLinks(item)}</span>
                               </li>
                             ))}
                           </ul>
@@ -938,7 +941,7 @@ export default function BlogView({
                           </div>
                           <div className="text-xs sm:text-sm text-[#5A4F4B] leading-relaxed pl-8">
                             <span className="font-bold text-[#9E5465] mr-1.5">A.</span>
-                            {block.answer || block.text}
+                            {renderInlineTextWithLinks(block.answer || block.text || '')}
                           </div>
                         </div>
                       );
@@ -1030,7 +1033,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>信太山新地 求人トップを見る</span>
+                    <span>信太山新地 求人・バイトトップ</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1041,7 +1044,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>募集要項を見る</span>
+                    <span>信太山新地 求人の募集要項</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1052,7 +1055,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>{TOPIC_CLUSTERS[relatedClusterTopic]?.title || '関連テーマガイド'}を見る</span>
+                    <span>{TOPIC_CLUSTERS[relatedClusterTopic]?.title || '信太山新地 関連テーマガイド'}</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1063,7 +1066,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>タイプ別の働き方を見る</span>
+                    <span>信太山新地 タイプ別働き方ガイド</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1074,7 +1077,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>よくある質問（FAQ）を見る</span>
+                    <span>信太山新地 求人のよくある質問</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1085,7 +1088,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>他業種との違いを比較する</span>
+                    <span>信太山新地・他業種の比較を見る</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1096,7 +1099,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>働く前の基礎知識ガイド</span>
+                    <span>信太山新地で働く前の基礎知識</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                   <a
@@ -1107,7 +1110,7 @@ export default function BlogView({
                     }}
                     className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
                   >
-                    <span>働く前の不安・疑問ガイド</span>
+                    <span>信太山新地 お仕事のお悩みガイド</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
                 </div>

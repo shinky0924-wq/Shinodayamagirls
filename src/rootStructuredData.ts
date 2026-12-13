@@ -45,8 +45,8 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
         inLanguage: 'ja-JP',
         about: {
           '@type': 'Thing',
-          name: '信太山新地',
-          description: '大阪府和泉市に位置する伝統ある旅館街・信太山新地',
+          name: '信太山新地 女性求人・バイト',
+          description: '大阪府和泉市・信太山新地の老舗旅館直営による女性向け公式直接募集求人（未経験歓迎・日払い・店先顔出しなし）',
         },
         publisher: {
           '@id': `${BASE_SITE_URL}/#organization`,
@@ -63,16 +63,33 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
       {
         '@type': 'Organization',
         '@id': `${BASE_SITE_URL}/#organization`,
-        name: '信太山ガールズ（旅館直営求人・女性採用サポート）',
+        name: '信太山ガールズ（信太山新地 旅館直営・女性直接採用窓口）',
         url: `${BASE_SITE_URL}/`,
         logo: {
           '@type': 'ImageObject',
           url: `${BASE_SITE_URL}/favicon.png`,
         },
+        description:
+          '大阪府和泉市・JR阪和線「信太山駅」徒歩5分の信太山新地における老舗旅館直営の女性向け公式求人・採用サポート窓口。仲介を介さず店舗が直接募集しています。',
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: '幸二丁目（信太山新地 旅館街）',
+          addressLocality: '和泉市',
+          addressRegion: '大阪府',
+          postalCode: '594-0003',
+          addressCountry: 'JP',
+        },
+        areaServed: [
+          { '@type': 'City', name: '和泉市' },
+          { '@type': 'City', name: '堺市' },
+          { '@type': 'City', name: '大阪市' },
+          { '@type': 'AdministrativeArea', name: '大阪府' },
+        ],
         knowsAbout: [
           '信太山新地 求人',
           '信太山求人',
           '信太山新地 バイト',
+          '信太山新地 女性求人',
           '信太山新地 給料・日払い',
           '信太山新地 未経験',
           '信太山新地 仕事内容',
@@ -90,7 +107,7 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
         knowsLanguage: 'ja',
         contactPoint: {
           '@type': 'ContactPoint',
-          contactType: 'customer support',
+          contactType: 'recruitment support',
           url: 'https://lin.ee/Z70RRKH',
           availableLanguage: ['Japanese'],
         },
@@ -118,6 +135,10 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
           url: `${BASE_SITE_URL}/about`,
         },
         significantLink: [
+          `${BASE_SITE_URL}/basics`,
+          `${BASE_SITE_URL}/requirements`,
+          `${BASE_SITE_URL}/salary`,
+          `${BASE_SITE_URL}/beginner`,
           `${BASE_SITE_URL}/about`,
           `${BASE_SITE_URL}/policy`,
           `${BASE_SITE_URL}/compare`,
@@ -129,7 +150,7 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
           '@id': `${BASE_SITE_URL}/#website`,
         },
         about: {
-          '@id': `${BASE_SITE_URL}/#localbusiness`,
+          '@id': `${BASE_SITE_URL}/#organization`,
         },
         mainEntity: {
           '@id': `${BASE_SITE_URL}/#jobposting`,
@@ -138,44 +159,6 @@ export function getRootStructuredData(isoDate: string = '2026-11-30') {
           '@type': 'SpeakableSpecification',
           cssSelector: ['h1', 'h2', '#hero-tagline', '#hero-description', '.ai-direct-answer'],
         },
-      },
-      {
-        '@type': 'LocalBusiness',
-        '@id': `${BASE_SITE_URL}/#localbusiness`,
-        name: '信太山ガールズ（信太山新地 老舗旅館直営グループ）',
-        url: `${BASE_SITE_URL}/`,
-        image: `${BASE_SITE_URL}/images/hero_woman_search_pc.jpg`,
-        priceRange: '15分3,800円〜（日払い・天引き0円）',
-        description:
-          '大阪府和泉市・JR阪和線「信太山駅」徒歩5分の信太山新地旅館街における老舗旅館直営の女性向け公式求人・採用窓口。店先顔見せなし・待機所（スタンドまたは旅館）待機。',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: '幸二丁目（信太山新地 旅館街）',
-          addressLocality: '和泉市',
-          addressRegion: '大阪府',
-          postalCode: '594-0003',
-          addressCountry: 'JP',
-        },
-        geo: {
-          '@type': 'GeoCoordinates',
-          latitude: 34.4984,
-          longitude: 135.4371,
-        },
-        areaServed: [
-          { '@type': 'City', name: '和泉市' },
-          { '@type': 'City', name: '堺市' },
-          { '@type': 'City', name: '大阪市' },
-          { '@type': 'AdministrativeArea', name: '大阪府' },
-        ],
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-            opens: '10:00',
-            closes: '24:00',
-          },
-        ],
-        sameAs: ['https://lin.ee/Z70RRKH'],
       },
       {
         '@type': 'JobPosting',
