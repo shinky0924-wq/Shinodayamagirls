@@ -1,6 +1,6 @@
-# ジェルネイル・マツエク・ボディピアスはどこまでOK？信太山新地の安全とオシャレの線引き
+# ジェルネイル・マツエク・ボディピアスはどこまでOK？安全とオシャレの線引き｜信太山新地
 
-> 普段から長さ出しのジェルネイルや大きなパーツ・耳やボディのピアス・マツエクをしている女性にとって、「面接や出勤のために全部オフしなきゃダメ？」というのは切実な疑問。そのまま残せるおしゃれと、安全のため外した方がいいアイテムの線引きを具体的にまとめました。
+> 信太山新地の求人・バイトをご検討中の女性向けに、普段から長さ出しのジェルネイルや大きなパーツ・耳やボディのピアス・マツエクをしている女性にとって、「面接や出勤のために全部オフしなきゃダメ？」というのは切実な疑問。そのまま残せるおしゃれと、安全のため外した方がいいアイテムの線引きを具体的にまとめました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nail-pierce-accessories-rules
 - カテゴリー: 美容・身だしなみ
@@ -33,7 +33,7 @@ A. 面接・見学だけならそのままで全く問題ありません。「�
 ### Q. 接客のとき、結婚指輪や普段のアクセサリーは確実にしまえますか？
 A. はい、鍵付きのロッカーや荷物管理スペースで安全に保管できますのでご安心ください。
 
-髪色・香水・照明に合うメイクまでまとめて見たい方は、[ネイル・髪色・香水ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nails-hair-scent-grooming)や[和室の照明に映えるメイクとヘアセット](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-skin-whitening-makeup-lighting-tips)もあわせてご参照ください。
+髪色・香水・照明に合うメイクまでまとめて見たい方は、[ネイル・髪色・香水ルール](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nails-hair-scent-grooming)や[和室の照明に映えるメイクとヘアセット](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kimono-and-makeup)もあわせてご参照ください。
 
 ## まとめ：ジェルネイル・マツエク・ボディピアスはどこまでOKの確認ポイント
 

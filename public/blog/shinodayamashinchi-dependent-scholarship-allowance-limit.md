@@ -1,6 +1,6 @@
-# 学生の扶養（103万・130万の壁）や奨学金・児童扶養手当はどうなる？損しないための現実チェック
+# 学生の扶養（103万・130万）や奨学金・手当の注意点｜信太山新地 バイト
 
-> 親の扶養に入っている大学生・専門学生（満20歳以上）や、児童扶養手当を受給しているママにとって気になるのが「いくら以上稼ぐと扶養や手当に影響する？」という点。現金手渡しだからと油断せず、税制上の所得ラインと社会保険（健康保険）の基準を正しく知って損しない働き方を整理しました。
+> 信太山新地の求人・バイトをご検討中の女性向けに、親の扶養に入っている大学生・専門学生（満20歳以上）や、児童扶養手当を受給しているママにとって気になるのが「いくら以上稼ぐと扶養や手当に影響する？」という点。現金手渡しだからと油断せず、税制上の所得ラインと社会保険（健康保険）の基準を正しく知って損しない働き方を整理しました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-dependent-scholarship-allowance-limit
 - カテゴリー: 給料・報酬
@@ -33,7 +33,7 @@ A. 税金や扶養は原則「1月1日〜12月31日の1年間の合計」で計�
 ### Q. 親に勤務先がバレずに確定申告だけ行うことはできますか？
 A. 確定申告書に勤務先（お店）の屋号をそのまま書く必要はなく、住民税を普通徴収にすれば通知が親御さんの会社へ行くこともありません。ただし扶養控除の基準を超えると年末調整のやり直し等で「バイト増やした？」と聞かれる可能性はあるため、基準額を意識した計画がおすすめです。
 
-住民税やマイナンバーの実務手順については、[昼職にバレない確定申告・普通徴収の手順](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-my-number-tax-company-privacy)や[既婚者・主婦の扶養バランス解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-married-housewife-tax-dependent)もあわせてお読みください。
+住民税やマイナンバーの実務手順については、[確定申告と普通徴収の手順](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-tax-return-sole-proprietor-expenses-guide)や[既婚者・主婦の扶養バランス解説](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-married-housewife-tax-dependent)もあわせてお読みください。
 
 ## まとめ：応募前に押さえておきたい重要ポイント
 

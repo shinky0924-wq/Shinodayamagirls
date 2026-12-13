@@ -1,4 +1,4 @@
-# 平日と土日祝で忙しさや客層はどう変わる？週末だけ信太山新地で働きたい人向けのタイムスケジュール
+# 平日と土日祝で忙しさや客層はどう変わる？週末だけ働きたい人向けのタイムスケジュール｜信太山新地 バイト
 
 > 「平日は昼間の仕事や学校があるから、土曜日・日曜日・祝日だけ信太山新地で働きたい！」という女性に向けて、平日と週末で来客のピークやお客様の雰囲気がどう変わるのかをリアルに解説。週末限定でも効率よく稼ぐための出勤・退勤時間の目安を紹介します。
 
@@ -34,7 +34,7 @@ A. 休日はお客様の数自体も動く時間帯が広いため、午前遅�
 ### Q. 今週は土曜、来週は祝日だけ、というように固定の曜日じゃなくても平気ですか？
 A. はい、完全自由シフトなので「来週は友達と旅行だからお休み」「再来週は連休の初日だけ入る」といった調整も自由にできます。
 
-曜日・天候ごとの詳しい傾向や週末シフトの活用術は、[稼ぎやすい曜日と時間帯・雨の日の傾向](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-best-days-times-rainy-season)や[週末シフトの働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-weekend-shift)もあわせて確認しておくと判断しやすくなります。
+曜日・天候ごとの詳しい傾向や週末シフトの活用術は、[週末シフトの働き方ガイド](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-weekend-shift)もあわせて確認しておくと判断しやすくなります。
 
 迷う点がある場合は、実際の環境や他との違いを確認できる[週1日・自由シフトガイド](https://osaka-shinodayamashinchi-recruit.com/types/weekly-1)や[短時間・短期勤務ガイド](https://osaka-shinodayamashinchi-recruit.com/types/short-term)をあわせてチェックしてみてください。
 

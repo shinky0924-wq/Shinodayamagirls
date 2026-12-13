@@ -1,4 +1,4 @@
-# 「ハイトーン・派手髪・インナーカラーでも働ける？」信太山新地で好まれやすい髪色と清潔感アレンジ
+# ハイトーン・派手髪・インナーカラーでも働ける？好まれやすい髪色と清潔感
 
 > 金髪・ハイトーン・インナーカラーやエクステが付いたままでも信太山新地で働けるのか、面接で暗く染め直しを求められるのか気になる方も多いはずです。実際の現場では極端な規定はありませんが、浴衣やワンピースに合う「清潔感の見せ方」を押さえておくと印象がぐっと良くなります。
 
@@ -33,7 +33,7 @@ A. よほど傷んで広がっている場合を除き、一般的なハイト�
 ### Q. 出勤のたびに美容院でヘアセットをする必要はありますか？
 A. いいえ、毎回美容室へ通う必要はありません（ヘアメ代などの天引きもありません）。ご自宅で軽くアイロンを通したりクリップでまとめたりできる程度で十分です。
 
-ヘアスタイルや美容面のルールについては、[ショートヘアやウィッグ・エクステ事情](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shorthair-wig-extension-guide)や[和室の間接照明に映えるメイクとヘアのコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-skin-whitening-makeup-lighting-tips)もあわせてご確認ください。
+ヘアスタイルや美容面のルールについては、[ショートヘアやウィッグ・エクステ事情](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-shorthair-wig-extension-guide)や[和室の間接照明に映えるメイクとヘアのコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-kimono-and-makeup)もあわせてご確認ください。
 
 ## まとめ：応募前に押さえておきたい重要ポイント
 

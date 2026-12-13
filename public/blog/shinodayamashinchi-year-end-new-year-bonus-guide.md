@@ -1,6 +1,6 @@
-# 年末年始の信太山新地は本当に忙しい？冬のお客さま層と一律10万円お祝い金を活かす働き方
+# 年末年始の信太山新地バイト求人｜冬のシフトと入店お祝い金10万円の条件
 
-> 12月〜1月の年末年始シーズンはボーナス後や休暇中の来客が増え、1年の中でも稼ぎやすい時期。一方で寒さ対策や20日定休、今年実施している「一律10万円お祝い金」の現実的な活かし方まで、冬の働き方をわかりやすくまとめました。
+> 信太山新地の年末年始アルバイト・求人をお探しの女性向けに、12月〜1月の繁忙期の働き方や20日一斉定休日、防寒対策、入店お祝い金（一律10万円）の規定条件をわかりやすくまとめました。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-year-end-new-year-bonus-guide
 - カテゴリー: 待遇
@@ -36,7 +36,7 @@ A. いいえ、年末年始も自由出勤制です。「12月の平日だけ」
 ### Q. 年末年始に遠方から短期（出稼ぎ）で働きに行くことはできますか？
 A. はい、個室マンション寮や往復交通費の相談も対応しています。繁忙期はお部屋が埋まりやすいため、お早めにご相談ください。
 
-20日の一斉定休日の前後シフトについては[20日定休日と給料日戦略](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-payday-shift-strategy)も参考になります。
+20日の一斉定休日の前後シフトについては[毎月20日の一斉定休日と出勤計画](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-20th-holiday-shift-plan)も参考になります。
 
 ## まとめ：年末年始の信太山新地は本当に忙しいの確認ポイント
 

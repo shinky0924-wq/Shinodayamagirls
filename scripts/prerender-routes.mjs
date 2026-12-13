@@ -195,7 +195,9 @@ function formatBlogSeoTitle(articleTitle = '') {
   const hasRecruitKw = /(求人|バイト|募集)/.test(cleanTitle);
 
   if (hasArea) {
-    const brandOnly = ['｜信太山ガールズ', ''];
+    const brandOnly = hasFullArea
+      ? ['｜信太山ガールズ', '']
+      : ['｜信太山新地・信太山ガールズ', '｜信太山ガールズ', ''];
     const baseSuffixes = hasRecruitKw
       ? brandOnly
       : hasFullArea
@@ -407,6 +409,11 @@ function renderBlogArticleRelatedLinksHtml(article, allArticles = [], clusters =
   const guideLinks = [
     `<a href="${BASE_DOMAIN}/" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">${escapeHtml(homeAnchorLabel)}</a>`,
     `<a href="${BASE_DOMAIN}/requirements" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">信太山新地 求人の募集要項</a>`,
+    ...(mapping.topic !== 'salary'
+      ? [
+          `<a href="${BASE_DOMAIN}/salary" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">信太山新地 給料・日払いシステム</a>`
+        ]
+      : []),
     `<a href="${BASE_DOMAIN}/basics" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">信太山新地で働く前の基礎知識</a>`,
     ...(article.category
       ? [
@@ -414,7 +421,11 @@ function renderBlogArticleRelatedLinksHtml(article, allArticles = [], clusters =
         ]
       : []),
     `<a href="${BASE_DOMAIN}/beginner" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">${escapeHtml(beginnerAnchorLabel)}</a>`,
-    `<a href="${BASE_DOMAIN}/${escapeHtml(mapping.topic)}" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">${escapeHtml(topicTitle)}</a>`,
+    ...(mapping.topic !== 'beginner'
+      ? [
+          `<a href="${BASE_DOMAIN}/${escapeHtml(mapping.topic)}" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">${escapeHtml(topicTitle)}</a>`
+        ]
+      : []),
     `<a href="${BASE_DOMAIN}/types/${escapeHtml(mapping.workstyle)}" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">${escapeHtml(workstyleAnchorLabel)}</a>`,
     `<a href="${BASE_DOMAIN}/compare" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">信太山新地・他業種 徹底比較</a>`,
     `<a href="${BASE_DOMAIN}/faq" class="px-3 py-1.5 rounded-lg bg-rose-50 text-rose-700 font-bold text-xs border border-rose-100">信太山新地 求人のよくある質問</a>`
@@ -443,7 +454,7 @@ function renderBlogArticleContentHtml(article, allArticles = [], clusters = {}, 
     const summaryHomeLabel = ['workstyle', 'beginner', 'salary', 'dorm', 'benefits', 'commute'].includes(article.category)
       ? '信太山新地 求人・バイト'
       : '信太山新地 求人';
-    chunks.push(`<section class="bg-rose-50/70 rounded-2xl p-4 sm:p-5 border border-rose-200 mb-6"><p class="text-xs font-bold text-rose-700 mb-1.5">※信太山新地でお仕事・アルバイトをご検討中の女性向け公式解説</p><p id="llm-article-summary-text" class="text-sm text-zinc-700 leading-relaxed mb-2">${escapeHtml(article.summary)}</p><p class="text-xs font-bold text-zinc-700">募集条件の全体像は<a href="${BASE_DOMAIN}/" class="text-rose-700 underline mx-1">${escapeHtml(summaryHomeLabel)}</a>公式トップ、関連する専門解説は<a href="${BASE_DOMAIN}/${escapeHtml(mapping.topic)}" class="text-rose-700 underline mx-1">${escapeHtml(topicTitle)}</a>、基本の整理は<a href="${BASE_DOMAIN}/basics" class="text-rose-700 underline mx-1">信太山新地で働く前の基礎知識</a>もあわせてご覧ください。</p></section>`);
+    chunks.push(`<section class="bg-rose-50/70 rounded-2xl p-4 sm:p-5 border border-rose-200 mb-6"><p class="text-xs font-bold text-rose-700 mb-1.5">※このページは信太山新地でお仕事・アルバイトをご検討中の女性向けの公式解説です（お店が直接募集しています）。</p><p id="llm-article-summary-text" class="text-sm text-zinc-700 leading-relaxed mb-2">${escapeHtml(article.summary)}</p><p class="text-xs font-bold text-zinc-700">募集条件の全体像は<a href="${BASE_DOMAIN}/" class="text-rose-700 underline mx-1">${escapeHtml(summaryHomeLabel)}</a>公式トップ、関連する専門解説は<a href="${BASE_DOMAIN}/${escapeHtml(mapping.topic)}" class="text-rose-700 underline mx-1">${escapeHtml(topicTitle)}</a>、基本の整理は<a href="${BASE_DOMAIN}/basics" class="text-rose-700 underline mx-1">信太山新地で働く前の基礎知識</a>もあわせてご覧ください。</p></section>`);
   }
   const content = article.content;
 
@@ -2369,7 +2380,7 @@ async function main() {
         .join('')}</ul></section>`
     : '';
 
-  const blogCtaSsrHtml = `<section aria-label="募集要項・応募案内" class="mt-8 p-5 rounded-2xl bg-rose-50/70 border border-rose-200"><h2 class="text-lg font-bold text-zinc-900 mb-2">信太山新地でのお仕事を検討している方へ</h2><p class="text-sm text-zinc-700 leading-relaxed mb-3">募集要項・給与・待遇の詳細は以下の公式ページからもご確認いただけます。応募前のご相談だけでも受け付けています。</p><div class="flex flex-wrap gap-3 text-sm font-bold"><a href="${BASE_DOMAIN}/requirements" class="px-4 py-2 rounded-lg bg-rose-600 text-white">募集要項を見る</a><a href="${BASE_DOMAIN}/#consultation" class="px-4 py-2 rounded-lg bg-white text-rose-700 border border-rose-200">応募・お問い合わせはこちら</a></div></section>`;
+  const blogCtaSsrHtml = `<section aria-label="募集要項・応募案内" class="mt-8 p-5 rounded-2xl bg-rose-50/70 border border-rose-200"><h2 class="text-lg font-bold text-zinc-900 mb-2">信太山新地でのお仕事を検討している方へ</h2><p class="text-sm text-zinc-700 leading-relaxed mb-3">募集要項・給与・待遇の詳細は以下の公式ページからもご確認いただけます。応募前のご相談だけでも受け付けています。</p><div class="flex flex-wrap gap-3 text-sm font-bold"><a href="${BASE_DOMAIN}/requirements" class="px-4 py-2 rounded-lg bg-rose-600 text-white">信太山新地 求人の募集要項を見る</a><a href="${BASE_DOMAIN}/#consultation" class="px-4 py-2 rounded-lg bg-white text-rose-700 border border-rose-200">未経験バイトの応募・LINE相談</a></div></section>`;
 
   const catAffinityMap = Object.fromEntries(
     canonicalBlogCategories.map((c) => [c.id, Array.isArray(c.relatedCategories) ? c.relatedCategories : []])

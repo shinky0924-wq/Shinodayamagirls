@@ -728,10 +728,14 @@ export default function BlogView({
               </h1>
 
               {currentArticle.author && (
-                <p className="text-xs text-[#786B66] mb-6 pb-5 border-b border-[#F0E6DE]">
+                <p className="text-xs text-[#786B66] mb-4 pb-4 border-b border-[#F0E6DE]">
                   編集・執筆：{currentArticle.author.name}
                 </p>
               )}
+
+              <p className="mb-6 px-3.5 py-2.5 rounded-xl bg-[#FDF8FA] border border-[#E7CFD7] text-xs font-bold text-[#884353] leading-relaxed">
+                ※このページは信太山新地でお仕事・アルバイトをご検討中の女性向けの公式解説です（お店が直接募集しています）。
+              </p>
 
               {/* Eyecatch */}
               <div className="w-full aspect-[4/3] max-h-[420px] rounded-2xl overflow-hidden mb-8 bg-[#FDF1F5]">
@@ -1047,6 +1051,32 @@ export default function BlogView({
                     <span>信太山新地 求人の募集要項</span>
                     <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
                   </a>
+                  {relatedClusterTopic !== 'salary' && (
+                    <a
+                      href="/salary"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onNavigateTopic('salary');
+                      }}
+                      className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                    >
+                      <span>信太山新地 給料・日払いシステム</span>
+                      <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                    </a>
+                  )}
+                  {relatedClusterTopic !== 'beginner' && (
+                    <a
+                      href="/beginner"
+                      onClick={(e) => {
+                        e.preventDefault();
+                        onNavigateTopic('beginner');
+                      }}
+                      className="p-3 rounded-xl bg-white border border-[#EAE0D5] hover:border-[#9E5465] text-[#3D3431] hover:text-[#884353] transition-colors flex items-center justify-between gap-2"
+                    >
+                      <span>信太山新地 未経験バイトガイド</span>
+                      <LucideIcon name="ChevronRight" size={13} className="text-[#9E5465] shrink-0" />
+                    </a>
+                  )}
                   <a
                     href={`/${relatedClusterTopic}`}
                     onClick={(e) => {
@@ -1214,7 +1244,7 @@ export default function BlogView({
                     }}
                     className="w-full sm:w-auto px-7 py-3 rounded-xl bg-[#9E5465] hover:bg-[#884353] text-white font-bold text-sm transition-colors inline-flex items-center justify-center gap-2"
                   >
-                    <span>募集要項を見る</span>
+                    <span>信太山新地 求人の募集要項を見る</span>
                     <LucideIcon name="ChevronRight" size={16} />
                   </a>
                   <button
@@ -1223,7 +1253,7 @@ export default function BlogView({
                     className="w-full sm:w-auto px-6 py-3 rounded-xl bg-white hover:bg-[#F5EFE8] text-[#3D3431] font-bold text-sm border border-[#DFD2C5] transition-colors cursor-pointer inline-flex items-center justify-center gap-2"
                   >
                     <LucideIcon name="MessageCircle" size={16} className="text-[#06C755]" />
-                    <span>応募・お問い合わせはこちら</span>
+                    <span>未経験バイトの応募・LINE相談</span>
                   </button>
                 </div>
               </div>
@@ -1873,7 +1903,7 @@ export default function BlogView({
                   }}
                   className="w-full sm:w-auto min-h-[44px] px-7 py-3 rounded-xl bg-[#9E5465] hover:bg-[#884353] text-white font-bold text-sm transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap"
                 >
-                  <span>募集要項を見る</span>
+                  <span>信太山新地 求人の募集要項を見る</span>
                   <LucideIcon name="ChevronRight" size={16} />
                 </a>
                 <a
@@ -1884,7 +1914,7 @@ export default function BlogView({
                   }}
                   className="w-full sm:w-auto min-h-[44px] px-6 py-3 rounded-xl bg-[#FDF1F5] hover:bg-[#F8EFF1] text-[#884353] font-bold text-sm border border-[#E7CFD7] transition-colors inline-flex items-center justify-center gap-2 whitespace-nowrap"
                 >
-                  <span>応募・お問い合わせはこちら</span>
+                  <span>未経験バイトの応募・LINE相談</span>
                   <LucideIcon name="ArrowRight" size={15} />
                 </a>
               </div>

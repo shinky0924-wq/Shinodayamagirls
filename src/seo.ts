@@ -62,7 +62,9 @@ export function formatBlogSeoTitle(articleTitle: string): string {
   const hasRecruitKw = /(求人|バイト|募集)/.test(cleanTitle);
 
   if (hasArea) {
-    const brandOnly = ['｜信太山ガールズ', ''];
+    const brandOnly = hasFullArea
+      ? ['｜信太山ガールズ', '']
+      : ['｜信太山新地・信太山ガールズ', '｜信太山ガールズ', ''];
     const baseSuffixes = hasRecruitKw
       ? brandOnly
       : hasFullArea

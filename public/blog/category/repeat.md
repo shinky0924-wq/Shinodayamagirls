@@ -1,19 +1,13 @@
-# リピート・指名率UP｜信太山新地のお仕事コラム（全5本）
+# リピート・指名率UP｜信太山新地のお仕事コラム（全2本）
 
 > お客様に気持ちよく過ごしてもらうための工夫や接客の振り返り、無理のない信頼関係づくりをまとめています。
 
 - Canonical URL: https://osaka-shinodayamashinchi-recruit.com/blog/category/repeat
 
 ## 記事一覧
-1. [「初月より2〜3ヶ月目のほうが稼ぎやすいって本当？」慣れてからの収入の伸び方とリピートの関係](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-first-month-vs-third-month-earnings)（2026-11-25）
-   始めたばかりの最初の数日間は「緊張してうまく笑えない」「暇な日に当たったらどうしよう」と不安になりがちですが、実は信太山新地は初月よりも2〜3ヶ月目から気持ちがラクになり収入も安定しやすい傾向があります。慣れてから手取りが伸びやすくなるリアルな理由を解説します。
-2. [「またこの子に会いたい」と思われる女性が自然とやっている、帰り際30秒の小さな気配り](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-second-visit-repeater-hospitality)（2026-11-25）
-   信太山新地では連絡先交換や営業LINEがない分、お客様が「次もあのお店であの子にお願いしよう」と決めるきっかけは、お部屋で過ごした空気と「帰り際の印象」に集約されます。特別なテクニックは不要で、誰にでもできる最後の30秒のさりげない所作をまとめました。
-3. [「また会いたい」と思われるお出迎え・お見送りの所作とは？待機〜退室までの好印象のコツ](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-guest-welcome-sendoff-hospitality)（2026-11-18）
-   信太山新地の15分〜の短時間接客では、難しい会話テクニックよりも「最初の数秒のお出迎え」と「最後の数秒のお見送り」で9割の印象が決まります。人見知り・初心者の方でも今日から実践できる、清潔感と気遣いが伝わるプロの所作をまとめました。
-4. [信太山新地に本指名・写真指名はある？お客様がまた会いに来てくれる仕組み](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nomination-free-repeater-system)（2026-11-18）
-   「信太山新地にもキャバクラやデリヘルのような本指名・写真指名・指名料はある？」「パネル写真なしでどうやってリピーターがつくの？」という疑問を明確に解説。基本となる「フリー（仲居案内）制」の仕組みと、営業LINE不要で常連様がまた会いに来てくれる仕組みをお伝えします。
-5. [【信太山新地 未経験から人気キャストへ】指名・リピートが途切れない！誰でもすぐに実践できる3つの極秘接客術](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-popular-cast-tips)（2026-07-10）
+1. [【信太山新地 バイト】本指名なしでも稼げる？未経験からの案内・リピート制度](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-nomination-free-repeater-system)（2026-11-18）
+   信太山新地のバイト・求人をお探しの女性向けに、本指名・写真指名・指名料や営業ノルマの有無を詳しく解説。パネル写真不要のフリー（仲居案内）制の仕組みと、営業LINEなしで無理なくリピートにつなげるコツをお伝えします。
+2. [働く女性が無理なくリピートされる接客・過ごし方のコツ｜信太山新地 求人](https://osaka-shinodayamashinchi-recruit.com/blog/shinodayamashinchi-popular-cast-tips)（2026-07-10）
    「話術に自信がない…」「人見知りだけど大丈夫？」そんな不安を解消します！信太山新地のおもてなしにおいて、難しいトークスキルは不要。笑顔の作り方や上手な聞き手になるコツなど、簡単ですぐに稼げる3つの接客術を伝授。
 
 ---
